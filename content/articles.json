@@ -63306,5 +63306,443 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-11-29-commercial-shipping-account-review",
+    "title": "Commercial shipping: confirmed statement, disputed account and unverified spillovers",
+    "summary": "CENTCOM’s 27 November release attributes a commercial-vessel disabling to a 26 November event. Specialist reporting challenges part of the account; its full reader and underlying AIS were not verified here. Direct Singapore disruption remains unestablished.",
+    "channel": "conflict",
+    "regions": [
+      "global",
+      "asia",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "regional-military",
+      "markets"
+    ],
+    "format": "material-update",
+    "published_at": "2026-11-29T00:03:32Z",
+    "updated_at": "2026-11-29T00:03:32Z",
+    "cutoff_at": "2026-11-29T00:03:32Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "centcom",
+        "title": "Original CENTCOM public statement published 27 November, event 26 November; attributed account",
+        "publisher": "US Central Command via DVIDS",
+        "url": "https://www.dvidshub.net/news/printable/580348",
+        "type": "primary",
+        "published_at": "2026-11-27",
+        "accessed_at": "2026-11-29T00:00:11Z"
+      },
+      {
+        "id": "seatrade-extract",
+        "title": "28 November indexed specialist report challenges the stated port history; full reader unavailable, underlying AIS not independently reviewed",
+        "publisher": "Seatrade Maritime",
+        "url": "https://www.seatrade-maritime.com/security/us-forces-disable-bulker-day-after-it-turned-back-from-blockade",
+        "type": "secondary",
+        "published_at": "2026-11-28",
+        "accessed_at": "2026-11-29T00:03:32Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "CENTCOM says a commercial vessel was disabled in the Gulf of Oman on 26 November and that its civilian crew was unharmed. The statement was published 27 November and first reviewed here 29 November. These are the command’s claims; independent crew, operator and incident findings were not retrieved.",
+        "kind": "fact",
+        "source_ids": [
+          "centcom"
+        ]
+      },
+      {
+        "text": "An indexed Seatrade Maritime report dated 28 November challenges the command’s stated port history. The full specialist reader was unavailable and underlying AIS was not independently inspected. The challenged narrative remains unresolved; a government statement does not settle every disputed fact.",
+        "kind": "fact",
+        "source_ids": [
+          "seatrade-extract",
+          "centcom"
+        ]
+      },
+      {
+        "text": "Direct Singapore cargo loss, a local port interruption and quantified trade or issuer earnings effects are not established in this review. Security, insurance, shipping, energy, aviation and supply-chain transmission remain conditional. No tactical location, live movement, operational method or copied image is published.",
+        "kind": "fact",
+        "source_ids": [
+          "centcom"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Commercial-route uncertainty can raise costs before a local interruption is verified.",
+        "transmission": "Insurance, freight, voyage duration and energy-input costs could affect Asia importers and logistics providers.",
+        "confidence": "inference",
+        "alternatives": "Seasonal demand, capacity, currency and financing could explain cost changes; incident facts and operator outcomes remain disputed.",
+        "source_ids": [
+          "centcom",
+          "seatrade-extract"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Commercial impact is independently substantiated",
+        "outcome": "A material Asia transmission claim becomes supportable.",
+        "trigger": "An accountable operator, port or regulator confirms affected cargo or sustained service/cost effects.",
+        "invalidation": "No local exposure or sustained disruption is corroborated.",
+        "horizon": "29 November–4 December public updates",
+        "source_ids": [
+          "centcom"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "29 November evening recheck for accountable incident and commercial-service evidence",
+        "due_at": "2026-11-29T11:00:00Z",
+        "confirms": "Operator/regulator evidence establishes scope and dates.",
+        "contradicts": "Only repeated statements or unverified tracking claims appear.",
+        "source_ids": [
+          "centcom",
+          "seatrade-extract"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-11-29T00:03:32Z"
+    },
+    "material_reason": "Commercial-vessel incident with potentially material maritime/energy transmission; separate attributed account and contrary evidence. Singapore-week report 2 of maximum 5."
+  },
+  {
+    "id": "2026-11-29-dwp-service-continuity-review",
+    "title": "UK service continuity: reported cyber incident and verification boundaries",
+    "summary": "Sky’s 28 November reporting attributes a cyberattack confirmation to DWP and reports online-service disruption. Payment assurances, containment and data scope require separate verification. No common AI campaign or Singapore incident is inferred.",
+    "channel": "cybersecurity",
+    "regions": [
+      "global",
+      "europe",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "cybersecurity"
+    ],
+    "format": "short",
+    "published_at": "2026-11-29T00:03:32Z",
+    "updated_at": "2026-11-29T00:03:32Z",
+    "cutoff_at": "2026-11-29T00:03:32Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "dwp",
+        "title": "28 November live reporting and attributed official statements; direct operator notice not retrieved",
+        "publisher": "Sky News",
+        "url": "https://news.sky.com/story/politics-latest-budget-healey-burnham-labour-badenoch-farage-davey-12593360?postid=12726444",
+        "type": "secondary",
+        "published_at": "2026-11-28",
+        "accessed_at": "2026-11-29T00:00:11Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Sky’s 28 November reporting attributes a cyberattack confirmation to DWP, reports online-service disruption, and relays official assurances about regular payments. Its timeline places detection on Thursday night. The operator’s own dated notice was not retrieved; current restoration and individual payment outcomes remain unverified here.",
+        "kind": "fact",
+        "source_ids": [
+          "dwp"
+        ]
+      },
+      {
+        "text": "No technical attribution, common campaign, AI cause, quantified loss or Singapore victim is established in this review. An assurance during an investigation does not by itself complete a data-exposure assessment.",
+        "kind": "fact",
+        "source_ids": [
+          "dwp"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Service disruption and benefit-payment processing need separate evidence.",
+        "transmission": "Comparable public-service operators may review continuity arrangements and accountable customer communications.",
+        "confidence": "inference",
+        "alternatives": "A precautionary shutdown can interrupt access while other processing continues; broad outage trackers do not isolate one service.",
+        "source_ids": [
+          "dwp"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Recovery is verified by service",
+        "outcome": "The continuity assessment can be narrowed.",
+        "trigger": "An operator publishes dated restoration and scoped incident findings.",
+        "invalidation": "Access remains interrupted or assurances conflict with independently verified outcomes.",
+        "horizon": "29 November–1 December updates",
+        "source_ids": [
+          "dwp"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "29 November evening operator/CERT restoration and scope check",
+        "due_at": "2026-11-29T11:00:00Z",
+        "confirms": "Dated accountable statements establish restored services and exposure.",
+        "contradicts": "Only general reports or unrelated outage counts are available.",
+        "source_ids": [
+          "dwp"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-11-29T00:03:32Z"
+    },
+    "material_reason": null
+  },
+  {
+    "id": "2026-11-29-week-ahead-evidence-map",
+    "title": "Week ahead: labour, policy communication and energy evidence",
+    "summary": "A sourced five-day 30 November–4 December map. Japan, London and New York holiday lists show no scheduled weekday closure in that span. NSE and SGX dynamic-reader limits remain explicit; schedules are not outcomes.",
+    "channel": "markets",
+    "regions": [
+      "global",
+      "us",
+      "europe",
+      "asia",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "weekend-review",
+    "published_at": "2026-11-29T00:03:32Z",
+    "updated_at": "2026-11-29T00:03:32Z",
+    "cutoff_at": "2026-11-29T00:03:32Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "boj",
+        "title": "Current public reader; scope and gaps explained in this edition",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+        "type": "primary",
+        "published_at": "2026-11-28T23:58:44Z",
+        "accessed_at": "2026-11-28T23:58:44Z"
+      },
+      {
+        "id": "bls",
+        "title": "Current public reader; scope and gaps explained in this edition",
+        "publisher": "BLS",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-28T23:58:44Z",
+        "accessed_at": "2026-11-28T23:58:44Z"
+      },
+      {
+        "id": "eia",
+        "title": "Current public reader; scope and gaps explained in this edition",
+        "publisher": "EIA",
+        "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
+        "type": "primary",
+        "published_at": "2026-11-28T23:58:44Z",
+        "accessed_at": "2026-11-28T23:58:44Z"
+      },
+      {
+        "id": "jpx",
+        "title": "Current public reader; scope and gaps explained in this edition",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
+        "type": "primary",
+        "published_at": "2026-11-28T23:58:44Z",
+        "accessed_at": "2026-11-28T23:58:44Z"
+      },
+      {
+        "id": "nse",
+        "title": "Current public reader; scope and gaps explained in this edition",
+        "publisher": "NSE",
+        "url": "https://www.nseindia.com/resources/exchange-communication-holidays",
+        "type": "primary",
+        "published_at": "2026-11-28T23:58:44Z",
+        "accessed_at": "2026-11-28T23:58:44Z"
+      },
+      {
+        "id": "nse-calendar",
+        "title": "Official capital-market 2026 holiday circular; no listed 30 November–4 December holiday",
+        "publisher": "NSE",
+        "url": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "type": "primary",
+        "published_at": "2025-12-12",
+        "accessed_at": "2026-11-29T00:00:11Z"
+      },
+      {
+        "id": "sgx",
+        "title": "Current public reader; scope and gaps explained in this edition",
+        "publisher": "SGX",
+        "url": "https://www.sgx.com/securities/trading",
+        "type": "primary",
+        "published_at": "2026-11-28T23:58:44Z",
+        "accessed_at": "2026-11-28T23:58:44Z"
+      },
+      {
+        "id": "mom",
+        "title": "Current public reader; scope and gaps explained in this edition",
+        "publisher": "Ministry of Manpower",
+        "url": "https://www.mom.gov.sg/employment-practices/public-holidays",
+        "type": "primary",
+        "published_at": "2026-11-29T00:00:11Z",
+        "accessed_at": "2026-11-29T00:00:11Z"
+      },
+      {
+        "id": "lse",
+        "title": "Current public reader; scope and gaps explained in this edition",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-11-28T23:58:44Z",
+        "accessed_at": "2026-11-28T23:58:44Z"
+      },
+      {
+        "id": "nyse",
+        "title": "Current public reader; scope and gaps explained in this edition",
+        "publisher": "NYSE",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-11-28T23:58:44Z",
+        "accessed_at": "2026-11-28T23:58:44Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "The BOJ schedule lists a 30 November speech at 10:05 JST, 2 December monetary base and average loan-rate releases at 08:50 JST, and 3 December current-account balance projections at 08:50 JST. These are scheduled communications/statistics, not a policy decision.",
+        "kind": "fact",
+        "source_ids": [
+          "boj"
+        ]
+      },
+      {
+        "text": "BLS lists October JOLTS for 1 December at 10:00 Eastern and November Employment Situation for 4 December at 08:30 Eastern. December uses EST; SGT is 13 hours ahead. Release dates, reference months and revisions remain separate.",
+        "kind": "fact",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "text": "EIA’s standard petroleum release is Wednesday 10:30 Eastern, subject to its exceptions list. No 2 December exception is listed in the retrieved page; 2 December 23:30 SGT is therefore a schedule-based inference, to recheck before use.",
+        "kind": "fact",
+        "source_ids": [
+          "eia"
+        ]
+      },
+      {
+        "text": "For 30 November–6 December: JPX, LSE and NYSE published holiday lists show no scheduled 30 November–4 December closure; 5–6 December are weekends. NSE’s original 2026 circular has no holiday in that weekday span, but the current dynamic table is incomplete and later circular changes remain a recheck. SGX’s reader exposes a browser-support shell; MOM lists no Singapore public holiday that week, but a full fresh exchange-specific halt/exception check remains incomplete. No regional basket is assumed to share one clock.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx",
+          "lse",
+          "nyse",
+          "nse-calendar",
+          "nse",
+          "sgx",
+          "mom"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Different labour and liquidity releases can shift expectations without immediately changing operating demand.",
+        "transmission": "Rates, currency translation and credit conditions affect global and Singapore issuers differently.",
+        "confidence": "inference",
+        "alternatives": "Revision noise, temporary holiday effects and issuer hedges can offset an apparent macro signal.",
+        "source_ids": [
+          "boj",
+          "bls",
+          "eia"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Operating evidence corroborates sentiment",
+        "outcome": "A broader recovery interpretation gains support.",
+        "trigger": "Comparable jobs, issuer orders, margins and cash improve alongside broad market participation.",
+        "invalidation": "Only prices or isolated data headlines improve.",
+        "horizon": "30 November–4 December",
+        "source_ids": [
+          "bls",
+          "boj"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "30 November Ueda speech: 10:05 JST / 09:05 SGT",
+        "due_at": "2026-11-30T01:05:00Z",
+        "confirms": "Actual remarks establish the current assessment.",
+        "contradicts": "A changed schedule or different wording defeats an assumed policy signal.",
+        "source_ids": [
+          "boj"
+        ]
+      },
+      {
+        "signal": "1 December October JOLTS: 10:00 EST / 23:00 SGT",
+        "due_at": "2026-12-01T15:00:00Z",
+        "confirms": "Hires, openings, separations and revisions jointly test labour demand.",
+        "contradicts": "One headline or a revised schedule invalidates a simple reading.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "2 December petroleum release: standard Wednesday 10:30 EST / 23:30 SGT, inferred from official schedule",
+        "due_at": "2026-12-02T15:30:00Z",
+        "confirms": "The release and component data support the supply/demand assessment.",
+        "contradicts": "Timing changes or offsetting products/refinery flows weaken a crude-only inference.",
+        "source_ids": [
+          "eia"
+        ]
+      },
+      {
+        "signal": "3 December BOJ balance projections: 08:50 JST / 07:50 SGT",
+        "due_at": "2026-12-02T23:50:00Z",
+        "confirms": "Published projections establish liquidity context.",
+        "contradicts": "Projections are mistaken for a new policy decision.",
+        "source_ids": [
+          "boj"
+        ]
+      },
+      {
+        "signal": "4 December November Employment Situation: 08:30 EST / 21:30 SGT",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Jobs, wages, unemployment and revisions provide a coherent demand test.",
+        "contradicts": "Participation or revisions contradict the initial payroll headline.",
+        "source_ids": [
+          "bls"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-11-29T00:03:32Z"
+    },
+    "material_reason": null
   }
 ]
