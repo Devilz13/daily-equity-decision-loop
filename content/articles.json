@@ -63437,7 +63437,7 @@
     ],
     "format": "short",
     "published_at": "2026-11-29T00:03:32Z",
-    "updated_at": "2026-11-29T00:03:32Z",
+    "updated_at": "2026-11-29T11:01:44Z",
     "cutoff_at": "2026-11-29T00:03:32Z",
     "status": "published",
     "sources": [
@@ -63449,6 +63449,15 @@
         "type": "secondary",
         "published_at": "2026-11-28",
         "accessed_at": "2026-11-29T00:00:11Z"
+      },
+      {
+        "id": "dwp-original",
+        "title": "First published 27 November; updated 28 November; original operator notice newly read this evening",
+        "publisher": "Department for Work and Pensions",
+        "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+        "type": "primary",
+        "published_at": "2026-11-28",
+        "accessed_at": "2026-11-29T10:59:43Z"
       }
     ],
     "claims": [
@@ -63501,13 +63510,22 @@
         ]
       }
     ],
-    "corrections": [],
+    "corrections": [
+      {
+        "at": "2026-11-29T11:01:44Z",
+        "reason": "Later operator-original verification closes the source gap recorded at the morning cutoff; first publication and original observations remain unchanged.",
+        "change": "DWP’s notice, first published 27 November and updated 28 November, was newly read this evening. It confirms an attack investigation, online-service unavailability and a regular-payment assurance. It does not establish verified restoration, every payment outcome or complete data-exposure findings. This later check was not known at the original cutoff.",
+        "source_ids": [
+          "dwp-original"
+        ]
+      }
+    ],
     "review": {
       "evidence_checked": true,
       "privacy_checked": true,
       "public_safe": true,
       "strategic_only": false,
-      "reviewed_at": "2026-11-29T00:03:32Z"
+      "reviewed_at": "2026-11-29T11:01:44Z"
     },
     "material_reason": null
   },
@@ -63744,5 +63762,581 @@
       "reviewed_at": "2026-11-29T00:03:32Z"
     },
     "material_reason": null
+  },
+  {
+    "id": "2026-11-29-evening-global-watch",
+    "title": "Evening watch: operator verification and next week’s operating tests",
+    "summary": "Sunday evening watch: DWP’s own notice closes the morning operator-source gap, while verified restoration, payment outcomes and exposure remain incomplete. Maritime claims stay attributed and disputed. Friday’s index rebound is dated context. All 11 sectors retain explicit evidence gaps; four exact REDL checks show no newer 13F. Next: Ueda remarks, JOLTS and US employment.",
+    "channel": "markets",
+    "regions": [
+      "global",
+      "us",
+      "europe",
+      "asia",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "evening-brief",
+    "published_at": "2026-11-29T11:01:44Z",
+    "updated_at": "2026-11-29T11:01:44Z",
+    "cutoff_at": "2026-11-29T11:01:44Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "dwp-original",
+        "title": "First published 27 November; updated 28 November; original operator notice newly read this evening",
+        "publisher": "Department for Work and Pensions",
+        "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+        "type": "primary",
+        "published_at": "2026-11-28",
+        "accessed_at": "2026-11-29T10:59:43Z"
+      },
+      {
+        "id": "boj",
+        "title": "Fresh official public reader; exact coverage and gaps identified in this report",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+        "type": "primary",
+        "published_at": "2026-11-29T10:59:02Z",
+        "accessed_at": "2026-11-29T10:59:02Z"
+      },
+      {
+        "id": "bls",
+        "title": "Fresh official public reader; exact coverage and gaps identified in this report",
+        "publisher": "BLS",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-29T10:59:02Z",
+        "accessed_at": "2026-11-29T10:59:02Z"
+      },
+      {
+        "id": "eia",
+        "title": "Fresh official public reader; exact coverage and gaps identified in this report",
+        "publisher": "EIA",
+        "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
+        "type": "primary",
+        "published_at": "2026-11-29T10:59:02Z",
+        "accessed_at": "2026-11-29T10:59:02Z"
+      },
+      {
+        "id": "csa",
+        "title": "Fresh official public reader; exact coverage and gaps identified in this report",
+        "publisher": "CSA",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/",
+        "type": "primary",
+        "published_at": "2026-11-29T10:59:02Z",
+        "accessed_at": "2026-11-29T10:59:02Z"
+      },
+      {
+        "id": "mindef",
+        "title": "Fresh official public reader; exact coverage and gaps identified in this report",
+        "publisher": "MINDEF Singapore",
+        "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/",
+        "type": "primary",
+        "published_at": "2026-11-29T10:59:02Z",
+        "accessed_at": "2026-11-29T10:59:02Z"
+      },
+      {
+        "id": "jpx",
+        "title": "Fresh official public reader; exact coverage and gaps identified in this report",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
+        "type": "primary",
+        "published_at": "2026-11-29T10:59:08Z",
+        "accessed_at": "2026-11-29T10:59:08Z"
+      },
+      {
+        "id": "nse",
+        "title": "Fresh official public reader; exact coverage and gaps identified in this report",
+        "publisher": "NSE",
+        "url": "https://www.nseindia.com/static/market-data/market-timings",
+        "type": "primary",
+        "published_at": "2026-11-29T10:59:08Z",
+        "accessed_at": "2026-11-29T10:59:08Z"
+      },
+      {
+        "id": "ecb",
+        "title": "27 November release on October household expectations; refreshed access, unchanged source period",
+        "publisher": "ECB",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+        "type": "primary",
+        "published_at": "2026-11-27",
+        "accessed_at": "2026-11-29T10:59:02Z"
+      },
+      {
+        "id": "fx",
+        "title": "Reference XML still dated 27 November; not executable Sunday quotes",
+        "publisher": "ECB",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-11-27",
+        "accessed_at": "2026-11-29T10:59:02Z"
+      },
+      {
+        "id": "centcom",
+        "title": "27 November original statement describing a 26 November event; attributed account, not independent finding",
+        "publisher": "US Central Command via DVIDS",
+        "url": "https://www.dvidshub.net/news/printable/580348",
+        "type": "primary",
+        "published_at": "2026-11-27",
+        "accessed_at": "2026-11-29T10:59:02Z"
+      },
+      {
+        "id": "sec1541617",
+        "title": "Fresh exact legal-filer recent-submission index; not a line-item or archive completion",
+        "publisher": "SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-11-29T10:59:08Z"
+      },
+      {
+        "id": "sec1709323",
+        "title": "Fresh exact legal-filer recent-submission index; not a line-item or archive completion",
+        "publisher": "SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-11-29T10:59:08Z"
+      },
+      {
+        "id": "sec1647251",
+        "title": "Fresh exact legal-filer recent-submission index; not a line-item or archive completion",
+        "publisher": "SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-11-29T10:59:08Z"
+      },
+      {
+        "id": "sec1697868",
+        "title": "Fresh exact legal-filer recent-submission index; not a line-item or archive completion",
+        "publisher": "SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-11-29T10:59:09Z"
+      },
+      {
+        "id": "nse-weekend",
+        "title": "Official indexed equities-weekend rule rechecked this run; dynamic page fields may be incomplete",
+        "publisher": "NSE",
+        "url": "https://www.nseindia.in/resources/exchange-communication-holidays",
+        "type": "primary",
+        "published_at": "2026-11-29T11:01:44Z",
+        "accessed_at": "2026-11-29T11:01:44Z"
+      },
+      {
+        "id": "ap",
+        "title": "Original final-index table, page metadata18:45:52UTC27November; full table checked after the alert expiry",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/04dab6079cf7f3dfe7285a3cc1f240a2",
+        "type": "secondary",
+        "published_at": "2026-11-27T18:45:52Z",
+        "accessed_at": "2026-11-27T21:04:41Z"
+      },
+      {
+        "id": "independent-close",
+        "title": "Dated27November table agrees on four final index levels; provider describes Yahoo Finance lineage, not exchange certification",
+        "publisher": "Portfolio Terminal",
+        "url": "https://portfolio-terminal.com/markets/stock-market-close",
+        "type": "secondary",
+        "published_at": "2026-11-27",
+        "accessed_at": "2026-11-27T21:05:32Z"
+      },
+      {
+        "id": "ncs",
+        "title": "27 November company announcement about 23 November event and programme MOU; not quantified orders",
+        "publisher": "NCS",
+        "url": "https://www.ncs.co/en-sg/about-us/newsroom/ncs-mobilises-global-ai-and-cyber-specialists-to-help-cisos-stay-ahead-of-escalating-ai-powered-cyber-threats/",
+        "type": "primary",
+        "published_at": "2026-11-27",
+        "accessed_at": "2026-11-28T11:05:46Z"
+      },
+      {
+        "id": "nvda",
+        "title": "Fresh exact NVIDIA submissions index; latest indexed 8-K filed 23 November, report date 22 November",
+        "publisher": "SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+        "type": "primary",
+        "published_at": "2026-11-23",
+        "accessed_at": "2026-11-28T11:05:11Z"
+      },
+      {
+        "id": "gdp",
+        "title": "24November original GDP release; selected summary/sector context checked",
+        "publisher": "METI",
+        "url": "https://isomer-user-content.by.gov.sg/1004/e37dff42-ee1b-4f51-884e-746da0a0ab2e/PR_3Q26.pdf",
+        "type": "primary",
+        "published_at": "2026-11-24",
+        "accessed_at": "2026-11-28T00:03:59Z"
+      },
+      {
+        "id": "seatrade-extract",
+        "title": "28 November indexed specialist report challenges the stated port history; full reader unavailable, underlying AIS not independently reviewed",
+        "publisher": "Seatrade Maritime",
+        "url": "https://www.seatrade-maritime.com/security/us-forces-disable-bulker-day-after-it-turned-back-from-blockade",
+        "type": "secondary",
+        "published_at": "2026-11-28",
+        "accessed_at": "2026-11-29T00:03:32Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Sunday 29 November evening global watch. The actual evidence cutoff is shown above; publication after the 19:00 SGT target is labelled delayed. This is separate from canonical Issue 075. No new cash session, weekend market print or earlier observation is invented. JPX and NSE equities exclude Sunday cash trading; the closed anchors do not cancel this editorial product.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx",
+          "nse-weekend"
+        ]
+      },
+      {
+        "text": "New verification: DWP’s original notice was first published 27 November and updated 28 November. It confirms an attack investigation and online-service unavailability, while assuring regular payments. It establishes neither verified restoration nor every payment outcome or full exposure findings. A dated update is appended to the existing morning cyber report; its original cutoff and claims are retained. This is a source-verification gain, not a newly occurring Sunday incident.",
+        "kind": "fact",
+        "source_ids": [
+          "dwp-original"
+        ]
+      },
+      {
+        "text": "The commercial-shipping review retains event date 26 November, CENTCOM statement date 27 November, specialist-report date 28 November and DEDL first-review date 29 November. The freshly read command statement continues to describe a disabled commercial vessel and an unharmed crew. Those are attributed claims, not an independent incident finding. The earlier indexed contrary account remains unresolved; its full reader and underlying AIS were not re-opened or treated as verified. Direct Singapore cargo loss or port interruption is not established.",
+        "kind": "fact",
+        "source_ids": [
+          "centcom",
+          "seatrade-extract"
+        ]
+      },
+      {
+        "text": "Friday 27 November remains the latest completed US cash session. Previously checked AP final levels are S&P 500 7,297.49 (+1.6%), Dow 50,774.94 (+1.2%), Nasdaq 24,129.50 (+2.3%) and Russell 2000 2,750.30 (+1.7%). The dated secondary page matched levels. Original retrieval times are preserved: these are neither new Sunday observations nor after-hours/futures quotes. Four rising indexes do not establish full sector breadth, volume, market-wide liquidity or improving operating cash. Current synchronized rates, volatility and commodity panels remain incomplete.",
+        "kind": "fact",
+        "source_ids": [
+          "ap",
+          "independent-close"
+        ]
+      },
+      {
+        "text": "Five independent lanes remain DATA INCOMPLETE: US; Singapore; global ex-US/ex-Singapore; direct REITs; funds/ETFs. Incident evidence, surveys and index moves do not complete issuer valuations, financing/lease/distribution checks, fund share-class/exposure/cost/liquidity checks or owner risk inputs. Research/watch status remains separate from a normal DEDL screen pass or alternative-lens research.",
+        "kind": "fact",
+        "source_ids": [
+          "ap",
+          "ecb",
+          "gdp"
+        ]
+      },
+      {
+        "text": "The ECB’s 27 November October consumer-survey release remains dated evidence: one-year expected inflation 3.5% versus 3.1%, three-year 3.0% versus 2.9%, five-year unchanged 2.5%. Expected nominal income growth fell from 1.1% to 0.6%; spending expectations remained 3.7%. These are survey expectations, not realized inflation, wages or spending. The contrary case is improved growth and unemployment expectations. Fieldwork was 1 October–2 November, not this weekend.",
+        "kind": "fact",
+        "source_ids": [
+          "ecb"
+        ]
+      },
+      {
+        "text": "The fresh ECB reference XML is still dated 27 November: EUR/USD 1.0957, EUR/GBP 0.83504, EUR/JPY 174.81 and EUR/SGD 1.4132. No Sunday executable spread, institutional order or directional flow was verified. Currency translation, hedges and invoicing can offset headline macro effects. The next useful check is Monday’s current observations and original policy communication.",
+        "kind": "fact",
+        "source_ids": [
+          "fx"
+        ]
+      },
+      {
+        "text": "Singapore context retains the original 24 November GDP release and its prior retrieval time: Q3 real GDP +6.1% year-on-year, revised from +5.4% advance, and +1.5% quarter-on-quarter seasonally adjusted. Around 6.0% growth for 2026 and 2.5–4.5% for 2027 are forecasts. No newly verified issuer demand, margin or cash update follows from that aggregate revision. NCS’s 27 November announcement remains a proposed company-reported collaboration, not quantified new revenue; its earlier check time is not advanced.",
+        "kind": "fact",
+        "source_ids": [
+          "gdp",
+          "ncs"
+        ]
+      },
+      {
+        "text": "Weekly catalyst map, 30 November–4 December: BOJ lists Ueda’s speech Monday 10:05 JST /09:05 SGT; BLS lists October JOLTS Tuesday 10:00 EST /23:00 SGT and November Employment Situation Friday 08:30 EST /21:30 SGT. BOJ Wednesday monetary base/average loan rates and Thursday balance projections are scheduled 08:50 JST /07:50 SGT. EIA’s Wednesday 10:30 EST /23:30 SGT petroleum window is explicitly inferred from its standard schedule and no listed exception, to recheck before use. Schedules and reference months are not outcomes.",
+        "kind": "fact",
+        "source_ids": [
+          "boj",
+          "bls",
+          "eia"
+        ]
+      },
+      {
+        "text": "The full Sunday five-day outlook and seven-day venue audit are already published and reused. London GMT and New York EST remain independently dated; weekend closures and later holiday exceptions differ by venue. SGX and current NSE dynamic-table limitations remain explicit in the morning audit; an indexed equities-weekend rule is not a completed live halt check. Monday opening context requires fresh venue-local observations. No schedule or workflow is changed to accommodate a missing special window.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx",
+          "nse-weekend",
+          "boj",
+          "bls"
+        ]
+      },
+      {
+        "text": "Dated desk outcomes: Cybersecurity gains the linked operator-original verification update, but no attacker identity, AI/common campaign, quantified loss or Singapore victim is inferred. The fresh CSA index still has 27 November VMware as its latest visible alert; earlier Cisco/F5 reports remain reused. World Watch is incorporated through source checks and the forward evidence map; broader global-news completeness is not certified. Military routine review is not due Sunday, and the fresh MINDEF visible index still ends at 26 November. Exercises/talks are not hostile operations or completed future procurement. Parliament routine review is not due; its carried dated-agenda gap remains open. No new structured conflict report is added, so the Singapore week stays two of five.",
+        "kind": "fact",
+        "source_ids": [
+          "dwp-original",
+          "csa",
+          "mindef",
+          "centcom"
+        ]
+      },
+      {
+        "text": "Conditional Singapore/Asia transmission remains security, shipping, energy, aviation, cyber, supply chains and markets. Accountable operator, port, regulator and incident evidence is required to establish direct impact. Seasonality, capacity, currency and financing can also explain freight or input-price changes. No tactical positions, operational instructions, protected imagery or raw tracking feeds are reproduced.",
+        "kind": "fact",
+        "source_ids": [
+          "centcom",
+          "dwp-original"
+        ]
+      },
+      {
+        "text": "NVIDIA’s earlier exact index check still serves only as bounded context: no fresh joined demand/HBM-memory/foundry-packaging/racks-networking/power-grid/cooling/delivery/collections chain is verified tonight. Previously blocked shipment reporting remains an unconfirmed lead and is not retried. Funding commitments are not delivered capacity, recognized revenue or collected cash; concentration, overbuild and execution risks remain alternative explanations.",
+        "kind": "fact",
+        "source_ids": [
+          "nvda",
+          "ncs"
+        ]
+      },
+      {
+        "text": "Owner-only and editorial boundaries: all card/offer full-record reconciliations and earlier access failures remain open without false freshness advancement or recommendations. The safe market-image attachment gap remains. The completed private UBER week-ended-27-November debate/Manager Packet and checked-incomplete award-week handoff are not replayed, ranked or disclosed here. Current holdings, instrument identity and risk assumptions remain prerequisites for action labels. The heatmap evaluation adds no Sunday US session, ratio, finding, paragraph or send; FINRA weekly aggregates are not live prints.",
+        "kind": "fact",
+        "source_ids": [
+          "csa",
+          "ap"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Closing an operator-source gap strengthens the incident evidence without proving the full business impact.",
+        "transmission": "Continuity, customer access, recovery execution and accountable findings determine material consequences.",
+        "confidence": "inference",
+        "alternatives": "Precautionary isolation may disrupt online access while other processing continues; a payment assurance does not verify every payment.",
+        "source_ids": [
+          "dwp-original"
+        ]
+      },
+      {
+        "explanation": "A price rebound and dated macro expectations require comparable operating confirmation.",
+        "transmission": "Labour, real income, discount rates, FX translation and financing affect sectors differently.",
+        "confidence": "inference",
+        "alternatives": "Holiday positioning, revision noise and concentrated participation can explain prices without improving cash generation.",
+        "source_ids": [
+          "ap",
+          "ecb",
+          "bls"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Operating evidence corroborates sentiment",
+        "outcome": "A broader recovery interpretation becomes better supported without an automatic security recommendation.",
+        "trigger": "Normal-session sector breadth/volume and issuer orders, margins and cash improve with coherent labour evidence.",
+        "invalidation": "Only prices strengthen while collections, financing or participation weaken.",
+        "horizon": "30 November–4 December 2026",
+        "source_ids": [
+          "ap",
+          "bls",
+          "boj"
+        ]
+      },
+      {
+        "name": "Continuity and commercial impact are scoped",
+        "outcome": "Cyber and maritime effects can be assessed against direct evidence.",
+        "trigger": "Accountable operator/regulator statements verify restored services or sustained commercial disruption.",
+        "invalidation": "Only repeated narratives, generic estimates or unsupported attribution remain.",
+        "horizon": "Next dated public operator/incident updates, 30 November onward",
+        "source_ids": [
+          "dwp-original",
+          "centcom"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "30 November Ueda speech: 10:05 JST / 09:05 SGT",
+        "due_at": "2026-11-30T01:05:00Z",
+        "confirms": "Actual remarks establish the current assessment.",
+        "contradicts": "A changed schedule or different wording defeats an assumed policy signal.",
+        "source_ids": [
+          "boj"
+        ]
+      },
+      {
+        "signal": "1 December October JOLTS: 10:00 EST / 23:00 SGT",
+        "due_at": "2026-12-01T15:00:00Z",
+        "confirms": "Hires, openings, separations and revisions jointly test labour demand.",
+        "contradicts": "One headline or a revised schedule invalidates a simple reading.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "4 December November Employment Situation: 08:30 EST / 21:30 SGT",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Jobs, wages, unemployment and revisions provide a coherent demand test.",
+        "contradicts": "Participation or revisions contradict the initial payroll headline.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "2 December petroleum release: standard Wednesday 10:30 EST / 23:30 SGT, inferred from official schedule",
+        "due_at": "2026-12-02T15:30:00Z",
+        "confirms": "The release and component data support the supply/demand assessment.",
+        "contradicts": "Timing changes or offsetting products/refinery flows weaken a crude-only inference.",
+        "source_ids": [
+          "eia"
+        ]
+      },
+      {
+        "signal": "3 December BOJ balance projections: 08:50 JST / 07:50 SGT",
+        "due_at": "2026-12-02T23:50:00Z",
+        "confirms": "Published projections establish liquidity context.",
+        "contradicts": "Projections are mistaken for a new policy decision.",
+        "source_ids": [
+          "boj"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-11-29T11:01:44Z"
+    },
+    "material_reason": null,
+    "evening_brief": {
+      "date": "2026-11-29",
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no synchronized current global sector return/breadth/volume panel. DWP’s original notice improves incident verification, not a vendor revenue estimate. AI-capacity utilization, cash collection, customer funding and security exposure need independent issuer evidence. Prior NCS/NVIDIA context retains its source clocks.",
+          "source_ids": [
+            "dwp-original",
+            "ncs",
+            "nvda"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no synchronized current global sector return/breadth/volume panel. Network, cloud and software dependencies are relevant continuity questions; no affected listed telecom platform or incremental loss is established from the DWP notice. Advertising and subscriber demand can dominate the theme.",
+          "source_ids": [
+            "dwp-original"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no synchronized current global sector return/breadth/volume panel. Household expected nominal income growth fell while spending expectations held steady in the October ECB survey. This is not actual retail receipts or current Singapore consumer spending; promotions and margins require separate issuer evidence.",
+          "source_ids": [
+            "ecb"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no synchronized current global sector return/breadth/volume panel. Higher expected inflation does not establish realized pricing power. Volumes, product mix, input costs and essential-goods affordability could offset price increases; no current final sector panel is verified.",
+          "source_ids": [
+            "ecb"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no synchronized current global sector return/breadth/volume panel. The maritime account provides a dated risk lead, not a verified supply-volume loss or new settlement. Compare the scheduled EIA component data and actual shipping/energy operator disclosures; demand, inventories and currency offer contrary explanations.",
+          "source_ids": [
+            "centcom",
+            "eia",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no synchronized current global sector return/breadth/volume panel. Survey evidence on income, credit and employment is mixed. No current bank funding cost, deposit flow, loss provision, loan growth or capital-return change is certified; expectations are not realized credit outcomes.",
+          "source_ids": [
+            "ecb"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no synchronized current global sector return/breadth/volume panel. No new issuer regulatory/clinical outcome, booked funded award or verified service loss is established. Shared enterprise exposure is an operational research question, not evidence that a health provider was affected.",
+          "source_ids": [
+            "csa"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no synchronized current global sector return/breadth/volume panel. Maritime continuity and Singapore aggregate growth may affect logistics/customer demand, but direct cargo, order/backlog conversion, working-capital and cash effects remain unverified. Capacity and financing can explain moves independently of security headlines.",
+          "source_ids": [
+            "centcom",
+            "gdp"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no synchronized current global sector return/breadth/volume panel. No synchronized metals/chemical price, inventory or end-customer volume panel was obtained. Input demand, currencies and inventory cycles must corroborate a broad-index rebound; a geopolitical statement is insufficient.",
+          "source_ids": [
+            "fx",
+            "ap"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no synchronized current global sector return/breadth/volume panel. No current comparable rents, occupancy, refinancing, hedging or distribution update is verified. Household expectations and broad price indices do not establish Singapore REIT funding costs, property values or a screened pass.",
+          "source_ids": [
+            "ecb",
+            "gdp"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no synchronized current global sector return/breadth/volume panel. No newly confirmed funded generation/grid/cooling delivery, connection date, utilization or regulated tariff is established. AI demand can create a conditional capital-spending channel; permits, financing and execution can limit realized returns.",
+          "source_ids": [
+            "nvda",
+            "ncs"
+          ]
+        }
+      ],
+      "redl": [
+        {
+          "cik": "1541617",
+          "outcome": "Altimeter Capital Management, LP; exact CIK 1541617. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001541617-26-000010. No newer 13F in the fresh recent index. Current index verification does not complete line-item disclosure comparisons, a full historical archive or investor-library PR work; delayed holdings are not current buying and no filing is not proof of no trade.",
+          "source_ids": [
+            "sec1541617"
+          ]
+        },
+        {
+          "cik": "1709323",
+          "outcome": "Himalaya Capital Management LLC; exact CIK 1709323. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0002043585-26-000030. No newer 13F in the fresh recent index. Current index verification does not complete line-item disclosure comparisons, a full historical archive or investor-library PR work; delayed holdings are not current buying and no filing is not proof of no trade.",
+          "source_ids": [
+            "sec1709323"
+          ]
+        },
+        {
+          "cik": "1647251",
+          "outcome": "TCI Fund Management Ltd; exact CIK 1647251. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001647251-26-000011. No newer 13F in the fresh recent index. Current index verification does not complete line-item disclosure comparisons, a full historical archive or investor-library PR work; delayed holdings are not current buying and no filing is not proof of no trade.",
+          "source_ids": [
+            "sec1647251"
+          ]
+        },
+        {
+          "cik": "1697868",
+          "outcome": "Valley Forge Capital Management, LP; exact CIK 1697868. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001697868-26-000007. No newer 13F in the fresh recent index. Current index verification does not complete line-item disclosure comparisons, a full historical archive or investor-library PR work; delayed holdings are not current buying and no filing is not proof of no trade.",
+          "source_ids": [
+            "sec1697868"
+          ]
+        }
+      ]
+    }
   }
 ]
