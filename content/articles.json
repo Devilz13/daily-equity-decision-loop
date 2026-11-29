@@ -64338,5 +64338,463 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-11-30-asia-open",
+    "title": "Asia pre-open: Japan output, Ueda and China PMI are still ahead",
+    "summary": "Tokyo cash opens at 08:00 SGT. Japan’s October production and commerce releases are scheduled for 07:50, Ueda’s remarks for 09:05 and China’s November PMI for 09:30 SGT. Outcomes remain unknown at this cutoff. Friday’s US rebound is dated context; current Asian sector breadth, FX and funding confirmation remain incomplete.",
+    "channel": "markets",
+    "regions": [
+      "asia"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-11-29T23:00:01Z",
+    "updated_at": "2026-11-29T23:00:01Z",
+    "cutoff_at": "2026-11-29T23:00:01Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "jpx",
+        "title": "Official 2026 holiday calendar: no 30 November holiday listed; undated metadata uses check time",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html",
+        "type": "primary",
+        "published_at": "2026-11-29T22:57:35Z",
+        "accessed_at": "2026-11-29T22:57:35Z"
+      },
+      {
+        "id": "jpxhours",
+        "title": "Cash auction hours versus earlier order acceptance",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html",
+        "type": "primary",
+        "published_at": "2024-11-04",
+        "accessed_at": "2026-11-29T22:57:35Z"
+      },
+      {
+        "id": "boj",
+        "title": "Official schedule updated 27 November: Ueda remarks and dated statistical releases",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+        "type": "primary",
+        "published_at": "2026-11-27",
+        "accessed_at": "2026-11-29T22:57:35Z"
+      },
+      {
+        "id": "iip",
+        "title": "Original October preliminary production, shipments and inventories release calendar; DEDL translation; no result at cutoff",
+        "publisher": "e-Stat / METI Japan",
+        "url": "https://www.e-stat.go.jp/release-calendar/detail/00550300/202611300850",
+        "type": "primary",
+        "published_at": "2026-11-29T22:57:35Z",
+        "accessed_at": "2026-11-29T22:57:35Z"
+      },
+      {
+        "id": "commerce-detail",
+        "title": "Original October preliminary Current Survey of Commerce release calendar; DEDL translation; no result at cutoff",
+        "publisher": "e-Stat / METI Japan",
+        "url": "https://www.e-stat.go.jp/release-calendar/detail/00550030/202611300850",
+        "type": "primary",
+        "published_at": "2026-11-29T22:58:34Z",
+        "accessed_at": "2026-11-29T22:58:34Z"
+      },
+      {
+        "id": "nbs",
+        "title": "Original 2026 calendar: November PMI scheduled 30 November 09:30 Beijing; schedule subject to change",
+        "publisher": "National Bureau of Statistics of China",
+        "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
+        "type": "primary",
+        "published_at": "2025-12-26",
+        "accessed_at": "2026-11-29T22:57:35Z"
+      },
+      {
+        "id": "fx",
+        "title": "Fresh XML reader still shows 27 November reference rates; not current executable quotes",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-11-27",
+        "accessed_at": "2026-11-29T22:57:35Z"
+      },
+      {
+        "id": "ap",
+        "title": "Original final-index table, page metadata18:45:52UTC27November; full table checked after the alert expiry",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/04dab6079cf7f3dfe7285a3cc1f240a2",
+        "type": "secondary",
+        "published_at": "2026-11-27T18:45:52Z",
+        "accessed_at": "2026-11-27T21:04:41Z"
+      },
+      {
+        "id": "nvda",
+        "title": "Fresh exact NVIDIA submissions index; latest indexed 8-K filed 23 November, report date 22 November",
+        "publisher": "SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+        "type": "primary",
+        "published_at": "2026-11-23",
+        "accessed_at": "2026-11-28T11:05:11Z"
+      },
+      {
+        "id": "dell",
+        "title": "Original24November16:05ESTafter-close results and financial/non-GAAP/cash reconciliations reviewed; no full call transcript claimed",
+        "publisher": "Dell Technologies",
+        "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
+        "type": "primary",
+        "published_at": "2026-11-24T21:05:00Z",
+        "accessed_at": "2026-11-24T22:02:00Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "This is the 30 November Asia pre-open read, anchored to Tokyo rather than a simultaneous opening across Asia. JPX lists no holiday today. TSE cash trading starts at 09:00 JST / 08:00 SGT; order acceptance at 08:00 JST / 07:00 SGT is not cash trading. The alert target is 07:00 SGT and deadline 08:00 SGT. Other Asian venues are not certified by this Japan-only calendar gate; unscheduled halts and individual securities remain separate checks. Scope is partial, with an explicit original Tokyo cash clock.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx",
+          "jpxhours"
+        ]
+      },
+      {
+        "text": "Japan’s official e-Stat detail pages schedule October preliminary industrial production, shipments and inventories, and the Current Survey of Commerce, for 30 November 08:50 JST / 07:50 SGT. The Japanese titles and reference periods are translated by DEDL. These are upcoming releases, not known outcomes, surprises or a consensus survey. Separate production from shipments and stocks, retail value from real volumes, seasonally adjusted month-on-month from year-on-year changes, and initial estimates from subsequent revisions.",
+        "kind": "fact",
+        "source_ids": [
+          "iip",
+          "commerce-detail"
+        ]
+      },
+      {
+        "text": "The BOJ calendar, last updated 27 November, schedules Governor Ueda’s Nagoya business-leader speech at 10:05 JST / 09:05 SGT today, after Tokyo cash opens. Payment and Settlement Statistics for October follow at 11:00 JST / 10:00 SGT. A scheduled speech is neither a rate decision nor verified policy guidance before the actual text. Later this week, 2 December 08:50 JST / 07:50 SGT brings November monetary base and October average loan/discount rates; keep their reference months distinct.",
+        "kind": "fact",
+        "source_ids": [
+          "boj"
+        ]
+      },
+      {
+        "text": "NBS’s original annual calendar schedules the November purchasing-managers report for Monday 30 November at 09:30 Beijing / 09:30 SGT / 10:30 JST. Dates are preliminary and may change. At this pre-open cutoff there is no verified November result. The diffusion-index threshold does not measure issuer revenue, profit growth or an investable return, and the headline must be checked against its components and revisions.",
+        "kind": "fact",
+        "source_ids": [
+          "nbs"
+        ]
+      },
+      {
+        "text": "Friday 27 November is the latest completed US cash-session context, not an overnight Sunday cash move: the previously checked AP final table gives S&P 500 7,297.49 (+1.6%), Dow 50,774.94 (+1.2%), Nasdaq 24,129.50 (+2.3%) and Russell 2000 2,750.30 (+1.7%). Its publication and earlier retrieval times are retained. Rising benchmark indexes do not certify Monday Asian breadth, turnover, current futures or live sector participation.",
+        "kind": "fact",
+        "source_ids": [
+          "ap"
+        ]
+      },
+      {
+        "text": "The freshly read ECB reference XML is still dated 27 November: one euro equals US$1.0957, ¥174.81 and S$1.4132. These are historical reference rates, not current executable FX or verified pre-open flows. A current synchronized panel of FX, government yields, volatility, commodity prices and Asian market breadth has not been verified; no opening gap, risk-on label or directional order-flow claim is manufactured.",
+        "kind": "fact",
+        "source_ids": [
+          "fx",
+          "jpxhours"
+        ]
+      },
+      {
+        "text": "Earlier original Dell results and NVIDIA’s indexed filing provide dated AI supply-chain research context only. Dell’s 24 November after-close release concerns the quarter ended 30 October; backlog, operating cash and differently defined non-GAAP cash measures are not interchangeable. The retained NVIDIA source is an index checked earlier, not a fresh 30 November filing comparison or a full new demand/bottleneck review. Delivered orders, collections, customer financing, HBM, packaging, rack execution, networking, power and cooling remain separate tests.",
+        "kind": "fact",
+        "source_ids": [
+          "dell",
+          "nvda"
+        ]
+      },
+      {
+        "text": "All five independent coverage lanes—US, Singapore, global ex-US/ex-Singapore, direct listed REITs and funds/ETFs—remain DATA INCOMPLETE here. Eleven sector rows give distinct evidence gaps and falsifiers. No verified current portfolio, completed valuation/risk screen or safe image-attachment route is available in this session report. Research/watch status does not imply a core-screen pass, portfolio action or trading instruction. The full 08:00 SGT daily edition remains a separate due product.",
+        "kind": "fact",
+        "source_ids": [
+          "jpxhours",
+          "fx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Domestic operating data can qualify the foreign benchmark rebound.",
+        "transmission": "Japanese output, shipments, inventories and commerce can differentiate equipment demand, consumption and working-capital exposure; comparable issuer results must establish the financial effect.",
+        "confidence": "inference",
+        "alternatives": "Inventory rebuilding, calendar effects or nominal-price changes could lift a headline without stronger final demand or cash conversion.",
+        "source_ids": [
+          "iip",
+          "commerce-detail",
+          "ap"
+        ]
+      },
+      {
+        "explanation": "Policy communication and China’s activity survey can change expectations after Tokyo opens.",
+        "transmission": "The currency, funding cost and demand channels may affect exporters, lenders and rate-sensitive assets differently.",
+        "confidence": "uncertain",
+        "alternatives": "Unchanged guidance, survey composition or already priced expectations may leave operating assumptions intact; a coincident price move is not causal proof.",
+        "source_ids": [
+          "boj",
+          "nbs",
+          "fx"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Operating confirmation broadens the rebound",
+        "outcome": "An overseas price lead becomes more credible when regional participation and final demand corroborate it.",
+        "trigger": "Actual comparable releases show demand alongside shipments, manageable inventories and issuer collections; current breadth and turnover independently confirm.",
+        "invalidation": "Strength is concentrated, inventories outpace sales, or cash/funding evidence deteriorates.",
+        "horizon": "30 November cash session and subsequent original issuer disclosures",
+        "source_ids": [
+          "iip",
+          "commerce-detail",
+          "ap"
+        ]
+      },
+      {
+        "name": "Headline strength masks uneven demand",
+        "outcome": "Country and sector outcomes diverge despite a higher broad index.",
+        "trigger": "Production, consumption or PMI components differ materially, or published remarks alter the funding/FX interpretation.",
+        "invalidation": "Independent operating data, comparable cash metrics and broad participation converge.",
+        "horizon": "30 November 07:50–09:30 SGT scheduled evidence and later regional trading",
+        "source_ids": [
+          "iip",
+          "commerce-detail",
+          "boj",
+          "nbs"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Japan October preliminary production/shipments/inventories and commerce: 07:50 SGT / 08:50 JST",
+        "due_at": "2026-11-29T23:50:00Z",
+        "confirms": "Original tables establish levels, reference periods, revisions and nominal/real distinctions.",
+        "contradicts": "Forecasts or future releases are described as already observed.",
+        "source_ids": [
+          "iip",
+          "commerce-detail"
+        ]
+      },
+      {
+        "signal": "Tokyo cash open and pre-open alert deadline: 08:00 SGT / 09:00 JST",
+        "due_at": "2026-11-30T00:00:00Z",
+        "confirms": "Current cash participation tests the dated overseas lead.",
+        "contradicts": "Order acceptance or Friday prices are treated as Monday cash.",
+        "source_ids": [
+          "jpxhours"
+        ]
+      },
+      {
+        "signal": "Governor Ueda Nagoya speech: 09:05 SGT / 10:05 JST",
+        "due_at": "2026-11-30T01:05:00Z",
+        "confirms": "Actual published remarks establish wording and conditionality.",
+        "contradicts": "A scheduled speech is represented as a rate decision.",
+        "source_ids": [
+          "boj"
+        ]
+      },
+      {
+        "signal": "China November PMI report: 09:30 SGT / Beijing, 10:30 JST",
+        "due_at": "2026-11-30T01:30:00Z",
+        "confirms": "Original headline and components support a correctly scoped activity interpretation.",
+        "contradicts": "Threshold movement alone is converted to revenue or a trading signal.",
+        "source_ids": [
+          "nbs"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-11-29T23:00:01Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "asia",
+      "session_date": "2026-11-30",
+      "calendar_status": "partial",
+      "exchanges": [
+        {
+          "name": "TSE Japan cash-opening anchor only; no 30 November holiday listed",
+          "status": "verified-session",
+          "source_ids": [
+            "jpx",
+            "jpxhours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Positive dated Friday US benchmark context; current Asian confirmation is pending.",
+        "indicators": "AP completed-session indexes only, ECB 27 November reference FX, and forthcoming Japan/China releases. No current Monday Asian breadth, turnover or synchronized rates/futures panel is certified.",
+        "source_ids": [
+          "ap",
+          "fx",
+          "iip",
+          "nbs"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No current Asian technology return, volume or breadth panel is certified; earlier supplier disclosures remain dated.",
+          "implication": "A foreign benchmark gain does not verify local AI orders, earnings or financing quality.",
+          "watchpoint": "Require delivered demand, customer collections and bottleneck evidence before upgrading the interpretation.",
+          "source_ids": [
+            "dell",
+            "nvda",
+            "jpxhours"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No current regional advertising, subscriptions or network-sector participation panel is verified.",
+          "implication": "Platform usage and telecom investment can differ from technology hardware demand.",
+          "watchpoint": "Compare service revenue, churn and operating cash in issuer originals; invalidate a broad proxy if local participation diverges.",
+          "source_ids": [
+            "jpxhours"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "October preliminary Japanese commerce is forthcoming, with no result at this cutoff.",
+          "implication": "Nominal retail value may reflect prices or mix rather than greater real demand or margins.",
+          "watchpoint": "Read the 07:50 SGT release alongside inventories and actual issuer demand, with consistent reference periods.",
+          "source_ids": [
+            "commerce-detail"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No current staple-sector price/breadth panel or fresh volume/pricing decomposition is verified.",
+          "implication": "Defensive classification does not establish cash resilience or pricing power.",
+          "watchpoint": "Check volumes, mix, input costs and collections; price-led sales without volume recovery would weaken demand claims.",
+          "source_ids": [
+            "commerce-detail",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "Current physical supply, commodity pricing and regional energy-sector turnover remain unverified.",
+          "implication": "Manufacturing news need not imply stronger realized fuel demand or better energy margins.",
+          "watchpoint": "Compare verified demand, realized prices and inventories; isolated headlines without physical evidence do not confirm disruption.",
+          "source_ids": [
+            "iip",
+            "jpxhours"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Ueda remarks are still ahead; there is no synchronized current rates, lending or bank-breadth panel.",
+          "implication": "Higher yields can help lending spreads while damaging borrowers or bond portfolios.",
+          "watchpoint": "Read actual conditional guidance, deposit and credit-quality evidence; financing stress would offset a headline margin benefit.",
+          "source_ids": [
+            "boj",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No current regional health-care breadth, reimbursement or trial-outcome panel is verified.",
+          "implication": "Index risk appetite does not settle issuer-specific regulatory or demand risk.",
+          "watchpoint": "Require original approvals, reimbursement terms, trial details and operating cash before drawing a sector conclusion.",
+          "source_ids": [
+            "jpxhours"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Japan’s October production, shipments and inventories have not yet been released at this cutoff.",
+          "implication": "Production without final shipments or collections can increase working capital instead of sustainable demand.",
+          "watchpoint": "Compare the three series and original equipment/logistics orders; rising stocks with weak shipments would challenge recovery.",
+          "source_ids": [
+            "iip"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No synchronized materials price, inventories, utilization or cash-sector breadth panel is verified.",
+          "implication": "China’s upcoming PMI is an activity survey, not a measure of commodity profits or project cash flows.",
+          "watchpoint": "Read orders and inventories in context and require realized margins; restocking alone may not indicate final demand.",
+          "source_ids": [
+            "nbs",
+            "iip"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "No current regional property/trust breadth, rent collections or refinancing panel is verified.",
+          "implication": "A funding-expectation change can alter discount rates without improving occupancy or distributable cash.",
+          "watchpoint": "Check lease cash, refinancing terms and interest coverage separately; weak collections would invalidate a price-only recovery.",
+          "source_ids": [
+            "boj",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No current regional utilities breadth or verified new project commissioning is established.",
+          "implication": "AI capacity expectations are not funded generation, grid access or regulated cash recovery.",
+          "watchpoint": "Verify financing, commissioning, power availability and tariff treatment; delays or higher capital costs challenge the thesis.",
+          "source_ids": [
+            "dell",
+            "boj"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "singapore",
+          "scenario": "Japanese production, Chinese demand and currency/funding conditions may affect local equipment, logistics and rate-sensitive exposures; direct issuer impact is unverified.",
+          "trigger": "Original local orders, shipments, collections and financing evidence corroborate the regional narrative.",
+          "invalidation": "Local cash flows diverge or only a foreign survey/index is available.",
+          "source_ids": [
+            "iip",
+            "nbs",
+            "fx"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Asian industrial demand could qualify exporter and equipment expectations before London opens, while currency changes can alter competitiveness.",
+          "trigger": "Actual demand components and comparable issuer order/cash disclosures converge.",
+          "invalidation": "Inventory rebuilding or FX translation explains the headline without final demand improvement.",
+          "source_ids": [
+            "iip",
+            "nbs",
+            "fx"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Asian customer activity and supplier execution could qualify technology-demand assumptions before the later US session.",
+          "trigger": "Delivered regional orders, customer financing and collected cash corroborate prior supplier disclosures.",
+          "invalidation": "Backlog headlines lack delivery/collection support, or demand/funding indicators deteriorate.",
+          "source_ids": [
+            "dell",
+            "nvda",
+            "nbs"
+          ]
+        }
+      ],
+      "telegram_clock": {
+        "cash_at": "2026-11-30T00:00:00Z",
+        "source_id": "jpxhours"
+      }
+    }
   }
 ]
