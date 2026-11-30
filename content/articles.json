@@ -63437,7 +63437,7 @@
     ],
     "format": "short",
     "published_at": "2026-11-29T00:03:32Z",
-    "updated_at": "2026-11-29T11:01:44Z",
+    "updated_at": "2026-11-30T00:03:33Z",
     "cutoff_at": "2026-11-29T00:03:32Z",
     "status": "published",
     "sources": [
@@ -63458,6 +63458,15 @@
         "type": "primary",
         "published_at": "2026-11-28",
         "accessed_at": "2026-11-29T10:59:43Z"
+      },
+      {
+        "id": "dwp-update29",
+        "title": "Original operator notice first published 27 November, now updated 29 November; later verification on 30 November SGT",
+        "publisher": "Department for Work and Pensions",
+        "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+        "type": "primary",
+        "published_at": "2026-11-29",
+        "accessed_at": "2026-11-29T23:59:02Z"
       }
     ],
     "claims": [
@@ -63518,6 +63527,14 @@
         "source_ids": [
           "dwp-original"
         ]
+      },
+      {
+        "at": "2026-11-30T00:03:33Z",
+        "reason": "Later dated operator update; preserve original observations and cutoff.",
+        "change": "30 November SGT review of the 29 November operator update: DWP says online services remain unavailable and extra telephone staff will be deployed Monday. It reports no current evidence of customer-data loss and precautionary ICO notification on Friday, while access/removal and full impact remain under investigation. Regular-payment continuity and absence of a link to individual delays are operator statements, not an independent audit of every payment or proof that no data was accessed. No attribution or shared AI campaign is established. Original report and previous verification are unchanged.",
+        "source_ids": [
+          "dwp-update29"
+        ]
       }
     ],
     "review": {
@@ -63525,7 +63542,7 @@
       "privacy_checked": true,
       "public_safe": true,
       "strategic_only": false,
-      "reviewed_at": "2026-11-29T11:01:44Z"
+      "reviewed_at": "2026-11-30T00:03:33Z"
     },
     "material_reason": null
   },
@@ -64795,6 +64812,440 @@
         "cash_at": "2026-11-30T00:00:00Z",
         "source_id": "jpxhours"
       }
+    }
+  },
+  {
+    "id": "2026-11-30-singapore-open",
+    "title": "Singapore pre-open: cash, service continuity and regional data gaps",
+    "summary": "Singapore cash trading opens at 09:00 SGT after the 08:30 opening routine. Original SGX rules and the official holiday list support today’s normal calendar; current prices and halt coverage remain incomplete. Japan’s scheduled data results are inaccessible here, while Ueda and China PMI are still ahead. DWP’s latest operator update sharpens service-continuity tests.",
+    "channel": "markets",
+    "regions": [
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-11-30T00:03:33Z",
+    "updated_at": "2026-11-30T00:03:33Z",
+    "cutoff_at": "2026-11-30T00:03:33Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "iip",
+        "title": "Original October preliminary production, shipments and inventories release calendar; DEDL translation; no result at cutoff",
+        "publisher": "e-Stat / METI Japan",
+        "url": "https://www.e-stat.go.jp/release-calendar/detail/00550300/202611300850",
+        "type": "primary",
+        "published_at": "2026-11-29T22:57:35Z",
+        "accessed_at": "2026-11-29T22:57:35Z"
+      },
+      {
+        "id": "commerce-detail",
+        "title": "Original October preliminary Current Survey of Commerce release calendar; DEDL translation; no result at cutoff",
+        "publisher": "e-Stat / METI Japan",
+        "url": "https://www.e-stat.go.jp/release-calendar/detail/00550030/202611300850",
+        "type": "primary",
+        "published_at": "2026-11-29T22:58:34Z",
+        "accessed_at": "2026-11-29T22:58:34Z"
+      },
+      {
+        "id": "ap",
+        "title": "Original final-index table, page metadata18:45:52UTC27November; full table checked after the alert expiry",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/04dab6079cf7f3dfe7285a3cc1f240a2",
+        "type": "secondary",
+        "published_at": "2026-11-27T18:45:52Z",
+        "accessed_at": "2026-11-27T21:04:41Z"
+      },
+      {
+        "id": "nvda",
+        "title": "Fresh exact NVIDIA submissions index; latest indexed 8-K filed 23 November, report date 22 November",
+        "publisher": "SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+        "type": "primary",
+        "published_at": "2026-11-23",
+        "accessed_at": "2026-11-28T11:05:11Z"
+      },
+      {
+        "id": "dell",
+        "title": "Original24November16:05ESTafter-close results and financial/non-GAAP/cash reconciliations reviewed; no full call transcript claimed",
+        "publisher": "Dell Technologies",
+        "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
+        "type": "primary",
+        "published_at": "2026-11-24T21:05:00Z",
+        "accessed_at": "2026-11-24T22:02:00Z"
+      },
+      {
+        "id": "sgxnotice",
+        "title": "Original regulatory notice: normal opening routine 08:30 and cash09:00; undated metadata uses check time",
+        "publisher": "Singapore Exchange",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notices-1",
+        "type": "primary",
+        "published_at": "2026-11-30T00:00:25Z",
+        "accessed_at": "2026-11-30T00:00:25Z"
+      },
+      {
+        "id": "mom",
+        "title": "Official 2026 public-holiday calendar: no30November holiday; undated metadata uses check time",
+        "publisher": "Ministry of Manpower Singapore",
+        "url": "https://www.mom.gov.sg/employment-practices/public-holidays",
+        "type": "primary",
+        "published_at": "2026-11-30T00:00:33Z",
+        "accessed_at": "2026-11-30T00:00:33Z"
+      },
+      {
+        "id": "boj",
+        "title": "Fresh27November release schedule; scheduled speech is not a policy outcome",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+        "type": "primary",
+        "published_at": "2026-11-27",
+        "accessed_at": "2026-11-29T23:58:56Z"
+      },
+      {
+        "id": "nbs",
+        "title": "Original2026calendar: NovemberPMI30November09:30Beijing/SGT",
+        "publisher": "NBS China",
+        "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
+        "type": "primary",
+        "published_at": "2025-12-26",
+        "accessed_at": "2026-11-29T23:58:56Z"
+      },
+      {
+        "id": "fx",
+        "title": "XMLstill27November; reference quotes are not executable current FX",
+        "publisher": "ECB",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-11-27",
+        "accessed_at": "2026-11-29T23:58:56Z"
+      },
+      {
+        "id": "dwp",
+        "title": "Original notice updated29November; service/payment/data statements retain attribution",
+        "publisher": "DWP",
+        "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+        "type": "primary",
+        "published_at": "2026-11-29",
+        "accessed_at": "2026-11-29T23:59:02Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "The original SGX regulatory notice specifies the opening routine from08:30SGT and cash trading from09:00SGT. The official2026Singaporeholiday list has no30November holiday; SGX’s indexed holiday policy follows that list and lists no half-day today. This verifies the standard calendar, not individual halts or a live all-market operational panel. The normal Singapore opening Telegram is part of Issue076, with this distinct web report and no duplicate session message.",
+        "kind": "fact",
+        "source_ids": [
+          "sgxnotice",
+          "mom"
+        ]
+      },
+      {
+        "text": "Japan’s October preliminary production and commerce releases were scheduled for07:50SGT. This morning both original METI result pages returned403, were not retried, and supply no verified result here. The earlier e-Stat calendar sources establish the schedule only. Do not turn a missing result into a forecast surprise, zero change or a falsely known pre-open outcome.",
+        "kind": "fact",
+        "source_ids": [
+          "iip",
+          "commerce-detail"
+        ]
+      },
+      {
+        "text": "Ueda’s actual remarks are still forthcoming at09:05SGT, followed by the ChinaPMI report scheduled09:30SGT. The actual texts/components and reference periods must determine the interpretation; an annual calendar is not a result or a rate decision.",
+        "kind": "fact",
+        "source_ids": [
+          "boj",
+          "nbs"
+        ]
+      },
+      {
+        "text": "DWP’s29Novemberupdate continues to describe unavailable online services, planned extra Monday telephone staffing, an active investigation and no current evidence of customer-data loss. The department reports regular payments unaffected and precautionary ICO notification. These attributed statements do not independently verify all payment outcomes, absence of unauthorized access/removal or completed restoration, and do not establish a Singapore incident.",
+        "kind": "fact",
+        "source_ids": [
+          "dwp"
+        ]
+      },
+      {
+        "text": "Friday27NovemberUScashfinals remain dated context, and the freshly read ECBXMLstill dates to27November. Current Singapore cash prices, sector breadth, turnover, synchronized FX/yields and current commodity/volatility panels remain incomplete. Allfive independent lanes retain DATA INCOMPLETE; no portfolio action, validated screen pass or copied market image is supplied.",
+        "kind": "fact",
+        "source_ids": [
+          "ap",
+          "fx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Regional activity and funding evidence can affect Singapore exposures differently.",
+        "transmission": "Equipment/logistics demand, customer financing, rates and currencies require local order, collection and refinancing confirmation.",
+        "confidence": "inference",
+        "alternatives": "Inventory changes, price mix or broad overseas index composition can move headlines without improving local cash.",
+        "source_ids": [
+          "iip",
+          "nbs",
+          "fx"
+        ]
+      },
+      {
+        "explanation": "Service unavailability is distinct from verified financial loss or data exfiltration.",
+        "transmission": "Continuity and recovery costs can matter for digital services, but issuer exposure and direct Singapore effects require separate evidence.",
+        "confidence": "uncertain",
+        "alternatives": "Precautionary shutdown and fallback services may limit losses, while incomplete disclosure can leave residual uncertainty.",
+        "source_ids": [
+          "dwp"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Operating confirmation supports wider participation",
+        "outcome": "Local demand and cash evidence confirm a regional improvement.",
+        "trigger": "Actual release components, local breadth and original issuer collections converge.",
+        "invalidation": "Only concentrated prices improve or refinancing/cash deteriorates.",
+        "horizon": "30Novembercash session and subsequent original disclosures",
+        "source_ids": [
+          "iip",
+          "nbs",
+          "fx"
+        ]
+      },
+      {
+        "name": "Headline recovery remains uneven",
+        "outcome": "Country and issuer outcomes diverge.",
+        "trigger": "Actual guidance/activity, funding or service recovery evidence differs from the broad overseas lead.",
+        "invalidation": "Comparable original demand, cash and broad participation corroborate recovery.",
+        "horizon": "30Novemberregional data and operating updates",
+        "source_ids": [
+          "boj",
+          "nbs",
+          "dwp"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Singapore cash opens09:00SGT; the daily digest is the opening Telegram",
+        "due_at": "2026-11-30T01:00:00Z",
+        "confirms": "Actual local breadth and cash prices can test regional expectations.",
+        "contradicts": "Order acceptance or old indexes are treated as current cash.",
+        "source_ids": [
+          "sgxnotice"
+        ]
+      },
+      {
+        "signal": "Ueda actual remarks09:05SGT /10:05JST",
+        "due_at": "2026-11-30T01:05:00Z",
+        "confirms": "Published wording establishes conditional guidance.",
+        "contradicts": "The schedule is represented as a rate decision.",
+        "source_ids": [
+          "boj"
+        ]
+      },
+      {
+        "signal": "China NovemberPMI09:30SGT /Beijing",
+        "due_at": "2026-11-30T01:30:00Z",
+        "confirms": "Headline and components establish current activity scope.",
+        "contradicts": "Calendar/consensus is presented as a known result.",
+        "source_ids": [
+          "nbs"
+        ]
+      },
+      {
+        "signal": "DWP30NovemberUKbusiness-day continuity follow-up; review point, not promised restoration",
+        "due_at": "2026-11-30T17:00:00Z",
+        "confirms": "A dated operator recovery update and scope evidence substantiate progress.",
+        "contradicts": "Continued disruption, contradictory payment evidence or expanded exposure challenge recovery.",
+        "source_ids": [
+          "dwp"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-11-30T00:03:33Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-11-30",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX cash equities normal calendar; security-specific halts not certified",
+          "status": "verified-session",
+          "source_ids": [
+            "sgxnotice",
+            "mom"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Dated positive US benchmark lead; Singapore cash confirmation pending.",
+        "indicators": "FridayUSfinals and27NovemberreferenceFX only; no current Singaporecash/breadth/turnover or synchronized risk panel.",
+        "source_ids": [
+          "ap",
+          "fx"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No current Singapore technology return, volume or breadth panel is certified; earlier supplier disclosures remain dated.",
+          "implication": "A foreign benchmark gain does not verify local AI orders, earnings or financing quality. Local issuer exposure needs independent confirmation.",
+          "watchpoint": "Require delivered demand, customer collections and bottleneck evidence before upgrading the interpretation.",
+          "source_ids": [
+            "dell",
+            "nvda",
+            "sgxnotice"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No current local advertising, subscriptions or network-sector participation panel is verified.",
+          "implication": "Platform usage and telecom investment can differ from technology hardware demand. Local issuer exposure needs independent confirmation.",
+          "watchpoint": "Compare service revenue, churn and operating cash in issuer originals; invalidate a broad proxy if local participation diverges.",
+          "source_ids": [
+            "sgxnotice"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "October preliminary Japanese commerce is forthcoming, with no result at this cutoff.",
+          "implication": "Nominal retail value may reflect prices or mix rather than greater real demand or margins. Local issuer exposure needs independent confirmation.",
+          "watchpoint": "Read the 07:50 SGT release alongside inventories and actual issuer demand, with consistent reference periods.",
+          "source_ids": [
+            "commerce-detail"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No current staple-sector price/breadth panel or fresh volume/pricing decomposition is verified.",
+          "implication": "Defensive classification does not establish cash resilience or pricing power. Local issuer exposure needs independent confirmation.",
+          "watchpoint": "Check volumes, mix, input costs and collections; price-led sales without volume recovery would weaken demand claims.",
+          "source_ids": [
+            "commerce-detail",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "Current physical supply, commodity pricing and local energy-sector turnover remain unverified.",
+          "implication": "Manufacturing news need not imply stronger realized fuel demand or better energy margins. Local issuer exposure needs independent confirmation.",
+          "watchpoint": "Compare verified demand, realized prices and inventories; isolated headlines without physical evidence do not confirm disruption.",
+          "source_ids": [
+            "iip",
+            "sgxnotice"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Ueda remarks are still ahead; there is no synchronized current rates, lending or bank-breadth panel.",
+          "implication": "Higher yields can help lending spreads while damaging borrowers or bond portfolios. Local issuer exposure needs independent confirmation.",
+          "watchpoint": "Read actual conditional guidance, deposit and credit-quality evidence; financing stress would offset a headline margin benefit.",
+          "source_ids": [
+            "boj",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No current local health-care breadth, reimbursement or trial-outcome panel is verified.",
+          "implication": "Index risk appetite does not settle issuer-specific regulatory or demand risk. Local issuer exposure needs independent confirmation.",
+          "watchpoint": "Require original approvals, reimbursement terms, trial details and operating cash before drawing a sector conclusion.",
+          "source_ids": [
+            "sgxnotice"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Japan’s October production, shipments and inventories have not yet been released at this cutoff.",
+          "implication": "Production without final shipments or collections can increase working capital instead of sustainable demand. Local issuer exposure needs independent confirmation.",
+          "watchpoint": "Compare the three series and original equipment/logistics orders; rising stocks with weak shipments would challenge recovery.",
+          "source_ids": [
+            "iip"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No synchronized materials price, inventories, utilization or cash-sector breadth panel is verified.",
+          "implication": "China’s upcoming PMI is an activity survey, not a measure of commodity profits or project cash flows. Local issuer exposure needs independent confirmation.",
+          "watchpoint": "Read orders and inventories in context and require realized margins; restocking alone may not indicate final demand.",
+          "source_ids": [
+            "nbs",
+            "iip"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "No current local property/trust breadth, rent collections or refinancing panel is verified.",
+          "implication": "A funding-expectation change can alter discount rates without improving occupancy or distributable cash. Local issuer exposure needs independent confirmation.",
+          "watchpoint": "Check lease cash, refinancing terms and interest coverage separately; weak collections would invalidate a price-only recovery.",
+          "source_ids": [
+            "boj",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No current local utilities breadth or verified new project commissioning is established.",
+          "implication": "AI capacity expectations are not funded generation, grid access or regulated cash recovery. Local issuer exposure needs independent confirmation.",
+          "watchpoint": "Verify financing, commissioning, power availability and tariff treatment; delays or higher capital costs challenge the thesis.",
+          "source_ids": [
+            "dell",
+            "boj"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Singapore operating and funding evidence can qualify the wider regional demand narrative.",
+          "trigger": "Comparable local orders, shipments, cash and financing corroborate the regional data.",
+          "invalidation": "Headline survey/index strength fails to translate to issuer cash.",
+          "source_ids": [
+            "nbs",
+            "iip",
+            "fx"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Asian trade demand and digital-service continuity may inform exporters and service operators before London opens.",
+          "trigger": "Original exposure and recovery/operating evidence is material and independently corroborated.",
+          "invalidation": "Local operations are unaffected or the only lead is a distant headline.",
+          "source_ids": [
+            "dwp",
+            "iip"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Asian customer demand and supplier execution can qualify prior UStechnology assumptions.",
+          "trigger": "Delivered orders, collections and financing evidence corroborate the overseas lead.",
+          "invalidation": "Backlog or index prices lack operating-cash confirmation.",
+          "source_ids": [
+            "dell",
+            "nvda",
+            "nbs"
+          ]
+        }
+      ]
     }
   }
 ]
