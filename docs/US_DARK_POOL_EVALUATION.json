@@ -16,7 +16,7 @@
     "useful": 0,
     "misleading": 0,
     "redundant": 0,
-    "untestable": 3
+    "untestable": 4
   },
   "records": [
     {
@@ -113,6 +113,36 @@
         "status": "observable-rule-text-only",
         "scope": "Rule6110 covers ATS andnon-ATS weekly aggregates: Tier1noearlierthantwoweeks,otherNMSnoearlierthanfourweeksafterweekend. No session print dataset retrieved."
       }
+    },
+    {
+      "checked_at": "2026-11-30T13:07:17Z",
+      "market_session_date": "2026-11-30",
+      "period": "pre",
+      "source_url": "https://darkpoolheatmap.com/heatmap",
+      "source_health": "unavailable",
+      "data_status": "DATA UNAVAILABLE",
+      "access_observations": [
+        "Permitted public web reader exposes title, search/date/sort controls but no ticker print rows, price/volume values or observation timestamps.",
+        "No direct retry of an access denial, browser takeover, undocumented endpoint, raw feed, screenshot or historical baseline used."
+      ],
+      "displayed_observation_timestamps": [],
+      "release_lag": {
+        "provider_described_minutes": 15,
+        "independently_verified": false,
+        "scope": "Provider-described15minute delay remains unverified; HTTP200 page controls do not establish session coverage, as-of or lag."
+      },
+      "data_coverage_rights": "Dynamic programmatic access, historical baselines, source licensing and redistribution permission unconfirmed; no licensed/reproducible session inputs available. No raw feed or heatmap redistributed.",
+      "sector_or_ticker": null,
+      "normalized_activity_ratio": null,
+      "price_volume_context": "Prior completed cash session is27November, which was shortened. No reproducible dated prior-session/overnight prints or matched ticker price-volume baseline are observable. Normal briefing relies on independent issuer/calendar evidence.",
+      "print_condition_review": "Late,average-price,closing-cross,FormT and corrections cannot be identified without observable timestamped prints.",
+      "alternative_explanation": "Any later observable concentration could reflect ATS/non-ATS mix, mechanical crosses, reporting delay or corrections; identity and buyer/seller direction are not inferred.",
+      "subsequent_test_horizon": "30November UScash session and subsequent verified post-close observation; no outcome can be computed without a reproducible print.",
+      "independent_checks_beyond_heatmap": [],
+      "independently_changed_conclusion": false,
+      "outcome": "untestable",
+      "telegram_context_published": false,
+      "baseline_comparison": "Untestable versus price/news baseline: no reproducible print observation, no independent heatmap contribution, no instrument signal."
     }
   ],
   "method_limits": [
@@ -121,5 +151,5 @@
     "Retain useful,misleading,redundant anduntestable comparisons; assess precision/usefulness,noise,false positives,lag andaccess stability after20completed sessions, without treating missing inputs as zeros.",
     "No separate Telegram delivery key, scheduler, message, revision or rerun for this evaluation."
   ],
-  "unobserved_windows_note": "25Novemberpre/post remain unobserved;26NovemberNYSEholiday is not a completed cash session.27Novemberpost checked after the shortened session, so unique completed dates checked are24and27November. Two completed dates checked do not mean two usable samples; all three recorded attempts are untestable."
+  "unobserved_windows_note": "25Novemberpre/post remain unobserved;26NovemberNYSEholiday is not a completed cash session.27Novemberpost checked after the shortened session, so unique completed dates checked are24and27November. Two completed dates checked do not mean two usable samples; all three recorded attempts are untestable. 30Novemberpre is an untestable access check; the30Novembercash session is not yet completed and does not increase completed-session count. No invented earlier observations."
 }

@@ -66850,5 +66850,422 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-11-30-us-open",
+    "title": "US pre-open: Microchip guidance, separation plans and calendar discipline",
+    "summary": "US cash opens at 22:30 SGT. Microchip raises December-quarter sales guidance and plans a separate data-center business; its 21:30 SGT call is still ahead. Vertex’s revised review deadline replaces the old 30 November target. Current all-sector breadth, funding and volume confirmation remain incomplete.",
+    "channel": "markets",
+    "regions": [
+      "us"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-11-30T13:07:17Z",
+    "updated_at": "2026-11-30T13:07:17Z",
+    "cutoff_at": "2026-11-30T13:07:17Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nyse",
+        "title": "Official holidays and core trading hours; undated page checked 30 November",
+        "publisher": "New York Stock Exchange",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-11-30T13:07:17Z",
+        "accessed_at": "2026-11-30T13:07:17Z"
+      },
+      {
+        "id": "mchp",
+        "title": "Original release dated29November: planned separation and December-quarter sales guidance",
+        "publisher": "Microchip Technology",
+        "url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter",
+        "type": "primary",
+        "published_at": "2026-11-29",
+        "accessed_at": "2026-11-30T13:07:17Z"
+      },
+      {
+        "id": "mchp-call",
+        "title": "Issuer event calendar:30November08:30Eastern call, not completed remarks",
+        "publisher": "Microchip Technology",
+        "url": "https://ir.microchip.com/news-events/ir-calendar/detail/20261130-microchips-intention-to-separate-dcs-business-unit-and-revenue-guidance-conference-call",
+        "type": "primary",
+        "published_at": "2026-11-30",
+        "accessed_at": "2026-11-30T13:07:17Z"
+      },
+      {
+        "id": "vrtx",
+        "title": "Original25November update: revised PDUFA target no later than28February2027",
+        "publisher": "Vertex Pharmaceuticals",
+        "url": "https://investors.vrtx.com/news-releases/news-release-details/vertex-announces-extension-pdufa-target-action-date-three-months",
+        "type": "primary",
+        "published_at": "2026-11-25",
+        "accessed_at": "2026-11-30T13:07:17Z"
+      },
+      {
+        "id": "aempdf",
+        "title": "Complaint against AEM and subsidiaries by Cohu and Delta Design: original issuer SGXNET announcement",
+        "publisher": "AEM Holdings Ltd.",
+        "url": "https://aem.com.sg/wp-content/uploads/2026/11/AEM_Annc_Complaint.pdf",
+        "type": "primary",
+        "published_at": "2026-11-30",
+        "accessed_at": "2026-11-30T10:06:28Z"
+      },
+      {
+        "id": "nbs",
+        "title": "November PMI result published 09:30 Beijing/SGT; DEDL translation of original Chinese release",
+        "publisher": "National Bureau of Statistics China / CFLP",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+        "type": "primary",
+        "published_at": "2026-11-30T01:30:00Z",
+        "accessed_at": "2026-11-30T10:05:19Z"
+      },
+      {
+        "id": "ueda",
+        "title": "Japan’s Economy and Monetary Policy — Ueda, Nagoya, 30 November; English translation",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf",
+        "type": "primary",
+        "published_at": "2026-11-30",
+        "accessed_at": "2026-11-30T07:07:05Z"
+      },
+      {
+        "id": "fx",
+        "title": "Reference XML rechecked; still 27 November observation, not current execution quotes",
+        "publisher": "ECB",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-11-27",
+        "accessed_at": "2026-11-30T10:57:27Z"
+      },
+      {
+        "id": "bls",
+        "title": "December release calendar, last modified9November; all source times Eastern",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-11-30T10:57:21Z"
+      },
+      {
+        "id": "eia",
+        "title": "Official Wednesday10:30Eastern petroleum schedule and exceptions; undated page checked this evening",
+        "publisher": "US Energy Information Administration",
+        "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
+        "type": "primary",
+        "published_at": "2026-11-30T10:57:21Z",
+        "accessed_at": "2026-11-30T10:57:21Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "NYSE’s official calendar lists no 30 November closure or early close. Its core session is 09:30–16:00 Eastern: today that is 14:30–21:00 UTC, 22:30 SGT through 1 December 05:00 SGT. The existing pre-open target is 21:30 SGT. London is independently on GMT and New York on EST. The earlier 27 November shortened session is not today’s clock. Current security-specific halts and a complete opening-auction panel are not certified.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "text": "Microchip’s release is dated 29 November. It raises December-quarter net-sales guidance to the upper half of the prior range, now down 1% to up 1% sequentially. It plans to separate Data Center Solutions as PMC Solutions, with standalone operations expected from 1 April 2027 and a conditional IPO over 12–18 months, retaining at least 80% ownership. These are guidance and intentions, not completed sales or an executed transaction.",
+        "kind": "fact",
+        "source_ids": [
+          "mchp"
+        ]
+      },
+      {
+        "text": "Microchip’s issuer calendar independently schedules the discussion for 30 November at 08:30 Eastern / 21:30 SGT. The release’s date and the event date differ; no completed call, transcript, new orders or post-call reaction is asserted at this cutoff.",
+        "kind": "fact",
+        "source_ids": [
+          "mchp-call"
+        ]
+      },
+      {
+        "text": "Vertex’s original 25 November notice says the FDA informed it on 24 November of an extension to the povetacicept review target. The old 30 November date is replaced by a deadline no later than 28 February 2027. The company attributes the extension to additional review of information classified as a major amendment. A changed review deadline is neither approval nor rejection; an old catalyst calendar must not be treated as a current decision.",
+        "kind": "fact",
+        "source_ids": [
+          "vrtx"
+        ]
+      },
+      {
+        "text": "Dated global inputs are carried with their actual original access clocks: China’s November production PMI component improved to50.5 while neworders49.4 were unchanged; Ueda’s rate guidance remains conditional. AEM’s30November disclosure concerns a contested24November US complaint with unchanged issuer guidance, not a court outcome or sector-wide demand finding. These inputs do not establish a current US price reaction.",
+        "kind": "fact",
+        "source_ids": [
+          "nbs",
+          "ueda",
+          "aempdf"
+        ]
+      },
+      {
+        "text": "Current synchronized US premarket breadth, all11sector returns, turnover, yields/credit, executable FX, commodities, volatility and issuer valuation/risk inputs remain incomplete. Discovered early-morning futures summaries are not relabelled as current quotes. Friday27November is the latest completed cash session; no earlier overnight or Monday cash observation is invented. ECBreferenceFX is still dated27November. All five independent lanes — US, Singapore, global ex-US/ex-Singapore, direct listed REITs/property trusts, and funds/ETFs — remain DATA INCOMPLETE. No private holdings, action labels, trades or safe market-image attachment are established.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse",
+          "fx"
+        ]
+      },
+      {
+        "text": "Weekly dated tests remain: OctoberJOLTS on1December10:00EST/23:00SGT; NovemberEmploymentSituation on4December08:30EST/21:30SGT. Standard EIApetroleum timing implies2December10:30EST/23:30SGT, subject to exceptions. Calendar evidence is not an economic result or a policy forecast.",
+        "kind": "fact",
+        "source_ids": [
+          "bls",
+          "eia"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: the separation plan changes how to test business scope, financing and execution; improved guidance still needs delivery and cash confirmation.",
+        "transmission": "Assess standalone costs, related-party support, debt allocation and cash conversion before valuing a transaction or extrapolating demand to suppliers.",
+        "confidence": "inference",
+        "alternatives": "Reorganisation and expectations can dominate any price response; prospective autonomy does not prove stronger margins or incremental customer orders.",
+        "source_ids": [
+          "mchp"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: a verified change to a regulatory deadline changes the catalyst horizon, while saying little by itself about approval probability.",
+        "transmission": "Separate review timing, funding runway and eventual commercial economics; do not infer a realised launch from a target date.",
+        "confidence": "inference",
+        "alternatives": "The extended review may still resolve favourably or require further work; the issuer notice is not independent FDA adjudication.",
+        "source_ids": [
+          "vrtx"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Execution confirmation — conditional",
+        "outcome": "Issuer-specific guidance and operating milestones support a more durable demand assessment.",
+        "trigger": "The scheduled call and later original filings establish delivery, cash conversion and credible standalone costs.",
+        "invalidation": "Revenue timing, costs or financing weaken the guidance or transaction case.",
+        "horizon": "30November issuer call through next results and transaction milestones",
+        "source_ids": [
+          "mchp",
+          "mchp-call"
+        ]
+      },
+      {
+        "name": "Narrow headline response — conditional",
+        "outcome": "A few issuer headlines fail to broaden into market-wide participation.",
+        "trigger": "Verified cash breadth/turnover and funding evidence diverge from headline optimism.",
+        "invalidation": "Broad participation and independent orders/cash evidence contradict the narrow-response hypothesis.",
+        "horizon": "30November opening hour through the existing US post-close window",
+        "source_ids": [
+          "nyse",
+          "mchp"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "30November Microchip call:08:30EST/21:30SGT; confirm actual remarks before adding conclusions.",
+        "due_at": "2026-11-30T13:30:00Z",
+        "confirms": "Original remarks clarify operating economics, transaction costs and guidance assumptions.",
+        "contradicts": "No new verified remarks or changed schedule; retain release-only scope.",
+        "source_ids": [
+          "mchp-call"
+        ]
+      },
+      {
+        "signal": "30November09:30EST/22:30SGT core open: verify cash prices, breadth and turnover.",
+        "due_at": "2026-11-30T14:30:00Z",
+        "confirms": "Dated cash observations corroborate the issuer thesis.",
+        "contradicts": "Thin auction, narrow weights or contrary funding evidence.",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "signal": "Existing US post-close target1December06:00SGT, for the30November NewYork session.",
+        "due_at": "2026-11-30T22:00:00Z",
+        "confirms": "Verified final data and as-of times allow an honest session comparison.",
+        "contradicts": "Unverified finals or late/corrected observations; preserve gaps.",
+        "source_ids": [
+          "nyse"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-11-30T13:07:17Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-11-30",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE normal core-session anchor; security-specific halts incomplete",
+          "status": "verified-session",
+          "source_ids": [
+            "nyse"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Issuer catalysts verified; current market-wide risk appetite DATA INCOMPLETE.",
+        "indicators": "Microchip guidance and prospective separation, a revised Vertex deadline and dated Asian macro inputs are evidence, not a synchronized breadth/volume or funding panel. No current directional market conclusion follows.",
+        "source_ids": [
+          "mchp",
+          "vrtx",
+          "nbs",
+          "ueda"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Microchip raises sales guidance and proposes a data-center business separation; no verified current US sector return or turnover panel.",
+          "implication": "Guidance and transaction intentions need cash, cost and delivery confirmation; they are not booked demand for the entire AI chain.",
+          "watchpoint": "Check the issuer call and subsequent standalone economics.",
+          "source_ids": [
+            "mchp",
+            "mchp-call"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No verified final telecom/media sector breadth, turnover or issuer demand panel.",
+          "implication": "Funding/advertising sensitivity remains conditional; no defensive leadership claimed.",
+          "watchpoint": "Require dated subscriber/advertising results and capital-spending evidence.",
+          "source_ids": [
+            "ueda"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No verified US retail, auto or travel closing basket or current issuer sales.",
+          "implication": "China’s mixed survey does not establish regional Asian household spending.",
+          "watchpoint": "Check issuer volumes, promotion intensity and margins.",
+          "source_ids": [
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No verified staples sector returns, selling prices or current input-cost panel.",
+          "implication": "A small macro output improvement does not demonstrate local consumption strength.",
+          "watchpoint": "Compare actual units, price/mix and margin at the next issuer release.",
+          "source_ids": [
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No verified final energy return, fresh oil/gas price or physical-supply panel.",
+          "implication": "Production diffusion data alone does not establish fuel demand or supply loss.",
+          "watchpoint": "Confirm dated physical volumes and realised energy prices.",
+          "source_ids": [
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "No synchronized final local bank returns, yield curve, funding spread or credit-loss panel.",
+          "implication": "Conditional BOJ tightening is a funding test, not proof of a local bank margin change.",
+          "watchpoint": "Verify deposit costs, lending demand and asset quality together.",
+          "source_ids": [
+            "ueda"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "Vertex’s original notice replaces today’s old review deadline with no later than28February2027; current sector breadth remains incomplete.",
+          "implication": "A timing change is neither approval nor rejection; no price or launch assumption follows.",
+          "watchpoint": "Check subsequent original regulator/issuer action and the revised deadline.",
+          "source_ids": [
+            "vrtx"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "China production improved while orders stayed below50; US firm-level order/return panel absent.",
+          "implication": "Export sensitivity is conditional; activity is not booked revenue or cash.",
+          "watchpoint": "Test backlog conversion, cancellations and receipts.",
+          "source_ids": [
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No verified final materials prices, US shipment volumes or margins.",
+          "implication": "Inventory timing and selling prices may offset macro production improvement.",
+          "watchpoint": "Require issuer volume and realised-price confirmation.",
+          "source_ids": [
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "No verified final listed-REIT returns, occupancy, valuations or refinancing-cost panel.",
+          "implication": "External funding context cannot establish a local valuation floor or recovery.",
+          "watchpoint": "Verify debt maturities, hedge terms and lease cash conversion.",
+          "source_ids": [
+            "ueda"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No verified final power curves, regulated-return changes or utility balance-sheet panel.",
+          "implication": "Demand and financing effects may oppose each other; no sector outperformance inferred.",
+          "watchpoint": "Check project cash conversion, funding and regulated revenue.",
+          "source_ids": [
+            "ueda"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "US issuer execution and financing outcomes may inform Asian suppliers, but no new export order or broad demand improvement is established.",
+          "trigger": "Original customer/supplier evidence corroborates actual orders and cash conversion.",
+          "invalidation": "Plans stay prospective or Asian orders diverge.",
+          "source_ids": [
+            "mchp",
+            "nbs"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "AEM’s contested US complaint remains company-specific; the normal Singaporeclose138 is reused.",
+          "trigger": "Material court relief, guidance change or verified customer consequences establish a local effect.",
+          "invalidation": "No material new evidence or ordinary deliveries contradict the concern.",
+          "source_ids": [
+            "aempdf"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "US demand and funding evidence may transmit through suppliers and duration-sensitive sectors; no current continental cash panel is certified.",
+          "trigger": "Issuer orders and dated European funding/price-volume evidence agree.",
+          "invalidation": "Local demand or financing conditions dominate.",
+          "source_ids": [
+            "mchp",
+            "ueda"
+          ]
+        }
+      ]
+    }
   }
 ]
