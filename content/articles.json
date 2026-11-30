@@ -68098,5 +68098,503 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-01-asia-open",
+    "title": "Asia pre-open: Japan’s corporate cash test and the limits of a US price lead",
+    "summary": "Tokyo cash opens at 08:00 SGT. Japan’s quarterly corporate statistics are due at 07:50; no result is yet observed. The latest intervention total covers only 29 October–26 November. Monday US gains need local breadth, funding and issuer-cash confirmation before an Asian read-through.",
+    "channel": "markets",
+    "regions": [
+      "asia"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-11-30T23:05:21Z",
+    "updated_at": "2026-11-30T23:05:21Z",
+    "cutoff_at": "2026-11-30T23:05:21Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "jpx",
+        "title": "2026 official market holidays; undated page checked this run; undated-page metadata uses actual check time",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
+        "type": "primary",
+        "published_at": "2026-11-30T23:05:18Z",
+        "accessed_at": "2026-11-30T23:05:18Z"
+      },
+      {
+        "id": "jpxhours",
+        "title": "Domestic cash auction hours versus earlier order acceptance",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html",
+        "type": "primary",
+        "published_at": "2024-11-04",
+        "accessed_at": "2026-11-30T23:05:18Z"
+      },
+      {
+        "id": "mofschedule",
+        "title": "Quarterly corporate statistics calendar: July–September release1December08:50JST; no result at cutoff; undated-page metadata uses actual check time",
+        "publisher": "Ministry of Finance Japan / Policy Research Institute",
+        "url": "https://www.mof.go.jp/english/pri/reference/schedule.htm",
+        "type": "primary",
+        "published_at": "2026-11-30T23:05:20Z",
+        "accessed_at": "2026-11-30T23:05:20Z"
+      },
+      {
+        "id": "mofweek",
+        "title": "Official weekly Japanese-text release clocks and English publication-delay caveat; undated-page metadata uses actual check time",
+        "publisher": "Ministry of Finance Japan",
+        "url": "https://www.mof.go.jp/english/public_relations/weekly_schedule/index.htm",
+        "type": "primary",
+        "published_at": "2026-11-30T23:05:21Z",
+        "accessed_at": "2026-11-30T23:05:21Z"
+      },
+      {
+        "id": "moffx",
+        "title": "30November original monthly intervention total; covered29October–26November only",
+        "publisher": "Ministry of Finance Japan",
+        "url": "https://www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261130e.html",
+        "type": "primary",
+        "published_at": "2026-11-30",
+        "accessed_at": "2026-11-30T23:02:58Z"
+      },
+      {
+        "id": "bojschedule",
+        "title": "Official schedule updated27November:1December releases and17–18December policy meeting",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+        "type": "primary",
+        "published_at": "2026-11-27",
+        "accessed_at": "2026-11-30T23:05:18Z"
+      },
+      {
+        "id": "ap",
+        "title": "30 November cash closing index table; published21:25:42UTC, checked after close",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-01d37d1c7da807972b4c6e288369340b",
+        "type": "secondary",
+        "published_at": "2026-11-30T21:25:42Z",
+        "accessed_at": "2026-11-30T22:08:41Z"
+      },
+      {
+        "id": "reuters",
+        "title": "30November final-session report; body checked after close, initial publication clock is not final-update time",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/",
+        "type": "secondary",
+        "published_at": "2026-11-30",
+        "accessed_at": "2026-11-30T22:08:41Z"
+      },
+      {
+        "id": "mchp",
+        "title": "Original release dated29November: planned separation and December-quarter sales guidance",
+        "publisher": "Microchip Technology",
+        "url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter",
+        "type": "primary",
+        "published_at": "2026-11-29",
+        "accessed_at": "2026-11-30T13:07:17Z"
+      },
+      {
+        "id": "nbs",
+        "title": "November PMI result published 09:30 Beijing/SGT; DEDL translation of original Chinese release",
+        "publisher": "National Bureau of Statistics China / CFLP",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+        "type": "primary",
+        "published_at": "2026-11-30T01:30:00Z",
+        "accessed_at": "2026-11-30T10:05:19Z"
+      },
+      {
+        "id": "ueda",
+        "title": "Japan’s Economy and Monetary Policy — Ueda, Nagoya, 30 November; English translation",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf",
+        "type": "primary",
+        "published_at": "2026-11-30",
+        "accessed_at": "2026-11-30T07:07:05Z"
+      },
+      {
+        "id": "aempdf",
+        "title": "Complaint against AEM and subsidiaries by Cohu and Delta Design: original issuer SGXNET announcement",
+        "publisher": "AEM Holdings Ltd.",
+        "url": "https://aem.com.sg/wp-content/uploads/2026/11/AEM_Annc_Complaint.pdf",
+        "type": "primary",
+        "published_at": "2026-11-30",
+        "accessed_at": "2026-11-30T10:06:28Z"
+      },
+      {
+        "id": "bls",
+        "title": "December release calendar, last modified9November; all source times Eastern",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-11-30T10:57:21Z"
+      },
+      {
+        "id": "eia",
+        "title": "Official Wednesday10:30Eastern petroleum schedule and exceptions; undated page checked this evening",
+        "publisher": "US Energy Information Administration",
+        "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
+        "type": "primary",
+        "published_at": "2026-11-30T10:57:21Z",
+        "accessed_at": "2026-11-30T10:57:21Z"
+      },
+      {
+        "id": "fx",
+        "title": "30November ECB reference XML freshly checked; not executable morning quotes",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-11-30",
+        "accessed_at": "2026-11-30T23:02:45Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "JPX’s official2026calendar lists no1December holiday. Tokyo’s morning cash auction starts09:00JST/08:00SGT; order acceptance begins08:00JST/07:00SGT and is not cash trading. This is the1December Tokyo-anchored Asia pre-open read, target07:00SGT/deadline08:00SGT. Other regional venues and security-specific halts are not all certified; the basket is partial. LondonGMT and NewYorkEST remain independent clocks.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx",
+          "jpxhours"
+        ]
+      },
+      {
+        "text": "Both official MOF calendars schedule the July–September2026 quarterly Financial Statements Statistics of Corporations by Industry for1December08:50JST/07:50SGT. This is still ahead at cutoff. No result, consensus surprise or sector cash outcome is observed. MOF notes these clocks refer to Japanese release to the press and English publication may lag. The separate Business Outlook Survey is scheduled10December, not today.",
+        "kind": "fact",
+        "source_ids": [
+          "mofschedule",
+          "mofweek"
+        ]
+      },
+      {
+        "text": "The original MOF30November release reports zero yen of foreign-exchange intervention over29October through26November2026. This historical reporting interval excludes27November onward: it does not prove there was no intervention on30November or1December, rule out future action, or explain any specific exchange-rate move. Direct official HTTP200 content was read after the web reader returned an internal retrieval error.",
+        "kind": "fact",
+        "source_ids": [
+          "moffx"
+        ]
+      },
+      {
+        "text": "Latest completed US cash context, from the earlier checked AP closing table: S&P5007,344.73, Dow50,823.73, NasdaqComposite24,479.21 and Russell2000 2,751.26. These are30November finals, not current Asian cash, futures or a supplier-order observation. Reuters corroborated the first three levels and reported differing S&P500 versus all-US breadth universes; that does not establish uniform participation. Original access clocks remain unchanged.",
+        "kind": "fact",
+        "source_ids": [
+          "ap",
+          "reuters"
+        ]
+      },
+      {
+        "text": "Fresh ECBXML remains dated30November: perEUR, USD1.0894, JPY173.91, SGD1.4071 and GBP0.83490. These are published references, not synchronized live morning execution quotes. Current Asian breadth/turnover, yields/credit, volatility, commodities and comparable issuer valuation/risk inputs remain incomplete; no current yen move or carry-trade liquidation is asserted.",
+        "kind": "fact",
+        "source_ids": [
+          "fx"
+        ]
+      },
+      {
+        "text": "Dated primary context remains scoped: China’s November production component improved while new orders49.4 were unchanged; Ueda’s30November speech is conditional guidance, not a new policy decision; Microchip’s separation/guidance are intentions/forecasts, not realised Asian orders. AEM’s US complaint remains contested with no adjudicated loss established here. No unverified press-conference remarks or future figures are substituted.",
+        "kind": "fact",
+        "source_ids": [
+          "nbs",
+          "ueda",
+          "mchp",
+          "aempdf"
+        ]
+      },
+      {
+        "text": "BOJ’s original schedule lists1December13:00JST/12:00SGT November current-account/operations data and16:00JST/15:00SGT Bond Market Survey. The monetary-policy meeting is17–18December; today’s statistical releases are not that decision. Schedules can change. All five independent lanes — US, Singapore, global ex-US/ex-Singapore, direct REITs and funds/ETFs — remain DATA INCOMPLETE. No verified private portfolio/action label or market-image attachment route. The full08:00SGT canonical edition is separately due.",
+        "kind": "fact",
+        "source_ids": [
+          "bojschedule",
+          "jpxhours"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: the quarterly corporate survey can test the operating foundation behind an overseas equity lead.",
+        "transmission": "Compare investment, profits and financing across like periods and industry definitions before inferring equipment orders, hiring or distributable cash.",
+        "confidence": "inference",
+        "alternatives": "Nominal prices, sector composition, revisions or working-capital timing can lift a headline while cash generation weakens; this is historical July–September evidence.",
+        "source_ids": [
+          "mofschedule",
+          "mofweek"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: historical intervention data removes one possible explanation only within its covered interval.",
+        "transmission": "Separate executed official operations, monetary guidance, yield differentials and commercial flows when evaluating currency-sensitive Asian businesses.",
+        "confidence": "inference",
+        "alternatives": "Rate expectations, risk reduction or ordinary hedging can explain currency moves; the disclosed zero total cannot establish conditions after26November.",
+        "source_ids": [
+          "moffx",
+          "ueda",
+          "fx"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Operating corroboration — conditional",
+        "outcome": "Local operating evidence makes the foreign price lead more useful.",
+        "trigger": "Actual corporate data and subsequent original issuer orders, margins and collections agree, with broad local participation.",
+        "invalidation": "Profit or investment gains reflect mix/prices while collections or financing deteriorate.",
+        "horizon": "1December07:50SGT release and subsequent comparable local cash session",
+        "source_ids": [
+          "mofschedule",
+          "mofweek",
+          "ap"
+        ]
+      },
+      {
+        "name": "Price lead fails to transmit — conditional",
+        "outcome": "Asian countries and sectors diverge from US benchmark strength.",
+        "trigger": "Local currency/funding, demand or issuer cash evidence contradicts the overseas narrative.",
+        "invalidation": "Independent local demand, cash generation and comparable participation converge.",
+        "horizon": "1December Asian trading through next verified issuer disclosure",
+        "source_ids": [
+          "fx",
+          "nbs",
+          "mchp"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "1December07:50SGT/08:50JST corporate financial statements: verify actual Japanese release and reference quarter; no figures at this cutoff.",
+        "due_at": "2026-11-30T23:50:00Z",
+        "confirms": "Comparable investment, profit and financing data support the operating interpretation.",
+        "contradicts": "Revisions, composition or cash mismatch weaken the headline; delayed English text is not a missing Japanese release.",
+        "source_ids": [
+          "mofschedule",
+          "mofweek"
+        ]
+      },
+      {
+        "signal": "1December08:00SGT/09:00JST Tokyo cash open; pre-open alert expires at this point.",
+        "due_at": "2026-12-01T00:00:00Z",
+        "confirms": "Dated local breadth and turnover corroborate the operating case.",
+        "contradicts": "Order acceptance or priorUScash prices are labelled current Tokyo trading.",
+        "source_ids": [
+          "jpxhours"
+        ]
+      },
+      {
+        "signal": "1December12:00SGT/13:00JST BOJ operations statistics and15:00SGT/16:00JST Bond Market Survey.",
+        "due_at": "2026-12-01T04:00:00Z",
+        "confirms": "Original survey and operational definitions establish correctly scoped funding evidence.",
+        "contradicts": "A survey or operational balance is confused with a policy-rate decision or real-time order flow.",
+        "source_ids": [
+          "bojschedule"
+        ]
+      },
+      {
+        "signal": "1December23:00SGT/10:00EST OctoberJOLTS;4December21:30SGT/08:30EST November payrolls.",
+        "due_at": "2026-12-01T15:00:00Z",
+        "confirms": "Reference periods and revisions support the demand/funding interpretation.",
+        "contradicts": "Future calendar events are treated as observed results.",
+        "source_ids": [
+          "bls"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-11-30T23:05:21Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "asia",
+      "session_date": "2026-12-01",
+      "calendar_status": "partial",
+      "exchanges": [
+        {
+          "name": "Tokyo cash-opening anchor; no1December holiday listed, other regional venues and security halts incomplete",
+          "status": "verified-session",
+          "source_ids": [
+            "jpx",
+            "jpxhours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Positive dated US price lead; current regional confirmation remains incomplete.",
+        "indicators": "Latest completed US benchmarks, historical Japanese intervention data, dated ECB references and forthcoming corporate statistics; no current Asian opening gap or broad risk-on label.",
+        "source_ids": [
+          "ap",
+          "moffx",
+          "fx",
+          "mofschedule"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Dated Microchip plans and prior US prices do not establish current Asian technology breadth or new delivered orders.",
+          "implication": "Customer funding and collections can diverge from capacity plans.",
+          "watchpoint": "Require original local orders, delivery and cash conversion.",
+          "source_ids": [
+            "mchp",
+            "ap"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No current Asian telecom/media subscriber, advertising or cash-sector participation panel is verified.",
+          "implication": "A foreign platform price is not local service demand.",
+          "watchpoint": "Check actual subscriber revenue, churn, capital costs and collections.",
+          "source_ids": [
+            "ap",
+            "jpxhours"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "The corporate-statistics release is forthcoming; regional retailer/auto/travel sales and margins remain incomplete.",
+          "implication": "Investment and historical profits do not alone establish household purchasing power.",
+          "watchpoint": "Compare nominal sales, units, discounting and funding at issuer level.",
+          "source_ids": [
+            "mofschedule",
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "Current regional staples volumes, price/mix and breadth are unavailable.",
+          "implication": "Currency and input costs may offset apparently defensive demand.",
+          "watchpoint": "Require actual units, margin and collections with matched periods.",
+          "source_ids": [
+            "fx",
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "Current physical supply, fuel prices and Asian energy-sector turnover remain unverified.",
+          "implication": "Production diffusion indices do not establish realised fuel demand or a supply disruption.",
+          "watchpoint": "Compare dated inventories, physical shipments and realised prices.",
+          "source_ids": [
+            "nbs",
+            "jpxhours"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "BOJ guidance is dated; today’s survey/operations releases remain ahead and a synchronized bank funding panel is absent.",
+          "implication": "Higher lending yields can be offset by deposit costs, bond losses or borrower stress.",
+          "watchpoint": "Read original survey definitions, credit quality and current funding together.",
+          "source_ids": [
+            "bojschedule",
+            "ueda"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No complete regional trial, reimbursement, regulatory or current sector-price panel is verified.",
+          "implication": "Foreign benchmark gains do not settle issuer-specific regulatory or demand risk.",
+          "watchpoint": "Require original regulator decisions and issuer cash evidence.",
+          "source_ids": [
+            "jpxhours"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Japan’s July–September corporate investment/profit statistics are scheduled07:50SGT, with no result at cutoff.",
+          "implication": "Capital spending is not automatically supplier revenue, incremental capacity or collected cash.",
+          "watchpoint": "Inspect industry mix, comparison basis and subsequent backlog conversion.",
+          "source_ids": [
+            "mofschedule",
+            "mofweek"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No synchronized Asian materials price, shipment, inventory or breadth panel is verified.",
+          "implication": "China’s output/order diffusion split can reflect restocking rather than sustained final demand.",
+          "watchpoint": "Require actual volumes, realised margins and inventory evidence.",
+          "source_ids": [
+            "nbs",
+            "mofschedule"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Regional occupancy, rent collections, debt refinancing and trust participation remain incomplete.",
+          "implication": "Currency/funding expectations can move valuations without improving distributable cash.",
+          "watchpoint": "Verify lease receipts, maturities, hedge terms and interest coverage.",
+          "source_ids": [
+            "fx",
+            "ueda"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No current regional commissioning, power availability or regulated-return change is verified.",
+          "implication": "Expected AI demand is not funded grid access, operating generation or tariff recovery.",
+          "watchpoint": "Check financing, project completion and actual regulated cash treatment.",
+          "source_ids": [
+            "mchp",
+            "ueda"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "singapore",
+          "scenario": "Japanese corporate demand, financing and exchange rates may affect equipment, logistics and property exposures; direct local impact remains conditional.",
+          "trigger": "Original local orders, collections and financing evidence agree with comparable regional data.",
+          "invalidation": "Local cash outcomes diverge or only a foreign index/survey is available.",
+          "source_ids": [
+            "mofschedule",
+            "fx",
+            "aempdf"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Asian capital spending and funding can qualify European equipment/export expectations before London opens.",
+          "trigger": "Comparable regional operating data and issuer orders/cash support demand.",
+          "invalidation": "Mix, price changes or inventory timing explain the headline without final demand.",
+          "source_ids": [
+            "mofschedule",
+            "nbs",
+            "fx"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Later US research can test Asian supplier/customer demand against the prior benchmark move; accepted30Novemberclose143 is reused.",
+          "trigger": "Delivered orders, collected cash and funding corroborate the demand narrative.",
+          "invalidation": "Backlog or proposed transactions lack delivery/cash support.",
+          "source_ids": [
+            "mchp",
+            "nbs",
+            "ap"
+          ]
+        }
+      ],
+      "telegram_clock": {
+        "cash_at": "2026-12-01T00:00:00Z",
+        "source_id": "jpxhours"
+      }
+    }
   }
 ]
