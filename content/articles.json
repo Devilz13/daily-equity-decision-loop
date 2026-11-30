@@ -65637,5 +65637,379 @@
         "source_id": "lsehours"
       }
     }
+  },
+  {
+    "id": "2026-11-30-singapore-close",
+    "title": "Singapore post-close: AEM litigation disclosure meets an incomplete closing-price panel",
+    "summary": "AEM’s 30 November disclosure adds company-specific legal risk, while it maintains FY2026 guidance and says operations continue. China’s November production improves more than orders. SGX’s regular trade-at-close ended at 17:16 SGT; verified final STI, breadth and sector returns remain unavailable here.",
+    "channel": "markets",
+    "regions": [
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-11-30T10:08:06Z",
+    "updated_at": "2026-11-30T10:08:06Z",
+    "cutoff_at": "2026-11-30T10:08:06Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgx",
+        "title": "Official regulatory notice: normal day ends 17:16 SGT; undated notice checked 30 November",
+        "publisher": "Singapore Exchange",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notices-1",
+        "type": "primary",
+        "published_at": "2026-11-30T10:05:19Z",
+        "accessed_at": "2026-11-30T10:05:19Z"
+      },
+      {
+        "id": "mom",
+        "title": "Official 2026 public holidays; page last updated 19 June; no 30 November holiday",
+        "publisher": "Ministry of Manpower Singapore",
+        "url": "https://www.mom.gov.sg/employment-practices/public-holidays",
+        "type": "primary",
+        "published_at": "2026-06-19",
+        "accessed_at": "2026-11-30T10:05:19Z"
+      },
+      {
+        "id": "aempdf",
+        "title": "Complaint against AEM and subsidiaries by Cohu and Delta Design: original issuer SGXNET announcement",
+        "publisher": "AEM Holdings Ltd.",
+        "url": "https://aem.com.sg/wp-content/uploads/2026/11/AEM_Annc_Complaint.pdf",
+        "type": "primary",
+        "published_at": "2026-11-30",
+        "accessed_at": "2026-11-30T10:06:28Z"
+      },
+      {
+        "id": "nbs",
+        "title": "November PMI result published 09:30 Beijing/SGT; DEDL translation of original Chinese release",
+        "publisher": "National Bureau of Statistics China / CFLP",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+        "type": "primary",
+        "published_at": "2026-11-30T01:30:00Z",
+        "accessed_at": "2026-11-30T10:05:19Z"
+      },
+      {
+        "id": "fx",
+        "title": "ECB reference exchange rates; observation remains 27 November, not current quotes",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-11-27",
+        "accessed_at": "2026-11-30T10:05:19Z"
+      },
+      {
+        "id": "ueda",
+        "title": "Japan’s Economy and Monetary Policy — Ueda, Nagoya, 30 November; English translation",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf",
+        "type": "primary",
+        "published_at": "2026-11-30",
+        "accessed_at": "2026-11-30T07:07:05Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Session and observation scope: 30 November is a Monday and not a public holiday in the official 2026 Singapore calendar. The SGX regulatory notice sets normal continuous afternoon trading through 17:00, followed by the closing routine and Trade at Close ending 17:16 SGT. The existing post-close target is 18:16 SGT. This report uses evidence gathered after that normal session end; it does not certify every security’s halt status, the auction print or a complete final exchange tape. Cash end is 09:16 UTC; London GMT and New York EST remain independently dated.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "mom"
+        ]
+      },
+      {
+        "text": "AEM’s original announcement is dated 30 November. It says Cohu and Delta Design filed a complaint on 24 November in the US Southern District of California concerning thermal-control technology, seeking unspecified monetary and injunctive relief and assignment of three patent families. AEM disputes the claims; it says normal operations continue and maintains the FY2026 revenue and EPS guidance announced 11 November. Allegations are not findings. The issuer’s defence and guidance are attributed statements, not a court outcome or independent operational audit. No legal-loss estimate or guaranteed absence of customer impact is inferred.",
+        "kind": "fact",
+        "source_ids": [
+          "aempdf"
+        ]
+      },
+      {
+        "text": "China’s 30 November official release reports November manufacturing PMI 49.4 versus October 49.3, production 50.5 versus 49.8 and new orders 49.4 unchanged. Non-manufacturing activity stays 49.7; composite output reaches 50.0 from 49.7. DEDL translation: output has improved more than demand. These diffusion indices are not GDP growth, Singapore company orders or listed-sector returns.",
+        "kind": "fact",
+        "source_ids": [
+          "nbs"
+        ]
+      },
+      {
+        "text": "Earlier today’s reviewed BOJ Nagoya speech remains dated policy context: Ueda describes further rate adjustment as conditional on economic, price and financial developments. This source retains its actual earlier access time. It is not a new meeting decision, a guaranteed December hike or a verified current yen/rates move.",
+        "kind": "fact",
+        "source_ids": [
+          "ueda"
+        ]
+      },
+      {
+        "text": "Price and source-health gaps: no reproducible official final STI/breadth/turnover panel or synchronized all-sector, rates, credit, commodity and volatility panel was verified. Discovery tables gave inconsistent date-labelled prices without a verified final as-of time; they are excluded, not averaged or relabelled as a close. An unofficial lookalike exchange site is excluded. ECB XML still carries 27 November reference rates, not current execution quotes. MAS’s dated disclosure lead returned a maintenance page, not the underlying release; no new insurance-rule outcome is claimed. A third-party announcement index returned403 and was not retried. The independently readable issuer page and its explicitly linked original PDF supply AEM evidence.",
+        "kind": "fact",
+        "source_ids": [
+          "fx",
+          "aempdf"
+        ]
+      },
+      {
+        "text": "Five independent screening lanes — US, Singapore, global ex-US/ex-Singapore, direct listed REITs/property trusts, and funds/ETFs — remain DATA INCOMPLETE. An issuer legal disclosure is not a screen pass, sector verdict or portfolio instruction. Market-image attachment remains unavailable through the guarded route; no copied charts, protected heatmaps, private methods, holdings, tactical content or extra notification is included.",
+        "kind": "fact",
+        "source_ids": [
+          "aempdf",
+          "sgx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: litigation can affect customer assurance, legal expense, patent control or delivery options at the affected issuer.",
+        "transmission": "Potential issuer-specific execution and cash-flow risks must be tested against dated customer, court and financial disclosures; they do not prove lost orders or a sector-wide demand shock.",
+        "confidence": "inference",
+        "alternatives": "AEM contests the allegations and maintains its guidance. A defence may succeed and ordinary operations may continue; the complaint alone cannot quantify financial impact or explain a final market move.",
+        "source_ids": [
+          "aempdf"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: China’s production/order split and conditional BOJ tightening pose different demand and financing tests for Singapore businesses.",
+        "transmission": "Exporters need actual orders and cash conversion; banks and property trusts need local funding and credit evidence. No observed closing-price attribution is established.",
+        "confidence": "inference",
+        "alternatives": "Inventory timing, currency exposure, issuer mix and local credit conditions can dominate the macro narrative.",
+        "source_ids": [
+          "nbs",
+          "ueda"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Company-specific containment — conditional",
+        "outcome": "AEM’s legal issue stays distinct from current operating guidance and the wider sector.",
+        "trigger": "New dated court and issuer/customer evidence shows normal deliveries and unchanged guidance.",
+        "invalidation": "Material injunction, customer disruption or quantified financial/guidance change.",
+        "horizon": "Next material issuer or court update; review at 19:00 SGT global watch if new evidence arrives",
+        "source_ids": [
+          "aempdf"
+        ]
+      },
+      {
+        "name": "Demand/funding pressure broadens — conditional",
+        "outcome": "Weak demand confirmation or financing costs constrain Singapore cyclicals and property exposure.",
+        "trigger": "Independent issuer orders plus dated local funding/price-volume evidence agree.",
+        "invalidation": "Stronger orders and cash conversion with stable funding undermine the pressure case.",
+        "horizon": "30 November evening through 1 December Singapore opening",
+        "source_ids": [
+          "nbs",
+          "ueda"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Existing 19:00 SGT global watch: reconcile final SGX observations if permitted sources become available; retain gaps and this single close key.",
+        "due_at": "2026-11-30T11:00:00Z",
+        "confirms": "Dated final cash level, breadth and turnover corroborate each other.",
+        "contradicts": "Only intraday, inconsistent, stale or unverified data remains.",
+        "source_ids": [
+          "sgx"
+        ]
+      },
+      {
+        "signal": "AEM next material court/issuer disclosure: distinguish filed allegations from relief actually ordered and guidance actually changed.",
+        "due_at": "2026-12-01T00:00:00Z",
+        "confirms": "Dated original records specify operating or quantified financial consequences.",
+        "contradicts": "No new material record or unchanged contested position; do not infer an outcome.",
+        "source_ids": [
+          "aempdf"
+        ]
+      },
+      {
+        "signal": "Next US pre-open at 21:30 SGT: test cross-market demand/funding context with independent dated inputs.",
+        "due_at": "2026-11-30T13:30:00Z",
+        "confirms": "Two independent price/volume, issuer or breadth checks establish material transmission.",
+        "contradicts": "Missing or stale observations; do not turn the macro story into a flow or trading signal.",
+        "source_ids": [
+          "nbs",
+          "ueda"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-11-30T10:08:06Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-11-30",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX normal-day anchor; individual security halts and final tape incomplete",
+          "status": "verified-session",
+          "source_ids": [
+            "sgx",
+            "mom"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Closing risk appetite DATA INCOMPLETE; issuer legal risk and mixed macro context verified.",
+        "indicators": "No verified final cash/breadth/turnover or synchronized funding/FX panel. AEM’s contested complaint and unchanged guidance are issuer evidence; China’s output/order split and BOJ guidance are dated macro context, not a measured Singapore sector move.",
+        "source_ids": [
+          "aempdf",
+          "nbs",
+          "ueda",
+          "fx"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "AEM’s original 30 November complaint disclosure is verified; no final AEM or technology-sector return verified.",
+          "implication": "Company-specific patent/legal risk cannot establish sector demand or loss of customer business.",
+          "watchpoint": "Track actual court relief, customer/delivery changes and any guidance revision.",
+          "source_ids": [
+            "aempdf"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No verified final telecom/media sector breadth, turnover or issuer demand panel.",
+          "implication": "Funding/advertising sensitivity remains conditional; no defensive leadership claimed.",
+          "watchpoint": "Require dated subscriber/advertising results and capital-spending evidence.",
+          "source_ids": [
+            "ueda"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No verified Singapore retail, auto or travel closing basket or current issuer sales.",
+          "implication": "China’s mixed survey does not establish Singapore household spending.",
+          "watchpoint": "Check issuer volumes, promotion intensity and margins.",
+          "source_ids": [
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No verified staples sector returns, selling prices or current input-cost panel.",
+          "implication": "A small macro output improvement does not demonstrate local consumption strength.",
+          "watchpoint": "Compare actual units, price/mix and margin at the next issuer release.",
+          "source_ids": [
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No verified final energy return, fresh oil/gas price or physical-supply panel.",
+          "implication": "Production diffusion data alone does not establish fuel demand or supply loss.",
+          "watchpoint": "Confirm dated physical volumes and realised energy prices.",
+          "source_ids": [
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "No synchronized final local bank returns, yield curve, funding spread or credit-loss panel.",
+          "implication": "Conditional BOJ tightening is a funding test, not proof of a local bank margin change.",
+          "watchpoint": "Verify deposit costs, lending demand and asset quality together.",
+          "source_ids": [
+            "ueda"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No verified final health-care breadth, current issuer regulatory or reimbursement catalyst.",
+          "implication": "No directional or defensive sector conclusion follows from this evidence.",
+          "watchpoint": "Require material original issuer/regulator evidence and valuation inputs.",
+          "source_ids": [
+            "sgx"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "China production improved while orders stayed below50; Singapore firm-level order/return panel absent.",
+          "implication": "Export sensitivity is conditional; activity is not booked revenue or cash.",
+          "watchpoint": "Test backlog conversion, cancellations and receipts.",
+          "source_ids": [
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No verified final materials prices, Singapore shipment volumes or margins.",
+          "implication": "Inventory timing and selling prices may offset macro production improvement.",
+          "watchpoint": "Require issuer volume and realised-price confirmation.",
+          "source_ids": [
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "No verified final listed-REIT returns, occupancy, valuations or refinancing-cost panel.",
+          "implication": "External funding context cannot establish a local valuation floor or recovery.",
+          "watchpoint": "Verify debt maturities, hedge terms and lease cash conversion.",
+          "source_ids": [
+            "ueda"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No verified final power curves, regulated-return changes or utility balance-sheet panel.",
+          "implication": "Demand and financing effects may oppose each other; no sector outperformance inferred.",
+          "watchpoint": "Check project cash conversion, funding and regulated revenue.",
+          "source_ids": [
+            "ueda"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "China output improves more than orders; Singapore’s AEM complaint is an issuer legal development, not an Asian semiconductor demand verdict.",
+          "trigger": "Independent issuer orders and court/customer evidence establish wider consequences.",
+          "invalidation": "Ordinary deliveries and local composition keep effects company-specific.",
+          "source_ids": [
+            "nbs",
+            "aempdf"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "European industrial demand and financing exposure face different tests from the China survey and BOJ guidance; earlier London accepted137 is reused.",
+          "trigger": "Dated European orders and actual rates/price-volume evidence corroborate transmission.",
+          "invalidation": "Local issuer outcomes or stable financing contradict the hypothesis.",
+          "source_ids": [
+            "nbs",
+            "ueda"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "AEM’s disclosed US complaint matters to affected parties; no adjudicated technology ownership, Cohu price reaction or US market flow is established.",
+          "trigger": "Original material court/issuer update and independent operating evidence at the existing US window.",
+          "invalidation": "Unchanged contested position or no verified operating consequence.",
+          "source_ids": [
+            "aempdf"
+          ]
+        }
+      ]
+    }
   }
 ]
