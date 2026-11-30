@@ -67267,5 +67267,399 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-11-30-europe-close",
+    "title": "London post-close: German headline inflation cools, underlying components remain mixed",
+    "summary": "London’s regular cash session ended at 16:30 GMT / 00:30 SGT. Germany’s provisional November CPI slows to 2.6%, while core and services inflation tick higher. Euro-area November flash data are scheduled for 1 December. A reproducible final European index, breadth and sector panel remains unavailable here.",
+    "channel": "markets",
+    "regions": [
+      "europe"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-11-30T17:07:02Z",
+    "updated_at": "2026-11-30T17:07:02Z",
+    "cutoff_at": "2026-11-30T17:07:02Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "lse",
+        "title": "Official business-day calendar; undated page checked at the post-close window",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-11-30",
+        "accessed_at": "2026-11-30T17:07:02Z"
+      },
+      {
+        "id": "lsehours",
+        "title": "21July announcement note1: existing MainMarket hours08:00–16:30London; separate prospective venue",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/press-releases/2026/london-stock-exchange-launch-lse-24",
+        "type": "primary",
+        "published_at": "2026-07-21",
+        "accessed_at": "2026-11-30T17:07:02Z"
+      },
+      {
+        "id": "destatis",
+        "title": "Original release417of30November: provisional November CPI/HICP and component table",
+        "publisher": "Federal Statistical Office of Germany",
+        "url": "https://www.destatis.de/EN/Press/2026/11/PE26_417_611.html",
+        "type": "primary",
+        "published_at": "2026-11-30",
+        "accessed_at": "2026-11-30T17:05:24Z"
+      },
+      {
+        "id": "eurostat",
+        "title": "18November October HICP release; notes schedule next November flash on1December",
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap?lang=en",
+        "type": "primary",
+        "published_at": "2026-11-18",
+        "accessed_at": "2026-11-30T17:07:02Z"
+      },
+      {
+        "id": "fx",
+        "title": "ECBXMLnow30Novemberreference rates, not executable prices or an equity close fixing",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-11-30",
+        "accessed_at": "2026-11-30T17:05:24Z"
+      },
+      {
+        "id": "ueda",
+        "title": "Japan’s Economy and Monetary Policy — Ueda, Nagoya, 30 November; English translation",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf",
+        "type": "primary",
+        "published_at": "2026-11-30",
+        "accessed_at": "2026-11-30T07:07:05Z"
+      },
+      {
+        "id": "nbspmi",
+        "title": "November China purchasing managers indices; published 09:30 Beijing/SGT; DEDL translation",
+        "publisher": "National Bureau of Statistics of China / CFLP",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+        "type": "primary",
+        "published_at": "2026-11-30T01:30:00Z",
+        "accessed_at": "2026-11-30T07:09:29Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "The desk-local session date is30November even though publication is1December in Singapore. LSE’s current business-day calendar lists no30November closure or half-day; its documented MainMarket hours end16:30London. LondonGMT means cash end16:30UTC/1December00:30SGT and the existing report target01:30SGT. Only the London anchor is verified; individual halts, final auction prices and the other European venues are not all certified. NewYorkEST is independently applied; UScash has not closed at this evidence cutoff.",
+        "kind": "fact",
+        "source_ids": [
+          "lse",
+          "lsehours"
+        ]
+      },
+      {
+        "text": "Germany’s original30November release gives provisional November CPI inflation of2.6% year-on-year versus October2.8%, and -0.5% month-on-month. HICP is2.7% year-on-year and -0.6% monthly. Core CPI is2.2% versus2.1%; services2.6% versus2.5%; energy9.6% versus12.7%. Cooling headline energy pressure therefore coexists with slightly firmer underlying components. These are provisional German measures, not final euro-area inflation or an ECB decision. Destatis schedules final results for10December.",
+        "kind": "fact",
+        "source_ids": [
+          "destatis"
+        ]
+      },
+      {
+        "text": "Eurostat’s18November release reports October euro-area HICP at4.0%; this is dated context. Its notes schedule November’s flash estimate for1December. A dynamic calendar shell did not expose the detailed event hour; no release time or November result is invented. Germany’s national CPI and HICP have different coverage/weights, and neither by itself supplies the regional aggregate.",
+        "kind": "fact",
+        "source_ids": [
+          "eurostat",
+          "destatis"
+        ]
+      },
+      {
+        "text": "The ECB reference XML now carries30November, replacing the previously observed27November date. It reports EUR/USD1.0894 and EUR/GBP0.83490. These are dated reference observations, not executable current quotes, an intraday reaction panel or the equity closing fix. Dated Asian demand and BOJ guidance retain their actual earlier source clocks and do not prove a European cash move.",
+        "kind": "fact",
+        "source_ids": [
+          "fx",
+          "nbspmi",
+          "ueda"
+        ]
+      },
+      {
+        "text": "Final-price and market-quality gaps remain: discovered European quote tables disagree; one table labels the date row as a close while its page timestamp is13:51GMT, before the official cash end. These are excluded as verified finals. No reproducible all11sector return/breadth/turnover panel or synchronized yield/credit/commodity/volatility/valuation panel was established. EarlierBoEoriginal403 failures were not retried or routed around. A headline, rate expectation or inflation print alone does not establish market causation.",
+        "kind": "fact",
+        "source_ids": [
+          "lsehours",
+          "destatis"
+        ]
+      },
+      {
+        "text": "All five independent lanes — US, Singapore, global ex-US/ex-Singapore, direct listed REITs/property trusts and funds/ETFs — remain DATA INCOMPLETE. No private holdings, action labels, method, unpublished owner debate, tactical information or trade is included. A guarded market-image attachment remains unavailable. Issue076 and already accepted daily/session receipts are reused; the1December08:00 canonical edition is not yet due at this cutoff.",
+        "kind": "fact",
+        "source_ids": [
+          "lse",
+          "fx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: easing energy inflation can relieve some input and household pressures, while firmer core/services components leave the policy interpretation mixed.",
+        "transmission": "Test actual input costs, selling prices, wages and margins; a national aggregate does not directly determine issuer profits or market yields.",
+        "confidence": "inference",
+        "alternatives": "Base effects and household expenditure weights may explain headline cooling; persistent services prices or weak demand may offset any benefit.",
+        "source_ids": [
+          "destatis"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: regional inflation and funding expectations may matter differently for lenders, exporters and property trusts.",
+        "transmission": "Compare original issuer cash flows and actual financing terms with future regional components; no verified current bond or equity reaction is established.",
+        "confidence": "inference",
+        "alternatives": "Company mix, currencies, energy exposure and positioning can dominate a macro release; regional HICP may differ from Germany.",
+        "source_ids": [
+          "destatis",
+          "eurostat",
+          "fx"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Broader cost relief — conditional",
+        "outcome": "Disinflation spreads sufficiently to ease selected household and business costs.",
+        "trigger": "Regional components and issuer costs/cash margins confirm the national headline improvement.",
+        "invalidation": "Core/services persistence or weaker sales offsets cheaper energy.",
+        "horizon": "1December regional flash and subsequent issuer evidence",
+        "source_ids": [
+          "destatis",
+          "eurostat"
+        ]
+      },
+      {
+        "name": "Underlying persistence — conditional",
+        "outcome": "Funding-sensitive sectors remain constrained despite lower headline inflation.",
+        "trigger": "Regional core/services and actual financing terms remain firm.",
+        "invalidation": "Broader price moderation and stable financing contradict the constraint.",
+        "horizon": "Next regional inflation release and dated financing update",
+        "source_ids": [
+          "destatis",
+          "eurostat"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "At the1December08:00SGT daily review, check the planned euro-area November flash date and confirm its publication hour; no result is assumed.",
+        "due_at": "2026-12-01T00:00:00Z",
+        "confirms": "An original release establishes the regional components and reference period.",
+        "contradicts": "Schedule changes or regional components diverge from German CPI.",
+        "source_ids": [
+          "eurostat"
+        ]
+      },
+      {
+        "signal": "Existing1December06:00SGT US post-close window, using30NovemberNewYork session date; verify actual finals before comparing markets.",
+        "due_at": "2026-11-30T22:00:00Z",
+        "confirms": "Dated final prices, breadth and funding evidence permit comparison.",
+        "contradicts": "Intraday or incomplete observations cannot stand in for a close.",
+        "source_ids": [
+          "lsehours"
+        ]
+      },
+      {
+        "signal": "10December German final CPI: review the scheduled final release, with publication hour still unconfirmed here.",
+        "due_at": "2026-12-10T00:00:00Z",
+        "confirms": "Final components support the provisional reading.",
+        "contradicts": "Revisions materially alter the headline/component interpretation.",
+        "source_ids": [
+          "destatis"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-11-30T17:07:02Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-11-30",
+      "calendar_status": "partial",
+      "exchanges": [
+        {
+          "name": "LSE regular cash-close anchor only; other venues, halts and final tape incomplete",
+          "status": "verified-session",
+          "source_ids": [
+            "lse",
+            "lsehours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Closing risk appetite DATA INCOMPLETE; verified inflation evidence is mixed.",
+        "indicators": "German headline CPI slows while core/services firm slightly. Current final sector prices, breadth, turnover and funding reaction were not verified; dated reference FX is not a risk-appetite proxy.",
+        "source_ids": [
+          "destatis",
+          "fx",
+          "lsehours"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No verified final European technology price/volume, issuer orders or semiconductor margin panel verified.",
+          "implication": "BOJ discussion of AI-related demand is macro context, not an individual company’s booked revenue.",
+          "watchpoint": "Verify order conversion, power/cooling delivery and collections against issuer filings.",
+          "source_ids": [
+            "ueda"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No current telecom/media returns, advertising demand or earnings revisions verified.",
+          "implication": "Potential funding sensitivity does not establish demand or defensive leadership.",
+          "watchpoint": "Check subscriber/advertising revenue and capital-spending disclosures.",
+          "source_ids": [
+            "ueda"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "German provisional headline inflation cools while household price categories remain mixed; no verified final sector volume/return panel.",
+          "implication": "Lower headline inflation does not prove stronger unit demand or issuer pricing power.",
+          "watchpoint": "Compare actual selling prices, volumes and margins.",
+          "source_ids": [
+            "destatis"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "German provisional headline inflation cools while household price categories remain mixed; no verified final sector volume/return panel.",
+          "implication": "Lower headline inflation does not prove stronger unit demand or issuer pricing power.",
+          "watchpoint": "Compare actual selling prices, volumes and margins.",
+          "source_ids": [
+            "destatis"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "German energy CPI annual growth slows to9.6% from12.7%; no final European energy-stock or commodity panel verified.",
+          "implication": "Consumer energy prices differ from realised producer prices, volume and issuer margins.",
+          "watchpoint": "Require actual commodity settlements and issuer cash evidence.",
+          "source_ids": [
+            "destatis"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "No synchronized European yield curve, bank funding spread or credit-loss panel verified.",
+          "implication": "Mixed inflation is a conditional funding test, not proof of actual yield, refinancing or regulated-return changes.",
+          "watchpoint": "Verify dated funding terms, cash flow and issuer-specific exposures.",
+          "source_ids": [
+            "destatis",
+            "eurostat"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No fresh European health-care issuer catalyst, reimbursement or sector turnover panel verified.",
+          "implication": "No directional or defensive sector conclusion follows from these macro sources.",
+          "watchpoint": "Require material trial/regulatory/issuer evidence and appropriate valuation inputs.",
+          "source_ids": [
+            "lse"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "China’s output/order split is relevant macro context; no European issuer order-book or return confirmation.",
+          "implication": "A production-led improvement can coexist with weak final orders.",
+          "watchpoint": "Check firm orders, backlog conversion, cancellations and cash receipts.",
+          "source_ids": [
+            "nbspmi"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No verified current metals prices, shipment volumes or listed materials margins.",
+          "implication": "Survey production is a demand hypothesis; inventory and pricing can offset it.",
+          "watchpoint": "Confirm realised prices and volumes before translating PMI into profits.",
+          "source_ids": [
+            "nbspmi"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "No verified final European property valuations, listed-trust return, refinancing or occupancy panel verified.",
+          "implication": "Mixed inflation is a conditional funding test, not proof of actual yield, refinancing or regulated-return changes.",
+          "watchpoint": "Verify dated funding terms, cash flow and issuer-specific exposures.",
+          "source_ids": [
+            "destatis",
+            "eurostat"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No verified current power curves, regulated-return changes or utility balance-sheet panel.",
+          "implication": "Mixed inflation is a conditional funding test, not proof of actual yield, refinancing or regulated-return changes.",
+          "watchpoint": "Verify dated funding terms, cash flow and issuer-specific exposures.",
+          "source_ids": [
+            "destatis",
+            "eurostat"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "European price and funding developments may affect exporters and financing, but national CPI does not prove Asian orders or yields changed.",
+          "trigger": "Regional components and independent supplier/funding evidence corroborate transmission.",
+          "invalidation": "Local demand, currencies or financing diverge.",
+          "source_ids": [
+            "destatis",
+            "eurostat"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Potential energy-cost and funding channels matter differently for banks, logistics and REITs; no new local cash session is observed overnight.",
+          "trigger": "Actual input prices and local issuer/refinancing evidence establish an effect.",
+          "invalidation": "Hedges, regulated pricing or domestic demand offset the macro channel.",
+          "source_ids": [
+            "destatis",
+            "fx"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "UScash remains in progress; no USfinals or heatmap post-close observation is available at thisLondonwindow.",
+          "trigger": "At the existingUSpost-close window, verified final data and independent issuer evidence support comparison.",
+          "invalidation": "Intraday snapshots or stale prints cannot confirm a completed-session result.",
+          "source_ids": [
+            "destatis",
+            "eurostat"
+          ]
+        }
+      ],
+      "telegram_clock": {
+        "cash_at": "2026-11-30T16:30:00Z",
+        "source_id": "lsehours"
+      }
+    }
   }
 ]
