@@ -65247,5 +65247,395 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-11-30-europe-open",
+    "title": "London pre-open: China output improves, demand remains below 50; BOJ tightening risk",
+    "summary": "London Main Market cash opens at 16:00 SGT. China’s November manufacturing PMI edges to 49.4; production is above 50 but new orders remain below it. Ueda reiterates conditional further rate increases. These are dated macro inputs, not verified European sector returns; current breadth, yields and FX remain incomplete.",
+    "channel": "markets",
+    "regions": [
+      "europe"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-11-30T07:11:16Z",
+    "updated_at": "2026-11-30T07:11:16Z",
+    "cutoff_at": "2026-11-30T07:11:16Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "lse",
+        "title": "Official business-day calendar; undated page checked 30 November",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-11-30",
+        "accessed_at": "2026-11-30T07:06:41Z"
+      },
+      {
+        "id": "lsehours",
+        "title": "21 July announcement, note 1: existing Main Market hours 08:00–16:30 London",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/press-releases/2026/london-stock-exchange-launch-lse-24",
+        "type": "primary",
+        "published_at": "2026-07-21",
+        "accessed_at": "2026-11-30T07:09:00Z"
+      },
+      {
+        "id": "ueda",
+        "title": "Japan’s Economy and Monetary Policy — Ueda, Nagoya, 30 November; English translation",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf",
+        "type": "primary",
+        "published_at": "2026-11-30",
+        "accessed_at": "2026-11-30T07:07:05Z"
+      },
+      {
+        "id": "nbspmi",
+        "title": "November China purchasing managers indices; published 09:30 Beijing/SGT; DEDL translation",
+        "publisher": "National Bureau of Statistics of China / CFLP",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+        "type": "primary",
+        "published_at": "2026-11-30T01:30:00Z",
+        "accessed_at": "2026-11-30T07:09:29Z"
+      },
+      {
+        "id": "ecb",
+        "title": "October Consumer Expectations Survey, released 27 November; fieldwork 1 October–2 November",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+        "type": "primary",
+        "published_at": "2026-11-27",
+        "accessed_at": "2026-11-30T07:06:41Z"
+      },
+      {
+        "id": "dwp",
+        "title": "DWP online services: operator notice updated 29 November; checked again 30 November",
+        "publisher": "Department for Work and Pensions",
+        "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+        "type": "primary",
+        "published_at": "2026-11-29",
+        "accessed_at": "2026-11-30T07:06:41Z"
+      },
+      {
+        "id": "fx",
+        "title": "Euro reference FX; XML observation still 27 November, not current quotes",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-11-27",
+        "accessed_at": "2026-11-30T07:06:41Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Calendar and timing: the official LSE calendar lists weekday operation with England/Wales bank-holiday exceptions; no 30 November closure or early close is listed. Main Market hours remain 08:00–16:30 London. London is on GMT independently of New York EST: today’s London cash open is 08:00 UTC / 16:00 SGT and the pre-open target is 15:00 SGT. This report was researched after the target, before cash open; it does not claim observations at 15:00. Only the London anchor is verified, not every European venue, constituent halt or regional opening auction. LSE 24 is a separate proposed venue, not a change to this anchor.",
+        "kind": "fact",
+        "source_ids": [
+          "lse",
+          "lsehours"
+        ]
+      },
+      {
+        "text": "China’s official November release, published 30 November at 09:30 Beijing/SGT, reports manufacturing PMI 49.4 versus October 49.3, production 50.5 versus 49.8 and new orders 49.4 unchanged. Non-manufacturing business activity is 49.7 unchanged; composite output is 50.0 versus 49.7. DEDL translation: output has improved more than demand; a diffusion index is neither a growth rate nor a listed-sector return. The original Chinese result was read; the English index had not exposed it. No claim of an upside consensus surprise is made.",
+        "kind": "fact",
+        "source_ids": [
+          "nbspmi"
+        ]
+      },
+      {
+        "text": "In the 30 November Nagoya speech, Ueda says the BOJ will continue to raise its policy rate and adjust accommodation in response to activity, prices and financial conditions. Timing and pace remain conditional; he highlights both upside and downside inflation risks and decisions at each meeting, including the next. This is policy guidance, not an announced rate decision, a guaranteed December hike or evidence of a current yen move.",
+        "kind": "fact",
+        "source_ids": [
+          "ueda"
+        ]
+      },
+      {
+        "text": "The ECB’s 27 November October survey reports one-year inflation expectations 3.5% versus 3.1%, three-year 3.0% versus 2.9%, and five-year 2.5% unchanged. Expected nominal income growth fell to 0.6% from 1.1%, while spending growth expectations stayed 3.7%. Fieldwork ran 1 October–2 November; these are expectations, not current inflation, realised real income or a fresh ECB decision.",
+        "kind": "fact",
+        "source_ids": [
+          "ecb"
+        ]
+      },
+      {
+        "text": "DWP’s original notice still shows a 29 November update when rechecked today. The operator reports ongoing investigation and online disruption, says regular benefits and pensions continue, and plans extra Monday telephone staff. It says there is currently no evidence of customer data loss while access/removal remains under investigation. Those are attributed operator statements, not independent proof of every payment, restored systems, absence of exposure or a listed-company loss. Existing cyber report retains its dated history; no new duplicate incident article is warranted.",
+        "kind": "fact",
+        "source_ids": [
+          "dwp"
+        ]
+      },
+      {
+        "text": "Evidence gaps: ECB reference FX remains dated 27 November, not executable Monday pricing. No synchronized current European cash/futures breadth, sector turnover, credit/yield, commodity, volatility or valuation panel was verified. UK money/credit and events original readers returned HTTP 403 and were not retried or accessed through an alternate route; no release outcome is claimed. Japan’s earlier METI result failures remain gaps. Market image attachment route remains unavailable; no copied heatmaps/assets. All five independent screening lanes — US, Singapore, global ex-US/ex-Singapore, direct listed REITs/property trusts, funds/ETFs — remain DATA INCOMPLETE. No holdings or action labels inferred.",
+        "kind": "fact",
+        "source_ids": [
+          "fx",
+          "lse"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: a small output-led improvement in China can support export-sensitive European activity expectations, but sub-50 orders make a broad demand recovery uncertain.",
+        "transmission": "Potential orders, utilisation and pricing effects for European industrial and materials exporters; confirm at issuer/order-book level before inferring margins or equity leadership.",
+        "confidence": "inference",
+        "alternatives": "Production may precede sales or inventory absorption; domestic business mix and currency effects may dominate. The survey alone cannot explain market prices.",
+        "source_ids": [
+          "nbspmi"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: conditional BOJ tightening can alter cross-currency funding and valuation sensitivities outside Japan.",
+        "transmission": "A possible yen/rates repricing could affect currency hedges, duration and leveraged financing; no current move or forced selling was observed here.",
+        "confidence": "inference",
+        "alternatives": "Guidance may already be priced; local UK/euro-area earnings, yields and liquidity may dominate. ECB survey expectations do not establish a contemporaneous bond selloff.",
+        "source_ids": [
+          "ueda",
+          "ecb"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Output recovery broadens — conditional",
+        "outcome": "Export-sensitive activity expectations improve if demand catches up without a disproportionate financing-cost rise.",
+        "trigger": "Verified issuer orders and regional breadth/turnover independently confirm the output improvement.",
+        "invalidation": "Orders remain weak or margins/financing deteriorate despite production growth.",
+        "horizon": "30 November London session through the next dated issuer/order update",
+        "source_ids": [
+          "nbspmi",
+          "ueda"
+        ]
+      },
+      {
+        "name": "Rates and household constraint dominate — conditional",
+        "outcome": "Financing sensitivity and weak end demand limit participation even if selected exporters hold up.",
+        "trigger": "Verified UK/euro-area yields and sector breadth deteriorate with issuer demand evidence.",
+        "invalidation": "Stable funding costs and broader order-led participation contradict the stress case.",
+        "horizon": "30 November opening hour and 19:00 SGT global watch",
+        "source_ids": [
+          "ecb",
+          "ueda",
+          "nbspmi"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "London 08:00 GMT / 16:00 SGT cash opening: verify prices, breadth and actual turnover before describing sector leadership.",
+        "due_at": "2026-11-30T08:00:00Z",
+        "confirms": "Time-stamped cash breadth and issuer evidence agree.",
+        "contradicts": "Thin auction or narrow index weight effects with weak underlying participation.",
+        "source_ids": [
+          "lsehours"
+        ]
+      },
+      {
+        "signal": "Existing 19:00 SGT global watch: compare China demand/output evidence, BOJ guidance and financing-sensitive sectors against new dated observations.",
+        "due_at": "2026-11-30T11:00:00Z",
+        "confirms": "Independent price/volume and issuer evidence support the transmission.",
+        "contradicts": "No new evidence or cross-market divergence; retain DATA INCOMPLETE.",
+        "source_ids": [
+          "nbspmi",
+          "ueda",
+          "ecb"
+        ]
+      },
+      {
+        "signal": "DWP: next substantive operator update; check at the next due global/cyber review, without treating a page-title change as restoration.",
+        "due_at": "2026-12-01T00:00:00Z",
+        "confirms": "Explicit dated restoration or independently specified service scope.",
+        "contradicts": "Ongoing containment or qualified availability/payment statements.",
+        "source_ids": [
+          "dwp"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-11-30T07:11:16Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-11-30",
+      "calendar_status": "partial",
+      "exchanges": [
+        {
+          "name": "LSE Main Market opening anchor only; other European venues and current halts not certified",
+          "status": "verified-session",
+          "source_ids": [
+            "lse",
+            "lsehours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Conditional macro tension; current risk appetite DATA INCOMPLETE.",
+        "indicators": "Official China output improved while demand stayed below 50; conditional BOJ tightening and the dated ECB expectations survey are macro inputs. No verified current European return, breadth, volatility, commodity or funding-price panel establishes risk-on/risk-off.",
+        "source_ids": [
+          "nbspmi",
+          "ueda",
+          "ecb",
+          "fx"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No current European technology price/volume, issuer orders or semiconductor margin panel verified.",
+          "implication": "BOJ discussion of AI-related demand is macro context, not an individual company’s booked revenue.",
+          "watchpoint": "Verify order conversion, power/cooling delivery and collections against issuer filings.",
+          "source_ids": [
+            "ueda"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No current telecom/media returns, advertising demand or earnings revisions verified.",
+          "implication": "Potential funding sensitivity does not establish demand or defensive leadership.",
+          "watchpoint": "Check subscriber/advertising revenue and capital-spending disclosures.",
+          "source_ids": [
+            "ueda"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No current European retail, auto or travel basket verified.",
+          "implication": "Dated household expectations provide a demand-risk hypothesis, not a current sales result.",
+          "watchpoint": "Verify issuer sales volumes, discounting and order cancellations.",
+          "source_ids": [
+            "ecb"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No current staples volumes, input costs or price/mix panel verified.",
+          "implication": "Household constraints may change product mix; defensive outperformance is unobserved.",
+          "watchpoint": "Compare price/mix with units and gross margins at the next issuer update.",
+          "source_ids": [
+            "ecb"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No fresh crude/gas price, inventory or European energy return panel verified.",
+          "implication": "An output improvement alone does not prove fuel demand, pricing power or supply disruption.",
+          "watchpoint": "Require dated physical supply and energy-price confirmation.",
+          "source_ids": [
+            "nbspmi"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "No synchronized European yield curve, bank funding spread or credit-loss panel verified.",
+          "implication": "Conditional foreign tightening creates a funding test; it does not prove better bank margins.",
+          "watchpoint": "Verify deposit costs, lending demand and asset quality together.",
+          "source_ids": [
+            "ueda"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No fresh European health-care issuer catalyst, reimbursement or sector turnover panel verified.",
+          "implication": "No directional or defensive sector conclusion follows from these macro sources.",
+          "watchpoint": "Require material trial/regulatory/issuer evidence and appropriate valuation inputs.",
+          "source_ids": [
+            "lse"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "China’s output/order split is relevant macro context; no European issuer order-book or return confirmation.",
+          "implication": "A production-led improvement can coexist with weak final orders.",
+          "watchpoint": "Check firm orders, backlog conversion, cancellations and cash receipts.",
+          "source_ids": [
+            "nbspmi"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No verified current metals prices, shipment volumes or listed materials margins.",
+          "implication": "Survey production is a demand hypothesis; inventory and pricing can offset it.",
+          "watchpoint": "Confirm realised prices and volumes before translating PMI into profits.",
+          "source_ids": [
+            "nbspmi"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "No current European property valuations, listed-trust return, refinancing or occupancy panel verified.",
+          "implication": "Funding sensitivity remains conditional; no valuation floor or buy signal established.",
+          "watchpoint": "Verify refinancing dates/costs, lease cash flow and leverage.",
+          "source_ids": [
+            "ueda"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No verified current power curves, regulated-return changes or utility balance-sheet panel.",
+          "implication": "Financing costs and project execution can offset demand; no safe-haven return inferred.",
+          "watchpoint": "Verify funding, regulated revenue and project cash conversion.",
+          "source_ids": [
+            "ueda"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "China’s output improvement and conditional BOJ tightening can pull regional demand and funding expectations in different directions; no reconstructed earlier intraday observation.",
+          "trigger": "New issuer orders and dated yen/rates evidence corroborate a transmission.",
+          "invalidation": "No funding repricing or demand confirmation; local composition dominates.",
+          "source_ids": [
+            "nbspmi",
+            "ueda"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Trade-sensitive activity and financing-sensitive REITs/banks could respond differently; morning digest and its accepted receipt are reused.",
+          "trigger": "Verified trade/order evidence, local breadth and actual refinancing terms agree.",
+          "invalidation": "Company cash flows or local funding conditions contradict the macro hypothesis.",
+          "source_ids": [
+            "nbspmi",
+            "ueda"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "BOJ funding sensitivity and China demand enter the next US pre-open as dated inputs; no US flow or heatmap observation is claimed at this London checkpoint.",
+          "trigger": "At existing 21:30 SGT pre-open, dated catalysts plus independent sector/ticker price and volume verify materiality.",
+          "invalidation": "Stale or unavailable evidence, or US issuer news/funding conditions dominate.",
+          "source_ids": [
+            "ueda",
+            "nbspmi"
+          ]
+        }
+      ],
+      "telegram_clock": {
+        "cash_at": "2026-11-30T08:00:00Z",
+        "source_id": "lsehours"
+      }
+    }
   }
 ]
