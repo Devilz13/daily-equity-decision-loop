@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-01",
+  "cutoff_at": "2026-12-01T00:11:59Z",
+  "base_sha": "fb95ccb8034f36782d4e6b28ebc3d652b83dea90",
+  "prior_release": {
+    "key": "asia/2026-12-01/open",
+    "report": "2026-12-01-asia-open",
+    "cutoff": "2026-11-30T23:05:21Z",
+    "commit": "fb95ccb8034f36782d4e6b28ebc3d652b83dea90",
+    "workflow": 46533491820,
+    "deploy_job": 142253251444,
+    "session_job": 142253490581,
+    "status": "success",
+    "live_hash": "6dfaaafd52648d53f90ec7e409a2ba42885a5789aaee349bf5f7f9fc6ed6347f",
+    "marker": "2f053a3698a3bacbaf63f366b4ce5198287bc33a8082ab8856176c795ec25a98",
+    "accepted_tag": "437494def44ff9a5ff72d8de52324fdb384bfab2",
+    "message_id": 144,
+    "accepted_at": "2026-11-30T23:06:51.2950613Z",
+    "durable_at": "2026-11-30T23:06:52.8608691Z"
+  },
+  "official_checks": [
+    {
+      "id": "mofjp",
+      "url": "https://www.mof.go.jp/pri/reference/ssc/results/index.htm",
+      "checked_at": "2026-12-01T00:03:17Z",
+      "status": 200,
+      "size": 17537
+    },
+    {
+      "id": "fx",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "checked_at": "2026-12-01T00:03:15Z",
+      "status": 200,
+      "size": 1547
+    },
+    {
+      "id": "sgxrules",
+      "url": "https://rulebook.sgx.com/rulebook/regulatory-notices-1",
+      "checked_at": "2026-12-01T00:03:15Z",
+      "status": 200,
+      "size": 712304
+    },
+    {
+      "id": "sgholiday",
+      "url": "https://www.mom.gov.sg/employment-practices/public-holidays",
+      "checked_at": "2026-12-01T00:03:17Z",
+      "status": 200,
+      "size": 87513
+    },
+    {
+      "id": "laa",
+      "url": "https://www.gov.uk/government/news/legal-aid-temporary-arrangements-for-dwp-benefit-checks",
+      "checked_at": "2026-12-01T00:03:16Z",
+      "status": 200,
+      "size": 82552
+    },
+    {
+      "id": "cik1541617",
+      "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+      "checked_at": "2026-12-01T00:03:14Z",
+      "status": 200,
+      "size": 23633
+    },
+    {
+      "id": "cik1709323",
+      "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+      "checked_at": "2026-12-01T00:03:14Z",
+      "status": 200,
+      "size": 8050
+    },
+    {
+      "id": "cik1647251",
+      "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+      "checked_at": "2026-12-01T00:03:14Z",
+      "status": 200,
+      "size": 17024
+    },
+    {
+      "id": "cik1697868",
+      "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+      "checked_at": "2026-12-01T00:03:14Z",
+      "status": 200,
+      "size": 8961
+    },
+    {
+      "id": "cik1045810",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "checked_at": "2026-12-01T00:03:14Z",
+      "status": 200,
+      "size": 160578
+    },
+    {
+      "id": "dwp",
+      "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+      "status": 200,
+      "checked_at": "2026-12-01T00:11:59Z",
+      "outcome": "29Novemberoperatornoticeunchanged"
+    }
+  ],
+  "redl": [
+    {
+      "manager": "Altimeter",
+      "cik": "1541617",
+      "legal_name": "Altimeter Capital Management, LP",
+      "form": "13F-HR",
+      "filed": "2026-11-16",
+      "period": "2026-09-30",
+      "accession": "0001541617-26-000010",
+      "source": "https://data.sec.gov/submissions/CIK0001541617.json",
+      "checked_at": "2026-12-01T00:03:14Z",
+      "outcome": "No newer recent-index13F; line-item comparison and library/archive work incomplete."
+    },
+    {
+      "manager": "Himalaya",
+      "cik": "1709323",
+      "legal_name": "Himalaya Capital Management LLC",
+      "form": "13F-HR",
+      "filed": "2026-11-16",
+      "period": "2026-09-30",
+      "accession": "0002043585-26-000030",
+      "source": "https://data.sec.gov/submissions/CIK0001709323.json",
+      "checked_at": "2026-12-01T00:03:14Z",
+      "outcome": "No newer recent-index13F; line-item comparison and library/archive work incomplete."
+    },
+    {
+      "manager": "TCI",
+      "cik": "1647251",
+      "legal_name": "TCI Fund Management Ltd",
+      "form": "13F-HR",
+      "filed": "2026-11-16",
+      "period": "2026-09-30",
+      "accession": "0001647251-26-000011",
+      "source": "https://data.sec.gov/submissions/CIK0001647251.json",
+      "checked_at": "2026-12-01T00:03:14Z",
+      "outcome": "No newer recent-index13F; line-item comparison and library/archive work incomplete."
+    },
+    {
+      "manager": "Valley Forge",
+      "cik": "1697868",
+      "legal_name": "Valley Forge Capital Management, LP",
+      "form": "13F-HR",
+      "filed": "2026-11-16",
+      "period": "2026-09-30",
+      "accession": "0001697868-26-000007",
+      "source": "https://data.sec.gov/submissions/CIK0001697868.json",
+      "checked_at": "2026-12-01T00:03:14Z",
+      "outcome": "No newer recent-index13F; line-item comparison and library/archive work incomplete."
+    }
+  ],
+  "cards": [
+    {
+      "id": "dbs-posb-cash288-nov2026",
+      "status": "checked-incomplete",
+      "note": "PriorDBSaccess403 retained; no retry or route around; freshness unchanged.",
+      "verified_at": "2026-11-19T00:12:50Z",
+      "source_url": "https://www.dbs.com.sg/personal/cards/promotion/cards-dbs-yuu-promo",
+      "terms_url": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/promotions/acquisition/dbs-cc-acqui-promo-tnc.pdf"
+    },
+    {
+      "id": "dbs-posb-cash288-oct2026",
+      "status": "historical-expired",
+      "note": "ExpiredOctoberhistoricaloffer remains expired.",
+      "verified_at": "2026-11-03T00:18:03Z",
+      "source_url": "https://www.dbs.com.sg/personal/cards/promotion/cards-dbs-yuu-promo",
+      "terms_url": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/promotions/acquisition/dbs-cc-acqui-promo-tnc.pdf"
+    },
+    {
+      "id": "ocbc-365-nxt-cash300-q42026",
+      "status": "checked-unchanged",
+      "note": "Originalproduct/governingterms reviewed; no personaleligibility inference.",
+      "verified_at": "2026-12-01T00:10:04Z",
+      "source_url": "https://www.ocbc.com/personal-banking/cards/365-cashback-credit-card",
+      "terms_url": "https://www.ocbc.com/iwov-resources/sg/ocbc/personal/pdf/cards/tncs-ocbc-cc-welcome-gift-promotion-oct-2026.pdf"
+    },
+    {
+      "id": "ocbc-infinity-welcome-q42026",
+      "status": "checked-unchanged",
+      "note": "Originalproduct/governingterms reviewed; no personaleligibility inference.",
+      "verified_at": "2026-12-01T00:10:04Z",
+      "source_url": "https://www.ocbc.com/personal-banking/cards/infinity-unlimited-cashback-card",
+      "terms_url": "https://www.ocbc.com/iwov-resources/sg/ocbc/personal/pdf/cards/tncs-ocbc-cc-welcome-gift-promotion-oct-2026.pdf"
+    },
+    {
+      "id": "citi-cashback-plus-welcome-mar2027",
+      "status": "checked-unchanged",
+      "note": "Originalproduct/governingterms reviewed; no personaleligibility inference.",
+      "verified_at": "2026-12-01T00:10:04Z",
+      "source_url": "https://www.citibank.com.sg/credit-cards/cashback/cash-back-plus-card",
+      "terms_url": "https://www.citibank.com.sg/credit-cards/cashback/cashback-plus-card/pdf/cash-back-welcome-offer.pdf"
+    },
+    {
+      "id": "uob-evol-fx-cashback-2026",
+      "status": "checked-incomplete",
+      "note": "SeparateFXpromotionPDF prior503 retained; programme/productchecked, country-rate terms not recertified.",
+      "verified_at": "2026-11-24T00:08:35Z",
+      "source_url": "https://www.uob.com.sg/personal/cards/cashback/evol-card/index.page",
+      "terms_url": "https://www.uob.com.sg/assets/web-resources/personal/pdf/cards/cashback/evol-card/governing-uob-evol-card-tnc-cmpg202601.pdf"
+    },
+    {
+      "id": "dbs-yuu",
+      "status": "checked-incomplete",
+      "note": "PriorDBSaccess403 retained; no retry or route around; freshness unchanged.",
+      "verified_at": "2026-11-03T00:18:03Z",
+      "source_url": "https://www.dbs.com.sg/personal/cards/credit-cards/dbs-yuu-cards",
+      "terms_url": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/promotions/dbs-yuu-cards/dbs-yuu-card-promotion-tncs.pdf"
+    },
+    {
+      "id": "uob-evol",
+      "status": "checked-unchanged",
+      "note": "Originalproduct/governingterms reviewed; no personaleligibility inference.",
+      "verified_at": "2026-12-01T00:10:04Z",
+      "source_url": "https://www.uob.com.sg/personal/cards/cashback/evol-card/index.page",
+      "terms_url": "https://www.uob.com.sg/assets/pdfs/uob-evol-terms-and-conditions.pdf"
+    },
+    {
+      "id": "ocbc-365",
+      "status": "checked-unchanged",
+      "note": "Originalproduct/governingterms reviewed; no personaleligibility inference.",
+      "verified_at": "2026-12-01T00:10:04Z",
+      "source_url": "https://www.ocbc.com/personal-banking/cards/365-cashback-credit-card",
+      "terms_url": "https://www.ocbc.com/iwov-resources/sg/ocbc/personal/pdf/cards/tncs-governing-365-cc-cashback-programme.pdf"
+    },
+    {
+      "id": "ocbc-infinity",
+      "status": "checked-unchanged",
+      "note": "Originalproduct/governingterms reviewed; no personaleligibility inference.",
+      "verified_at": "2026-12-01T00:10:04Z",
+      "source_url": "https://www.ocbc.com/personal-banking/cards/infinity-unlimited-cashback-card",
+      "terms_url": "https://www.ocbc.com/iwov-resources/sg/ocbc/personal/pdf/cards/tncs-governing-ocbc-infinity-cashback-card-programme.pdf"
+    },
+    {
+      "id": "citi-cashback-plus",
+      "status": "checked-incomplete",
+      "note": "Baseproduct/agreement accessible; separate0.4%bonus terms incomplete, freshness unchanged.",
+      "verified_at": "2026-11-03T00:18:03Z",
+      "source_url": "https://www.citibank.com.sg/credit-cards/cashback/cash-back-plus-card",
+      "terms_url": "https://www.citibank.com.sg/pdf/1124/citi_cash_back_plus_cardmembers-agreement.pdf"
+    }
+  ],
+  "desks": {
+    "World Watch": "PublishedLAAdependency/Japancorporatedatawithconditionalregionaltransmission.",
+    "Cybersecurity": "NewstructuredLAAdependencyreport; discoveryfeedschecked, broaderglobalcoverageincomplete; cryptographyclaimnotprimaryverified/withheld.",
+    "Military": "Tuesdayroutine notdue; currentMINDEFindex30Novawards,29Novcommunityevent/26Novexercise; noqualifyingmaterialescalationverified. Broaderglobalcoverageincomplete.",
+    "Parliament": "Tuesdayreviewattempted; officialOrderPaperJavaScriptrobotchallenge; no bypass/retry or legislativeoutcomeasserted. Structuredreportnotpublishedwithoutverifiedmaterial.",
+    "Conflict": "No newly verified material escalation in bounded scan; week30Nov–6Dec0/5; prior maritime evidence gaps retained, no filler.",
+    "Promotions & Cards": "Sixcompleteddualreviews unchanged;fouractiveincomplete,oneexpiredhistorical.",
+    "Markets": "SGXwebreport/fullcanonicaldaily;normalSGXopeningTelegramonlydaily.",
+    "REDL": "FourexactCIKrecentindiceschecked; comparison/archiveincomplete."
+  },
+  "heatmap": "NotUSpre/postwindow; unchanged3completedUSdates/0reproducible/5untestable, noextra message orrevision.",
+  "weekly": {
+    "awards": "US-AWARDS-WEEK-END-2026-11-27 checked-incomplete retained; no replayTuesday.",
+    "uber": "Completedweek2026-11-27 ownerpacket alreadyhandled; no replay/no private debate in repo.",
+    "Sunday": "Not dueTuesday."
+  },
+  "owner_boundary": "No confirmed current private holdings/risk inputs available in this run; seeds are not ownership, no action labels or public portfolio details.",
+  "publication": {
+    "key": "77:2026-12-01:2026-12-01-v1",
+    "path": "issues/2026/12/01/",
+    "status": "validated draft pending atomicrelease/Pages/exactmarker/actualTelegramacceptance; do not infer receipt."
+  },
+  "next": "Verify currentrelease then existingLondon15SGT/SGXclose18:16/AsiaNSEclose19/evening19/USpre21:30; never backsendexpiredalerts."
+}
