@@ -71851,5 +71851,380 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-01-europe-close",
+    "title": "London post-close: softer euro-area inflation meets a steady US vacancy picture",
+    "summary": "London’s regular cash session ended at 16:30 GMT / 00:30 SGT. November euro-area flash inflation eased to 3.7%; October US job openings were little changed at 7.7 million. The ECB reference-rate file now carries 1 December. Final European index prices, breadth and all-sector returns remain DATA INCOMPLETE; no intraday quote is presented as a close.",
+    "channel": "markets",
+    "regions": [
+      "europe"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-01T17:09:40Z",
+    "updated_at": "2026-12-01T17:09:40Z",
+    "cutoff_at": "2026-12-01T17:09:40Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "lse",
+        "title": "Current official business-day calendar; no 1 December holiday/half-day listed",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T17:08:07Z"
+      },
+      {
+        "id": "lsehours",
+        "title": "21 July announcement note 1 preserves Main Market 08:00–16:30 London hours",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/press-releases/2026/london-stock-exchange-launch-lse-24",
+        "type": "primary",
+        "published_at": "2026-07-21",
+        "accessed_at": "2026-12-01T17:08:07Z"
+      },
+      {
+        "id": "eurostat",
+        "title": "November flash HICP; data extracted 1 December, planned update 17 December",
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Inflation_in_the_euro_area",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T17:08:07Z"
+      },
+      {
+        "id": "jolts",
+        "title": "Original 1 December 10:00 ET release: October 2026 job openings and turnover",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
+        "type": "primary",
+        "published_at": "2026-12-01T15:00:00Z",
+        "accessed_at": "2026-12-01T17:08:07Z"
+      },
+      {
+        "id": "fx",
+        "title": "1 December ECB reference XML; dated references, not executable quotes or equity fixing",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T17:07:13Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "The local session date is 1 December; this report is published on 2 December in Singapore. The LSE calendar lists no 1 December holiday or half-day, and its Main Market hours remain 08:00–16:30 London. Independently checked GMT and EST put London cash end at 16:30 UTC / 00:30 SGT, the existing delivery target at 01:30 SGT, and US cash end later at 21:00 UTC / 05:00 SGT. Other venues, individual halts and auction execution are not comprehensively verified. A prospective separate trading venue does not replace the Main Market clock.",
+        "kind": "fact",
+        "source_ids": [
+          "lse",
+          "lsehours"
+        ]
+      },
+      {
+        "text": "Eurostat’s November flash estimate, extracted 1 December, puts annual euro-area HICP at 3.7%, versus October 4.0%. Energy is 18.1% versus 21.0%, services 3.1% versus 3.3%, food/alcohol/tobacco 1.7% versus 1.5%, and non-energy industrial goods 1.1% versus 1.2%. These are estimated annual component rates, not percentage-point contributions, monthly rates or an ECB policy decision. The page schedules an update for 17 December; its exact publication hour was not established here.",
+        "kind": "fact",
+        "source_ids": [
+          "eurostat"
+        ]
+      },
+      {
+        "text": "BLS released October JOLTS at 10:00 EST / 23:00 SGT on 1 December. It describes openings of 7.7 million, hires of 5.4 million, separations of 5.2 million, quits of 3.3 million and layoffs/discharges of 1.6 million as little changed. Openings measure month-end vacancies; hires and separations cover the month. This lagged survey is neither November payrolls nor current real-time labour demand, and little changed does not mean no economic risk.",
+        "kind": "fact",
+        "source_ids": [
+          "jolts"
+        ]
+      },
+      {
+        "text": "The ECB XML now carries 1 December, superseding the 30 November reference used earlier. Per euro, it lists USD 1.0907, GBP 0.83543 and SGD 1.4085. These are dated official reference observations: no execution price, synchronized equity-close FX fix or causal response to inflation is inferred.",
+        "kind": "fact",
+        "source_ids": [
+          "fx"
+        ]
+      },
+      {
+        "text": "A reproducible final European index, sector return, breadth and turnover panel was not established. Discovery results include morning Reuters quotes, a table calling its 13:02 GMT observation a close, and conflicting snapshots; these are excluded as finals. Current yield/credit, volatility, commodity settlements and issuer valuation inputs are also incomplete. No market direction or investor sentiment is inferred solely from headline counts or macro releases.",
+        "kind": "fact",
+        "source_ids": [
+          "lsehours",
+          "eurostat",
+          "fx"
+        ]
+      },
+      {
+        "text": "All five independent screening lanes—US, Singapore, global ex-US/ex-Singapore, direct listed REITs/property trusts and funds/ETFs—remain DATA INCOMPLETE. This is research/watch context, with no core-screen pass, high-conviction score, portfolio instruction or trade. Market-image attachment unavailable. The 1 December canonical Issue077 and accepted alerts are reused; the 2 December daily edition is not due until 08:00 SGT.",
+        "kind": "fact",
+        "source_ids": [
+          "lse",
+          "fx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: moderating regional price growth can reduce some household and business pressures.",
+        "transmission": "Test realised input costs, wages, selling prices and cash margins rather than mapping the headline directly to earnings.",
+        "confidence": "inference",
+        "alternatives": "Energy base effects, food prices and differing contract resets can offset any benefit; slowing demand may also lower prices.",
+        "source_ids": [
+          "eurostat"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: the US vacancy picture and European inflation provide separate tests for global funding-sensitive assets.",
+        "transmission": "Require actual yield curves, lending terms and issuer debt schedules before translating these releases into refinancing or valuation effects.",
+        "confidence": "inference",
+        "alternatives": "Lagged vacancies, issuer-specific credit and currency exposure may dominate; no observed policy change or synchronized market reaction is established.",
+        "source_ids": [
+          "jolts",
+          "eurostat",
+          "fx"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Cost relief reaches cash margins — conditional",
+        "outcome": "Selected firms retain lower costs without equivalent loss of sales.",
+        "trigger": "Original issuer disclosures confirm input-cost relief, stable volumes and cash conversion.",
+        "invalidation": "Food/wage pressure, contract resets or weaker demand absorb the benefit.",
+        "horizon": "Next issuer update and 17 December planned HICP update",
+        "source_ids": [
+          "eurostat"
+        ]
+      },
+      {
+        "name": "Financing remains restrictive — conditional",
+        "outcome": "Rate-sensitive issuers remain constrained despite slower headline inflation.",
+        "trigger": "Actual refinancing and credit spreads remain costly while operating cash weakens.",
+        "invalidation": "Confirmed lower financing costs and resilient cash coverage contradict the constraint.",
+        "horizon": "Next financing disclosure and existing US post-close review",
+        "source_ids": [
+          "jolts",
+          "eurostat",
+          "fx"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Existing US post-close review for 1 December New York: verify final prices and original issuer/macro evidence; do not substitute current intraday figures.",
+        "due_at": "2026-12-01T22:00:00Z",
+        "confirms": "Dated final tape, breadth and independent source clocks permit a cross-market comparison.",
+        "contradicts": "Stale, pre-close or unsynchronized observations remain insufficient.",
+        "source_ids": [
+          "jolts",
+          "lsehours"
+        ]
+      },
+      {
+        "signal": "2 December 08:00 SGT daily edition: reconcile this London report and accepted receipts, then test Asia/Singapore transmission with fresh local evidence.",
+        "due_at": "2026-12-02T00:00:00Z",
+        "confirms": "New local orders, costs, financing or filings establish material transmission.",
+        "contradicts": "Unchanged evidence or local offsets leave the channel conditional.",
+        "source_ids": [
+          "eurostat",
+          "fx"
+        ]
+      },
+      {
+        "signal": "Eurostat page plans its next inflation update on 17 December; verify final regional components and actual release hour.",
+        "due_at": "2026-12-17T00:00:00Z",
+        "confirms": "Final components support the flash picture.",
+        "contradicts": "Revisions materially alter the assessment; midnight is a date placeholder, not a verified release hour.",
+        "source_ids": [
+          "eurostat"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-01T17:09:40Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-12-01",
+      "calendar_status": "partial",
+      "exchanges": [
+        {
+          "name": "LSE Main Market cash-close anchor; other venues, halts and final tape incomplete",
+          "status": "verified-session",
+          "source_ids": [
+            "lse",
+            "lsehours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Closing risk appetite DATA INCOMPLETE; softer inflation and steady lagged vacancies do not establish equity leadership.",
+        "indicators": "Final equity breadth, turnover, sector returns and funding response unavailable. Official references and macro estimates are context rather than sentiment proxies.",
+        "source_ids": [
+          "eurostat",
+          "jolts",
+          "fx"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No verified final European technology return, semiconductor orders or capex cash panel.",
+          "implication": "Macro moderation alone cannot validate AI returns or European supplier demand.",
+          "watchpoint": "Require delivery, order conversion and cash evidence from original issuers.",
+          "source_ids": [
+            "lsehours"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "Current telecom/media revenue revisions and final sector turnover were not verified.",
+          "implication": "Advertising and subscriber demand can diverge from aggregate inflation.",
+          "watchpoint": "Check actual advertising, retention and capital spending.",
+          "source_ids": [
+            "eurostat"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Slower regional inflation does not verify discretionary volumes or listed-retailer margins.",
+          "implication": "Potential purchasing-power relief can be offset by wages, borrowing costs and weak demand.",
+          "watchpoint": "Compare issuer unit sales, prices and cash margins.",
+          "source_ids": [
+            "eurostat"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "Food/alcohol/tobacco annual inflation moves higher while the overall flash rate falls.",
+          "implication": "Category pressure can differ from the headline; no specific issuer pricing-power conclusion follows.",
+          "watchpoint": "Check food inputs, mix, volumes and working capital.",
+          "source_ids": [
+            "eurostat"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "Consumer energy inflation moderates; current commodity settlements and final sector prices are missing.",
+          "implication": "Household energy indices are not realised producer prices or free cash flow.",
+          "watchpoint": "Require actual settlements, hedges, production and cash receipts.",
+          "source_ids": [
+            "eurostat"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "BLS records a lagged finance/insurance vacancy increase; European funding, credit losses and final bank returns remain unverified.",
+          "implication": "US employment data do not establish European bank earnings or net-interest margins.",
+          "watchpoint": "Verify local deposits, funding spreads, loan demand and provisions.",
+          "source_ids": [
+            "jolts"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No new European trial, reimbursement, earnings or final sector-price panel was verified.",
+          "implication": "No defensive leadership or regulatory catalyst is established.",
+          "watchpoint": "Require original regulator or issuer evidence and dated valuation inputs.",
+          "source_ids": [
+            "lse"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Regional prices and US vacancies are macro context; European backlog conversion and final transport/manufacturing returns are missing.",
+          "implication": "Cost relief can coexist with weak orders and cancellations.",
+          "watchpoint": "Test firm orders, delivery timing and cash collection.",
+          "source_ids": [
+            "eurostat",
+            "jolts"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "Final metals settlements, shipment volumes and issuer margins are unavailable.",
+          "implication": "Consumer inflation cannot establish commodity producer demand or pricing.",
+          "watchpoint": "Check dated realised prices, inventories and volumes.",
+          "source_ids": [
+            "eurostat"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Current property-trust valuations, occupancy, refinancing and final sector returns are incomplete.",
+          "implication": "Lower inflation does not prove lower debt costs or improved distributable cash.",
+          "watchpoint": "Require actual maturity schedules, interest cover and signed financing.",
+          "source_ids": [
+            "eurostat",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No verified final utility sector return, power curve or new regulated-return decision.",
+          "implication": "Household energy indices differ from utility tariff resets, capex funding and allowed returns.",
+          "watchpoint": "Check original regulator decisions, funding and operational cash delivery.",
+          "source_ids": [
+            "eurostat"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "European cost and funding developments may affect exporters; no Asian orders or next-session cash moves are inferred.",
+          "trigger": "Original supplier/customer and local financing evidence corroborates transmission.",
+          "invalidation": "Domestic demand, hedges or currencies offset it.",
+          "source_ids": [
+            "eurostat",
+            "fx"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Banks, logistics and REITs have different funding and input-cost exposures; the next Singapore cash session is still ahead.",
+          "trigger": "Local issuer disclosures, refinancing terms and actual cash-session evidence confirm a material effect.",
+          "invalidation": "Contract resets, hedging or domestic demand sever the macro link.",
+          "source_ids": [
+            "eurostat",
+            "fx"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "The US session is still open at this cutoff; October JOLTS is verified, but final equity results are not.",
+          "trigger": "Existing US post-close research establishes final prices and independent news context.",
+          "invalidation": "Intraday snapshots or stale reports cannot establish a completed-session result.",
+          "source_ids": [
+            "jolts",
+            "lsehours"
+          ]
+        }
+      ],
+      "telegram_clock": {
+        "cash_at": "2026-12-01T16:30:00Z",
+        "source_id": "lsehours"
+      }
+    }
   }
 ]
