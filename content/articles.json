@@ -72226,5 +72226,442 @@
         "source_id": "lsehours"
       }
     }
+  },
+  {
+    "id": "2026-12-01-us-close",
+    "title": "US post-close: benchmark gains, reported connectivity revenue and execution tests",
+    "summary": "Tuesday cash finals: S&P 500 7,404.20, Dow 50,935.33, Nasdaq Composite 24,800.05 and Russell 2000 2,766.06. Marvell’s original fiscal Q3 release supplies reported revenue and operating cash flow alongside prospective guidance and acquisition goals. Full sector breadth, funding and valuation inputs remain incomplete; Asian and Singapore transmission needs independent confirmation.",
+    "channel": "markets",
+    "regions": [
+      "us"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-01T22:07:29Z",
+    "updated_at": "2026-12-01T22:07:29Z",
+    "cutoff_at": "2026-12-01T22:07:29Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nyse",
+        "title": "Official core-session hours and 2026 holiday/half-day calendar; undated page checked this window",
+        "publisher": "New York Stock Exchange",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-12-01T22:03:55Z",
+        "accessed_at": "2026-12-01T22:03:55Z"
+      },
+      {
+        "id": "ap",
+        "title": "1 December final index table; original page metadata published21:21:14UTC; full dated closing body read directly",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/75aba9fb5759b3e8046092cf4f69f3f3",
+        "type": "secondary",
+        "published_at": "2026-12-01T21:21:14Z",
+        "accessed_at": "2026-12-01T22:04:54Z"
+      },
+      {
+        "id": "mrvl",
+        "title": "Original1December fiscalQ3results PDF, tables, non-GAAP discussion and Lumentum update",
+        "publisher": "Marvell Technology",
+        "url": "https://investor.marvell.com/_assets/_31e263373cb81aaa44b876594988ce59/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T22:04:46Z"
+      },
+      {
+        "id": "jolts",
+        "title": "October2026JOLTS released1December10:00EST; fresh original read",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
+        "type": "primary",
+        "published_at": "2026-12-01T15:00:00Z",
+        "accessed_at": "2026-12-01T22:04:56Z"
+      },
+      {
+        "id": "bls",
+        "title": "December release calendar; scheduled data are not results",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-01T22:04:56Z"
+      },
+      {
+        "id": "eia",
+        "title": "Official Wednesday10:30Eastern petroleum schedule and exceptions; undated page checked",
+        "publisher": "US Energy Information Administration",
+        "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
+        "type": "primary",
+        "published_at": "2026-12-01T22:04:56Z",
+        "accessed_at": "2026-12-01T22:04:56Z"
+      },
+      {
+        "id": "nvda",
+        "title": "Original 1 December multiyear Cerebras/NVIDIA collaboration; issuer claims and roadmap, not independently audited performance",
+        "publisher": "NVIDIA / Cerebras Systems",
+        "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T13:01:28Z"
+      },
+      {
+        "id": "nio",
+        "title": "Original 1 December November delivery update; units, not revenue or profit",
+        "publisher": "NIO Inc.",
+        "url": "https://www.nio.com/news/20261201001",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T13:01:33Z"
+      },
+      {
+        "id": "hut",
+        "title": "Hut 8 original Exhibit99.1: lease terms, forecast NOI, funding intentions and limitations",
+        "publisher": "Hut 8 Corp. / SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T13:02:30Z"
+      },
+      {
+        "id": "eurostat",
+        "title": "November flash HICP; data extracted 1 December, planned update 17 December",
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Inflation_in_the_euro_area",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T17:08:07Z"
+      },
+      {
+        "id": "fx",
+        "title": "1 December ECB reference XML; dated references, not executable quotes or equity fixing",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T17:07:13Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "NYSE’s1December regular cash session ended16:00EST/21:00UTC/2December05:00SGT. The official calendar lists no1December holiday or shortened day;27November’s half-day is not today. NewYorkEST and LondonGMT are independently applied. This report’s existing target is06:00SGT, deadline07:00SGT, using NewYork1December session date. Individual halts and every auction are not independently certified. Actual evidence cutoff and delayed delivery are labelled; no earlier observation is invented.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "text": "AP’s original closing table gives S&P5007,404.20(+59.47), Dow50,935.33(+111.60), NasdaqComposite24,800.05(+320.84), Russell2000 2,766.06(+14.80). These are1December cash finals, not futures or after-hours prices. Its full body was read after close. A comprehensive synchronized sector/breadth/turnover, yields/credit, volatility, commodity settlement and valuation panel was not established. One closing table does not establish institutional conviction or market-wide participation.",
+        "kind": "fact",
+        "source_ids": [
+          "ap",
+          "nyse"
+        ]
+      },
+      {
+        "text": "Marvell’s1December original fiscalQ3 release reports revenue$3.155B, GAAP net income$693.1M/$0.75dilutedEPS, non-GAAP dilutedEPS$1.11 and operating cash flow$775.5M. The quarter ended31October2026. Operating cash is not free cash flow, and adjusted earnings exclude material costs. Management’s fiscalQ4 revenue outlook is$3.9B±5%; its end-calendar2027 Lumentum closing goal and expected synergies remain prospective, not a completed merger or realised combined earnings. The planned13:30PST/05:30SGT call has passed, but no completed transcript or remarks were independently read here. Exact result-release hour is not asserted, and this later-read release is not used as evidence of what drove the earlier cash close.",
+        "kind": "fact",
+        "source_ids": [
+          "mrvl"
+        ]
+      },
+      {
+        "text": "Fresh BLS original: October vacancies7.7M, hires5.4M, separations5.2M, quits3.3M and layoffs/discharges1.6M were described as little changed. Release1December10EST/23SGT; October month-end openings and monthly flows are lagged measures, not November payrolls or current real-time demand. NovemberEmploymentSituation remains scheduled4December08:30EST/21:30SGT. EIA’s standard schedule supports2December10:30EST/23:30SGT petroleum data, subject to published exceptions; no future inventory or jobs result is assumed.",
+        "kind": "fact",
+        "source_ids": [
+          "jolts",
+          "bls",
+          "eia"
+        ]
+      },
+      {
+        "text": "Earlier issuer evidence retains its original access clocks: NVIDIA/Cerebras integration and roadmap statements are company claims, not independent European/Asian customer cash confirmation. NIO’sNovember units do not establish revenue or margins. Hut8’s announced lease and forward non-GAAP NOI are distinct from completed financing, rent receipts and utility-to-IT capacity conversion. No new outcome for these earlier sources is claimed at this checkpoint. Eurostat’s flash and ECB1December references remain dated context from the London report, not synchronized US-close execution quotes.",
+        "kind": "fact",
+        "source_ids": [
+          "nvda",
+          "nio",
+          "hut",
+          "eurostat",
+          "fx"
+        ]
+      },
+      {
+        "text": "All five independent lanes—US, Singapore, global ex-US/ex-Singapore, direct listed REITs/property trusts and funds/ETFs—remain DATA INCOMPLETE. No core-screen pass, high-conviction score or private holdings/risk assumptions are verified. Market-image attachment unavailable. This session release reuses prior accepted daily/session receipts; the2December08:00 canonical edition remains separately due.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse",
+          "mrvl"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: benchmark gains and reported connectivity revenue offer different kinds of evidence; neither proves broad profitable AI adoption.",
+        "transmission": "Compare supplier deliveries and cash collection with customer economics, capital spending and financing rather than projecting one issuer onto the full chain.",
+        "confidence": "inference",
+        "alternatives": "Benchmark concentration, position covering or unrelated issuer demand may produce similar outcomes; prospective targets may fail.",
+        "source_ids": [
+          "ap",
+          "mrvl",
+          "nvda"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: lagged labour demand and future petroleum/jobs releases may pull demand and financing expectations in opposite directions.",
+        "transmission": "Test actual input prices, wages, yield curves and issuer interest costs before changing an earnings or refinancing conclusion.",
+        "confidence": "inference",
+        "alternatives": "Revisions, category mix and hedging can dominate a headline; no observed central-bank decision or single-cause cash move is established.",
+        "source_ids": [
+          "jolts",
+          "bls",
+          "eia"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Cash evidence broadens — conditional",
+        "outcome": "More suppliers and customers corroborate profitable infrastructure demand.",
+        "trigger": "Independent order conversion, collections and cash margins support reported revenue without adverse financing.",
+        "invalidation": "Bookings fail to convert, working capital absorbs cash or customer economics deteriorate.",
+        "horizon": "Next dated issuer update and2–4December macro tests",
+        "source_ids": [
+          "mrvl",
+          "nvda",
+          "bls"
+        ]
+      },
+      {
+        "name": "Expectations outrun execution — conditional",
+        "outcome": "Strong benchmarks and prospective targets fail to translate into broad cash performance.",
+        "trigger": "Comparable sector participation, cash conversion or acquisition milestones diverge from optimistic expectations.",
+        "invalidation": "Independent delivery, funding and margin evidence remains robust across firms.",
+        "horizon": "Next comparable US cash session and subsequent original issuer disclosures",
+        "source_ids": [
+          "ap",
+          "mrvl",
+          "hut"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "2December07:00SGT Asia pre-open: verify official local calendars and genuine supplier/currency transmission without inventing pre-open prints.",
+        "due_at": "2026-12-01T23:00:00Z",
+        "confirms": "Dated local issuer evidence and subsequent market observations corroborate the channel.",
+        "contradicts": "Local demand, financing or currencies diverge; a calendar check is not a price observation.",
+        "source_ids": [
+          "nyse",
+          "mrvl",
+          "nvda"
+        ]
+      },
+      {
+        "signal": "2December10:30EST/23:30SGT scheduled petroleum release: check actual inventory/production figures and exceptions.",
+        "due_at": "2026-12-02T15:30:00Z",
+        "confirms": "Original physical-supply evidence supports a stated energy-cost scenario.",
+        "contradicts": "Revisions, trade flows or hedging weaken the proposed transmission.",
+        "source_ids": [
+          "eia"
+        ]
+      },
+      {
+        "signal": "4December08:30EST/21:30SGT NovemberEmploymentSituation: review jobs, wages, hours and revisions together.",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Multiple components substantiate sustained demand.",
+        "contradicts": "Weak hours/revisions or financing stress contradict simple optimism.",
+        "source_ids": [
+          "bls"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-01T22:07:29Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-12-01",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE regular cash-session anchor; security-specific halts incomplete",
+          "status": "verified-session",
+          "source_ids": [
+            "nyse"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Benchmark recovery is observed; broad risk appetite and durable participation remain incomplete.",
+        "indicators": "Dated cash closes are available, but matched final sectors, breadth, turnover and funding measures are missing. No unseen flow, public-opinion or institutional-direction inference.",
+        "source_ids": [
+          "ap",
+          "nyse"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Marvell provides reported revenue and cash evidence; no complete final technology basket or matched valuation panel.",
+          "implication": "A connectivity supplier result is not proof of profitable adoption across all AI buyers.",
+          "watchpoint": "Test order conversion, working capital, margins and customer economics against guidance.",
+          "source_ids": [
+            "mrvl",
+            "nvda"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "Current advertising, telecom subscriber and full final sector panels are absent.",
+          "implication": "Infrastructure spending does not establish platform monetisation or subscriber cash generation.",
+          "watchpoint": "Require original revenue, retention and capex/cash disclosures.",
+          "source_ids": [
+            "nvda"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Earlier NIO delivery counts remain dated context; current US retail/travel/auto basket and margins unverified.",
+          "implication": "Vehicle units alone cannot establish revenue, profit or cross-market household demand.",
+          "watchpoint": "Compare realised prices, promotion costs, unit economics and collections.",
+          "source_ids": [
+            "nio",
+            "jolts"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No matched final staples return, unit growth or issuer price/mix evidence.",
+          "implication": "A benchmark rise cannot establish defensive leadership or resilient consumer cash flows.",
+          "watchpoint": "Check volumes, input costs, wages and cash margins together.",
+          "source_ids": [
+            "jolts"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No independently verified energy settlement, physical supply shock or final sector panel.",
+          "implication": "Earlier European household energy inflation and US supply schedules do not establish current producer cash flow.",
+          "watchpoint": "Review actual EIA release, realised prices, volumes and hedges.",
+          "source_ids": [
+            "eia",
+            "eurostat"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "No synchronized bank funding spreads, yield curve, credit losses or final bank basket.",
+          "implication": "Lagged US vacancies cannot prove a change in net-interest margins or asset quality.",
+          "watchpoint": "Verify deposit costs, lending and provisions alongside debt-market evidence.",
+          "source_ids": [
+            "jolts"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No fresh verified US trial/regulatory decision or complete final sector basket.",
+          "implication": "No defensive or catalyst leadership follows from the broad closing table.",
+          "watchpoint": "Require original regulator/issuer evidence and appropriate cash/valuation inputs.",
+          "source_ids": [
+            "nyse"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "No complete final industrial basket, transport volumes or independent new backlog conversion panel.",
+          "implication": "Infrastructure demand claims need actual deliveries, cancellations and cash receipts.",
+          "watchpoint": "Compare firm orders, logistics constraints and execution costs.",
+          "source_ids": [
+            "mrvl",
+            "nvda"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No verified matched metals settlements, shipment volumes or listed-issuer margins.",
+          "implication": "Hardware demand cannot establish metal producer pricing power or shipment conversion.",
+          "watchpoint": "Check inventories, realised prices and volumes independently.",
+          "source_ids": [
+            "mrvl"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Earlier Hut8 lease terms are company-specific; trust occupancy, debt costs and final property basket remain incomplete.",
+          "implication": "A forward lease/NOI projection is not completed project funding or a listed-REIT recovery.",
+          "watchpoint": "Verify financing, capacity delivery, tenant conditions and actual rent collection.",
+          "source_ids": [
+            "hut"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No final power curve, new regulated-return decision or full utility funding panel.",
+          "implication": "Data-centre capacity plans do not establish commissioned supply or contracted power cash receipts.",
+          "watchpoint": "Check interconnection, commissioning, capital funding and contracted returns.",
+          "source_ids": [
+            "hut",
+            "nvda"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "US benchmark improvement and connectivity results may affect supplier sentiment; Asian order/cash transmission is conditional.",
+          "trigger": "Independent local customer/supplier disclosures confirm deliveries and margins.",
+          "invalidation": "Local demand, inventory or funding diverges.",
+          "source_ids": [
+            "ap",
+            "mrvl",
+            "nvda"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Semiconductor supply chains, logistics and property funding have distinct local channels; no new Singapore cash observation is claimed overnight.",
+          "trigger": "Original local orders, cash collection and financing disclosures establish an effect.",
+          "invalidation": "Contract offsets, hedges or domestic conditions break the link.",
+          "source_ids": [
+            "mrvl",
+            "hut",
+            "fx"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Accepted London close151 is reused; US data and supplier results are later context rather than a retroactive European close cause.",
+          "trigger": "Next European issuer/funding and comparable dated market evidence support transmission.",
+          "invalidation": "Regional demand or financing diverges from US benchmarks.",
+          "source_ids": [
+            "jolts",
+            "mrvl",
+            "eurostat"
+          ]
+        }
+      ]
+    }
   }
 ]
