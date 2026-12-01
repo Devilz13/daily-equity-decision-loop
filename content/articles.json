@@ -71294,5 +71294,562 @@
       "reviewed_at": "2026-12-01T11:12:25Z"
     },
     "material_reason": null
+  },
+  {
+    "id": "2026-12-01-us-open",
+    "title": "US pre-open: new AI integration, lease economics and operating evidence need separate tests",
+    "summary": "NVIDIA and Cerebras announce an inference collaboration; Hut 8 discloses an 18-year lease alongside separate transition obligations. NIO reports November deliveries, while Edgewell’s new deck repeats prior guidance. These are issuer-specific observations, not a broad market or valuation verdict. JOLTS, manufacturing data and later Marvell results remain ahead; current synchronized price and breadth panels are incomplete.",
+    "channel": "markets",
+    "regions": [
+      "us",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-01T13:07:24Z",
+    "updated_at": "2026-12-01T13:07:24Z",
+    "cutoff_at": "2026-12-01T13:07:24Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nyse",
+        "title": "Official holidays and 09:30–16:00 Eastern core session, checked 1 December; undated-page metadata uses actual check time",
+        "publisher": "New York Stock Exchange",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-12-01T12:59:34Z",
+        "accessed_at": "2026-12-01T12:59:34Z"
+      },
+      {
+        "id": "nv-cerebras",
+        "title": "Original 1 December multiyear Cerebras/NVIDIA collaboration; issuer claims and roadmap, not independently audited performance",
+        "publisher": "NVIDIA / Cerebras Systems",
+        "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T13:01:28Z"
+      },
+      {
+        "id": "nv-agents",
+        "title": "Original 1 December agent infrastructure and OpenShell governance announcement; provider benchmark claims not independently reproduced",
+        "publisher": "NVIDIA",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T13:01:28Z"
+      },
+      {
+        "id": "hutlease",
+        "title": "Hut 8 original Exhibit99.1: lease terms, forecast NOI, funding intentions and limitations",
+        "publisher": "Hut 8 Corp. / SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T13:02:30Z"
+      },
+      {
+        "id": "hut8k",
+        "title": "Hut 8 original Form 8-K filed 1 December, underlying transition agreement 27 November",
+        "publisher": "Hut 8 Corp. / SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_8k.htm",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T13:01:16Z"
+      },
+      {
+        "id": "nio",
+        "title": "Original 1 December November delivery update; units, not revenue or profit",
+        "publisher": "NIO Inc.",
+        "url": "https://www.nio.com/news/20261201001",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T13:01:33Z"
+      },
+      {
+        "id": "nio-hkex",
+        "title": "Original NIO HKEX announcement confirms deliveries and ADS/Class A identity",
+        "publisher": "NIO Inc. / HKEX",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120100647.pdf",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T13:01:29Z"
+      },
+      {
+        "id": "epc8k",
+        "title": "Edgewell Form 8-K: investor presentation furnished 1 December, not a new quarterly release",
+        "publisher": "Edgewell Personal Care / SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1096752/000162828026076334/epc-20261201.htm",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T13:03:39Z"
+      },
+      {
+        "id": "epcdeck",
+        "title": "Edgewell original December investor deck furnished 1 December; continuing-operations convention and prior guidance",
+        "publisher": "Edgewell Personal Care / SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1096752/000162828026076334/epcinvestordeck-113026x2.htm",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T13:04:35Z"
+      },
+      {
+        "id": "oscr8k",
+        "title": "Oscar Form 8-K: planned conference update and reaffirmation, not completed remarks",
+        "publisher": "Oscar Health / SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1568651/000156865126000111/oscr-20261201.htm",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T13:03:39Z"
+      },
+      {
+        "id": "marvell",
+        "title": "Original 6 November notice: Q3 FY2027 call on 1 December at 13:30 Pacific, following results release",
+        "publisher": "Marvell Technology",
+        "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results",
+        "type": "primary",
+        "published_at": "2026-11-06",
+        "accessed_at": "2026-12-01T13:01:28Z"
+      },
+      {
+        "id": "bls",
+        "title": "Official December calendar freshly checked; JOLTS and Employment Situation times Eastern",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-01T12:59:36Z"
+      },
+      {
+        "id": "ism-oct",
+        "title": "Original October report next-publication note; calendar fact only, no restricted report data reused; undated-page metadata uses actual check time",
+        "publisher": "Institute for Supply Management",
+        "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/october/",
+        "type": "primary",
+        "published_at": "2026-12-01T13:04:25Z",
+        "accessed_at": "2026-12-01T13:04:25Z"
+      },
+      {
+        "id": "premarket",
+        "title": "Reuters dated premarket report; discovery and readable body expose different quote clocks, excluded as current prices",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/",
+        "type": "secondary",
+        "published_at": "2026-12-01T10:23:02Z",
+        "accessed_at": "2026-12-01T13:00:31Z"
+      },
+      {
+        "id": "fx",
+        "title": "Fresh ECB XML still carries 30 November references; not executable pre-open prices",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-11-30",
+        "accessed_at": "2026-12-01T12:59:34Z"
+      },
+      {
+        "id": "ap",
+        "title": "30 November cash closing index table; published21:25:42UTC, checked after close",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-01d37d1c7da807972b4c6e288369340b",
+        "type": "secondary",
+        "published_at": "2026-11-30T21:25:42Z",
+        "accessed_at": "2026-11-30T22:08:41Z"
+      },
+      {
+        "id": "eaflash",
+        "title": "Original Eurostat Statistics Explained: November estimate extracted 1 December; October comparison",
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Inflation_in_the_euro_area",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T11:06:34Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Calendar and cutoff: the official NYSE calendar supports a normal 1 December core session, 09:30–16:00 Eastern. New York is EST independently of London GMT and California PST. Cash open is 22:30 SGT; the existing pre-open target is 21:30, with expiry at cash open. Last week’s Thanksgiving closure and shortened Friday do not apply. This verifies the anchor clock, not individual security halts or the opening auction print.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "text": "NVIDIA and Cerebras’ 1 December announcement describes a multiyear collaboration pairing GB300 NVL72 prompt processing with CS-3 token generation under Dynamo. The issuers say customer-site deployments have begun; Cerebras Cloud availability this year and the 2027 Rubin/CS-4/CS-5 roadmap remain prospective. No quantified customer revenue, collected cash or independent workload benchmark is established by this release. The two issuer versions are one disclosure chain, not independent corroboration.",
+        "kind": "fact",
+        "source_ids": [
+          "nv-cerebras"
+        ]
+      },
+      {
+        "text": "A separate NVIDIA announcement introduces agent infrastructure and governance tools, including the OpenShell runtime. Claimed numerical performance/accuracy improvements have not been independently reproduced here. Named ecosystem participation is not proof of paid deployment, cybersecurity efficacy or incremental cash receipts. No provider benchmark is turned into a DEDL score.",
+        "kind": "fact",
+        "source_ids": [
+          "nv-agents"
+        ]
+      },
+      {
+        "text": "Hut 8’s original 1 December exhibit announces an 18-year lease with $7.2 billion base-term value, including a 3% annual escalator, supported by about 200 MW of existing utility capacity. Q2 2027 completion is a target. The issuer’s $400 million expected average annual NOI is forward-looking and non-GAAP; it is not current operating income, free cash flow or collected rent. Its project-funding and no-equity intentions are not completed financing. Utility capacity is not delivered IT load. The release does not supply a quantitative GAAP reconciliation for that NOI forecast.",
+        "kind": "fact",
+        "source_ids": [
+          "hutlease"
+        ]
+      },
+      {
+        "text": "Separate Hut 8 transition economics: the 1 December 8-K describes a 27 November agreement with a controlled affiliate. It provides for $25 million upfront, another $25 million tied to notices/vacating, and up to about $410.7 million of monthly payments over 36 months if all facilities are called, with offsets and conditions. A notice was issued for about 200 MW. These are distinct obligations, not an AI tenant’s revenue. No gross aggregation is treated as cash already paid, guaranteed net cost or a present-value valuation.",
+        "kind": "fact",
+        "source_ids": [
+          "hut8k"
+        ]
+      },
+      {
+        "text": "NIO’s original 1 December release reports 34,323 November vehicles: NIO brand16,148, ONVO7,745 and firefly10,430. January–November deliveries are368,870, up32.7% year on year; that growth rate applies to the year-to-date period, not November alone. The HKEX notice verifies NYSE:NIO ADSs each represent one Class A ordinary share, alongside HKEX9866 and SGX:NIO listings. Units do not establish revenue, margin, collections or current ownership.",
+        "kind": "fact",
+        "source_ids": [
+          "nio",
+          "nio-hkex"
+        ]
+      },
+      {
+        "text": "Edgewell’s 1 December 8-K furnishes a December investor presentation; it is not a new quarterly earnings release. The deck reports continuing operations unless noted, excluding former Feminine Care: FY2026 organic sales+0.3%, Q4+3.1%, and adjusted EPS$1.93. FY2027 organic growth1–3% and adjusted EPS$1.85–2.15 repeat the 12 November outlook. Organic and adjusted measures are non-GAAP; a fresh presentation is not a new guidance increase or GAAP earnings surprise.",
+        "kind": "fact",
+        "source_ids": [
+          "epc8k",
+          "epcdeck"
+        ]
+      },
+      {
+        "text": "Oscar’s 1 December 8-K schedules a roughly09:00 EST/22:00 SGT conference appearance and says it plans to reaffirm the full-year guidance provided5November. This is a plan at the report cutoff, not verified completed remarks or a guidance upgrade. Marvell’s original notice schedules its Q3 FY2027 call for1December13:30PST, or2December05:30SGT, following the results release. The precise release minute and any new results/call remarks are not yet verified.",
+        "kind": "fact",
+        "source_ids": [
+          "oscr8k",
+          "marvell"
+        ]
+      },
+      {
+        "text": "Macro watch: the fresh BLS calendar places October JOLTS at1December10:00EST/23:00SGT and November Employment Situation at4December08:30EST/21:30SGT. A publisher timetable also schedules November manufacturing data for1December23:00SGT. No future figures or surprise is claimed. The direct ISM calendar returned a CAPTCHA page and was not retried; its prior original release supplies only the next-publication date/time. Restricted PMI tables, values, text and assets are not reproduced.",
+        "kind": "fact",
+        "source_ids": [
+          "bls",
+          "ism-oct"
+        ]
+      },
+      {
+        "text": "Market evidence limits: the readable Reuters body and discovery snippets expose different earlier futures/as-of clocks, so no quoted move is represented as current pre-open pricing. Current complete US breadth/turnover, sector returns, rates, credit, commodities, volatility and valuation panels are unavailable. ECB XML still has30November reference rates, not executable quotes. The reviewed30November US close remains prior-session context, never today’s flow.",
+        "kind": "fact",
+        "source_ids": [
+          "premarket",
+          "fx",
+          "ap"
+        ]
+      },
+      {
+        "text": "All five independent lanes — US, Singapore, global ex-US/ex-Singapore, direct listed REITs/property trusts and funds/ETFs — remain DATA INCOMPLETE. Announced products, lease value, deliveries and non-GAAP presentations do not constitute screen passes or portfolio instructions. The safe market-image attachment route remains unavailable; no copied assets, private holdings/methods/debate, tactical detail, trade or extra notification is included.",
+        "kind": "fact",
+        "source_ids": [
+          "nv-cerebras",
+          "hutlease",
+          "nio",
+          "epcdeck"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: separating prompt processing from token generation may alter demand across compute, networking, rack integration and memory.",
+        "transmission": "Test paid workloads, utilization, actual delivery and cash conversion rather than treating a roadmap as supply-chain revenue.",
+        "confidence": "inference",
+        "alternatives": "Workload mix, integration cost, energy use, competing architectures and slower uptake can offset the stated benefits. The provider’s benchmark claims do not establish a sector-wide improvement.",
+        "source_ids": [
+          "nv-cerebras",
+          "nv-agents"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: an existing energized site can shorten one part of an AI construction path, but gross lease economics are insufficient to value the project.",
+        "transmission": "Assess commissioning, IT capacity, capex, committed debt costs, tenant performance and transition obligations jointly.",
+        "confidence": "inference",
+        "alternatives": "Conversion delays, cost overruns, offsets, tenant concentration and financing terms can reduce or defer the projected economics. Expected NOI omits costs relevant to consolidated earnings and cash.",
+        "source_ids": [
+          "hutlease",
+          "hut8k"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: unit deliveries and adjusted continuing-operations growth provide different operating tests from speculative market-price narratives.",
+        "transmission": "For NIO require selling prices, mix and collections; for Edgewell compare underlying volume, advertising, restructuring and GAAP reconciliation.",
+        "confidence": "inference",
+        "alternatives": "Product mix, promotions, divestitures, currency and working capital can make higher reported activity coexist with weak cash conversion.",
+        "source_ids": [
+          "nio",
+          "epcdeck"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Execution validates the new announcements — conditional",
+        "outcome": "Paid deployment and funded construction support durable operating evidence.",
+        "trigger": "Original customer/issuer records confirm utilization, commissioning, margins and cash receipts.",
+        "invalidation": "Roadmap slippage, financing gaps or poor cash conversion undermine the case.",
+        "horizon": "Next material issuer disclosures; existing US post-close review2December06:00SGT",
+        "source_ids": [
+          "nv-cerebras",
+          "hutlease",
+          "hut8k"
+        ]
+      },
+      {
+        "name": "Operating or funding evidence disappoints — conditional",
+        "outcome": "Capital intensity and weaker cash economics offset attention to new products and contracts.",
+        "trigger": "Actual costs, funding terms, collections or guidance contradict the announced economics.",
+        "invalidation": "Funded delivery and improving operating cash counter the concern.",
+        "horizon": "Next original financial/operating updates and the dated macro cluster",
+        "source_ids": [
+          "hutlease",
+          "nio",
+          "epcdeck",
+          "bls"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "1December Oscar conference at approximately09:00EST/22:00SGT: verify actual remarks against the planned reaffirmation, without assuming a guidance change.",
+        "due_at": "2026-12-01T14:00:00Z",
+        "confirms": "Original issuer material specifies any actual update and its basis.",
+        "contradicts": "Only the pre-event plan or repeated prior guidance remains.",
+        "source_ids": [
+          "oscr8k"
+        ]
+      },
+      {
+        "signal": "1December23:00SGT: October JOLTS and scheduled November manufacturing release. Separate observation periods, revisions and demand/pricing components; no outcome yet.",
+        "due_at": "2026-12-01T15:00:00Z",
+        "confirms": "Original and permitted figures plus independent context establish a coherent demand/inflation reading.",
+        "contradicts": "Missing access, revisions or opposing components defeat headline-only inference.",
+        "source_ids": [
+          "bls",
+          "ism-oct"
+        ]
+      },
+      {
+        "signal": "Marvell Q3 FY2027 call starts1December13:30PST /2December05:30SGT, after the results release. It is a call time, not an asserted release minute or completed remarks.",
+        "due_at": "2026-12-01T21:30:00Z",
+        "confirms": "Original results, GAAP/non-GAAP reconciliation and dated call material establish what changed.",
+        "contradicts": "Calendar expectations or unverified commentary remain.",
+        "source_ids": [
+          "marvell"
+        ]
+      },
+      {
+        "signal": "Existing US post-close review2December06:00SGT, for New York session1December: verify final cash observations and material original updates; use the single existing close key.",
+        "due_at": "2026-12-01T22:00:00Z",
+        "confirms": "Final as-of prices/breadth and issuer updates agree with their stated scope.",
+        "contradicts": "Only intraday, corrected or incomplete data remain; do not infer a final print.",
+        "source_ids": [
+          "nyse",
+          "hutlease",
+          "marvell"
+        ]
+      },
+      {
+        "signal": "4December November Employment Situation08:30EST/21:30SGT: verify the actual release and revisions.",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Payrolls, wages, participation and unemployment jointly support the interpretation.",
+        "contradicts": "Cross-survey divergence or revisions weaken headline-only conclusions.",
+        "source_ids": [
+          "bls"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-01T13:07:24Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-12-01",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE normal cash anchor; individual halts and opening prints not certified",
+          "status": "verified-session",
+          "source_ids": [
+            "nyse"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Current US pre-open risk appetite DATA INCOMPLETE; fresh issuer evidence is not a broad-market verdict.",
+        "indicators": "Earlier futures report versions differ in their as-of clocks. No blended current quote, full breadth/turnover or synchronized funding panel is used. Last completed US session is30November; issuer operating news has separate reference periods.",
+        "source_ids": [
+          "premarket",
+          "ap",
+          "fx"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Original NVIDIA/Cerebras integration and agent-tool announcements are verified; current sector breadth/valuation and realized customer economics are not.",
+          "implication": "Software/rack/network integration can alter demand, but HBM, foundry/advanced packaging, racks, networking, grid/power, cooling and generation still need independent delivery and cash confirmation.",
+          "watchpoint": "Check workload economics and Marvell’s original results; retain financing/overbuild risks.",
+          "source_ids": [
+            "nv-cerebras",
+            "nv-agents",
+            "marvell"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "Agent governance and enterprise integration are issuer announcements; no complete current media/telecom price-volume or demand panel.",
+          "implication": "Adoption claims do not establish service revenue, subscribers or verified security efficacy.",
+          "watchpoint": "Require actual paid deployments and original service/financial disclosures.",
+          "source_ids": [
+            "nv-agents"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "NIO’s November units and January–November growth are verified; current sector breadth, pricing and margins remain incomplete.",
+          "implication": "Annual-to-date delivery growth is not November growth or a cash/profit finding.",
+          "watchpoint": "Verify model mix, realised selling prices and collections.",
+          "source_ids": [
+            "nio",
+            "nio-hkex"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "Edgewell’s new deck repeats the earlier FY2027 outlook and uses continuing operations/non-GAAP measures.",
+          "implication": "A reposted presentation is not an earnings surprise, guidance raise or sector-wide consumption measure.",
+          "watchpoint": "Review actual units, GAAP reconciliation, advertising and restructuring cash.",
+          "source_ids": [
+            "epc8k",
+            "epcdeck"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "Hut8 cites existing utility capacity for a planned AI conversion; a complete current energy-price or generation-delivery panel is absent.",
+          "implication": "Utility MW does not equal completed IT load or a new generation order.",
+          "watchpoint": "Check commissioning, supply contracts, constraints and actual electricity cost.",
+          "source_ids": [
+            "hutlease"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "No synchronized bank/credit/yield panel; project-level funding intentions are not committed financing.",
+          "implication": "Gross nominal lease value cannot determine debt coverage or financing availability.",
+          "watchpoint": "Require actual funding terms, collateral, reserves and debt service.",
+          "source_ids": [
+            "hutlease",
+            "hut8k"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "Oscar plans a conference update/reaffirmation; actual remarks and sector-wide fundamentals/valuation remain unverified.",
+          "implication": "A plan to repeat guidance does not prove a better loss ratio or health-care demand.",
+          "watchpoint": "Verify original remarks and the basis of any guidance change.",
+          "source_ids": [
+            "oscr8k"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "AI site conversion and rack integration provide specific execution leads; current broad industrial orders/returns are incomplete.",
+          "implication": "A target construction date is not a completed asset or booked supplier cash.",
+          "watchpoint": "Verify permits, delivery milestones, costs and commissioning.",
+          "source_ids": [
+            "hutlease",
+            "nv-cerebras"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No synchronized materials prices, volumes or issuer margin panel is verified.",
+          "implication": "Infrastructure plans alone cannot establish incremental material orders or realized pricing.",
+          "watchpoint": "Require original supplier volumes, inventory and cash evidence.",
+          "source_ids": [
+            "hutlease"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Hut8 lease and transition obligations are verified disclosures; the issuer is not thereby a direct-REIT screen pass.",
+          "implication": "Forward non-GAAP average NOI is distinct from current rent, consolidated operating income, free cash flow and a present-value asset valuation.",
+          "watchpoint": "Verify capex, lease commencement, tenant performance and transition/financing costs.",
+          "source_ids": [
+            "hutlease",
+            "hut8k"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "Existing power capacity supports a target build, but no complete regulated-return, tariff or utility cash panel is verified.",
+          "implication": "A site-specific lease does not prove a grid connection upgrade, generation revenue or utility-sector return.",
+          "watchpoint": "Check actual energization, IT commissioning, offtake and funding.",
+          "source_ids": [
+            "hutlease"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "NVIDIA/Cerebras integration and NIO deliveries present specific cross-border operating tests; no whole-Asia demand or flow conclusion follows.",
+          "trigger": "Original supplier/customer records establish actual paid deployment, volumes and cash.",
+          "invalidation": "Integration delays, mix effects or weak cash conversion keep the story issuer-specific.",
+          "source_ids": [
+            "nv-cerebras",
+            "nio"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Regional suppliers, data infrastructure and finance face conditional transmission; accepted Singapore147 and Asia148/evening149 are reused.",
+          "trigger": "Dated Singapore orders, local funding and delivered infrastructure establish material consequences.",
+          "invalidation": "No verified local operating effect or offsetting costs/funding.",
+          "source_ids": [
+            "nv-cerebras",
+            "hutlease",
+            "nio"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Earlier verified euro-area disinflation remains separate from these US issuer announcements; no current European cash reaction is attributed.",
+          "trigger": "Original European demand/financing evidence independently confirms a channel.",
+          "invalidation": "Local spreads, exposure mix or cash conversion offset the narrative.",
+          "source_ids": [
+            "eaflash",
+            "hutlease"
+          ]
+        }
+      ]
+    }
   }
 ]
