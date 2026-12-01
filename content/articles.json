@@ -72663,5 +72663,477 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-02-asia-open",
+    "title": "Asia pre-open: equipment imports, supplier cash and the next demand tests",
+    "summary": "Tokyo’s verified cash anchor opens at 09:00 JST / 08:00 SGT. Overnight US cash gains and Marvell’s reported results are dated context, not Asian opening prices. Australia’s original September-quarter trade release links a wider current-account deficit to data-centre equipment and travel imports; today’s GDP and Japan’s monetary-base/loan-rate releases remain upcoming. Regional prices, breadth and funding remain incomplete.",
+    "channel": "markets",
+    "regions": [
+      "asia"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-01T22:58:52Z",
+    "updated_at": "2026-12-01T22:58:52Z",
+    "cutoff_at": "2026-12-01T22:58:52Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "jpx",
+        "title": "Official2026holidaycalendar;2December not a listed holiday",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
+        "type": "primary",
+        "published_at": "2026-12-01T22:56:05Z",
+        "accessed_at": "2026-12-01T22:56:05Z"
+      },
+      {
+        "id": "jpxhours",
+        "title": "Official domestic-equity cash and order-acceptance hours; undated page checked",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html",
+        "type": "primary",
+        "published_at": "2026-12-01T22:56:05Z",
+        "accessed_at": "2026-12-01T22:56:05Z"
+      },
+      {
+        "id": "bojcal",
+        "title": "Release schedule updated27November;2December monetary base and contract loan rates08:50JST",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/calendar/",
+        "type": "primary",
+        "published_at": "2026-11-27",
+        "accessed_at": "2026-12-01T22:56:30Z"
+      },
+      {
+        "id": "abscal",
+        "title": "September2026nationalaccounts scheduled2December11:30AEDT",
+        "publisher": "Australian Bureau of Statistics",
+        "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product",
+        "type": "primary",
+        "published_at": "2026-12-01T22:56:30Z",
+        "accessed_at": "2026-12-01T22:56:30Z"
+      },
+      {
+        "id": "abs",
+        "title": "Original1DecemberSeptember-quarterbalance-of-payments mediarelease; directHTTP200fullbody",
+        "publisher": "Australian Bureau of Statistics",
+        "url": "https://www.abs.gov.au/media-centre/media-releases/overseas-travel-and-data-centre-imports-widen-trade-deficit",
+        "type": "primary",
+        "published_at": "2026-12-01T00:30:00Z",
+        "accessed_at": "2026-12-01T22:56:57Z"
+      },
+      {
+        "id": "ap",
+        "title": "1 December final index table; original page metadata published21:21:14UTC; full dated closing body read directly",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/75aba9fb5759b3e8046092cf4f69f3f3",
+        "type": "secondary",
+        "published_at": "2026-12-01T21:21:14Z",
+        "accessed_at": "2026-12-01T22:04:54Z"
+      },
+      {
+        "id": "mrvl",
+        "title": "Original1December fiscalQ3results PDF, tables, non-GAAP discussion and Lumentum update",
+        "publisher": "Marvell Technology",
+        "url": "https://investor.marvell.com/_assets/_31e263373cb81aaa44b876594988ce59/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T22:04:46Z"
+      },
+      {
+        "id": "nvda",
+        "title": "Original 1 December multiyear Cerebras/NVIDIA collaboration; issuer claims and roadmap, not independently audited performance",
+        "publisher": "NVIDIA / Cerebras Systems",
+        "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T13:01:28Z"
+      },
+      {
+        "id": "nio",
+        "title": "Original 1 December November delivery update; units, not revenue or profit",
+        "publisher": "NIO Inc.",
+        "url": "https://www.nio.com/news/20261201001",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T13:01:33Z"
+      },
+      {
+        "id": "hut",
+        "title": "Hut 8 original Exhibit99.1: lease terms, forecast NOI, funding intentions and limitations",
+        "publisher": "Hut 8 Corp. / SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T13:02:30Z"
+      },
+      {
+        "id": "jolts",
+        "title": "October2026JOLTS released1December10:00EST; fresh original read",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
+        "type": "primary",
+        "published_at": "2026-12-01T15:00:00Z",
+        "accessed_at": "2026-12-01T22:04:56Z"
+      },
+      {
+        "id": "bls",
+        "title": "December release calendar; scheduled data are not results",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-01T22:04:56Z"
+      },
+      {
+        "id": "eia",
+        "title": "Official Wednesday10:30Eastern petroleum schedule and exceptions; undated page checked",
+        "publisher": "US Energy Information Administration",
+        "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
+        "type": "primary",
+        "published_at": "2026-12-01T22:04:56Z",
+        "accessed_at": "2026-12-01T22:04:56Z"
+      },
+      {
+        "id": "fx",
+        "title": "1 December ECB reference XML; dated references, not executable quotes or equity fixing",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-01T17:07:13Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "The Asia desk date is2December2026. JPX’s official2026holidaycalendar lists no closure for this Wednesday, and its domestic-equity morning cash session begins09:00JST/08:00SGT. Order acceptance from08:00JST is not the cash open. Existing Asia Telegram target07:00SGT expires at08:00SGT; Japan has no daylight saving. LondonGMT and NewYorkEST are independently applied to the dated overseas sessions. Tokyo is the verified anchor; all regional venues, security-specific halts and opening auctions are not comprehensively certified. No Asian cash opening print is asserted before the open.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx",
+          "jpxhours"
+        ]
+      },
+      {
+        "text": "ABS’s original1December release reports a seasonally adjusted September-quarter current-account deficit ofA$37.7B. It links the trade-balance decline to an84.2% rise in Automated Data Processing equipment imports, led by data centres, and a16.9% rise in travel services. ABS estimates that net trade will subtract0.9percentage points from September-quarter GDP growth. This is a component contribution, not a negative GDP-growth result or a currency forecast. Imported investment equipment and outward travel have different implications; no named listed supplier, margin or realised return is established.",
+        "kind": "fact",
+        "source_ids": [
+          "abs"
+        ]
+      },
+      {
+        "text": "Verified upcoming clocks: BOJ schedules NovemberMonetaryBase and OctoberAverageContractInterestRates on2December08:50JST/07:50SGT. They are statistics, not a scheduled interest-rate decision; no unreleased value is assumed. ABS schedules September-quarter national accounts2December11:30AEDT/08:30SGT, after Tokyo cash opens. Its older June-quarter latest-release page must not be presented as the new September result. Schedules remain subject to change.",
+        "kind": "fact",
+        "source_ids": [
+          "bojcal",
+          "abscal"
+        ]
+      },
+      {
+        "text": "Carried US1Decembercash finals remain explicitly dated: S&P5007,404.20, Dow50,935.33, NasdaqComposite24,800.05 and Russell2000 2,766.06. The original APclosingbody was read at22:04:54UTC in the prior USwindow, not reobserved as Asian futures or current flows. Current Asian futures, breadth, turnover, funding and synchronized valuation inputs were not verified. Neither overseas benchmark gains nor headline counts establish local sentiment or an opening direction.",
+        "kind": "fact",
+        "source_ids": [
+          "ap",
+          "jpxhours"
+        ]
+      },
+      {
+        "text": "The prior reviewed Marvell original supplies fiscalQ3reported revenue and operatingcash alongside prospective guidance and a mergergoal; it is distinct from an independent Asian supplier order or end-user investment return. Earlier NVIDIA/Cerebras integration statements, NIO delivery counts and Hut8 lease/funding terms keep their original access clocks. No newly completed call transcript, transaction, infrastructure delivery, profitability or local market reaction is inferred. ECB1Decemberreferences are dated official context, not executable current Asian FX.",
+        "kind": "fact",
+        "source_ids": [
+          "mrvl",
+          "nvda",
+          "nio",
+          "hut",
+          "fx"
+        ]
+      },
+      {
+        "text": "All five independent screening lanes—US, Singapore, global ex-US/ex-Singapore, direct listed REITs/property trusts and funds/ETFs—remain DATA INCOMPLETE. No current confirmed private holdings/risk inputs, core-screen pass, high-conviction score, action label or trade. Market-image attachment unavailable. The accepted USclose152 and other receipts are reused. The2December08:00canonical daily edition remains separately due, with normal SGX opening Telegram inside that digest.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx",
+          "ap"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: equipment imports can document infrastructure investment while reducing the net-trade contribution to measured growth.",
+        "transmission": "Compare capital formation, subsequent capacity utilisation and customer cash returns with imported equipment, rather than treating imports as either proof of failure or proof of profitable AI demand.",
+        "confidence": "inference",
+        "alternatives": "Timing, inventory, imported content and travel flows can affect quarterly aggregates; the same national balance can coexist with very different company outcomes.",
+        "source_ids": [
+          "abs",
+          "abscal"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: overseas supplier results and domestic financing statistics provide complementary but incomplete tests for Asian transmission.",
+        "transmission": "Require local orders, delivery, margins, loan costs and cash collection before translating the overnight benchmark move into regional earnings.",
+        "confidence": "inference",
+        "alternatives": "Currencies, hedges, customer mix and financing can offset foreign demand; a monetary-base stock is not itself a new policy rate or bank-lending impulse.",
+        "source_ids": [
+          "mrvl",
+          "bojcal",
+          "nvda"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Investment converts into use — conditional",
+        "outcome": "Infrastructure deployment supports customer activity and supplier cash beyond equipment purchase.",
+        "trigger": "Original company disclosures confirm commissioning, utilisation, collections and sustainable margins.",
+        "invalidation": "Idle capacity, inventory accumulation or funding strain blocks conversion.",
+        "horizon": "2December national accounts and subsequent dated issuer disclosures",
+        "source_ids": [
+          "abs",
+          "abscal",
+          "mrvl"
+        ]
+      },
+      {
+        "name": "Financing and composition dominate — conditional",
+        "outcome": "Aggregate investment and benchmark gains fail to translate into broad regional cash performance.",
+        "trigger": "Local funding, margins or household demand diverge from the investment narrative.",
+        "invalidation": "Independent demand, cash and financing evidence broadens across issuers.",
+        "horizon": "Today’s Japanese statistics and next comparable regional cash observations",
+        "source_ids": [
+          "bojcal",
+          "abs",
+          "jolts"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "2December08:50JST/07:50SGT BOJ monetary-base and average-contract-loan-rate releases: check original values and reference periods; no rate decision is assumed.",
+        "due_at": "2026-12-01T23:50:00Z",
+        "confirms": "Comparable dated financing evidence clarifies a stated funding channel.",
+        "contradicts": "Definitions, revisions or local costs undermine a simple liquidity interpretation.",
+        "source_ids": [
+          "bojcal"
+        ]
+      },
+      {
+        "signal": "2December11:30AEDT/08:30SGT September-quarter Australian national accounts: distinguish GDP growth, investment and the net-trade contribution.",
+        "due_at": "2026-12-02T00:30:00Z",
+        "confirms": "Original component tables clarify how investment and domestic demand offset or amplify net trade.",
+        "contradicts": "Revisions or composition invalidate an inference from the earlier trade release.",
+        "source_ids": [
+          "abscal",
+          "abs"
+        ]
+      },
+      {
+        "signal": "2December08:00SGT canonical daily edition and Singapore opening context: reconcile accepted Asia and US receipts, retain actual fresh source clocks.",
+        "due_at": "2026-12-02T00:00:00Z",
+        "confirms": "Verified local issuers and dated markets establish material Singapore transmission.",
+        "contradicts": "Missing local confirmation leaves conditional channels and explicit gaps.",
+        "source_ids": [
+          "jpx",
+          "mrvl",
+          "fx"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-01T22:58:52Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "asia",
+      "session_date": "2026-12-02",
+      "calendar_status": "partial",
+      "exchanges": [
+        {
+          "name": "Tokyo cash-open anchor verified; other regional venues and individual halts incomplete",
+          "status": "verified-session",
+          "source_ids": [
+            "jpx",
+            "jpxhours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Overnight benchmark gains are dated context; current Asian cash risk appetite is not yet observable.",
+        "indicators": "No verified current regional price/breadth/turnover panel. Investment imports and issuer revenue are operating evidence, not flow direction or opening-price proxies.",
+        "source_ids": [
+          "ap",
+          "abs",
+          "jpxhours"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Marvell’s earlier results and ABS equipment-import evidence are available; no new Asian opening return/order/cash panel.",
+          "implication": "Equipment purchases differ from end-user returns and independent local supplier cash.",
+          "watchpoint": "Verify named issuer orders, deliveries, working capital and customer utilisation.",
+          "source_ids": [
+            "mrvl",
+            "abs",
+            "nvda"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No new regional telecom/media/advertising or opening-basket evidence.",
+          "implication": "Data-centre investment does not establish subscriber or platform monetisation.",
+          "watchpoint": "Check retention, paid use, advertising and capex-to-cash conversion.",
+          "source_ids": [
+            "abs",
+            "nvda"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "ABS reports increased outward travel services; earlier NIO units remain dated context, not today’s Asia basket.",
+          "implication": "A national travel import aggregate and vehicle units do not establish issuer pricing or margins.",
+          "watchpoint": "Require actual local volumes, selling prices and customer cash evidence.",
+          "source_ids": [
+            "abs",
+            "nio"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "Current local units, pricing, earnings revisions and opening breadth are unavailable.",
+          "implication": "Overseas benchmarks cannot prove defensive leadership or household resilience.",
+          "watchpoint": "Compare actual volumes, input costs and cash margins.",
+          "source_ids": [
+            "jolts"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "ABS links earlier LNG export and fuel-import patterns to quarterly trade; current Asian energy prices and physical disruptions unverified.",
+          "implication": "A quarterly trade composition cannot establish today’s producer realised prices or supply shock.",
+          "watchpoint": "Require dated settlements, physical volumes, hedges and original issuer cash evidence.",
+          "source_ids": [
+            "abs",
+            "eia"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "BOJ contract loan rates are scheduled; current funding spreads, bank margins and opening bank basket incomplete.",
+          "implication": "Monetary-base and loan-rate statistics have different definitions and do not themselves establish a policy decision.",
+          "watchpoint": "Read reference periods, deposit costs, credit demand and asset quality together.",
+          "source_ids": [
+            "bojcal"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No new verified Asian trial, reimbursement, regulatory decision or sector opening panel.",
+          "implication": "No healthcare defensive leadership or catalyst is inferred from US benchmark gains.",
+          "watchpoint": "Require original regulator/issuer evidence and appropriate valuation inputs.",
+          "source_ids": [
+            "jpx"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Equipment imports are aggregate activity; named Asian backlog conversion, cancellations and opening return panel are absent.",
+          "implication": "Imported hardware is not a direct order allocation or realised industrial margin.",
+          "watchpoint": "Test commissioning, deliveries, logistics costs and receipts.",
+          "source_ids": [
+            "abs",
+            "mrvl"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No matched current metals prices, shipments or regional margin panel.",
+          "implication": "Infrastructure-import values do not prove a particular materials supplier’s volume or pricing power.",
+          "watchpoint": "Verify actual commodity settlements, inventories and realised issuer prices.",
+          "source_ids": [
+            "abs"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Earlier Hut8 lease expectations are company-specific; local occupancy, trust debt costs and cash-price panel incomplete.",
+          "implication": "Infrastructure plans and national investment aggregates do not prove a listed-REIT recovery.",
+          "watchpoint": "Require signed financing, rent collection, tenant conditions and occupancy evidence.",
+          "source_ids": [
+            "hut",
+            "bojcal"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No current regional power curve, new regulated-return decision or verified commissioning panel.",
+          "implication": "Imported equipment does not certify energised capacity, grid access or utility cash returns.",
+          "watchpoint": "Check connection dates, power/cooling delivery, funding and contracted revenue.",
+          "source_ids": [
+            "abs",
+            "hut"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "singapore",
+          "scenario": "Regional infrastructure and financing may affect local suppliers, banks, logistics and REITs; no Singapore cash print is observed yet.",
+          "trigger": "Original local orders, financing terms and actual cash evidence confirm transmission.",
+          "invalidation": "Hedges, contract timing or domestic demand offset the channel.",
+          "source_ids": [
+            "abs",
+            "mrvl",
+            "bojcal"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Asian investment and funding evidence may affect European suppliers and exporters at the later London session.",
+          "trigger": "Named issuer demand and comparable dated financing evidence corroborate the channel.",
+          "invalidation": "Aggregate imports cannot be mapped to a supplier or regional demand diverges.",
+          "source_ids": [
+            "abs",
+            "mrvl"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Accepted USclose152 remains the prior cash baseline; Asian customer evidence can test infrastructure assumptions without another US message.",
+          "trigger": "Independent local utilisation, deliveries and cash conversion agree with supplier expectations.",
+          "invalidation": "Financing, inventory or customer economics diverge.",
+          "source_ids": [
+            "mrvl",
+            "abs",
+            "ap"
+          ]
+        }
+      ],
+      "telegram_clock": {
+        "cash_at": "2026-12-02T00:00:00Z",
+        "source_id": "jpxhours"
+      }
+    }
   }
 ]
