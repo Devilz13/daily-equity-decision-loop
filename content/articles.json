@@ -76239,5 +76239,428 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-02-europe-close",
+    "title": "London post-close: retail growth, fleet adjustments and dated FX",
+    "summary": "London’s regular cash session ended at 16:30 GMT / 00:30 SGT. Inditex’s nine-month release separates reported and constant-currency sales; ZIGUP’s interim results distinguish reported and underlying profits while net debt rises. Fresh ECB references carry 2 December. Final European index prices, breadth and complete sector returns remain unverified; all five market lanes are DATA INCOMPLETE. Earlier accepted alerts are reused. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "europe",
+      "global",
+      "asia",
+      "singapore",
+      "us"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-02T17:04:55Z",
+    "updated_at": "2026-12-02T17:04:55Z",
+    "cutoff_at": "2026-12-02T17:04:55Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "lse",
+        "title": "Official business-day calendar; no 2 December holiday/half-day listed",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T17:04:55Z"
+      },
+      {
+        "id": "lsehours",
+        "title": "Main Market 08:00–16:30 London hours remain separate from planned LSE 24",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/press-releases/2026/london-stock-exchange-launch-lse-24",
+        "type": "primary",
+        "published_at": "2026-07-21",
+        "accessed_at": "2026-12-02T17:04:55Z"
+      },
+      {
+        "id": "inditex",
+        "title": "Original nine-month results PDF; 1 February–31 October 2026, unaudited financial statements",
+        "publisher": "Inditex",
+        "url": "https://www.inditex.com/itxcomweb/api/media/dc5a36e7-f7c3-49df-bde8-251c98e0ab74/INDITEX9M2026Results.pdf",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T17:04:55Z"
+      },
+      {
+        "id": "zigup",
+        "title": "Original public RNS 4909F PDF; half year ended 31 October 2026",
+        "publisher": "ZIGUP plc",
+        "url": "https://zigup.com/?export_rns_pdf=7310",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T17:04:55Z"
+      },
+      {
+        "id": "fx",
+        "title": "2 December ECB reference XML; direct HTTP 200, not executable close fixing",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T17:03:13Z"
+      },
+      {
+        "id": "eurostat",
+        "title": "November flash HICP; extracted 1 December, planned update 17 December",
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Inflation_in_the_euro_area",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-02T07:07:15Z"
+      },
+      {
+        "id": "crm",
+        "title": "Original 10 November announcement:2 December after-close results and 17:00 EST webcast, still future",
+        "publisher": "Salesforce",
+        "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/",
+        "published_at": "2026-11-10",
+        "accessed_at": "2026-12-02T13:08:25Z",
+        "type": "primary"
+      },
+      {
+        "id": "bls",
+        "title": "Original December BLS calendar freshly rechecked; scheduled data are not results",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-02T13:08:25Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "The desk-local session date is 2 December, published on 3 December in Singapore. The LSE calendar lists no holiday or half-day for this date; Main Market cash hours remain 08:00–16:30 GMT. Cash end is 00:30 SGT, the guarded close-summary target 01:30 SGT and expiry 02:30 SGT. Independent London GMT and New York EST apply. Other European venues, security halts, auctions and the final tape are not comprehensively verified. Planned LSE 24 does not replace Main Market hours.",
+        "kind": "fact",
+        "source_ids": [
+          "lse",
+          "lsehours"
+        ]
+      },
+      {
+        "text": "Inditex’s 2 December release covers 1 February–31 October 2026. Unaudited net sales are €30,525 million; reported sales growth is 8.4%, versus 9.3% at constant currency. Net profit is €4,982 million. Its defined net financial cash balance is €11,517 million, not period cash flow or a measure subtracting all lease liabilities. Management attributes higher transport costs to Middle East disruption. The 8% constant-currency sales increase covers 1–28 November, not the entire fourth quarter or realised profit. Outlook remains prospective.",
+        "kind": "fact",
+        "source_ids": [
+          "inditex"
+        ]
+      },
+      {
+        "text": "ZIGUP’s public 2 December RNS 4909F PDF covers the six months ended 31 October 2026. Reported revenue is £959.3 million versus underlying £870.2 million; the latter excludes vehicle sales revenue. Reported pre-tax profit is £69.9 million versus underlying £84.6 million, with adjustments requiring the issuer reconciliation. Net debt is £1,052 million versus £999 million at FY2026 year-end. These are different accounting measures and balance dates; the forward profit upgrade is not a completed full-year result or cash receipt.",
+        "kind": "fact",
+        "source_ids": [
+          "zigup"
+        ]
+      },
+      {
+        "text": "The fresh direct ECB XML carries 2 December: per euro USD 1.0856, GBP 0.83385, JPY 175.17 and SGD 1.4055. This supersedes the earlier 1 December reference context. These are dated official references, not executable quotes, a synchronized equity-close FX fixing or evidence that a particular announcement caused a currency move.",
+        "kind": "fact",
+        "source_ids": [
+          "fx"
+        ]
+      },
+      {
+        "text": "Eurostat’s 1 December November flash HICP remains dated context: 3.7% annually versus October 4.0%, with a planned 17 December update. Salesforce results are still scheduled after the ongoing 2 December US cash session, with its webcast at 17:00 EST / 3 December 06:00 SGT. BLS November Employment Situation is scheduled for 4 December 08:30 EST / 21:30 SGT. Neither a future calendar entry nor an earlier survey establishes a released outcome or policy decision.",
+        "kind": "fact",
+        "source_ids": [
+          "eurostat",
+          "crm",
+          "bls"
+        ]
+      },
+      {
+        "text": "No reproducible final European index, breadth, turnover or all-eleven-sector return panel is established. Discovery quotes stamped 08:07/09:50 GMT and other pre-close figures are not used as finals. Current yields, credit, volatility and commodity settlements are incomplete. Issuer results and FX references do not establish broad investor sentiment or the cause of a market move.",
+        "kind": "fact",
+        "source_ids": [
+          "lsehours",
+          "fx"
+        ]
+      },
+      {
+        "text": "US, Singapore, global ex-US/ex-Singapore, direct listed REITs/property trusts and funds/ETFs remain five independent DATA INCOMPLETE lanes. No verified current private holdings/risk inputs support action labels or targets. No completed core-screen pass, conviction score or trade follows. Issue 078 and accepted US pre-open 159, Asia close 157 and evening 158 are reused. Market-image attachment unavailable; the 3 December daily edition is due at 08:00 SGT.",
+        "kind": "fact",
+        "source_ids": [
+          "lse",
+          "fx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: sales growth needs a separate cash-and-cost test.",
+        "transmission": "Compare collections, inventory, transport exposure and lease commitments before assessing sustainable margins.",
+        "confidence": "inference",
+        "alternatives": "Mix, working-capital timing, logistics and currency translation can offset demand strength; no price causation is measured.",
+        "source_ids": [
+          "inditex",
+          "fx"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: adjusted fleet earnings need financing and replacement-investment checks.",
+        "transmission": "Reconcile disposal economics, depreciation, debt and actual operating cash before extrapolating profitability.",
+        "confidence": "inference",
+        "alternatives": "Vehicle values, funding costs, growth investment and accounting adjustments may change the comparison.",
+        "source_ids": [
+          "zigup"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: dated macro and reference FX provide exposure context, not a financing conclusion.",
+        "transmission": "Test actual issuer hedges, debt terms and local orders against the relevant period.",
+        "confidence": "inference",
+        "alternatives": "Contract resets, domestic demand and credit risk can dominate a macro headline; no observed policy change is established.",
+        "source_ids": [
+          "eurostat",
+          "fx",
+          "bls"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Operations corroborate demand — conditional",
+        "outcome": "Issuer-level uncertainty narrows when operating evidence agrees.",
+        "trigger": "Comparable deliveries, collections and margins support the reported sales picture.",
+        "invalidation": "Weak collections, discounting or cost escalation contradict the demand interpretation.",
+        "horizon": "Next original issuer disclosures and 3 December daily review",
+        "source_ids": [
+          "inditex",
+          "zigup"
+        ]
+      },
+      {
+        "name": "Funding offsets operating progress — conditional",
+        "outcome": "Financing or capital needs constrain the benefit to shareholders.",
+        "trigger": "Debt costs and replacement investment consume operating improvements.",
+        "invalidation": "Verified cash coverage and durable financing offset the pressure.",
+        "horizon": "Next cash, debt and financing disclosures",
+        "source_ids": [
+          "zigup",
+          "fx"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "3 December 06:00 SGT US post-close review / 2 December 17:00 EST Salesforce webcast: distinguish final cash prices, after-hours results and call evidence.",
+        "due_at": "2026-12-02T22:00:00Z",
+        "confirms": "Dated final market data and original disclosures permit comparison.",
+        "contradicts": "Intraday prices, expectations or a scheduled call are substituted for outcomes.",
+        "source_ids": [
+          "crm",
+          "lsehours"
+        ]
+      },
+      {
+        "signal": "3 December 08:00 SGT daily edition: reconcile this report and its existing receipt; check fresh Asia/Singapore transmission.",
+        "due_at": "2026-12-03T00:00:00Z",
+        "confirms": "Local issuer orders, costs, funding or cash establish material exposure.",
+        "contradicts": "An overseas result is treated as automatic local earnings.",
+        "source_ids": [
+          "fx",
+          "inditex"
+        ]
+      },
+      {
+        "signal": "4 December 21:30 SGT / 08:30 EST November Employment Situation: compare revisions, wages and hours.",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Comparable labour and issuer evidence corroborate demand/funding interpretation.",
+        "contradicts": "A single release is called a monetary-policy decision.",
+        "source_ids": [
+          "bls"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-02T17:04:55Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-12-02",
+      "calendar_status": "partial",
+      "exchanges": [
+        {
+          "name": "LSE Main Market regular cash-close anchor; other venues, halts and final tape incomplete",
+          "status": "verified-session",
+          "source_ids": [
+            "lse",
+            "lsehours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Closing risk appetite DATA INCOMPLETE; issuer contrasts do not establish broad equity leadership.",
+        "indicators": "No synchronized final equity return, breadth, turnover, sector, volatility or funding panel. Original issuer disclosures and dated FX references are context.",
+        "source_ids": [
+          "lsehours",
+          "fx",
+          "inditex",
+          "zigup"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No verified final European technology return, current order or capex-cash panel.",
+          "implication": "AI spending narratives do not establish European supplier returns.",
+          "watchpoint": "Require deliveries, customer use and collections.",
+          "source_ids": [
+            "lsehours"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "Final telecom/media performance and current advertising/subscriber cash remain incomplete.",
+          "implication": "Retail demand is not communications revenue.",
+          "watchpoint": "Check actual subscribers, pricing, retention and cash.",
+          "source_ids": [
+            "lse"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Inditex provides a dated issuer observation; full sector returns are missing.",
+          "implication": "One retailer cannot represent the entire consumer sector.",
+          "watchpoint": "Test collections, costs and demand persistence.",
+          "source_ids": [
+            "inditex"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No current complete staples price, volume, input-cost or margin panel.",
+          "implication": "Earlier regional inflation is not issuer pricing power.",
+          "watchpoint": "Compare units, realised pricing and cash margins.",
+          "source_ids": [
+            "eurostat"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "Current settlements, physical flows and final energy sector returns are incomplete.",
+          "implication": "A transport-cost statement is not an independent shortage or oil-price measure.",
+          "watchpoint": "Verify actual shipments, production, hedges and realised prices.",
+          "source_ids": [
+            "lsehours"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Deposits, credit losses, funding spreads and final bank breadth remain incomplete.",
+          "implication": "Reference FX and future labour data are not funding terms.",
+          "watchpoint": "Require actual lending, funding and provisions.",
+          "source_ids": [
+            "fx"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No complete final sector return, trial, reimbursement or cash panel.",
+          "implication": "Defensive classification is not clinical or financing evidence.",
+          "watchpoint": "Check original decisions, financing and commercial cash.",
+          "source_ids": [
+            "lse"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "ZIGUP supplies interim evidence; broad industrial returns remain missing.",
+          "implication": "Underlying and reported measures need reconciliation.",
+          "watchpoint": "Check debt, asset replacement and collections.",
+          "source_ids": [
+            "zigup"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "Current metals settlements, utilisation, volumes and issuer margins are incomplete.",
+          "implication": "Consumer demand cannot certify commodity producer cash.",
+          "watchpoint": "Require inventories, shipments and realised prices.",
+          "source_ids": [
+            "lsehours"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct property/trust leases, occupancy, valuation and refinancing remain incomplete.",
+          "implication": "No verified new property-trust conclusion follows from a homebuilder headline.",
+          "watchpoint": "Check signed leases, debt maturities and distributions separately.",
+          "source_ids": [
+            "fx"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No new verified tariff, commissioning, connection or final utility-return panel.",
+          "implication": "Expected demand needs funded access and permitted cost recovery.",
+          "watchpoint": "Check regulators, financing and operational delivery.",
+          "source_ids": [
+            "lsehours"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "European demand and transport exposures may affect suppliers, conditional on named contracts and actual local evidence.",
+          "trigger": "Original local orders, deliveries and collections corroborate exposure.",
+          "invalidation": "Different customer mix, timing, hedges or domestic conditions offset it.",
+          "source_ids": [
+            "inditex",
+            "fx"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Local banks, logistics and property trusts require distinct cash and funding tests; no direct earnings or distribution change is established.",
+          "trigger": "Segment disclosures and signed funding or customer contracts confirm material exposure.",
+          "invalidation": "Hedges, lack of exposure or domestic demand weaken transmission.",
+          "source_ids": [
+            "fx",
+            "lsehours"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "The US session remains open at the cutoff; this is not a US closing result or an after-hours earnings conclusion.",
+          "trigger": "Existing US post-close research verifies final cash prices and subsequent original releases.",
+          "invalidation": "Current intraday or stale figures cannot establish the later session outcome.",
+          "source_ids": [
+            "crm",
+            "bls"
+          ]
+        }
+      ],
+      "telegram_clock": {
+        "cash_at": "2026-12-02T16:30:00Z",
+        "source_id": "lsehours"
+      }
+    }
   }
 ]
