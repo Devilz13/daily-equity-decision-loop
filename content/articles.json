@@ -74147,5 +74147,466 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-02-singapore-close",
+    "title": "Singapore close: reported airline funding and incomplete cash confirmation",
+    "summary": "Singapore’s normal Trade at Close ended at 17:16 SGT; the guarded briefing target is 18:16. SIA’s reported Air India funding plan raises a cash-allocation question, with the original filing and completed payment still unverified here. Current final STI, breadth, turnover and sector returns are not reproducible from permitted sources checked. All five market lanes remain DATA INCOMPLETE. London receipt 155 and daily digest 154 are reused. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "singapore",
+      "asia",
+      "europe",
+      "us",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-02T09:59:16Z",
+    "updated_at": "2026-12-02T09:59:16Z",
+    "cutoff_at": "2026-12-02T09:59:16Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgxrules",
+        "title": "Undated official normal-day phases checked today; Trade at Close ends 17:16 SGT",
+        "publisher": "SGX",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notices-1",
+        "published_at": "2026-12-02T09:59:16Z",
+        "accessed_at": "2026-12-02T09:59:16Z",
+        "type": "primary"
+      },
+      {
+        "id": "sgholiday",
+        "title": "Official 2026 public holidays; no 2 December holiday",
+        "publisher": "Ministry of Manpower Singapore",
+        "url": "https://www.mom.gov.sg/employment-practices/public-holidays",
+        "published_at": "2026-06-19",
+        "accessed_at": "2026-12-02T09:59:16Z",
+        "type": "primary"
+      },
+      {
+        "id": "sgxhome",
+        "title": "Public homepage gives unsupported-browser shell, without a reproducible current final-price panel",
+        "publisher": "SGX",
+        "url": "https://www.sgx.com/",
+        "published_at": "2026-12-02T09:59:16Z",
+        "accessed_at": "2026-12-02T09:59:16Z",
+        "type": "primary"
+      },
+      {
+        "id": "siareport",
+        "title": "1 December 13:29 UTC report attributes approved Air India funding plan to SIA; original filing not obtained",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/india/singapore-airlines-inject-up-936-million-into-air-india-maintain-stake-2026-12-01/",
+        "published_at": "2026-12-01T13:29:36Z",
+        "accessed_at": "2026-12-02T09:59:16Z",
+        "type": "secondary"
+      },
+      {
+        "id": "siabt",
+        "title": "1 December 22:11 SGT report: approved amount, tranches and contingent funding; dated source, not today’s closing print",
+        "publisher": "The Business Times",
+        "url": "https://www.businesstimes.com.sg/companies-markets/sia-tata-pump-us3-2-billion-air-india-under-fresh-cash-call-struggling-carrier",
+        "published_at": "2026-12-01T14:11:00Z",
+        "accessed_at": "2026-12-02T09:59:16Z",
+        "type": "secondary"
+      },
+      {
+        "id": "siaindex",
+        "title": "Original investor/newsroom index reviewed; 1 December transaction filing not located in accessible index",
+        "publisher": "Singapore Airlines",
+        "url": "https://www.singaporeair.com/en_UK/sg/corporate/newsroom/press-release/",
+        "published_at": "2026-12-02T09:59:16Z",
+        "accessed_at": "2026-12-02T09:59:16Z",
+        "type": "primary"
+      },
+      {
+        "id": "abs",
+        "title": "September 2026 national accounts; released 2 December 11:30 AEDT, checked after the morning cutoff",
+        "publisher": "Australian Bureau of Statistics",
+        "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release",
+        "type": "primary",
+        "published_at": "2026-12-02T00:30:00Z",
+        "accessed_at": "2026-12-02T07:07:15Z"
+      },
+      {
+        "id": "berkshire",
+        "title": "Original 1 December company announcement and CEO tribute; event and publication dates agree",
+        "publisher": "Berkshire Hathaway",
+        "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-02T07:07:15Z"
+      },
+      {
+        "id": "eurostat",
+        "title": "November flash HICP; extracted 1 December, planned update 17 December",
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Inflation_in_the_euro_area",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-02T07:07:15Z"
+      },
+      {
+        "id": "eia",
+        "title": "Current Wednesday 10:30 Eastern petroleum release schedule; no 2 December exception listed",
+        "publisher": "US Energy Information Administration",
+        "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T07:07:15Z"
+      },
+      {
+        "id": "bls",
+        "title": "December calendar: November Employment Situation on 4 December at 08:30 Eastern",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-02T07:07:44Z"
+      },
+      {
+        "id": "fx",
+        "title": "Fresh direct HTTP200 at09:59:16UTC still carries 1 December ECB reference rates, not executable closing quotes",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-02T09:59:16Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Wednesday 2 December is not a listed Singapore public holiday. Under SGX’s normal clock, continuous afternoon trading stops at 17:00, followed by the closing routine and Trade at Close ending 17:16 SGT. This cutoff is after that scheduled end. The existing guarded target is 18:16, expiry 19:16. Calendar verification does not certify every halt or auction print; independent London GMT and New York EST clocks remain in effect.",
+        "kind": "fact",
+        "source_ids": [
+          "sgxrules",
+          "sgholiday"
+        ]
+      },
+      {
+        "text": "Reuters and The Business Times report that SIA approved up to INR87 billion of Air India equity funding to preserve a 25.1% stake, within an up-to-INR300 billion exercise. They describe potential tranches and internal-cash funding. This is attributed reporting of a plan, not independently verified payment, booked profit, completed regulatory approval or a measured share-price effect.",
+        "kind": "fact",
+        "source_ids": [
+          "siareport",
+          "siabt"
+        ]
+      },
+      {
+        "text": "The SIA investor/newsroom index was read, but the original 1 December transaction filing was not located through the accessible pages. A stock-exchange-announcements URL returned HTTP404 after a reader availability error. No authenticated/private endpoint or undocumented feed was queried. Secondary USD translations differ, so the report retains INR and does not mix exchange-rate conventions. Completion, detailed conditions and subsequent changes remain gaps.",
+        "kind": "fact",
+        "source_ids": [
+          "siaindex",
+          "siareport",
+          "siabt"
+        ]
+      },
+      {
+        "text": "SGX’s public homepage returns an unsupported-browser rendering shell without a current final-price panel. Discovery results included dated intraday and CFD observations and inconsistent vendor figures. Those are not certified cash closes. No reproducible final STI, broad advancer/decliner count, turnover, sector-return or synchronized funding/credit/commodity/volatility panel is established at this cutoff.",
+        "kind": "fact",
+        "source_ids": [
+          "sgxhome",
+          "sgxrules"
+        ]
+      },
+      {
+        "text": "The fresh ECB XML check at09:59:16UTC still carries 1 December references: perEUR USD1.0907, GBP0.83543, JPY174.37 and SGD1.4085. They are dated reference rates, not simultaneous executable Singapore closing quotes, verified orders or an equity fixing.",
+        "kind": "fact",
+        "source_ids": [
+          "fx"
+        ]
+      },
+      {
+        "text": "The earlier London report’s original Australian September accounts, Berkshire’s 1 December notice and November euro-area flash inflation remain dated context. Their earlier source-check clocks are preserved; none is reclassified as a new Singapore issuer cash result, portfolio transaction or cause of today’s unverified close. The prior full daily edition and accepted digest154 remain unchanged.",
+        "kind": "fact",
+        "source_ids": [
+          "abs",
+          "berkshire",
+          "eurostat"
+        ]
+      },
+      {
+        "text": "All five independent lanes — US, Singapore, global ex-US/ex-Singapore, direct listed REITs/property trusts and funds/ETFs — remain DATA INCOMPLETE. A reported funding plan is a research lead, not a core-screen pass, high-conviction score or portfolio instruction. No current confirmed holdings or risk inputs support hold/add/trim/exit labels or target ranges. A guarded image attachment is unavailable.",
+        "kind": "fact",
+        "source_ids": [
+          "sgxrules",
+          "siareport"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: a commitment to finance an associate can alter the balance between liquidity, strategic opportunity and execution risk.",
+        "transmission": "Test the original terms, funding dates and later cash-flow statements against liquidity, returns and the operating plan; distinguish issuer cash allocated from a future shareholder benefit.",
+        "confidence": "inference",
+        "alternatives": "Staged funding, other financing and strategic benefits may mitigate pressure. External shocks and operating execution can overwhelm expected benefits. No realised return or present cash outflow is established here.",
+        "source_ids": [
+          "siabt",
+          "siaindex"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: an unverified benchmark cannot support a broad sentiment or sector attribution.",
+        "transmission": "Require comparable final prices, participation, volume and issuer evidence before linking a news event to market performance.",
+        "confidence": "inference",
+        "alternatives": "Index weights, auction effects, thin liquidity, unrelated disclosures or stale feeds can explain apparent moves. One stock or a CFD is not the cash market.",
+        "source_ids": [
+          "sgxhome",
+          "sgxrules"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: overseas capital expenditure and inflation statistics are useful context only when local exposure is established.",
+        "transmission": "Compare named contracts, funding, delivered capacity, utilisation, margins and collections with the relevant accounting periods.",
+        "confidence": "inference",
+        "alternatives": "Imports, revisions, hedging and project timing can disconnect macro narratives from local profits and distributions.",
+        "source_ids": [
+          "abs",
+          "eurostat",
+          "fx"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Funding supports operations — conditional",
+        "outcome": "Verified financing and operating progress narrow uncertainty around the associate investment.",
+        "trigger": "Original terms, actual funding and comparable subsequent operating/cash disclosures corroborate the plan.",
+        "invalidation": "Additional funding needs, delay or weak cash conversion contradict the expected benefit.",
+        "horizon": "Next original transaction update and subsequent financial reporting",
+        "source_ids": [
+          "siabt",
+          "siaindex"
+        ]
+      },
+      {
+        "name": "Market interpretation remains unconfirmed — conditional",
+        "outcome": "The report remains an evidence-led close review without a broad directional conclusion.",
+        "trigger": "Final cash, breadth and issuer observations remain incomplete or diverge from narrative proxies.",
+        "invalidation": "Reproducible comparable final-market and operating evidence support a narrower sourced conclusion.",
+        "horizon": "2 December close through next existing morning review",
+        "source_ids": [
+          "sgxhome",
+          "sgxrules"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "2 December18:16SGT guarded Singapore close target; expire19:16SGT. Verify exact live report and accepted key/messageID, without duplicate sends.",
+        "due_at": "2026-12-02T10:16:00Z",
+        "confirms": "Pages, exact live marker and Telegram acceptance agree for the single key.",
+        "contradicts": "A completed build, pending reservation or unconfirmed response is treated as delivery.",
+        "source_ids": [
+          "sgxrules"
+        ]
+      },
+      {
+        "signal": "2 December23:30SGT/10:30EST scheduled EIA petroleum release; the original calendar is reused, no result yet.",
+        "due_at": "2026-12-02T15:30:00Z",
+        "confirms": "The published release and physical-market details establish a material energy channel.",
+        "contradicts": "A calendar or oil-price narrative is substituted for verified supply/inventory evidence.",
+        "source_ids": [
+          "eia"
+        ]
+      },
+      {
+        "signal": "4 December21:30SGT/08:30EST November Employment Situation; check revisions, hours and wages together.",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Comparable labour and issuer evidence corroborate demand and funding interpretation.",
+        "contradicts": "One headline or expectation is treated as enacted monetary policy.",
+        "source_ids": [
+          "bls"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-02T09:59:16Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-12-02",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX normal-day cash and Trade at Close clock; security halts and individual final auctions incompletely verified",
+          "status": "verified-session",
+          "source_ids": [
+            "sgxrules",
+            "sgholiday"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Broad closing direction unconfirmed; reported issuer funding and dated macro evidence require cash corroboration.",
+        "indicators": "Reported SIA capital allocation, original calendar, dated FX and earlier original macro records. Final STI, breadth, turnover, all-sector returns and synchronized funding measures remain incomplete.",
+        "source_ids": [
+          "siabt",
+          "sgxhome",
+          "fx"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No reproducible current Singapore technology close, breadth, customer-order or utilisation panel.",
+          "implication": "Foreign infrastructure expenditure does not identify a local supplier’s booked revenue or collected cash.",
+          "watchpoint": "Require named orders, deliveries, utilisation, margins and collections.",
+          "source_ids": [
+            "abs"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "Current local telecom/media prices, subscriber, advertising and cash evidence remain incomplete.",
+          "implication": "An AI or infrastructure narrative is not verified network monetisation.",
+          "watchpoint": "Compare actual subscribers, pricing, traffic monetisation and operating cash.",
+          "source_ids": [
+            "sgxhome"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No complete local retail, tourism, auto or discretionary-sector final-return panel is verified.",
+          "implication": "A foreign demand proxy does not establish local sales, margins or funding resilience.",
+          "watchpoint": "Check units, customer mix, financing costs and collections.",
+          "source_ids": [
+            "sgxhome",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No synchronized local staples return, volume, pricing or margin panel is established.",
+          "implication": "A foreign inflation component is not a Singapore producer’s realised pricing power.",
+          "watchpoint": "Compare volumes, costs, inventory and cash receipts.",
+          "source_ids": [
+            "eurostat"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "Current Singapore energy-sector returns, physical flows and oil/gas curves are incomplete.",
+          "implication": "A scheduled inventory release cannot establish a present supply disruption.",
+          "watchpoint": "Check actual inventories, shipments, realised prices and relevant issuer exposure.",
+          "source_ids": [
+            "eia"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "No complete current local bank funding, deposit, lending, credit-loss or final-return panel is verified.",
+          "implication": "Dated reference FX cannot establish financing spreads, margin changes or current flows.",
+          "watchpoint": "Require comparable funding, volumes, arrears, losses and operating cash.",
+          "source_ids": [
+            "fx",
+            "sgxhome"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "Current local health-care sector prices, reimbursement, regulatory and operating-cash coverage are incomplete.",
+          "implication": "Defensive classification does not resolve issuer-specific demand, approval or financing risk.",
+          "watchpoint": "Require original decisions, patient/demand evidence and cash.",
+          "source_ids": [
+            "sgxhome"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Reported airline equity funding is an issuer-specific allocation lead; primary filing and completion remain unverified.",
+          "implication": "An equity commitment is distinct from operating revenue, aircraft orders or a completed payment.",
+          "watchpoint": "Verify original terms, approvals, timing, liquidity and subsequent cash reporting.",
+          "source_ids": [
+            "siabt",
+            "siaindex"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No synchronized local materials final-price, shipment, inventory or utilisation panel is verified.",
+          "implication": "Foreign investment and import data cannot certify a local issuer’s commodity margins.",
+          "watchpoint": "Require named exposure, actual volumes, inventory and realised prices.",
+          "source_ids": [
+            "abs"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct trust/property occupancy, lease receipts, valuation and refinancing evidence remain incomplete.",
+          "implication": "A national macro release or dated FX reference is not a REIT distribution or rental receipt.",
+          "watchpoint": "Check debt maturities, hedges, coverage, cash rent and valuation dates.",
+          "source_ids": [
+            "fx",
+            "sgxhome"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No fresh verified local commissioning, connection, tariff, financing or final-return outcome is established.",
+          "implication": "Expected power demand requires funded grid access and timely cost recovery.",
+          "watchpoint": "Verify contracts, funding, connection dates, commissioning and tariff treatment.",
+          "source_ids": [
+            "sgxhome"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Airline capital allocation may affect regional aviation partnerships, but no verified funding completion or broad regional sector effect is established.",
+          "trigger": "Original transaction and operating disclosures confirm material exposure and progress.",
+          "invalidation": "Timing, other financing or divergent local operating conditions weaken the assumed link.",
+          "source_ids": [
+            "siabt",
+            "siaindex"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "European suppliers or travel exposures need named issuer evidence; Singapore funding reporting is not an aircraft order or current European cash result.",
+          "trigger": "Comparable contracts, deliveries and collections establish direct material exposure.",
+          "invalidation": "No funded contract, hedging or different timing contradicts the connection.",
+          "source_ids": [
+            "siabt",
+            "abs"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "The existing US pre-open review can compare verified funding and demand evidence; later petroleum and Friday labour releases remain prospective.",
+          "trigger": "Original disclosures and comparable market/operating observations corroborate the channel.",
+          "invalidation": "Revisions or issuer-specific conditions diverge from the broad narrative.",
+          "source_ids": [
+            "eia",
+            "bls",
+            "fx"
+          ]
+        }
+      ]
+    }
   }
 ]
