@@ -76662,5 +76662,467 @@
         "source_id": "lsehours"
       }
     }
+  },
+  {
+    "id": "2026-12-02-us-close",
+    "title": "US post-close: index weights, filtration cash and petroleum inventories",
+    "summary": "Delayed US post-close summary: AP’s final table shows a nearly flat S&P 500, a higher Dow and a lower Nasdaq. Donaldson’s original release separates sales, GAAP earnings and operating cash. EIA’s dated inventory release replaces the earlier schedule-only context. Salesforce’s current Q3 original release and call outcome remain unverified here. Complete sector returns, turnover and funding panels remain incomplete; all five market lanes are DATA INCOMPLETE. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "us",
+      "global",
+      "asia",
+      "singapore",
+      "europe"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-02T22:00:12Z",
+    "updated_at": "2026-12-02T22:00:12Z",
+    "cutoff_at": "2026-12-02T22:00:12Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nyse",
+        "title": "Official regular cash hours and holiday calendar; undated page, publication field uses check-date placeholder",
+        "publisher": "New York Stock Exchange",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T22:00:12Z"
+      },
+      {
+        "id": "ap-final",
+        "title": "2 December final index table; session date explicit, exact publication minute not established",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e",
+        "type": "secondary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T22:00:12Z"
+      },
+      {
+        "id": "ap-wrap",
+        "title": "2 December completed-session narrative; same AP reporting chain, not independent corroboration",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c",
+        "type": "secondary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T22:00:12Z"
+      },
+      {
+        "id": "dci",
+        "title": "Original SEC-furnished Exhibit99.1; quarter ended31 October2026, preliminary unaudited tables and reconciliations",
+        "publisher": "Donaldson Company via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/a991pr20261031.htm",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T22:00:12Z"
+      },
+      {
+        "id": "dci-filing",
+        "title": "2 December Form8-K, CIK29644, identifies NYSE common stock DCI and furnished earnings exhibit",
+        "publisher": "Donaldson Company via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/dci-20261202.htm",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T22:00:12Z"
+      },
+      {
+        "id": "eia",
+        "title": "Original dated summary for week ending27 November; released2 December, lagged estimates",
+        "publisher": "US Energy Information Administration",
+        "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T22:00:12Z"
+      },
+      {
+        "id": "eia-archive",
+        "title": "Original2 December archive identifies release date and27 November observation week",
+        "publisher": "US Energy Information Administration",
+        "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/wpsr_2026_12_02.php",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T22:00:12Z"
+      },
+      {
+        "id": "crm",
+        "title": "Original10 November calendar notice, freshly reviewed; currentQ3 original release/transcript not retrieved",
+        "publisher": "Salesforce",
+        "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/",
+        "type": "primary",
+        "published_at": "2026-11-10",
+        "accessed_at": "2026-12-02T22:00:12Z"
+      },
+      {
+        "id": "gitlab",
+        "title": "Original 1 December Q 3 FY 2027 results for quarter ended 31 October; full financial table and reconciliations read",
+        "publisher": "GitLab Inc.",
+        "url": "https://ir.gitlab.com/news/news-details/2026/GitLab-Reports-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-02T13:07:00Z",
+        "type": "primary"
+      },
+      {
+        "id": "fx",
+        "title": "2 December ECB reference XML; direct HTTP 200, not executable close fixing",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T17:03:13Z"
+      },
+      {
+        "id": "bls",
+        "title": "Original December BLS calendar freshly rechecked; scheduled data are not results",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-02T13:08:25Z"
+      },
+      {
+        "id": "crm-results",
+        "title": "Official quarterly-results reader exposes earlier-period material; undated index, publication field uses check-date placeholder",
+        "publisher": "Salesforce",
+        "url": "https://investor.salesforce.com/financials/quarterly-results/default.aspx",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T22:00:12Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "The desk-local session date is 2 December; publication is 3 December in Singapore. Fresh NYSE official hours and calendar support a regular 09:30–16:00 EST cash session, ending 21:00 UTC / 05:00 SGT. The guarded post-close target is 06:00 SGT and expiry 07:00 SGT. GMT in London and EST in New York are independently checked. Individual halts, auction executions and every exchange are not comprehensively verified; after-hours trading is a separate period.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "text": "AP’s completed-session table reports S&P 500 7,401.26, down 2.94; Dow 51,257.32, up 321.99; Nasdaq Composite24,689.01, down 111.03; Russell 2000 2,781.24, up 15.18. It reports roughly two-thirds of S&P 500 stocks rose. These are secondary final cash observations, not futures or an official exchange-certified complete tape. Exact publication minute and a full sector/turnover panel remain unavailable.",
+        "kind": "fact",
+        "source_ids": [
+          "ap-final"
+        ]
+      },
+      {
+        "text": "AP’s closing narrative reports Nvidia down 3% and GitLab up 12.9%. This is secondary reporting from the same AP chain, not independent confirmation of the final table or proof of a particular price cause. Earlier original GitLab operating/cash evidence retains its actual prior check time. Current primary confirmation of new NVIDIA policy, leadership or transaction claims is not established here; those claims are not promoted into verified facts.",
+        "kind": "fact",
+        "source_ids": [
+          "ap-wrap",
+          "gitlab"
+        ]
+      },
+      {
+        "text": "Donaldson’s 2 December furnished Exhibit99.1 covers the quarter ended31 October2026. Preliminary unaudited sales are US$1,028.7 million and GAAP net earnings US$126.3 million; operating cash is US$145.2 million and property/plant/equipment purchases US$16.5 million. Cash and equivalents ended at US$207.5 million versus US$250.4 million at the start, so operating cash is not the net change in cash. Prior-period adjustments make GAAP/adjusted growth comparisons distinct. The forward guidance increase is not a completed result; no full call transcript or completed valuation screen is verified.",
+        "kind": "fact",
+        "source_ids": [
+          "dci",
+          "dci-filing"
+        ]
+      },
+      {
+        "text": "EIA’s 2 December release observes the week ending27 November. Commercial crude stocks excluding the Strategic Petroleum Reserve rose 3.3 million barrels to422.2 million, while refinery utilisation was97.8%. This is a lagged weekly estimate, not a live shortage, real-time order flow or the cause of that day’s oil-price movement. The dated archive replaces the earlier schedule-only reference; an API estimate is not substituted for EIA.",
+        "kind": "fact",
+        "source_ids": [
+          "eia",
+          "eia-archive"
+        ]
+      },
+      {
+        "text": "Salesforce’s original notice schedules2 December after-close results and a17:00 EST /3 December06:00 SGT webcast. The accessible quarterly-results reader still exposes earlier-period material; the current Q3 original release, reconciliations and full call outcome were not retrieved in this window. Secondary after-hours reports and prior-year/Q2 figures are not substituted. A scheduled call is not evidence of a completed call or that no release occurred.",
+        "kind": "fact",
+        "source_ids": [
+          "crm",
+          "crm-results"
+        ]
+      },
+      {
+        "text": "The ECB2 December references retained from London are dated context, not new executable FX or a synchronized USclose fixing. BLS’s next November Employment Situation remains scheduled for4 December08:30 EST /21:30 SGT. Current yields, funding spreads, credit, volatility, all11sector returns and matched issuer price-volume histories remain incomplete. The broad final index readings do not complete any issuer or property/fund screen.",
+        "kind": "fact",
+        "source_ids": [
+          "fx",
+          "bls",
+          "nyse"
+        ]
+      },
+      {
+        "text": "The five independent US, Singapore, global ex-US/ex-Singapore, direct listed REITs/property trusts and funds/ETFs lanes remain DATA INCOMPLETE. No confirmed current private holdings/risk record supports action labels, targets, a conviction score or a trade. Issue078 and accepted USopen159/Londonclose160/Asia157/evening158 are reused. Market-image attachment unavailable. Asia3 December07:00 SGT and the full daily08:00 edition are the next existing products.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse",
+          "fx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: participation and index weights can give different pictures of a session.",
+        "transmission": "Compare constituents and sector exposure before treating an index change as the direction of every stock.",
+        "confidence": "inference",
+        "alternatives": "Issuer-specific moves, weighting, liquidity and timing can diverge. The secondary final table is not a complete market tape or proof of news causation.",
+        "source_ids": [
+          "ap-final",
+          "ap-wrap"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: filtration sales need a distinct cash and financing test.",
+        "transmission": "Follow collections, working capital, investment and financing flows separately from reported earnings.",
+        "confidence": "inference",
+        "alternatives": "Acquisitions, currency, expenses or investment timing can change comparisons; stronger earnings need not increase the ending cash balance.",
+        "source_ids": [
+          "dci"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: inventory and refinery data help test physical-energy narratives.",
+        "transmission": "Compare the observation week, locations and product mix with actual issuer contracts and costs.",
+        "confidence": "inference",
+        "alternatives": "Imports, export timing, refinery maintenance and weather may alter stocks. Weekly estimates cannot establish live scarcity or price causation.",
+        "source_ids": [
+          "eia",
+          "eia-archive"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Operating evidence corroborates demand — conditional",
+        "outcome": "Issuer uncertainty narrows with comparable orders, margins and collections.",
+        "trigger": "Subsequent original disclosures connect reported demand with cash generation.",
+        "invalidation": "Weak collections, cancelled orders or financing costs offset growth.",
+        "horizon": "Next original issuer results and3 December daily evidence review",
+        "source_ids": [
+          "dci",
+          "gitlab"
+        ]
+      },
+      {
+        "name": "Macro proxy fails — conditional",
+        "outcome": "Local or issuer outcomes diverge from broad index and inventory narratives.",
+        "trigger": "Comparable exposure, financing and contract evidence differs from the assumed transmission.",
+        "invalidation": "Independent local evidence corroborates a narrower channel.",
+        "horizon": "3–4 December and subsequent issuer updates",
+        "source_ids": [
+          "eia",
+          "fx",
+          "bls"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "3 December07:00 SGT Asia pre-open: verify local calendars and new evidence, reusing accepted US/London receipts without resending.",
+        "due_at": "2026-12-02T23:00:00Z",
+        "confirms": "Dated local orders, cash and funding corroborate material transmission.",
+        "contradicts": "USindex levels or earlier issuer results are labelled current Asian observations.",
+        "source_ids": [
+          "nyse",
+          "fx"
+        ]
+      },
+      {
+        "signal": "3 December08:00 SGT full daily edition: check current Salesforce original results/transcript, new local evidence and due Thursday Parliament review.",
+        "due_at": "2026-12-03T00:00:00Z",
+        "confirms": "Original release, accounting reconciliations and actual call evidence permit a new comparison.",
+        "contradicts": "A vendor report, oldquarter or scheduled webcast replaces the original.",
+        "source_ids": [
+          "crm",
+          "dci"
+        ]
+      },
+      {
+        "signal": "4 December21:30 SGT /08:30 EST November Employment Situation: examine revisions, wages and hours alongside the headline.",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Comparable labour and issuer evidence corroborate demand/funding interpretation.",
+        "contradicts": "A single release is called a policy decision or guaranteed investment outcome.",
+        "source_ids": [
+          "bls"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-02T22:00:12Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-12-02",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE regular core cash anchor; other venues, individual halts and auctions incomplete",
+          "status": "verified-session",
+          "source_ids": [
+            "nyse"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Mixed final index direction; incomplete risk, funding and sector confirmation.",
+        "indicators": "Secondary final benchmarks and reported constituent participation; no synchronized complete sector, turnover, credit or volatility panel.",
+        "source_ids": [
+          "ap-final",
+          "nyse"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Secondary AP close reports Nvidia weaker and GitLab stronger; complete sector returns are missing.",
+          "implication": "A stock move is not customer ROI, a primary policy finding or a valuation screen.",
+          "watchpoint": "Require original issuer decisions, use, deliveries and cash.",
+          "source_ids": [
+            "ap-wrap"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "Current complete advertising, subscriber, pricing and final sector panels are incomplete.",
+          "implication": "Software demand does not establish telecom/media cash flow.",
+          "watchpoint": "Check actual advertising, subscriptions and collections.",
+          "source_ids": [
+            "nyse"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Current full consumer volumes, financing, margins and sector returns remain incomplete.",
+          "implication": "Broad constituent participation does not prove household demand.",
+          "watchpoint": "Verify original issuer units, pricing and cash.",
+          "source_ids": [
+            "nyse"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No complete current staples volume, pricing, margin or return panel.",
+          "implication": "Energy inventories alone cannot establish food or household-product margins.",
+          "watchpoint": "Compare input contracts, unit sales and cash conversion.",
+          "source_ids": [
+            "eia"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "Dated official stocks and utilisation are available; full sector returns and realised issuer pricing remain incomplete.",
+          "implication": "Weekly inventory increases do not certify live oversupply or producer earnings.",
+          "watchpoint": "Compare geography, product mix, hedges and actual shipments.",
+          "source_ids": [
+            "eia"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Current deposits, lending spreads, losses and sector breadth are incomplete.",
+          "implication": "Dated FX and broad equity participation are not funding terms.",
+          "watchpoint": "Verify actual credit, deposits, provisions and financing.",
+          "source_ids": [
+            "fx"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "Complete trial, reimbursement, financing and final sector coverage is unavailable.",
+          "implication": "A supplier’s life-sciences activity is not an independently verified clinical result.",
+          "watchpoint": "Require original regulator/issuer evidence and cash runway.",
+          "source_ids": [
+            "nyse"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Donaldson supplies current original results; complete industrial price/volume coverage is missing.",
+          "implication": "One filtration issuer cannot represent all industrial end markets.",
+          "watchpoint": "Test orders, mix, collections and financing.",
+          "source_ids": [
+            "dci"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "Current realised prices, inventory, shipments, utilisation and margins are incomplete.",
+          "implication": "Petroleum stocks and equipment sales are not a materials-demand panel.",
+          "watchpoint": "Check original exposures, contracts and delivered volumes.",
+          "source_ids": [
+            "eia"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct property/trust rents, occupancy, maturities and valuations remain incomplete.",
+          "implication": "Benchmark or FX references do not establish rent receipts or distributions.",
+          "watchpoint": "Check leases, debt costs, cover and valuation dates.",
+          "source_ids": [
+            "fx"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No new verified commissioning, connection, tariff or funding outcome.",
+          "implication": "Expected AIpower demand is not funded access or regulated cash recovery.",
+          "watchpoint": "Verify original regulators, connections, financing and operation.",
+          "source_ids": [
+            "nyse"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "USissuer and energy context may matter to exposed exporters, conditional on new local evidence.",
+          "trigger": "Named contracts, orders, deliveries and collections corroborate exposure.",
+          "invalidation": "Different customer mix, domestic conditions or timing weakens the channel.",
+          "source_ids": [
+            "dci",
+            "eia"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Banks, logistics, industrials and property trusts have distinct cost and funding exposures; no direct local earnings change is established.",
+          "trigger": "Local disclosures and actual funding/cash evidence confirm material exposure.",
+          "invalidation": "Hedges, diversification or no funded exposure offset the narrative.",
+          "source_ids": [
+            "fx",
+            "dci"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "The accepted London close is earlier dated context; next-session effects remain conditional.",
+          "trigger": "Fresh European issuer, participation and financing evidence corroborates exposure.",
+          "invalidation": "Domestic conditions, timing or different exposures contradict it.",
+          "source_ids": [
+            "eia",
+            "fx",
+            "dci"
+          ]
+        }
+      ]
+    }
   }
 ]
