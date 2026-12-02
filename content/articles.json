@@ -74608,5 +74608,1158 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-02-drupal-exploitation-recovery",
+    "title": "Drupal: active exploitation makes patch state and recovery separate checks",
+    "summary": "CSA’s 2 December alert and two original Drupal advisories distinguish active exploitation, supported fixes and checking whether a site was already compromised. No Singapore victim, measured loss or wider service outage is established.",
+    "channel": "cybersecurity",
+    "regions": [
+      "global",
+      "singapore"
+    ],
+    "lenses": [],
+    "topics": [
+      "cybersecurity"
+    ],
+    "format": "short",
+    "published_at": "2026-12-02T11:09:24Z",
+    "updated_at": "2026-12-02T11:09:24Z",
+    "cutoff_at": "2026-12-02T11:09:24Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "csa",
+        "title": "Original 2 December active-exploitation alert",
+        "publisher": "Cyber Security Agency of Singapore",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-172/",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T11:09:24Z"
+      },
+      {
+        "id": "drupal17",
+        "title": "Original 18 November advisory, with subsequent exploitation report",
+        "publisher": "Drupal Security Team",
+        "url": "https://www.drupal.org/sa-core-2026-017",
+        "type": "primary",
+        "published_at": "2026-11-18",
+        "accessed_at": "2026-12-02T11:09:24Z"
+      },
+      {
+        "id": "drupal19",
+        "title": "Original 25 November follow-up advisory and recovery guidance",
+        "publisher": "Drupal Security Team",
+        "url": "https://www.drupal.org/sa-core-2026-019",
+        "type": "primary",
+        "published_at": "2026-11-25",
+        "accessed_at": "2026-12-02T11:09:24Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "CSA’s 2 December notice reports active exploitation of two critical Drupal core vulnerabilities. The vendor advisories date to 18 and 25 November: this is a newly checked local alert about earlier disclosed flaws, not proof the vulnerabilities first appeared today. DEDL has not independently investigated a victim.",
+        "kind": "fact",
+        "source_ids": [
+          "csa",
+          "drupal17",
+          "drupal19"
+        ]
+      },
+      {
+        "text": "The first vendor advisory concerns CVE-2026-132165 and records a report of exploitation on live sites as early as 19 November 19:00 UTC. The follow-up concerns CVE-2026-136716 and explains that some sites remain at risk in unusual or incomplete installation states after the earlier fixes. This is scoped exposure, not a finding that every Drupal site is vulnerable.",
+        "kind": "fact",
+        "source_ids": [
+          "drupal17",
+          "drupal19"
+        ]
+      },
+      {
+        "text": "The follow-up specifies Drupal 11.4.14,11.3.23 or 10.6.23 for the supported branches it names, together with required database updates and securing installation access. Unsupported branches need migration. Operators should use current vendor instructions for their actual deployment rather than infer safety from a version label alone.",
+        "kind": "fact",
+        "source_ids": [
+          "drupal19"
+        ]
+      },
+      {
+        "text": "CSA and Drupal also call for reviewing evidence of unauthorised access and following recovery guidance where compromise is suspected. Updating software does not demonstrate that prior compromise has been resolved. No named Singapore victim, quantified revenue loss, investor exposure, new cryptographic break or broad service outage is established by these notices.",
+        "kind": "fact",
+        "source_ids": [
+          "csa",
+          "drupal19"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: incomplete remediation leaves uncertainty about continuity and recovery.",
+        "transmission": "Verify deployed state and appropriate recovery evidence before treating a service as restored.",
+        "confidence": "inference",
+        "alternatives": "A deployment may be unaffected or mitigated; unrelated service failures can have other causes. The notices do not establish a particular organisation’s losses.",
+        "source_ids": [
+          "csa",
+          "drupal19"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Scoped remediation",
+        "outcome": "Deployment and recovery evidence narrow uncertainty.",
+        "trigger": "The operator confirms actual exposure, remediation and recovery checks.",
+        "invalidation": "Unexplained access changes or unresolved exposure contradict closure.",
+        "horizon": "Next operator/vendor update",
+        "source_ids": [
+          "drupal19"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "3 December 08:00 SGT daily review: check official updates; this is an editorial time.",
+        "due_at": "2026-12-03T00:00:00Z",
+        "confirms": "Updated deployment and recovery evidence supports a scoped conclusion.",
+        "contradicts": "A patch announcement becomes proof of incident closure.",
+        "source_ids": [
+          "csa",
+          "drupal19"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-02T11:09:24Z"
+    },
+    "material_reason": null
+  },
+  {
+    "id": "2026-12-02-singapore-malaysia-exercise-review",
+    "title": "Singapore–Malaysia exercise concludes: cooperation, not escalation",
+    "summary": "MINDEF reports completion of annual Singapore–Malaysia training held 25 November–2 December. This is cooperation, not evidence of escalation or market disruption.",
+    "channel": "military",
+    "regions": [
+      "singapore",
+      "asia"
+    ],
+    "lenses": [],
+    "topics": [
+      "regional-military"
+    ],
+    "format": "short",
+    "published_at": "2026-12-02T11:09:24Z",
+    "updated_at": "2026-12-02T11:09:24Z",
+    "cutoff_at": "2026-12-02T11:09:24Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "mindef",
+        "title": "Original 2 December completion notice; event window 25 November–2 December",
+        "publisher": "Ministry of Defence Singapore",
+        "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/2dec26-nr/",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T11:09:24Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "MINDEF’s 2 December release reports the 30th Exercise Semangat Bersatu in Malaysia from 25 November to 2 December 2026. Event dates differ from the report date.",
+        "kind": "fact",
+        "source_ids": [
+          "mindef"
+        ]
+      },
+      {
+        "text": "The ministry describes annual bilateral training. No new combat, commercial restriction or named company cash effect is established.",
+        "kind": "fact",
+        "source_ids": [
+          "mindef"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: recurring cooperation supports professional relationships.",
+        "transmission": "Commercial effects need separate evidence.",
+        "confidence": "inference",
+        "alternatives": "Routine scheduling explains the notice without escalation.",
+        "source_ids": [
+          "mindef"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Routine cooperation",
+        "outcome": "Training remains the scope.",
+        "trigger": "Later reporting stays consistent.",
+        "invalidation": "Verified disruption changes the assessment.",
+        "horizon": "Next material update",
+        "source_ids": [
+          "mindef"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "4 December 08:00 SGT Friday editorial review.",
+        "due_at": "2026-12-04T00:00:00Z",
+        "confirms": "New original material evidence.",
+        "contradicts": "Training relabelled as combat.",
+        "source_ids": [
+          "mindef"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-02T11:09:24Z"
+    },
+    "material_reason": null
+  },
+  {
+    "id": "2026-12-02-asia-close",
+    "title": "Asia close: reported India losses and scoped operational risks",
+    "summary": "Reported Indian closing losses contrast with an incomplete regional panel. NSE’s 15:30 IST cash close anchors the 19:00 SGT briefing; policy outcomes remain pending. New sourced cyber and military reports are linked. All eleven sectors retain explicit gaps; Singapore receipt 156 is reused. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "asia",
+      "global",
+      "singapore",
+      "europe",
+      "us"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-02T11:09:24Z",
+    "updated_at": "2026-12-02T11:09:24Z",
+    "cutoff_at": "2026-12-02T11:09:24Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nse-hours",
+        "title": "Official normal equity close 15:30 IST; later closing/modification phases separate",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://www.nseindia.com/static/market-data/market-timings",
+        "published_at": "2026-11-11",
+        "accessed_at": "2026-12-02T11:09:24Z",
+        "type": "primary"
+      },
+      {
+        "id": "nse-calendar",
+        "title": "Original capital-market trading-holiday circular 71775; no 2 December holiday",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "published_at": "2025-12-12",
+        "accessed_at": "2026-12-02T11:09:24Z",
+        "type": "primary"
+      },
+      {
+        "id": "india-close",
+        "title": "Closing body/15:39 IST entry; page updated 16:15 IST, not its initial publication clock",
+        "publisher": "The Financial Express",
+        "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-rupee-tata-steel-apl-apollo-tubes-stock-market-updates-4399465/",
+        "published_at": "2026-12-02T10:45:00Z",
+        "accessed_at": "2026-12-02T11:09:24Z",
+        "type": "secondary"
+      },
+      {
+        "id": "rbi",
+        "title": "Original MPC meeting calendar 2–4 December; decision hour not specified",
+        "publisher": "Reserve Bank of India",
+        "url": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=62422",
+        "published_at": "2026-03-23",
+        "accessed_at": "2026-12-02T11:09:24Z",
+        "type": "primary"
+      },
+      {
+        "id": "fx",
+        "title": "Fresh direct XML check 11:08:03 UTC still 1 December references; not executable quotes",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-02T11:08:03Z"
+      },
+      {
+        "id": "abs",
+        "title": "September 2026 national accounts; released 2 December 11:30 AEDT, checked after the morning cutoff",
+        "publisher": "Australian Bureau of Statistics",
+        "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release",
+        "type": "primary",
+        "published_at": "2026-12-02T00:30:00Z",
+        "accessed_at": "2026-12-02T07:07:15Z"
+      },
+      {
+        "id": "berkshire",
+        "title": "Original 1 December company announcement and CEO tribute; event and publication dates agree",
+        "publisher": "Berkshire Hathaway",
+        "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-02T07:07:15Z"
+      },
+      {
+        "id": "eurostat",
+        "title": "November flash HICP; extracted 1 December, planned update 17 December",
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Inflation_in_the_euro_area",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-02T07:07:15Z"
+      },
+      {
+        "id": "eia",
+        "title": "Current Wednesday 10:30 Eastern petroleum release schedule; no 2 December exception listed",
+        "publisher": "US Energy Information Administration",
+        "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T07:07:15Z"
+      },
+      {
+        "id": "bls",
+        "title": "December calendar: November Employment Situation on 4 December at 08:30 Eastern",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-02T07:07:44Z"
+      },
+      {
+        "id": "cyber-report",
+        "title": "New sourced Drupal exploitation and recovery review",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-02-drupal-exploitation-recovery/",
+        "published_at": "2026-12-02T11:09:24Z",
+        "accessed_at": "2026-12-02T11:09:24Z",
+        "type": "primary"
+      },
+      {
+        "id": "military-report",
+        "title": "New strategic-only Singapore–Malaysia exercise review",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-02-singapore-malaysia-exercise-review/",
+        "published_at": "2026-12-02T11:09:24Z",
+        "accessed_at": "2026-12-02T11:09:24Z",
+        "type": "primary"
+      },
+      {
+        "id": "siabt",
+        "title": "1 December 22:11 SGT report: approved amount, tranches and contingent funding; dated source, not today’s closing print",
+        "publisher": "The Business Times",
+        "url": "https://www.businesstimes.com.sg/companies-markets/sia-tata-pump-us3-2-billion-air-india-under-fresh-cash-call-struggling-carrier",
+        "published_at": "2026-12-01T14:11:00Z",
+        "accessed_at": "2026-12-02T09:59:16Z",
+        "type": "secondary"
+      },
+      {
+        "id": "siaindex",
+        "title": "Original investor/newsroom index reviewed; 1 December transaction filing not located in accessible index",
+        "publisher": "Singapore Airlines",
+        "url": "https://www.singaporeair.com/en_UK/sg/corporate/newsroom/press-release/",
+        "published_at": "2026-12-02T09:59:16Z",
+        "accessed_at": "2026-12-02T09:59:16Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "NSE’s original 2026 capital-market holiday circular lists no 2 December holiday. Its current timing document sets the normal equity close at 15:30 IST/18:00 SGT, followed by separate closing and modification phases. Target 19:00 SGT, expiry 20:00 SGT. This verifies the India anchor, not every regional venue, security halt or auction.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-hours",
+          "nse-calendar"
+        ]
+      },
+      {
+        "text": "Financial Express’s 2 December closing body and 15:39 IST entry report Nifty 25,670, down 223.25 points/0.86%, and Sensex 83,630.69, down 852.39 points/1.01%. The page update is 16:15 IST. Its earlier 15:15 continuous-session wording is not adopted: the official NSE clock governs. These are reported closes; primary final-market files and complete breadth/sector panels remain unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "india-close",
+          "nse-hours"
+        ]
+      },
+      {
+        "text": "Constituent observations are not all-Asia returns or verified customer orders. Vendor panels and early-Europe snapshots are not substituted for regional final closes.",
+        "kind": "fact",
+        "source_ids": [
+          "india-close"
+        ]
+      },
+      {
+        "text": "RBI’s original calendar schedules its MPC meeting 2–4 December. It specifies neither a decision hour nor an outcome. Current flows and a complete funding/valuation panel are not verified.",
+        "kind": "fact",
+        "source_ids": [
+          "rbi"
+        ]
+      },
+      {
+        "text": "Fresh ECB XML still carries 1 December references, not live Asian cash quotes. Earlier ABS, Berkshire, euro-area inflation and SIA context keeps its original clocks and scope. New Drupal and military desk reviews distinguish source-confirmed scope from unverified local harm or escalation.",
+        "kind": "fact",
+        "source_ids": [
+          "fx",
+          "abs",
+          "berkshire",
+          "eurostat",
+          "siabt",
+          "cyber-report",
+          "military-report"
+        ]
+      },
+      {
+        "text": "All five independent lanes — US, Singapore, global ex-US/ex-Singapore, direct REITs/property trusts and funds/ETFs — remain DATA INCOMPLETE. No confirmed current private holdings/risk inputs, core-screen pass, portfolio action label or target is established. DailyIssue 078/accepted 154 and Singapore close 156 are reused; the image attachment remains unavailable.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-hours",
+          "fx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: reported losses justify checking participation and operating evidence, not assigning one cause.",
+        "transmission": "Compare orders, financing, utilisation, margins and collections with comparable breadth.",
+        "confidence": "inference",
+        "alternatives": "Index weights, liquidity, positioning, unrelated news or revisions can dominate. Price weakness does not prove weaker cash.",
+        "source_ids": [
+          "india-close",
+          "rbi"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: exploited software and routine bilateral training have different exposure and strategic scopes.",
+        "transmission": "Verify deployment/recovery for cyber risk and independent restrictions or disruption before asserting a military business effect.",
+        "confidence": "inference",
+        "alternatives": "Systems may be unaffected or remediated; cooperation may have no measurable commercial effect. No blanket outage or conflict is established.",
+        "source_ids": [
+          "cyber-report",
+          "military-report"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Operating corroboration",
+        "outcome": "A narrower issuer-specific conclusion becomes supportable.",
+        "trigger": "Original orders, funding, margins and cash agree with comparable participation.",
+        "invalidation": "Stable operations or liquidity/weighting explain the price narrative instead.",
+        "horizon": "2 December close through next original issuer/policy update",
+        "source_ids": [
+          "india-close",
+          "rbi"
+        ]
+      },
+      {
+        "name": "Scoped operational risk",
+        "outcome": "Cyber concern is limited to verified affected deployments and recovery status.",
+        "trigger": "Operators establish exposure and apply appropriate vendor guidance.",
+        "invalidation": "Unresolved access or recovery evidence contradicts closure.",
+        "horizon": "Next operator/vendor update",
+        "source_ids": [
+          "cyber-report"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "2 December 23:30 SGT/10:30 EST EIA petroleum release: verify actual data, not calendar expectations.",
+        "due_at": "2026-12-02T15:30:00Z",
+        "confirms": "Original stocks, flows and physical evidence corroborate a material channel.",
+        "contradicts": "A schedule becomes a released supply result.",
+        "source_ids": [
+          "eia"
+        ]
+      },
+      {
+        "signal": "4 December 21:30 SGT/08:30 EST November Employment Situation: examine revisions, wages and hours.",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Comparable labour and operating evidence supports demand/funding interpretation.",
+        "contradicts": "One headline becomes an asserted policy decision or transaction.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "4 December 19:00 SGT editorial review of 2–4 December RBI meeting: exact official decision hour unverified.",
+        "due_at": "2026-12-04T11:00:00Z",
+        "confirms": "An actually published original policy statement supports a changed assessment.",
+        "contradicts": "The meeting calendar or editorial time becomes an official announcement or outcome.",
+        "source_ids": [
+          "rbi"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-02T11:09:24Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "asia",
+      "session_date": "2026-12-02",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NSE normal equity close anchors Asia; other venues, halts and full regional final panels incompletely verified",
+          "status": "verified-session",
+          "source_ids": [
+            "nse-hours",
+            "nse-calendar"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Reported Indian closing losses; broad all-Asia direction and causal attribution unconfirmed.",
+        "indicators": "Attributed final India benchmarks, constituent observations and scheduled RBI meeting. No synchronized regional breadth, funding, sector or realised-cash panel.",
+        "source_ids": [
+          "india-close",
+          "rbi"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "India’s closing report identifies weakness in several IT names; full regional breadth and sector returns are incomplete.",
+          "implication": "Constituent moves do not establish customer cancellations or realised supplier cash.",
+          "watchpoint": "Verify bookings, delivery, utilisation and collections.",
+          "source_ids": [
+            "india-close"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "Current regional telecom/media prices, subscribers, advertising and cash remain incomplete.",
+          "implication": "Software exposure is deployment-specific, not evidence of all-provider failure.",
+          "watchpoint": "Check service exposure, pricing and recovery status.",
+          "source_ids": [
+            "cyber-report"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No complete regional retail, auto, tourism or discretionary margin panel.",
+          "implication": "Index losses and national accounts are not issuer sales or household demand.",
+          "watchpoint": "Compare units, financing, mix and cash.",
+          "source_ids": [
+            "india-close",
+            "abs"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No synchronized staples returns, volumes or pricing/cost panel.",
+          "implication": "Foreign inflation components are not local realised margins.",
+          "watchpoint": "Verify inputs, volumes, inventory and collections.",
+          "source_ids": [
+            "eurostat"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "Regional energy returns, physical flows and synchronized curves remain incomplete.",
+          "implication": "The later petroleum report is a catalyst, not a present disruption.",
+          "watchpoint": "Check actual stocks, production, shipments and realised prices.",
+          "source_ids": [
+            "eia"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Regional funding, deposit, lending and credit-loss panels remain incomplete.",
+          "implication": "A meeting calendar and dated FX are not rate decisions, funding spreads or flows.",
+          "watchpoint": "Verify actual policy text, funding, volumes, arrears and cash.",
+          "source_ids": [
+            "rbi",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No complete regional trial, regulatory, reimbursement or cash panel.",
+          "implication": "A benchmark or defensive label cannot resolve clinical or financing risks.",
+          "watchpoint": "Require original decisions, demand and operating cash.",
+          "source_ids": [
+            "nse-hours"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Earlier SIA funding reports remain an allocation lead; original transaction body and completion were not obtained.",
+          "implication": "Equity funding is distinct from supplier orders, delivery or operating revenue.",
+          "watchpoint": "Verify terms, approvals, timing, liquidity and cash reporting.",
+          "source_ids": [
+            "siabt",
+            "siaindex"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "Regional shipments, inventories, utilisation and margins remain incomplete.",
+          "implication": "Foreign capital expenditure and constituent prices do not certify named supplier cash.",
+          "watchpoint": "Check actual volumes, realised prices and exposure.",
+          "source_ids": [
+            "abs",
+            "india-close"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct property/trust rents, occupancy, valuations and refinancing remain incomplete.",
+          "implication": "National expenditure and reference rates are not distributions or rent receipts.",
+          "watchpoint": "Verify leases, debt, hedges, coverage and valuation dates.",
+          "source_ids": [
+            "fx",
+            "abs"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No new verified commissioning, grid-connection, tariff or funding outcome.",
+          "implication": "Capacity expectations require funded access and recovery of costs.",
+          "watchpoint": "Check contracts, funding, connections and commissioning.",
+          "source_ids": [
+            "abs"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "singapore",
+          "scenario": "Foreign demand/funding and cyber exposure may matter to exposed local operators; no blanket effect follows.",
+          "trigger": "Original segment, deployment, funding and cash evidence confirms material exposure.",
+          "invalidation": "Hedges, unaffected deployment or diversification contradict the link.",
+          "source_ids": [
+            "cyber-report",
+            "fx"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Later London research can test foreign demand and financing against local evidence.",
+          "trigger": "Verified issuer exposure, participation and operating cash corroborate the channel.",
+          "invalidation": "Different customer mix, funding or timing weakens the connection.",
+          "source_ids": [
+            "india-close",
+            "fx"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "US pre-open can check new original issuer and operational evidence; later energy/labour outcomes remain prospective.",
+          "trigger": "Actually published results and comparable operations agree.",
+          "invalidation": "Revisions, unaffected exposure or unrelated conditions contradict the narrative.",
+          "source_ids": [
+            "eia",
+            "bls",
+            "cyber-report"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-02-evening-global-watch",
+    "title": "Evening global watch: exposure, recovery and dated evidence",
+    "summary": "New CSA/Drupal evidence makes operational exposure and recovery the cyber focus. A completed Singapore–Malaysia exercise is routine cooperation, not escalation. India’s reported close is weaker; broad global direction remains unconfirmed. All eleven sectors and four exact REDL filers retain explicit outcomes and gaps. Singapore 156 is reused; Issue 078 is unchanged. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "global",
+      "us",
+      "europe",
+      "asia",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "evening-brief",
+    "published_at": "2026-12-02T11:09:24Z",
+    "updated_at": "2026-12-02T11:09:24Z",
+    "cutoff_at": "2026-12-02T11:09:24Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nse-hours",
+        "title": "Official normal equity close 15:30 IST; later closing/modification phases separate",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://www.nseindia.com/static/market-data/market-timings",
+        "published_at": "2026-11-11",
+        "accessed_at": "2026-12-02T11:09:24Z",
+        "type": "primary"
+      },
+      {
+        "id": "nse-calendar",
+        "title": "Original capital-market trading-holiday circular 71775; no 2 December holiday",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "published_at": "2025-12-12",
+        "accessed_at": "2026-12-02T11:09:24Z",
+        "type": "primary"
+      },
+      {
+        "id": "india-close",
+        "title": "Closing body/15:39 IST entry; page updated 16:15 IST, not its initial publication clock",
+        "publisher": "The Financial Express",
+        "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-rupee-tata-steel-apl-apollo-tubes-stock-market-updates-4399465/",
+        "published_at": "2026-12-02T10:45:00Z",
+        "accessed_at": "2026-12-02T11:09:24Z",
+        "type": "secondary"
+      },
+      {
+        "id": "rbi",
+        "title": "Original MPC meeting calendar 2–4 December; decision hour not specified",
+        "publisher": "Reserve Bank of India",
+        "url": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=62422",
+        "published_at": "2026-03-23",
+        "accessed_at": "2026-12-02T11:09:24Z",
+        "type": "primary"
+      },
+      {
+        "id": "fx",
+        "title": "Fresh direct XML check 11:08:03 UTC still 1 December references; not executable quotes",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-02T11:08:03Z"
+      },
+      {
+        "id": "abs",
+        "title": "September 2026 national accounts; released 2 December 11:30 AEDT, checked after the morning cutoff",
+        "publisher": "Australian Bureau of Statistics",
+        "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release",
+        "type": "primary",
+        "published_at": "2026-12-02T00:30:00Z",
+        "accessed_at": "2026-12-02T07:07:15Z"
+      },
+      {
+        "id": "berkshire",
+        "title": "Original 1 December company announcement and CEO tribute; event and publication dates agree",
+        "publisher": "Berkshire Hathaway",
+        "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-02T07:07:15Z"
+      },
+      {
+        "id": "eurostat",
+        "title": "November flash HICP; extracted 1 December, planned update 17 December",
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Inflation_in_the_euro_area",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-02T07:07:15Z"
+      },
+      {
+        "id": "eia",
+        "title": "Current Wednesday 10:30 Eastern petroleum release schedule; no 2 December exception listed",
+        "publisher": "US Energy Information Administration",
+        "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T07:07:15Z"
+      },
+      {
+        "id": "bls",
+        "title": "December calendar: November Employment Situation on 4 December at 08:30 Eastern",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-02T07:07:44Z"
+      },
+      {
+        "id": "cyber-report",
+        "title": "New sourced Drupal exploitation and recovery review",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-02-drupal-exploitation-recovery/",
+        "published_at": "2026-12-02T11:09:24Z",
+        "accessed_at": "2026-12-02T11:09:24Z",
+        "type": "primary"
+      },
+      {
+        "id": "military-report",
+        "title": "New strategic-only Singapore–Malaysia exercise review",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-02-singapore-malaysia-exercise-review/",
+        "published_at": "2026-12-02T11:09:24Z",
+        "accessed_at": "2026-12-02T11:09:24Z",
+        "type": "primary"
+      },
+      {
+        "id": "siabt",
+        "title": "1 December 22:11 SGT report: approved amount, tranches and contingent funding; dated source, not today’s closing print",
+        "publisher": "The Business Times",
+        "url": "https://www.businesstimes.com.sg/companies-markets/sia-tata-pump-us3-2-billion-air-india-under-fresh-cash-call-struggling-carrier",
+        "published_at": "2026-12-01T14:11:00Z",
+        "accessed_at": "2026-12-02T09:59:16Z",
+        "type": "secondary"
+      },
+      {
+        "id": "siaindex",
+        "title": "Original investor/newsroom index reviewed; 1 December transaction filing not located in accessible index",
+        "publisher": "Singapore Airlines",
+        "url": "https://www.singaporeair.com/en_UK/sg/corporate/newsroom/press-release/",
+        "published_at": "2026-12-02T09:59:16Z",
+        "accessed_at": "2026-12-02T09:59:16Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec1541617",
+        "title": "Fresh exact-filer recent disclosure index: Altimeter Capital Management, LP",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-02T11:06:30Z"
+      },
+      {
+        "id": "sec1709323",
+        "title": "Fresh exact-filer recent disclosure index: Himalaya Capital Management LLC",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-02T11:06:30Z"
+      },
+      {
+        "id": "sec1647251",
+        "title": "Fresh exact-filer recent disclosure index: TCI Fund Management Ltd",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-02T11:06:30Z"
+      },
+      {
+        "id": "sec1697868",
+        "title": "Fresh exact-filer recent disclosure index: Valley Forge Capital Management, LP",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-02T11:06:30Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "The distinct 19:00 SGT evening watch is delayed, with actual evidence cutoff 19:09:24 SGT. The morning canonical edition and its accepted digest are preserved. Singapore close 156 is confirmed and reused; this product has its own guarded key.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-hours"
+        ]
+      },
+      {
+        "text": "The linked cyber review uses CSA’s new alert and original Drupal advisories; the military review uses a new original exercise-completion notice. Those reports carry dates, scope, alternatives and gaps. Neither establishes a named Singapore victim, new conflict or direct market disruption.",
+        "kind": "fact",
+        "source_ids": [
+          "cyber-report",
+          "military-report"
+        ]
+      },
+      {
+        "text": "India’s close is explicitly attributed; all-region breadth, turnover, complete sector returns and synchronized funding/valuation remain incomplete. Old references and prior-session observations are not current US pre-open flows or European final prices. No benchmark causal claim is inferred.",
+        "kind": "fact",
+        "source_ids": [
+          "india-close",
+          "fx",
+          "nse-hours"
+        ]
+      },
+      {
+        "text": "Earlier original Australian accounts, Berkshire’s notice and euro-area flash inflation remain dated context. Reported SIA funding is distinct from completed payment. Earlier evidence is not relabelled as a new transaction or local issuer cash result; access gaps and original clocks are retained.",
+        "kind": "fact",
+        "source_ids": [
+          "abs",
+          "berkshire",
+          "eurostat",
+          "siabt",
+          "siaindex"
+        ]
+      },
+      {
+        "text": "Each tracked SEC legal identity was rechecked at its exact CIK. The outcomes below distinguish fresh recent-index comparison from unfinished holdings line-item and archive work. No newer indexed 13F is not proof of no trade; reporting lags cannot establish current ownership or intraday activity.",
+        "kind": "fact",
+        "source_ids": [
+          "sec1541617",
+          "sec1709323",
+          "sec1647251",
+          "sec1697868"
+        ]
+      },
+      {
+        "text": "Five independent screening lanes — US, Singapore, global ex-US/ex-Singapore, direct REITs/property trusts and funds/ETFs — remain DATA INCOMPLETE. NVIDIA demand still needs corroborating memory, packaging, racks, networking, power, cooling and generation evidence plus funded orders and cash; prior disclosures are not a completed screen. No verified current private holdings/risk inputs support portfolio action labels or targets.",
+        "kind": "fact",
+        "source_ids": [
+          "abs",
+          "fx"
+        ]
+      },
+      {
+        "text": "The week’s remaining dated catalysts include 2 December EIA petroleum,4 December US labour and the 2–4 December RBI meeting. RBI’s exact decision hour is unverified. No additional 3 December official event hour is certified here: that is a calendar gap, not a fabricated slot.",
+        "kind": "fact",
+        "source_ids": [
+          "eia",
+          "bls",
+          "rbi"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: reported losses justify checking participation and operating evidence, not assigning one cause.",
+        "transmission": "Compare orders, financing, utilisation, margins and collections with comparable breadth.",
+        "confidence": "inference",
+        "alternatives": "Index weights, liquidity, positioning, unrelated news or revisions can dominate. Price weakness does not prove weaker cash.",
+        "source_ids": [
+          "india-close",
+          "rbi"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: exploited software and routine bilateral training have different exposure and strategic scopes.",
+        "transmission": "Verify deployment/recovery for cyber risk and independent restrictions or disruption before asserting a military business effect.",
+        "confidence": "inference",
+        "alternatives": "Systems may be unaffected or remediated; cooperation may have no measurable commercial effect. No blanket outage or conflict is established.",
+        "source_ids": [
+          "cyber-report",
+          "military-report"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: a disclosure index is a dated public record, not a live portfolio or executable strategy.",
+        "transmission": "Read reporting dates, amendments and line items before drawing a historical comparison; verify operating and valuation evidence separately.",
+        "confidence": "inference",
+        "alternatives": "Lags, aggregation, coverage limits and intervening trades can invalidate a current-position interpretation.",
+        "source_ids": [
+          "sec1541617",
+          "sec1709323",
+          "sec1647251",
+          "sec1697868"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Operating corroboration",
+        "outcome": "A narrower issuer-specific conclusion becomes supportable.",
+        "trigger": "Original orders, funding, margins and cash agree with comparable participation.",
+        "invalidation": "Stable operations or liquidity/weighting explain the price narrative instead.",
+        "horizon": "2 December close through next original issuer/policy update",
+        "source_ids": [
+          "india-close",
+          "rbi"
+        ]
+      },
+      {
+        "name": "Scoped operational risk",
+        "outcome": "Cyber concern is limited to verified affected deployments and recovery status.",
+        "trigger": "Operators establish exposure and apply appropriate vendor guidance.",
+        "invalidation": "Unresolved access or recovery evidence contradicts closure.",
+        "horizon": "Next operator/vendor update",
+        "source_ids": [
+          "cyber-report"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "2 December 23:30 SGT/10:30 EST EIA petroleum release: verify actual data, not calendar expectations.",
+        "due_at": "2026-12-02T15:30:00Z",
+        "confirms": "Original stocks, flows and physical evidence corroborate a material channel.",
+        "contradicts": "A schedule becomes a released supply result.",
+        "source_ids": [
+          "eia"
+        ]
+      },
+      {
+        "signal": "4 December 21:30 SGT/08:30 EST November Employment Situation: examine revisions, wages and hours.",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Comparable labour and operating evidence supports demand/funding interpretation.",
+        "contradicts": "One headline becomes an asserted policy decision or transaction.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "4 December 19:00 SGT editorial review of 2–4 December RBI meeting: exact official decision hour unverified.",
+        "due_at": "2026-12-04T11:00:00Z",
+        "confirms": "An actually published original policy statement supports a changed assessment.",
+        "contradicts": "The meeting calendar or editorial time becomes an official announcement or outcome.",
+        "source_ids": [
+          "rbi"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-02T11:09:24Z"
+    },
+    "material_reason": null,
+    "evening_brief": {
+      "date": "2026-12-02",
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "India’s closing report identifies weakness in several IT names; full regional breadth and sector returns are incomplete.",
+          "source_ids": [
+            "india-close"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "Current regional telecom/media prices, subscribers, advertising and cash remain incomplete.",
+          "source_ids": [
+            "cyber-report"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No complete regional retail, auto, tourism or discretionary margin panel.",
+          "source_ids": [
+            "india-close",
+            "abs"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No synchronized staples returns, volumes or pricing/cost panel.",
+          "source_ids": [
+            "eurostat"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "Regional energy returns, physical flows and synchronized curves remain incomplete.",
+          "source_ids": [
+            "eia"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Regional funding, deposit, lending and credit-loss panels remain incomplete.",
+          "source_ids": [
+            "rbi",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No complete regional trial, regulatory, reimbursement or cash panel.",
+          "source_ids": [
+            "nse-hours"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Earlier SIA funding reports remain an allocation lead; original transaction body and completion were not obtained.",
+          "source_ids": [
+            "siabt",
+            "siaindex"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "Regional shipments, inventories, utilisation and margins remain incomplete.",
+          "source_ids": [
+            "abs",
+            "india-close"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct property/trust rents, occupancy, valuations and refinancing remain incomplete.",
+          "source_ids": [
+            "fx",
+            "abs"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No new verified commissioning, grid-connection, tariff or funding outcome.",
+          "source_ids": [
+            "abs"
+          ]
+        }
+      ],
+      "redl": [
+        {
+          "cik": "1541617",
+          "outcome": "Altimeter Capital Management, LP; exact CIK 1541617. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001541617-26-000010. No newer 13F in this freshly checked recent index. Holdings line-item disclosure comparison and historical/archive work remain incomplete. Delayed holdings are not current trades; no new filing does not prove no trade.",
+          "source_ids": [
+            "sec1541617"
+          ]
+        },
+        {
+          "cik": "1709323",
+          "outcome": "Himalaya Capital Management LLC; exact CIK 1709323. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0002043585-26-000030. No newer 13F in this freshly checked recent index. Holdings line-item disclosure comparison and historical/archive work remain incomplete. Delayed holdings are not current trades; no new filing does not prove no trade.",
+          "source_ids": [
+            "sec1709323"
+          ]
+        },
+        {
+          "cik": "1647251",
+          "outcome": "TCI Fund Management Ltd; exact CIK 1647251. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001647251-26-000011. No newer 13F in this freshly checked recent index. Holdings line-item disclosure comparison and historical/archive work remain incomplete. Delayed holdings are not current trades; no new filing does not prove no trade.",
+          "source_ids": [
+            "sec1647251"
+          ]
+        },
+        {
+          "cik": "1697868",
+          "outcome": "Valley Forge Capital Management, LP; exact CIK 1697868. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001697868-26-000007. No newer 13F in this freshly checked recent index. Holdings line-item disclosure comparison and historical/archive work remain incomplete. Delayed holdings are not current trades; no new filing does not prove no trade.",
+          "source_ids": [
+            "sec1697868"
+          ]
+        }
+      ]
+    }
   }
 ]
