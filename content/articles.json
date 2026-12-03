@@ -78233,5 +78233,479 @@
       "reviewed_at": "2026-12-03T00:11:44Z"
     },
     "material_reason": null
+  },
+  {
+    "id": "2026-12-03-europe-open",
+    "title": "London pre-open: revised trade values and lagged securities transactions",
+    "summary": "Delayed 15:00 SGT context before London’s normal 08:00 GMT / 16:00 SGT cash open. New ABS October trade and Japan’s 22–28 November securities table replace morning data gaps, not current prices. AJ Bell FY 26 actuals remain unretrieved; the services-PMI calendar body is access-blocked. All 11 sectors and five independent market lanes retain explicit gaps. Issue 079/message 163 and Asia 162 are reused. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "europe"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-03T07:08:24Z",
+    "updated_at": "2026-12-03T07:08:24Z",
+    "cutoff_at": "2026-12-03T07:08:24Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "lse",
+        "title": "Official business-day calendar: no 3 December holiday/half-day listed. Undated page; publication field uses review-date placeholder.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T07:08:24Z"
+      },
+      {
+        "id": "hours",
+        "title": "Official FAQ: normal London cash hours 08:00–16:30. Undated page; publication field uses review-date placeholder.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T07:08:24Z"
+      },
+      {
+        "id": "abs",
+        "title": "Original October goods release and revisions; released 3 December 11:30 AEDT; current table reviewed after release.",
+        "publisher": "Australian Bureau of Statistics",
+        "url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/oct-2026",
+        "type": "primary",
+        "published_at": "2026-12-03T00:30:00Z",
+        "accessed_at": "2026-12-03T07:08:24Z"
+      },
+      {
+        "id": "mof",
+        "title": "Original 3 December weekly PDF, including 22–28 November rows, units/signs and notes; table visually checked.",
+        "publisher": "Japan Ministry of Finance",
+        "url": "https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T07:08:24Z"
+      },
+      {
+        "id": "ajb",
+        "title": "Original investor page: AJB/ISIN GB00BFZNLB60 and 3 December FY 26 results calendar; current full-year actuals not retrieved. Undated page uses review-date placeholder.",
+        "publisher": "AJ Bell plc",
+        "url": "https://www.ajbell.co.uk/group/investor-relations",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T07:08:24Z"
+      },
+      {
+        "id": "ajb-results",
+        "title": "Official results index exposes October trading update/interim rather than current FY 26 result; incomplete current outcome. Undated index uses review-date placeholder.",
+        "publisher": "AJ Bell plc",
+        "url": "https://www.ajbell.co.uk/group/investor-relations/reports",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T07:08:24Z"
+      },
+      {
+        "id": "ajb-announcements",
+        "title": "Original announcements index reviewed; no current full-year result body obtained. Undated index uses review-date placeholder.",
+        "publisher": "AJ Bell plc",
+        "url": "https://www.ajbell.co.uk/group/investor-relations/market-announcements",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T07:08:24Z"
+      },
+      {
+        "id": "pmi-calendar",
+        "title": "Provider calendar indexed UK Services PMI 3 December 09:30 GMT, but full PDF unreadable and direct HTTP 403 at 07:00:14 UTC. Exact event-clock/body confirmation incomplete; not an observed result. Undated file uses check-date placeholder.",
+        "publisher": "S&P Global",
+        "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T07:00:14Z"
+      },
+      {
+        "id": "fx",
+        "title": "Fresh HTTP 200 XML at 07:00:14 UTC still carries 2 December references; not executable quotes or order flow.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-03T07:00:14Z"
+      },
+      {
+        "id": "inditex",
+        "title": "Original nine-month results PDF; 1 February–31 October 2026, unaudited financial statements",
+        "publisher": "Inditex",
+        "url": "https://www.inditex.com/itxcomweb/api/media/dc5a36e7-f7c3-49df-bde8-251c98e0ab74/INDITEX9M2026Results.pdf",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T17:04:55Z"
+      },
+      {
+        "id": "zigup",
+        "title": "Original public RNS 4909 F PDF; half year ended 31 October 2026",
+        "publisher": "ZIGUP plc",
+        "url": "https://zigup.com/?export_rns_pdf=7310",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T17:04:55Z"
+      },
+      {
+        "id": "bls",
+        "title": "Original December BLS calendar freshly rechecked; scheduled data are not results",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-02T13:08:25Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "LSE’s official business-day page lists no 3 December holiday/half-day, and its FAQ gives normal cash hours 08:00–16:30 London time. London is GMT independently of New York EST. The dispatcher pre-open target is 15:00 SGT; cash opens 16:00 SGT, after which this pre-open message expires. Only the London anchor is calendar-verified here; other European venues, individual halts, auctions and opening prints are not comprehensively verified.",
+        "kind": "fact",
+        "source_ids": [
+          "lse",
+          "hours"
+        ]
+      },
+      {
+        "text": "ABS’s October 2026 release, published 3 December 11:30 AEDT/08:30 SGT, reports a seasonally adjusted goods surplus ofA$1,538 million versus SeptemberA$2,775 million, a decline ofA$1,237 million. Goods exports fell 0.9%, driven by metal ores and minerals; imports rose 1.8%, driven by fuels and lubricants. It is a nominal goods measure, not a services balance or issuer revenue. Goods series were revised back toApril 2026; comparisons must use consistent vintages.",
+        "kind": "fact",
+        "source_ids": [
+          "abs"
+        ]
+      },
+      {
+        "text": "The MOF PDF dated 3 December covers 22–28 November and reports in units of¥100 million. Residents’ foreign equity/investment-fund-share net acquisition is+3,055 units(¥305.5 billion); foreign long-term-debt net disposition is−371 units(¥37.1 billion). Non-residents’ Japanese equity/investment-fund-share net disposition is−4,684 units(¥468.4 billion). Positive means net acquisition and negative net disposition. Designated-reporter coverage, issuer-residency classification, revision marks and rounding apply; these are lagged aggregate transactions, not a current yen order book or a destination-currency/hedge breakdown.",
+        "kind": "fact",
+        "source_ids": [
+          "mof"
+        ]
+      },
+      {
+        "text": "AJ Bell’s official investor page identifies AJB/ISIN GB00BFZNLB60 and a 3 December FY 26-results announcement for the year ended 30 September. The reviewed results/announcements indexes did not yield today’s full-year result body. October’s trading update, older interim profit and 1 December analyst consensus are not substitutes for current actual results. This is an evidence gap, not a claim that the issuer has not released.",
+        "kind": "fact",
+        "source_ids": [
+          "ajb",
+          "ajb-results",
+          "ajb-announcements"
+        ]
+      },
+      {
+        "text": "The provider’s indexed calendar points to UK Services PMI at 09:30 GMT/17:30 SGT on 3 December; full-file access returned 403 at 07:00:14 UTC. That event clock therefore remains provisional pending an original readable notice. No current services-PMI result or policy decision is claimed, and no access control is bypassed.",
+        "kind": "fact",
+        "source_ids": [
+          "pmi-calendar"
+        ]
+      },
+      {
+        "text": "Fresh direct ECB XML at 07:00:14 UTC still carries 2 December: perEUR,USD 1.0856,GBP 0.83385,JPY 175.17,SGD 1.4055. These references are not executable current quotes or proof that either Asian release caused an FX move. Reused Inditex/ZIGUP evidence retains 2 December source clocks; BLS 4 December 08:30 EST/21:30 SGT employment release remains prospective. Current European cash prices, comparable sector returns, breadth, turnover, volatility, funding/credit and commodity settlements are incomplete.",
+        "kind": "fact",
+        "source_ids": [
+          "fx",
+          "inditex",
+          "zigup",
+          "bls"
+        ]
+      },
+      {
+        "text": "US, Singapore, global ex-US/ex-Singapore, direct listed REITs/property trusts and funds/ETFs remain five independent DATA INCOMPLETE lanes. There is no completed core-screen pass, conviction score, verified current private-holdings/risk input, action label, price target or trade. The market-image attachment route remains unavailable; original text and sector cards continue.",
+        "kind": "fact",
+        "source_ids": [
+          "hours",
+          "fx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: a narrower Australian goods surplus supplies exposure context, not a direct European earnings signal.",
+        "transmission": "European and Singapore suppliers, shippers and energy users need actual customer/volume/price/currency exposure before a national trade change can affect a company thesis.",
+        "confidence": "inference",
+        "alternatives": "Price changes, timing, fuel adjustments, inventory and revised estimates can alter nominal trade without a matching change in underlying demand.",
+        "source_ids": [
+          "abs"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: Japanese security transactions can inform a lagged cross-border financing hypothesis.",
+        "transmission": "Assess issuer residency, asset class, destination and hedging before linking transactions to European funding or currency exposure.",
+        "confidence": "inference",
+        "alternatives": "Portfolio rebalancing, redemptions, hedges or other reporting coverage can explain net changes; no causal FX effect or current institutional identity is measured.",
+        "source_ids": [
+          "mof",
+          "fx"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: current issuer and services evidence are necessary to test a UK operating-demand thesis.",
+        "transmission": "Distinguish platform client assets, fee rates, margin/cash, fleet replacement economics and local demand from index prices.",
+        "confidence": "inference",
+        "alternatives": "Market revaluation, accounting adjustments, funding costs and domestic mix can dominate an aggregate macro narrative.",
+        "source_ids": [
+          "ajb",
+          "ajb-results",
+          "inditex",
+          "zigup"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Local confirmation — conditional",
+        "outcome": "A narrower, company-specific operating thesis becomes supportable.",
+        "trigger": "Current original earnings, cash conversion and comparable London price/breadth observations agree.",
+        "invalidation": "Funding, pricing, customer use or cash margins diverge.",
+        "horizon": "3 December London cash session and next original issuer releases",
+        "source_ids": [
+          "hours",
+          "ajb-results",
+          "zigup"
+        ]
+      },
+      {
+        "name": "Macro transmission does not confirm",
+        "outcome": "Asian releases remain dated context with incomplete local investment conclusions.",
+        "trigger": "No identifiable European customer, currency or funding exposure corroborates the aggregate changes.",
+        "invalidation": "Accountable issuer disclosures and comparable market evidence establish material exposure.",
+        "horizon": "Next due Europe close and material primary disclosures",
+        "source_ids": [
+          "abs",
+          "mof",
+          "fx"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "3 December 08:00 GMT/16:00 SGT London cash: verify actual breadth/turnover and issuer-price response only after observations exist.",
+        "due_at": "2026-12-03T08:00:00Z",
+        "confirms": "Comparable local observations support an operating hypothesis.",
+        "contradicts": "Foreign aggregates, references or stale prices are presented as today’s cash prints.",
+        "source_ids": [
+          "lse",
+          "hours"
+        ]
+      },
+      {
+        "signal": "UK Services PMI indexed 09:30 GMT/17:30 SGT: obtain a readable original release/time confirmation; full calendar file access remains 403.",
+        "due_at": "2026-12-03T09:30:00Z",
+        "confirms": "Dated original November results and revisions are retrieved and the event time verified.",
+        "contradicts": "An inaccessible calendar, expectation or earlier flash number is relabelled as the final result.",
+        "source_ids": [
+          "pmi-calendar"
+        ]
+      },
+      {
+        "signal": "At 3 December London post-close, obtain current AJ Bell FY 26 result tables if publicly available and compare cash/fees with dated prior evidence.",
+        "due_at": "2026-12-03T17:30:00Z",
+        "confirms": "Original actuals and accounting/cash reconciliation are available.",
+        "contradicts": "October update, consensus or earlier-year figures stand in for today’s actuals.",
+        "source_ids": [
+          "ajb",
+          "ajb-results",
+          "ajb-announcements"
+        ]
+      },
+      {
+        "signal": "4 December 08:30 EST/21:30 SGT November US employment report: distinguish actual revisions, wages/hours and future policy assumptions.",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Original comparable labour and issuer evidence corroborate demand/funding interpretation.",
+        "contradicts": "Consensus or a single component is represented as a policy decision.",
+        "source_ids": [
+          "bls"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-03T07:08:24Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-12-03",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "LSE normal cash anchor; other European venues and security-specific halts unverified in coverage text",
+          "status": "verified-session",
+          "source_ids": [
+            "lse",
+            "hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Current European cash risk appetite DATA INCOMPLETE before the London open.",
+        "indicators": "No synchronized local price, breadth, turnover, volatility or funding proxies verified. Lagged Japanese transactions, Australian trade and ECB references do not establish current investor sentiment.",
+        "source_ids": [
+          "hours",
+          "mof",
+          "abs",
+          "fx"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No synchronized current European software/hardware sector return, funding or customer-cash panel.",
+          "implication": "An overseas securities aggregate or infrastructure narrative cannot establish current technology leadership.",
+          "watchpoint": "Verify named issuer orders, renewals, cash conversion and comparable sector price/volume.",
+          "source_ids": [
+            "mof",
+            "hours"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No new verified local subscriber, advertising or platform-margin panel; current Baltic Classifieds results body not retrieved in the bounded check.",
+          "implication": "A calendar lead or foreign transaction statistic is not realised platform earnings.",
+          "watchpoint": "Require the current original release, dated operating metrics and cash before changing a conclusion.",
+          "source_ids": [
+            "hours"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Inditex’s prior 2 December nine-month release separates reported and constant-currency growth; no current European sector opening panel.",
+          "implication": "Company sales, translation and transport costs remain distinct from sector-wide household demand.",
+          "watchpoint": "Check local sales/mix, inventory, logistics, margins and cash; do not infer a broad opening move.",
+          "source_ids": [
+            "inditex",
+            "hours"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No matched current European unit volumes, price/mix, earnings revisions and opening breadth.",
+          "implication": "Macro trade values cannot certify defensive leadership or household resilience.",
+          "watchpoint": "Require actual company volumes, input costs and cash margins with dated prices.",
+          "source_ids": [
+            "abs",
+            "hours"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "Australia’s October trade release attributes higher goods imports to fuels and lubricants; live European energy settlements and issuer realised margins remain incomplete.",
+          "implication": "Monthly nominal values can change with prices, timing and quantities; no new physical supply shock or cost saving is established.",
+          "watchpoint": "Compare actual shipments, import-price adjustments, hedges, settlements and issuer receipts.",
+          "source_ids": [
+            "abs"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Japan’s designated-reporter weekly table separates residents’ foreign-security transactions from non-residents’ Japanese-security transactions. AJ Bell FY 26 actuals are unretrieved.",
+          "implication": "Lagged net transactions, client assets and bank operating cash are different measures; no automatic FX or margin direction follows.",
+          "watchpoint": "Require current issuer earnings/fee margins, funding and currency/hedge information.",
+          "source_ids": [
+            "mof",
+            "ajb",
+            "ajb-results"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No new original European trial, reimbursement or regulator outcome with a complete current valuation/price panel.",
+          "implication": "No verified catalyst here is a coverage gap, not evidence of no clinical or corporate activity.",
+          "watchpoint": "Use original decision dates, endpoints, commercial conditions and appropriate valuation.",
+          "source_ids": [
+            "hours"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Prior ZIGUP interim results distinguish reported and underlying profits and show higher net debt; current sector orders and returns remain incomplete.",
+          "implication": "Adjusted fleet earnings require replacement investment, disposal economics and funding checks.",
+          "watchpoint": "Reconcile operating cash, depreciation, vehicle values, debt costs and actual customer demand.",
+          "source_ids": [
+            "zigup"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "The ABS release attributes lower goods exports to metal ores and minerals; no synchronized European metals/shipment/margin panel.",
+          "implication": "Nominal national export changes are not company-specific volumes or realised prices.",
+          "watchpoint": "Separate quantities, prices, destination mix, inventories and issuer exposure.",
+          "source_ids": [
+            "abs"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Current European occupancy, rent collection, refinancing and valuation panel incomplete; no direct listed trust screen pass.",
+          "implication": "Funding narratives and investor transactions are not occupied space, collected rent or distribution coverage.",
+          "watchpoint": "Require lease/tenant evidence, maturity/cost schedules and actual cash coverage.",
+          "source_ids": [
+            "fx",
+            "mof"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No newly verified European energisation, regulated-return decision or matched power-curve panel.",
+          "implication": "Infrastructure commitments do not certify grid connection, commissioned capacity or collected revenue.",
+          "watchpoint": "Verify power/cooling delivery, financing, contracted tariffs and commissioning dates.",
+          "source_ids": [
+            "hours",
+            "fx"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Revised Australian goods values and dated Japanese transactions can test regional supplier/funding hypotheses.",
+          "trigger": "Named issuer quantities, realised prices, cash and hedging corroborate material exposure.",
+          "invalidation": "Timing, price adjustments or unrelated domestic exposures dominate.",
+          "source_ids": [
+            "abs",
+            "mof"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Exporters, logistics, banks or energy users may transmit these changes conditionally; no measured local gain/loss established.",
+          "trigger": "Original Singapore issuer customer, currency, cost and cash evidence identifies an actual exposure.",
+          "invalidation": "Hedges, alternative supply, pricing or financing offset the aggregate change.",
+          "source_ids": [
+            "abs",
+            "mof",
+            "fx"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Accepted 2 December close 161 remains the dated baseline; next US pre-open is a distinct due window.",
+          "trigger": "New original US issuer and labour evidence plus verified current market observations confirm a thesis.",
+          "invalidation": "European calendars or lagged Asian transactions are treated as current US prices or flows.",
+          "source_ids": [
+            "bls",
+            "fx"
+          ]
+        }
+      ]
+    }
   }
 ]
