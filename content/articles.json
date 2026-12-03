@@ -79151,5 +79151,960 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-03-asia-close",
+    "title": "Asia close: modest India losses before a pending policy decision",
+    "summary": "Attributed Indian closing benchmarks are lower; full all-Asia breadth and sector panels remain incomplete. The official NSE cash clock anchors this delayed 19:00 SGT report. Policy expectations, lagged transactions and conditional funding retain distinct dates and limits. All eleven sectors show evidence gaps. Market image unavailable.",
+    "format": "market-close",
+    "channel": "markets",
+    "regions": [
+      "asia",
+      "global",
+      "singapore",
+      "europe",
+      "us"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "published_at": "2026-12-03T11:12:37Z",
+    "updated_at": "2026-12-03T11:12:37Z",
+    "cutoff_at": "2026-12-03T11:12:37Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sia",
+        "title": "Original 1 December board announcement newly retrieved; full public text read, image rendering unavailable. Approval/conditions/funding intentions remain distinct from payment.",
+        "publisher": "Singapore Airlines Limited via SGXNet",
+        "url": "https://links.sgx.com/FileOpen/AI%20Equity%20Raising%201Dec26.ashx?App=Announcement&FileID=913257",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-03T09:58:36Z"
+      },
+      {
+        "id": "sgx-index",
+        "title": "Official STI page reader exposes unsupported-browser shell, no reproducible current final panel. Undated page uses review-date placeholder.",
+        "publisher": "SGX",
+        "url": "https://www.sgx.com/indices/products/sti",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T10:02:57Z"
+      },
+      {
+        "id": "sipmm-tier4",
+        "title": "Provider-linked complimentaryTier 4 November bulletin: reader error and directHTTP 40310:00:19 UTC; no bypass, numeric/current detailed result unverified. Publication field uses provider release date.",
+        "publisher": "SIPMM",
+        "url": "https://pmi-bulletin.s3.ap-southeast-1.amazonaws.com/Tier%2B4/MB.2026.12.T4.gDwq4s5k.pdf",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-03T10:00:19Z"
+      },
+      {
+        "id": "fx",
+        "title": "Fresh HTTP200 XML check 19:11:03 SGT still carries 2 December references; not live quotes or flows.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-03T11:11:03Z"
+      },
+      {
+        "id": "abs",
+        "title": "Original October goods release and revisions; released 3 December 11:30 AEDT; current table reviewed after release.",
+        "publisher": "Australian Bureau of Statistics",
+        "url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/oct-2026",
+        "type": "primary",
+        "published_at": "2026-12-03T00:30:00Z",
+        "accessed_at": "2026-12-03T07:08:24Z"
+      },
+      {
+        "id": "mof",
+        "title": "Original 3 December weekly PDF, including 22–28 November rows, units/signs and notes; table visually checked.",
+        "publisher": "Japan Ministry of Finance",
+        "url": "https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T07:08:24Z"
+      },
+      {
+        "id": "bls",
+        "title": "Original December BLS calendar freshly rechecked; scheduled data are not results",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-02T13:08:25Z"
+      },
+      {
+        "id": "ajb-results",
+        "title": "Official results index exposes October trading update/interim rather than current FY 26 result; incomplete current outcome. Undated index uses review-date placeholder.",
+        "publisher": "AJ Bell plc",
+        "url": "https://www.ajbell.co.uk/group/investor-relations/reports",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T07:08:24Z"
+      },
+      {
+        "id": "pmi-calendar",
+        "title": "Provider calendar indexed UK Services PMI 3 December 09:30 GMT, but full PDF unreadable and direct HTTP 403 at 07:00:14 UTC. Exact event-clock/body confirmation incomplete; not an observed result. Undated file uses check-date placeholder.",
+        "publisher": "S&P Global",
+        "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T07:00:14Z"
+      },
+      {
+        "id": "nse-hours",
+        "title": "Official normal equity close 15:30 IST, distinct from later closing and modification phases",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://www.nseindia.in/static/market-data/market-timings",
+        "published_at": "2026-11-11",
+        "accessed_at": "2026-12-03T11:12:37Z",
+        "type": "primary"
+      },
+      {
+        "id": "nse-calendar",
+        "title": "Original 2026 capital-market holiday circular; no 3 December holiday",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "published_at": "2025-12-12",
+        "accessed_at": "2026-12-03T11:12:37Z",
+        "type": "primary"
+      },
+      {
+        "id": "india-close",
+        "title": "IANS closing report dated 3 December; exact intraday publication clock unavailable",
+        "publisher": "IANS via Ommcom News",
+        "url": "https://ommcomnews.com/business-news/sensex-nifty-fall-for-3rd-straight-session-ahead-of-rbi-policy-outcome/",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T11:12:37Z",
+        "type": "secondary"
+      },
+      {
+        "id": "rbi",
+        "title": "Original MPC calendar 2–4 December; no decision hour or policy outcome specified",
+        "publisher": "Reserve Bank of India",
+        "url": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=62422",
+        "published_at": "2026-03-23",
+        "accessed_at": "2026-12-03T11:12:37Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec1541617",
+        "title": "Fresh exact legal-filer recent disclosure index: Altimeter Capital Management, LP",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-03T11:09:36Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec1709323",
+        "title": "Fresh exact legal-filer recent disclosure index: Himalaya Capital Management LLC",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-03T11:09:36Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec1647251",
+        "title": "Fresh exact legal-filer recent disclosure index: TCI Fund Management Ltd",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-03T11:09:36Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec1697868",
+        "title": "Fresh exact legal-filer recent disclosure index: Valley Forge Capital Management, LP",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-03T11:09:36Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Delayed 19:00 SGT briefing; actual evidence cutoff 19:12:37 SGT on 3 December. NSE original calendar and equity clock support a regular India anchor, normal cash close 15:30 IST/18:00 SGT. The later closing phase is separate. Other regional venues, halts and complete final panels are not comprehensively verified.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-hours",
+          "nse-calendar"
+        ]
+      },
+      {
+        "text": "IANS reports 3 December Sensex 83,367.37 (−263.32; −0.31%) and Nifty 25,648.50 (−21.50; −0.08%). These are attributed final benchmarks; primary final files, full breadth and synchronized sector panels remain unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "india-close"
+        ]
+      },
+      {
+        "text": "RBI’s original calendar confirms the 2–4 December meeting, without a decision hour or result. Pre-meeting price weakness alone does not establish the policy decision or its cause.",
+        "kind": "fact",
+        "source_ids": [
+          "rbi"
+        ]
+      },
+      {
+        "text": "Today’s earlier ABS October goods release reports a seasonally adjusted A$1,538 million surplus, versus revised September A$2,775 million; exports −0.9% and imports +1.8%. This is nominal goods trade, subject to revisions, not issuer revenue or physical volumes. The original 08:30 SGT release and 15:08:24 SGT check are retained.",
+        "kind": "fact",
+        "source_ids": [
+          "abs"
+        ]
+      },
+      {
+        "text": "Japan MOF’s 3 December weekly table covers 22–28 November: residents’ foreign equity/fund-share net acquisitions ¥305.5 billion; foreign long-term debt −¥37.1 billion; nonresidents’ Japanese equity/fund-share net dispositions ¥468.4 billion. These are lagged designated-reporter aggregates, classified by issuer residency, subject to revisions/rounding. They do not identify current FX demand, hedges or intraday institutional direction.",
+        "kind": "fact",
+        "source_ids": [
+          "mof"
+        ]
+      },
+      {
+        "text": "SIA’s original 1 December board authority allows up to INR87 billion for the Air India equity raise, with conditions, tranches and internal-cash intentions. Approval is distinct from completed payment or realised returns. This retrieval resolved an earlier original-source gap; it is not a new 3 December transaction.",
+        "kind": "fact",
+        "source_ids": [
+          "sia"
+        ]
+      },
+      {
+        "text": "The fresh 19:11:03 SGT ECB check still carried 2 December reference rates; it is not a live Asia close or US pre-open flow. SIPMM’s linked public bulletin returned 403 and remains unread: no numerical November components are adopted or access bypass attempted. London’s prospective services-PMI slot is now past; its original result and AJ Bell’s current full-year body remain unretrieved, not future events or negative results. Original check clocks are preserved.",
+        "kind": "fact",
+        "source_ids": [
+          "fx",
+          "sipmm-tier4",
+          "pmi-calendar",
+          "ajb-results"
+        ]
+      },
+      {
+        "text": "All five independent lanes — US, Singapore, global ex-US/ex-Singapore, direct REITs/property trusts, and funds/ETFs — remain DATA INCOMPLETE. No complete valuation/funding/cash screen, verified current private holdings/risk inputs, action labels, target ranges or high-conviction score is established. The safe market-image attachment is unavailable.",
+        "kind": "fact",
+        "source_ids": [
+          "abs",
+          "fx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: modest reported index losses before a policy meeting warrant an exposure check, not a single-cause conclusion.",
+        "transmission": "Test funding costs, lending conditions and issuer orders/margins/collections against actual policy text and comparable participation.",
+        "confidence": "inference",
+        "alternatives": "Index weights, positioning, liquidity or unrelated issuer news may explain prices; a pending meeting supplies no decision.",
+        "source_ids": [
+          "india-close",
+          "rbi"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: nominal goods trade, lagged portfolio transactions and conditional equity funding describe different transmission channels.",
+        "transmission": "Connect quantities, financing, segment exposure and realised cash before asserting local operating effects.",
+        "confidence": "inference",
+        "alternatives": "Prices, revisions, hedging, reporter coverage, approvals or unrelated customer mix may break the proposed link.",
+        "source_ids": [
+          "abs",
+          "mof",
+          "sia"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Policy and operating corroboration",
+        "outcome": "A narrower financing or demand conclusion becomes supportable.",
+        "trigger": "An actually published RBI statement and original issuer funding/orders/cash evidence agree.",
+        "invalidation": "Stable operating evidence, index weighting or revisions explain the observation instead.",
+        "horizon": "3 December close through 4 December policy and labour releases",
+        "source_ids": [
+          "rbi",
+          "india-close",
+          "bls"
+        ]
+      },
+      {
+        "name": "Conditional funding remains pending",
+        "outcome": "Air India participation remains a dated capital-allocation watch, without assumed completion.",
+        "trigger": "Original approvals, tranches and cash reporting establish actual payment and materiality.",
+        "invalidation": "Conditions, revised terms or no completed payment contradict completion or return assumptions.",
+        "horizon": "Next original SIA transaction or financial update",
+        "source_ids": [
+          "sia"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "4 December 19:00 SGT editorial review of the 2–4 December RBI meeting; this is a review time, not an official decision hour.",
+        "due_at": "2026-12-04T11:00:00Z",
+        "confirms": "Published original policy text and comparable funding/issuer evidence support a material changed assessment.",
+        "contradicts": "A calendar or expectation is mistaken for an announcement, transaction or realised cash.",
+        "source_ids": [
+          "rbi"
+        ]
+      },
+      {
+        "signal": "4 December 21:30 SGT/08:30 EST November US Employment Situation: verify actual release, revisions, wages and hours.",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Comparable labour and operating evidence supports a demand or financing interpretation.",
+        "contradicts": "One headline or forecast is promoted into a policy decision or issuer result.",
+        "source_ids": [
+          "bls"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-03T11:12:37Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "asia",
+      "session_date": "2026-12-03",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NSE normal equity close anchors Asia; other venue clocks, halts and complete final panels not comprehensively verified",
+          "status": "verified-session",
+          "source_ids": [
+            "nse-hours",
+            "nse-calendar"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Attributed India final benchmarks lower; all-Asia direction and single-cause attribution unconfirmed.",
+        "indicators": "Reported final India benchmarks and an official pending RBI meeting; incomplete synchronized regional breadth, turnover, funding and sector returns.",
+        "source_ids": [
+          "india-close",
+          "rbi"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Complete regional sector returns and current orders/cash remain unavailable. NVIDIA demand still needs corroborating memory, packaging, networking, racks, power, cooling and funded orders.",
+          "implication": "A technology theme is not a completed supplier screen.",
+          "watchpoint": "Verify bookings, capacity, delivery and collections.",
+          "source_ids": [
+            "india-close",
+            "abs"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No synchronized regional telecom/media returns, subscribers, advertising or free-cash panel.",
+          "implication": "Broad benchmark direction cannot establish provider-level demand.",
+          "watchpoint": "Check current operating releases, pricing and capital intensity.",
+          "source_ids": [
+            "india-close"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Regional retail, auto, tourism volumes, financing and margin evidence remain incomplete.",
+          "implication": "Nominal goods trade does not measure consumer demand or issuer sales.",
+          "watchpoint": "Compare units, mix, financing and operating cash.",
+          "source_ids": [
+            "abs"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No complete staples returns, volumes, pricing and input-cost panel.",
+          "implication": "A defensive label does not demonstrate pricing power.",
+          "watchpoint": "Check comparable volume, inventory and realised margin.",
+          "source_ids": [
+            "india-close"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No synchronized regional energy returns, physical-flow or curve panel.",
+          "implication": "Imported-goods values do not isolate volumes or a live supply disruption.",
+          "watchpoint": "Verify actual flows, realised prices, inventories and exposure.",
+          "source_ids": [
+            "abs"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "The RBI meeting is verified; its outcome, current funding spreads and complete credit-loss panel remain unavailable.",
+          "implication": "A calendar and lagged securities transactions are not policy outcomes or current flows.",
+          "watchpoint": "Read original decision text, deposits, lending, arrears and cash.",
+          "source_ids": [
+            "rbi",
+            "mof"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No complete regional regulatory, reimbursement, clinical or cash panel.",
+          "implication": "Benchmark performance cannot resolve clinical or financing risk.",
+          "watchpoint": "Require original decisions, demand evidence and funding runway.",
+          "source_ids": [
+            "india-close"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Original SIA equity-raising authority is verified; approvals, actual tranches and completed payment remain conditional/unverified.",
+          "implication": "Capital allocation is distinct from operating revenue or guaranteed returns.",
+          "watchpoint": "Verify approvals, cash outflow, liquidity and later reporting.",
+          "source_ids": [
+            "sia"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "October Australian nominal exports fell; synchronized regional shipments, inventories and realised margins remain incomplete.",
+          "implication": "Nominal values and revisions cannot alone establish physical commodity demand.",
+          "watchpoint": "Compare shipment quantities, prices, inventory and collections.",
+          "source_ids": [
+            "abs"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct trusts/property rent, occupancy, valuation, refinancing and distribution panels remain incomplete.",
+          "implication": "Dated FX references and policy expectations are not financing quotes or rental receipts.",
+          "watchpoint": "Check lease terms, debt maturities, hedges and coverage.",
+          "source_ids": [
+            "fx",
+            "rbi"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No complete commissioning, grid-connection, tariff, fuel or project-funding outcome panel.",
+          "implication": "AI power demand themes require funded delivery and cost recovery.",
+          "watchpoint": "Verify connections, contracts, commissioning and cash recovery.",
+          "source_ids": [
+            "abs"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "singapore",
+          "scenario": "Foreign orders and conditional airline funding may matter to exposed operators.",
+          "trigger": "Original segment, approval, funding and cash evidence establishes material exposure.",
+          "invalidation": "Different mix, hedges or unchanged operations weaken the link.",
+          "source_ids": [
+            "abs",
+            "sia"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "London can test local financing and customer exposure against these dated Asian observations.",
+          "trigger": "Original issuer operations and comparable participation corroborate a channel.",
+          "invalidation": "Different timing, customers or funding contradict the inference.",
+          "source_ids": [
+            "abs",
+            "mof"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "The existing US pre-open checkpoint will assess current original disclosures and dated prior-session evidence.",
+          "trigger": "New source-confirmed issuer data changes the market/news baseline.",
+          "invalidation": "Stale data, revisions or unrelated positioning explain the apparent connection.",
+          "source_ids": [
+            "bls",
+            "mof"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-03-evening-global-watch",
+    "title": "Evening global watch: dated trade, funding and disclosure boundaries",
+    "summary": "The distinct delayed 19:00 SGT global watch separates reported India closes, nominal Australian trade, lagged Japanese transactions and conditional SIA funding. All eleven sectors and four freshly checked exact REDL filers retain evidence limits. RBI and US labour have dated watchpoints; missing results remain gaps. Market image unavailable.",
+    "format": "evening-brief",
+    "channel": "markets",
+    "regions": [
+      "asia",
+      "global",
+      "singapore",
+      "europe",
+      "us"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "published_at": "2026-12-03T11:12:37Z",
+    "updated_at": "2026-12-03T11:12:37Z",
+    "cutoff_at": "2026-12-03T11:12:37Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sia",
+        "title": "Original 1 December board announcement newly retrieved; full public text read, image rendering unavailable. Approval/conditions/funding intentions remain distinct from payment.",
+        "publisher": "Singapore Airlines Limited via SGXNet",
+        "url": "https://links.sgx.com/FileOpen/AI%20Equity%20Raising%201Dec26.ashx?App=Announcement&FileID=913257",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-03T09:58:36Z"
+      },
+      {
+        "id": "sgx-index",
+        "title": "Official STI page reader exposes unsupported-browser shell, no reproducible current final panel. Undated page uses review-date placeholder.",
+        "publisher": "SGX",
+        "url": "https://www.sgx.com/indices/products/sti",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T10:02:57Z"
+      },
+      {
+        "id": "sipmm-tier4",
+        "title": "Provider-linked complimentaryTier 4 November bulletin: reader error and directHTTP 40310:00:19 UTC; no bypass, numeric/current detailed result unverified. Publication field uses provider release date.",
+        "publisher": "SIPMM",
+        "url": "https://pmi-bulletin.s3.ap-southeast-1.amazonaws.com/Tier%2B4/MB.2026.12.T4.gDwq4s5k.pdf",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-03T10:00:19Z"
+      },
+      {
+        "id": "fx",
+        "title": "Fresh HTTP200 XML check 19:11:03 SGT still carries 2 December references; not live quotes or flows.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-03T11:11:03Z"
+      },
+      {
+        "id": "abs",
+        "title": "Original October goods release and revisions; released 3 December 11:30 AEDT; current table reviewed after release.",
+        "publisher": "Australian Bureau of Statistics",
+        "url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/oct-2026",
+        "type": "primary",
+        "published_at": "2026-12-03T00:30:00Z",
+        "accessed_at": "2026-12-03T07:08:24Z"
+      },
+      {
+        "id": "mof",
+        "title": "Original 3 December weekly PDF, including 22–28 November rows, units/signs and notes; table visually checked.",
+        "publisher": "Japan Ministry of Finance",
+        "url": "https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T07:08:24Z"
+      },
+      {
+        "id": "bls",
+        "title": "Original December BLS calendar freshly rechecked; scheduled data are not results",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-02T13:08:25Z"
+      },
+      {
+        "id": "ajb-results",
+        "title": "Official results index exposes October trading update/interim rather than current FY 26 result; incomplete current outcome. Undated index uses review-date placeholder.",
+        "publisher": "AJ Bell plc",
+        "url": "https://www.ajbell.co.uk/group/investor-relations/reports",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T07:08:24Z"
+      },
+      {
+        "id": "pmi-calendar",
+        "title": "Provider calendar indexed UK Services PMI 3 December 09:30 GMT, but full PDF unreadable and direct HTTP 403 at 07:00:14 UTC. Exact event-clock/body confirmation incomplete; not an observed result. Undated file uses check-date placeholder.",
+        "publisher": "S&P Global",
+        "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T07:00:14Z"
+      },
+      {
+        "id": "nse-hours",
+        "title": "Official normal equity close 15:30 IST, distinct from later closing and modification phases",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://www.nseindia.in/static/market-data/market-timings",
+        "published_at": "2026-11-11",
+        "accessed_at": "2026-12-03T11:12:37Z",
+        "type": "primary"
+      },
+      {
+        "id": "nse-calendar",
+        "title": "Original 2026 capital-market holiday circular; no 3 December holiday",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "published_at": "2025-12-12",
+        "accessed_at": "2026-12-03T11:12:37Z",
+        "type": "primary"
+      },
+      {
+        "id": "india-close",
+        "title": "IANS closing report dated 3 December; exact intraday publication clock unavailable",
+        "publisher": "IANS via Ommcom News",
+        "url": "https://ommcomnews.com/business-news/sensex-nifty-fall-for-3rd-straight-session-ahead-of-rbi-policy-outcome/",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T11:12:37Z",
+        "type": "secondary"
+      },
+      {
+        "id": "rbi",
+        "title": "Original MPC calendar 2–4 December; no decision hour or policy outcome specified",
+        "publisher": "Reserve Bank of India",
+        "url": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=62422",
+        "published_at": "2026-03-23",
+        "accessed_at": "2026-12-03T11:12:37Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec1541617",
+        "title": "Fresh exact legal-filer recent disclosure index: Altimeter Capital Management, LP",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-03T11:09:36Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec1709323",
+        "title": "Fresh exact legal-filer recent disclosure index: Himalaya Capital Management LLC",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-03T11:09:36Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec1647251",
+        "title": "Fresh exact legal-filer recent disclosure index: TCI Fund Management Ltd",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-03T11:09:36Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec1697868",
+        "title": "Fresh exact legal-filer recent disclosure index: Valley Forge Capital Management, LP",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-03T11:09:36Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Delayed 19:00 SGT briefing; actual evidence cutoff 19:12:37 SGT on 3 December. NSE original calendar and equity clock support a regular India anchor, normal cash close 15:30 IST/18:00 SGT. The later closing phase is separate. Other regional venues, halts and complete final panels are not comprehensively verified.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-hours",
+          "nse-calendar"
+        ]
+      },
+      {
+        "text": "IANS reports 3 December Sensex 83,367.37 (−263.32; −0.31%) and Nifty 25,648.50 (−21.50; −0.08%). These are attributed final benchmarks; primary final files, full breadth and synchronized sector panels remain unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "india-close"
+        ]
+      },
+      {
+        "text": "RBI’s original calendar confirms the 2–4 December meeting, without a decision hour or result. Pre-meeting price weakness alone does not establish the policy decision or its cause.",
+        "kind": "fact",
+        "source_ids": [
+          "rbi"
+        ]
+      },
+      {
+        "text": "Today’s earlier ABS October goods release reports a seasonally adjusted A$1,538 million surplus, versus revised September A$2,775 million; exports −0.9% and imports +1.8%. This is nominal goods trade, subject to revisions, not issuer revenue or physical volumes. The original 08:30 SGT release and 15:08:24 SGT check are retained.",
+        "kind": "fact",
+        "source_ids": [
+          "abs"
+        ]
+      },
+      {
+        "text": "Japan MOF’s 3 December weekly table covers 22–28 November: residents’ foreign equity/fund-share net acquisitions ¥305.5 billion; foreign long-term debt −¥37.1 billion; nonresidents’ Japanese equity/fund-share net dispositions ¥468.4 billion. These are lagged designated-reporter aggregates, classified by issuer residency, subject to revisions/rounding. They do not identify current FX demand, hedges or intraday institutional direction.",
+        "kind": "fact",
+        "source_ids": [
+          "mof"
+        ]
+      },
+      {
+        "text": "SIA’s original 1 December board authority allows up to INR87 billion for the Air India equity raise, with conditions, tranches and internal-cash intentions. Approval is distinct from completed payment or realised returns. This retrieval resolved an earlier original-source gap; it is not a new 3 December transaction.",
+        "kind": "fact",
+        "source_ids": [
+          "sia"
+        ]
+      },
+      {
+        "text": "The fresh 19:11:03 SGT ECB check still carried 2 December reference rates; it is not a live Asia close or US pre-open flow. SIPMM’s linked public bulletin returned 403 and remains unread: no numerical November components are adopted or access bypass attempted. London’s prospective services-PMI slot is now past; its original result and AJ Bell’s current full-year body remain unretrieved, not future events or negative results. Original check clocks are preserved.",
+        "kind": "fact",
+        "source_ids": [
+          "fx",
+          "sipmm-tier4",
+          "pmi-calendar",
+          "ajb-results"
+        ]
+      },
+      {
+        "text": "All five independent lanes — US, Singapore, global ex-US/ex-Singapore, direct REITs/property trusts, and funds/ETFs — remain DATA INCOMPLETE. No complete valuation/funding/cash screen, verified current private holdings/risk inputs, action labels, target ranges or high-conviction score is established. The safe market-image attachment is unavailable.",
+        "kind": "fact",
+        "source_ids": [
+          "abs",
+          "fx"
+        ]
+      },
+      {
+        "text": "All four exact SEC legal-filer indexes were rechecked successfully at 19:09:36 SGT. Each still shows its 16 November 13F-HR for 30 September. The structured outcomes distinguish this recent-index comparison from unfinished holdings line-item and archive work; no new filing is not evidence of no trading.",
+        "kind": "fact",
+        "source_ids": [
+          "sec1541617",
+          "sec1709323",
+          "sec1647251",
+          "sec1697868"
+        ]
+      },
+      {
+        "text": "The week’s calendar distinguishes today’s already released Australian trade and Japanese weekly table from the pending 2–4 December RBI meeting and 4 December US labour release. Earlier inaccessible UK services results remain an unresolved elapsed slot. Scheduled dates do not certify outcomes.",
+        "kind": "fact",
+        "source_ids": [
+          "abs",
+          "mof",
+          "rbi",
+          "bls",
+          "pmi-calendar"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: modest reported index losses before a policy meeting warrant an exposure check, not a single-cause conclusion.",
+        "transmission": "Test funding costs, lending conditions and issuer orders/margins/collections against actual policy text and comparable participation.",
+        "confidence": "inference",
+        "alternatives": "Index weights, positioning, liquidity or unrelated issuer news may explain prices; a pending meeting supplies no decision.",
+        "source_ids": [
+          "india-close",
+          "rbi"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: nominal goods trade, lagged portfolio transactions and conditional equity funding describe different transmission channels.",
+        "transmission": "Connect quantities, financing, segment exposure and realised cash before asserting local operating effects.",
+        "confidence": "inference",
+        "alternatives": "Prices, revisions, hedging, reporter coverage, approvals or unrelated customer mix may break the proposed link.",
+        "source_ids": [
+          "abs",
+          "mof",
+          "sia"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Policy and operating corroboration",
+        "outcome": "A narrower financing or demand conclusion becomes supportable.",
+        "trigger": "An actually published RBI statement and original issuer funding/orders/cash evidence agree.",
+        "invalidation": "Stable operating evidence, index weighting or revisions explain the observation instead.",
+        "horizon": "3 December close through 4 December policy and labour releases",
+        "source_ids": [
+          "rbi",
+          "india-close",
+          "bls"
+        ]
+      },
+      {
+        "name": "Conditional funding remains pending",
+        "outcome": "Air India participation remains a dated capital-allocation watch, without assumed completion.",
+        "trigger": "Original approvals, tranches and cash reporting establish actual payment and materiality.",
+        "invalidation": "Conditions, revised terms or no completed payment contradict completion or return assumptions.",
+        "horizon": "Next original SIA transaction or financial update",
+        "source_ids": [
+          "sia"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "4 December 19:00 SGT editorial review of the 2–4 December RBI meeting; this is a review time, not an official decision hour.",
+        "due_at": "2026-12-04T11:00:00Z",
+        "confirms": "Published original policy text and comparable funding/issuer evidence support a material changed assessment.",
+        "contradicts": "A calendar or expectation is mistaken for an announcement, transaction or realised cash.",
+        "source_ids": [
+          "rbi"
+        ]
+      },
+      {
+        "signal": "4 December 21:30 SGT/08:30 EST November US Employment Situation: verify actual release, revisions, wages and hours.",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Comparable labour and operating evidence supports a demand or financing interpretation.",
+        "contradicts": "One headline or forecast is promoted into a policy decision or issuer result.",
+        "source_ids": [
+          "bls"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-03T11:12:37Z"
+    },
+    "material_reason": null,
+    "evening_brief": {
+      "date": "2026-12-03",
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Complete regional sector returns and current orders/cash remain unavailable. NVIDIA demand still needs corroborating memory, packaging, networking, racks, power, cooling and funded orders.",
+          "source_ids": [
+            "india-close",
+            "abs"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No synchronized regional telecom/media returns, subscribers, advertising or free-cash panel.",
+          "source_ids": [
+            "india-close"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Regional retail, auto, tourism volumes, financing and margin evidence remain incomplete.",
+          "source_ids": [
+            "abs"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No complete staples returns, volumes, pricing and input-cost panel.",
+          "source_ids": [
+            "india-close"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No synchronized regional energy returns, physical-flow or curve panel.",
+          "source_ids": [
+            "abs"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "The RBI meeting is verified; its outcome, current funding spreads and complete credit-loss panel remain unavailable.",
+          "source_ids": [
+            "rbi",
+            "mof"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No complete regional regulatory, reimbursement, clinical or cash panel.",
+          "source_ids": [
+            "india-close"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Original SIA equity-raising authority is verified; approvals, actual tranches and completed payment remain conditional/unverified.",
+          "source_ids": [
+            "sia"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "October Australian nominal exports fell; synchronized regional shipments, inventories and realised margins remain incomplete.",
+          "source_ids": [
+            "abs"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct trusts/property rent, occupancy, valuation, refinancing and distribution panels remain incomplete.",
+          "source_ids": [
+            "fx",
+            "rbi"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No complete commissioning, grid-connection, tariff, fuel or project-funding outcome panel.",
+          "source_ids": [
+            "abs"
+          ]
+        }
+      ],
+      "redl": [
+        {
+          "cik": "1541617",
+          "outcome": "Altimeter Capital Management, LP; exact CIK 0001541617. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001541617-26-000010. No newer 13F in the freshly checked recent index. Holdings line-item comparison and historical/archive work remain incomplete. Reporting lag cannot establish current positions; no new filing does not prove no trade.",
+          "source_ids": [
+            "sec1541617"
+          ]
+        },
+        {
+          "cik": "1709323",
+          "outcome": "Himalaya Capital Management LLC; exact CIK 0001709323. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0002043585-26-000030. No newer 13F in the freshly checked recent index. Holdings line-item comparison and historical/archive work remain incomplete. Reporting lag cannot establish current positions; no new filing does not prove no trade.",
+          "source_ids": [
+            "sec1709323"
+          ]
+        },
+        {
+          "cik": "1647251",
+          "outcome": "TCI Fund Management Ltd; exact CIK 0001647251. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001647251-26-000011. No newer 13F in the freshly checked recent index. Holdings line-item comparison and historical/archive work remain incomplete. Reporting lag cannot establish current positions; no new filing does not prove no trade.",
+          "source_ids": [
+            "sec1647251"
+          ]
+        },
+        {
+          "cik": "1697868",
+          "outcome": "Valley Forge Capital Management, LP; exact CIK 0001697868. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001697868-26-000007. No newer 13F in the freshly checked recent index. Holdings line-item comparison and historical/archive work remain incomplete. Reporting lag cannot establish current positions; no new filing does not prove no trade.",
+          "source_ids": [
+            "sec1697868"
+          ]
+        }
+      ]
+    }
   }
 ]
