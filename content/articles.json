@@ -81063,5 +81063,427 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-03-us-close",
+    "title": "US close: mixed benchmarks, grocery cash and after-close software results",
+    "summary": "The dated 3 December cash indexes finish mixed. Kroger’s new accounts distinguish quarterly earnings from year-to-date cash; Docusign’s original after-close release adds software evidence without explaining the earlier cash session. All five market lanes remain DATA INCOMPLETE. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "us",
+      "global",
+      "asia",
+      "singapore",
+      "europe"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-03T22:06:42Z",
+    "updated_at": "2026-12-03T22:06:42Z",
+    "cutoff_at": "2026-12-03T22:06:42Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nyse",
+        "title": "Undated original holiday calendar and core cash hours; publication field is UTC check-date placeholder. Regular3December anchor; individual halts and auction executions not comprehensively checked.",
+        "publisher": "New York Stock Exchange",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T22:04:11Z",
+        "type": "primary"
+      },
+      {
+        "id": "ap",
+        "title": "Dated final 3 December cash-index table; exact publication minute not displayed in reader. Only closing table facts adopted.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-0db2db40f8cd6c091c4a099bd5dea407",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T22:06:23Z",
+        "type": "secondary"
+      },
+      {
+        "id": "kr",
+        "title": "Original issuer-distributed Q3 FY2026 release and financial tables; quarter ended 7 November, separate year-to-date cash statement.",
+        "publisher": "The Kroger Co. via PR Newswire",
+        "url": "https://www.prnewswire.com/news-releases/kroger-reports-third-quarter-2026-results-and-updates-guidance-for-2026-302956067.html",
+        "published_at": "2026-12-03T11:45:00Z",
+        "accessed_at": "2026-12-03T22:06:23Z",
+        "type": "primary"
+      },
+      {
+        "id": "docu",
+        "title": "Original investor-linked Exhibit99.1 Q3 FY2027 results; quarter ended31October, financial tables and reconciliations, pages1/10 visually checked.",
+        "publisher": "Docusign Inc.",
+        "url": "https://s21.q4cdn.com/706790701/files/doc_earnings/2027/q3/earnings-result/3Q27-Earnings-Release.pdf",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T22:06:23Z",
+        "type": "primary"
+      },
+      {
+        "id": "remarks",
+        "title": "Original prepared remarks, including non-GAAP definitions and expected filing date; not a completed live call/Q&A transcript.",
+        "publisher": "Docusign Inc.",
+        "url": "https://s21.q4cdn.com/706790701/files/doc_earnings/2027/q3/generic/3Q27-Prepared-Remarks.pdf",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T22:03:32Z",
+        "type": "primary"
+      },
+      {
+        "id": "call",
+        "title": "Original19November notice: results after3Decembercashclose and call17:00EST; schedule is not completed call evidence.",
+        "publisher": "Docusign Inc.",
+        "url": "https://www.docusign.com/company/news-center/docusign-to-announce-third-quarter-fiscal-2027-financial-results-on-december-3-2026",
+        "published_at": "2026-11-19",
+        "accessed_at": "2026-12-03T22:06:23Z",
+        "type": "primary"
+      },
+      {
+        "id": "bls",
+        "title": "Original December calendar: November Employment Situation4December08:30Eastern.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-03T22:04:11Z",
+        "type": "primary"
+      },
+      {
+        "id": "dol",
+        "title": "Original 3 December08:30EST weekly claims PDF; first page visually checked, initial/continued dates and revisions distinct.",
+        "publisher": "US Department of Labor",
+        "url": "https://www.dol.gov/ui/data.pdf",
+        "published_at": "2026-12-03T13:30:00Z",
+        "accessed_at": "2026-12-03T17:06:22Z",
+        "type": "primary"
+      },
+      {
+        "id": "fx",
+        "title": "Fresh directHTTP20017:05:12UTC XML now3December references; not executable cash-close quotes.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T17:05:12Z",
+        "type": "primary"
+      },
+      {
+        "id": "ism-rights",
+        "title": "Original November report reachable; publisher redistribution restrictions observed, no numerical content republished or permission assumed.",
+        "publisher": "Institute for Supply Management",
+        "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/",
+        "published_at": "2026-12-03T15:00:00Z",
+        "accessed_at": "2026-12-03T17:06:22Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Desk-local session date is 3 December; this report is published 4 December in Singapore. NYSE’s original calendar supports regular09:30–16:00EST cash hours, ending4December05:00SGT. The post-close target is06:00SGT and freshness deadline07:00SGT. Actual cutoff appears above; publication after06:00 is delayed. New YorkEST and LondonGMT were independently checked. Individual halts, all auctions and extended-hours activity are not comprehensively verified.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "text": "AP’s final3December table: S&P500 7,405.98 (+4.72; +0.1%); Dow51,156.87 (−100.45; −0.2%); Nasdaq24,773.02 (+84.01; +0.3%); Russell2000 2,778.70 (−2.54; −0.1%). These are rounded daily cash changes, not futures, after-hours quotes or a sector/breadth census.",
+        "kind": "fact",
+        "source_ids": [
+          "ap"
+        ]
+      },
+      {
+        "text": "Kroger’s Q3FY2026, ended7November: salesUS$34.874billion; identical sales excluding fuel+0.1%. GAAP operating profitUS$996million differs from adjustedFIFO operating profitUS$1.121billion. AdjustedEPSguidance isUS$5.20–5.35. Separate year-to-date operating cashUS$4.063billion compares withUS$4.658billion; property/equipment payments including lease buyoutsUS$3.468billion compare withUS$2.909billion. These are not quarterly cash totals. The newUS$2billion buyback is an authorization, not completed spending.",
+        "kind": "fact",
+        "source_ids": [
+          "kr"
+        ]
+      },
+      {
+        "text": "Docusign’s after-close Q3FY2027 release covers31October: revenueUS$896.9million (+9.6%, including approximately1percentage-point FX benefit); GAAP operating margin15.6% versus33.4% non-GAAP. Quarterly operating cashUS$381.6million and issuer-defined free cashUS$330.7million are distinct; FCF subtractsUS$50.869million property/equipment purchases before rounding. FY27revenueguidanceUS$3.513–3.515billion is prospective. Historical reconciliations include stock compensation and other exclusions.",
+        "kind": "fact",
+        "source_ids": [
+          "docu",
+          "remarks"
+        ]
+      },
+      {
+        "text": "The original issuer PDF resolves the Docusign result-access gap seen earlier in this run; no prior cutoff is changed. The call was scheduled3December17:00EST/4December06:00SGT. Prepared remarks are available, but completed live Q&A and a timestamped after-hours price/volume response are not verified. Newly released after-close accounts cannot cause an earlier cash-index change.",
+        "kind": "fact",
+        "source_ids": [
+          "call",
+          "docu",
+          "remarks"
+        ]
+      },
+      {
+        "text": "Earlier3DecemberDOL claims and ECBreference data retain their original source clocks from the London report. Initial claims and insured unemployment cover different weeks and revisions; they are not November payrolls. Reference FX is not a US closing fix or executable current quote. BLS schedules November Employment Situation4December08:30EST/21:30SGT. Numerical ISMcontent remains omitted because publisher redistribution permission is unconfirmed.",
+        "kind": "fact",
+        "source_ids": [
+          "dol",
+          "fx",
+          "bls",
+          "ism-rights"
+        ]
+      },
+      {
+        "text": "A synchronized final sector-return, breadth, turnover, VIX, Treasury, FX and commodity panel was not obtained. Headline benchmark direction cannot establish issuer price causation or a complete screen. US, Singapore, global ex-US/ex-Singapore, direct REITs/property trusts and funds/ETFs independently remain DATA INCOMPLETE. Current verified private holdings and risk inputs are unavailable; no action labels, target ranges or conviction scores are supported. Market image unavailable.",
+        "kind": "fact",
+        "source_ids": [
+          "ap",
+          "nyse"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: mixed benchmark direction is a narrow sentiment proxy, not proof of broad participation.",
+        "transmission": "Compare independently dated sector returns, advance/decline counts, turnover and financing before extending the interpretation.",
+        "confidence": "inference",
+        "alternatives": "Index weights, stock-specific events, positioning or auction timing can produce different benchmark signs without a common fundamental cause.",
+        "source_ids": [
+          "ap",
+          "nyse"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: grocery profitability and cash conversion require separate comparable periods.",
+        "transmission": "Trace volumes, pricing, mix, working capital, reinvestment and funding before extrapolating demand or distributable cash.",
+        "confidence": "inference",
+        "alternatives": "Accounting adjustments, fuel mix, inventory timing, lease buyouts or repurchases can separate earnings from cash; one retailer does not describe all households.",
+        "source_ids": [
+          "kr"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: software growth and cash are issuer-specific evidence; adjusted margins require reconciliation.",
+        "transmission": "Verify recurring demand, renewals, costs, capital purchases and dilution before connecting product adoption to durable owner economics.",
+        "confidence": "inference",
+        "alternatives": "FX, collection timing, stock compensation, competitive pricing or integration spending can change reported growth and cash conversion. No semiconductor or local supplier benefit is established.",
+        "source_ids": [
+          "docu",
+          "remarks"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Issuer growth converts",
+        "outcome": "A narrower operating improvement assessment becomes supportable.",
+        "trigger": "Comparable demand, retained customers, costs and cash remain consistent in subsequent originals.",
+        "invalidation": "Working-capital timing, currency, adjustments or reinvestment explain the apparent improvement instead.",
+        "horizon": "3December disclosures through subsequent issuer filings and existing desk reviews",
+        "source_ids": [
+          "kr",
+          "docu",
+          "remarks"
+        ]
+      },
+      {
+        "name": "Labour and market participation diverge",
+        "outcome": "Keep issuer conclusions and aggregate demand/funding conclusions separate.",
+        "trigger": "4December payroll components or verified breadth differ from the headline-index interpretation.",
+        "invalidation": "Comparable employment, wages, hours, issuer activity and financing independently corroborate the channel.",
+        "horizon": "4December08:30EST labour release and next completed US session",
+        "source_ids": [
+          "ap",
+          "dol",
+          "bls"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "4December21:30SGT/08:30EST November Employment Situation: check actual revisions, wages and hours; the result is still future.",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Original released components and issuer demand evidence support a comparable demand interpretation.",
+        "contradicts": "A scheduled event or prior weekly claims is treated as the new payroll result or a monetary-policy decision.",
+        "source_ids": [
+          "bls",
+          "dol"
+        ]
+      },
+      {
+        "signal": "5December06:00SGT existing USclose review: compare4December regular cash evidence and original Docusign filing/call availability. This is an editorial checkpoint, not a guaranteed filing hour.",
+        "due_at": "2026-12-04T22:00:00Z",
+        "confirms": "Dated original filing and completed call, plus matched price/volume and operational evidence, permit a narrower comparison.",
+        "contradicts": "Prepared remarks become completed Q&A or an unverified extended-hours quote becomes the regular close.",
+        "source_ids": [
+          "nyse",
+          "docu",
+          "remarks",
+          "call"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-03T22:06:42Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-12-03",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE regular cash anchor; individual halts and every closing auction not comprehensively checked",
+          "status": "verified-session",
+          "source_ids": [
+            "nyse"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Mixed cash benchmarks; broader participation and causal attribution remain unconfirmed.",
+        "indicators": "Dated final benchmark signs and separate original grocery/software accounts; no synchronized breadth, turnover or cross-asset closing panel.",
+        "source_ids": [
+          "ap",
+          "kr",
+          "docu"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Original after-close software accounts are available; complete technology returns and hardware demand panels are missing.",
+          "implication": "A software result does not verify semiconductor customer returns or every AI supplier.",
+          "watchpoint": "Check renewals and cash alongside independently funded HBM/memory, foundry/packaging, racks, networking, power/grid, cooling and generation deliveries.",
+          "source_ids": [
+            "docu",
+            "remarks"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "Complete current subscriber, advertising, media cash and final-return panels are unavailable.",
+          "implication": "Enterprise workflow activity cannot establish advertising or telecom demand.",
+          "watchpoint": "Verify original customer, pricing, costs, capital spending and cash evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Complete current discretionary units, finance, margins and return panels remain missing.",
+          "implication": "A grocery account cannot establish discretionary household purchasing power.",
+          "watchpoint": "Compare comparable discretionary volumes, credit, mix and collections.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "New grocery accounts are verified; full sector prices, volumes and margins remain incomplete.",
+          "implication": "Accounting profit, identical sales and cash conversion require separate interpretation.",
+          "watchpoint": "Check comparable local volumes, input costs and working capital.",
+          "source_ids": [
+            "kr"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No synchronized final energy prices, curves, physical flows and issuer margins panel.",
+          "implication": "Index direction and earlier reference FX do not establish physical disruption.",
+          "watchpoint": "Require dated inventories, supply, shipments, realised pricing and costs.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Current aggregate credit losses, funding, loan demand and final sector returns are incomplete.",
+          "implication": "Weekly claims cannot certify credit quality or central-bank policy.",
+          "watchpoint": "Compare actual labour components, lending, losses and funding conditions.",
+          "source_ids": [
+            "dol",
+            "bls"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No complete current regulatory, trial, reimbursement, financing and return panel.",
+          "implication": "A defensive label does not settle clinical, reimbursement or liquidity risks.",
+          "watchpoint": "Require original decisions, funded demand and liquidity evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Complete domestic orders, deliveries, backlog conversion and final-return panels are missing.",
+          "implication": "Technology usage and retailer accounts are not industrial supplier orders.",
+          "watchpoint": "Verify named funded contracts, milestones, acceptance, costs and cash.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No complete current shipment, inventory, utilisation, pricing and margin panel.",
+          "implication": "A software or benchmark gain cannot establish materials demand.",
+          "watchpoint": "Check actual volumes, customer commitments, realised prices and collections.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct property/trust occupancy, rents, refinancing and final returns are incomplete.",
+          "implication": "Earlier reference FX is not rent collection or distribution coverage.",
+          "watchpoint": "Verify leases, hedges, maturities, cash coverage and valuation assumptions.",
+          "source_ids": [
+            "fx"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "Current financed construction, connections, commissioning, tariff and return panels are incomplete.",
+          "implication": "AI demand themes require funded infrastructure and recoverable costs.",
+          "watchpoint": "Check project finance, grid access, delivery, commissioning and regulatory recovery.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "US software evidence may inform exposed Asian demand, but broad supplier benefits are unverified.",
+          "trigger": "Named local orders, customer economics, funded deliveries and cash establish material exposure.",
+          "invalidation": "Different customers, FX, competition, financing or absent orders breaks the link.",
+          "source_ids": [
+            "docu",
+            "remarks"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "US grocery/software and later labour evidence may matter to named local operators and funding.",
+          "trigger": "Original segment exposure, comparable demand and actual financing or collections confirm the transmission.",
+          "invalidation": "Hedges, unrelated customers, timing and absent local exposure contradict it.",
+          "source_ids": [
+            "kr",
+            "docu",
+            "bls",
+            "fx"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Issuer-specific demand and upcoming labour evidence can be compared with local operations.",
+          "trigger": "Comparable original orders, customer retention, costs and cash confirm an economically material connection.",
+          "invalidation": "Different geographic exposure, currency, funding and accounting periods weaken it.",
+          "source_ids": [
+            "kr",
+            "docu",
+            "bls"
+          ]
+        }
+      ]
+    }
   }
 ]
