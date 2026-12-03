@@ -80106,5 +80106,476 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-03-us-open",
+    "title": "US pre-open: software growth, retail cash and dated catalysts",
+    "summary": "New original Salesforce, Snowflake and Dollar General results distinguish sales, accounting adjustments and cash periods. ISM services and US labour releases remain prospective. Current premarket breadth, funding and full sector returns are incomplete; all five market lanes remain DATA INCOMPLETE. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "us",
+      "global",
+      "europe",
+      "asia",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-03T13:04:54Z",
+    "updated_at": "2026-12-03T13:04:54Z",
+    "cutoff_at": "2026-12-03T13:04:54Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nyse",
+        "title": "Current official core hours and holiday/half-day calendar; no 3 December exception. Undated page uses review-date placeholder.",
+        "publisher": "New York Stock Exchange",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T13:02:00Z",
+        "type": "primary"
+      },
+      {
+        "id": "crm",
+        "title": "Original 2 December Q3 FY27 results; quarter ended 31 October, reported measures and forward guidance read; full transcript unavailable.",
+        "publisher": "Salesforce",
+        "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-03T13:02:00Z",
+        "type": "primary"
+      },
+      {
+        "id": "snow",
+        "title": "Original SEC-furnished Exhibit99.1: 2 December Q3 FY27 results, financial tables, definitions and reconciliations.",
+        "publisher": "Snowflake Inc. via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-03T13:02:00Z",
+        "type": "primary"
+      },
+      {
+        "id": "dg",
+        "title": "Original issuer-distributed 3 December results; 13-week earnings and separate 39-week cash statement, unaudited. Exact publication minute not certified.",
+        "publisher": "Dollar General Corporation via Business Wire",
+        "url": "https://www.businesswire.com/news/home/20261203296835/en/Dollar-General-Corporation-Reports-Third-Quarter-2026-Results",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T13:02:00Z",
+        "type": "primary"
+      },
+      {
+        "id": "dg-call",
+        "title": "Original 5 November notice: 3 December 09:00 ET/08:00 CT earnings call.",
+        "publisher": "Dollar General Corporation",
+        "url": "https://investor.dollargeneral.com/news-detail/dollar-general-corporation-announces-webcast-of-its-third-quarter-2026-earnings-conference-call/61f86ee0-0552-4ed3-9adb-b21a0d3d1d14",
+        "published_at": "2026-11-05",
+        "accessed_at": "2026-12-03T13:02:00Z",
+        "type": "primary"
+      },
+      {
+        "id": "ism",
+        "title": "Original calendar: December services release on the third at 10:00 EST. Undated page uses review-date placeholder.",
+        "publisher": "Institute for Supply Management",
+        "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T13:02:00Z",
+        "type": "primary"
+      },
+      {
+        "id": "bls",
+        "title": "Original December release calendar: November Employment Situation 4 December 08:30 Eastern.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-03T13:02:00Z",
+        "type": "primary"
+      },
+      {
+        "id": "dol",
+        "title": "Original public weekly-claims PDF still dated 25 November, observing earlier November weeks; not the 3 December outcome.",
+        "publisher": "US Department of Labor",
+        "url": "https://www.dol.gov/ui/data.pdf",
+        "published_at": "2026-11-25",
+        "accessed_at": "2026-12-03T13:02:00Z",
+        "type": "primary"
+      },
+      {
+        "id": "ap-final",
+        "title": "2 December final index table; session date explicit, exact publication minute not established",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e",
+        "type": "secondary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T22:00:12Z"
+      },
+      {
+        "id": "eia",
+        "title": "Original dated summary for week ending27 November; released2 December, lagged estimates",
+        "publisher": "US Energy Information Administration",
+        "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-02T22:00:12Z"
+      },
+      {
+        "id": "fx",
+        "title": "Fresh HTTP200 XML check 19:11:03 SGT still carries 2 December references; not live quotes or flows.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-03T11:11:03Z"
+      },
+      {
+        "id": "abs",
+        "title": "Original October goods release and revisions; released 3 December 11:30 AEDT; current table reviewed after release.",
+        "publisher": "Australian Bureau of Statistics",
+        "url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/oct-2026",
+        "type": "primary",
+        "published_at": "2026-12-03T00:30:00Z",
+        "accessed_at": "2026-12-03T07:08:24Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "NYSE’s original calendar supports a regular 3 December cash session, 09:30–16:00 EST: 22:30 SGT through 4 December 05:00 SGT. The pre-open Telegram target is 21:30 SGT; its deadline is the 22:30 SGT cash open. Other early sessions and queued orders are separate. New York EST and London GMT are checked independently; security halts and every individual auction remain incompletely verified.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "text": "Salesforce’s 2 December release covers Q3 FY27 ended 31 October 2026: US$11.6 billion revenue includes US$470 million from Informatica. GAAP operating margin is 22.8%, versus 36.4% non-GAAP. Operating cash is US$1.6 billion, down 29% year-on-year; issuer free cash flow is US$1.5 billion, down 33%. Q4 revenue guidance of US$12.14–12.29 billion is prospective. This resolves the earlier original-release gap without rewriting the earlier cutoff; the full call transcript remains unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "crm"
+        ]
+      },
+      {
+        "text": "Snowflake’s 2 December furnished release covers the quarter ended 31 October 2026. Product revenue is US$1,681.7 million, up 45%; GAAP operating loss US$224.5 million contrasts with non-GAAP operating income US$288.2 million. Operating cash is US$170.1 million; non-GAAP free cash flow US$165.8 million and adjusted free cash flow US$181.8 million use different definitions. Adjustment categories include equity compensation, acquisition-related items and payroll taxes. Forward targets do not establish completed sales, customer returns or market value.",
+        "kind": "fact",
+        "source_ids": [
+          "snow"
+        ]
+      },
+      {
+        "text": "Dollar General’s 3 December release reports 13-week sales of US$11.1 billion and same-store growth of 3.1%, for the quarter ended 30 October. Its separate unaudited 39-week operating cash is US$2,207.828 million versus US$2,818.825 million a year earlier; property/equipment cash purchases are US$1,140.273 million versus US$1,007.458 million. The lower cash comparison is year-to-date, not a quarterly fall. Its announced call is still ahead at 09:00 EST/22:00 SGT.",
+        "kind": "fact",
+        "source_ids": [
+          "dg",
+          "dg-call"
+        ]
+      },
+      {
+        "text": "The original ISM calendar schedules the services report for 3 December 10:00 EST/23:00 SGT. BLS schedules November Employment Situation for 4 December 08:30 EST/21:30 SGT. Neither is an observed outcome at this cutoff. DOL’s accessed current PDF still carries 25 November data; its separate economic-calendar reader failed. No new 3 December claims result is substituted from that older PDF.",
+        "kind": "fact",
+        "source_ids": [
+          "ism",
+          "bls",
+          "dol"
+        ]
+      },
+      {
+        "text": "The 2 December completed US cash session is the dated baseline: AP reported S&P 500 7,401.26 (−2.94), Dow 51,257.32 (+321.99), Nasdaq Composite 24,689.01 (−111.03), and Russell 2000 2,781.24 (+15.18). These retained secondary observations are neither current premarket quotes nor today’s cash flows. EIA’s prior weekly data observe 27 November; the earlier ECB reference and Australian goods release retain their original check clocks.",
+        "kind": "fact",
+        "source_ids": [
+          "ap-final",
+          "eia",
+          "fx",
+          "abs"
+        ]
+      },
+      {
+        "text": "No synchronized current premarket index/breadth, full eleven-sector return, turnover, volatility, financing or executable FX panel is certified. All five independent lanes — US, Singapore, global ex-US/ex-Singapore, direct REITs/property trusts and funds/ETFs — remain DATA INCOMPLETE. No confirmed current private holdings/risk inputs support action labels, targets or a conviction score. The market-image attachment is unavailable.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse",
+          "fx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: reported software growth needs a cash-conversion and accounting bridge.",
+        "transmission": "Compare acquisition contribution, recognised revenue, deferred balances, collections and equity-related adjustments across comparable periods.",
+        "confidence": "inference",
+        "alternatives": "Working-capital timing, mix, tax payments, acquisition accounting and non-cash charges may separate quarterly cash, adjusted profit and recurring demand; no broad price cause is measured.",
+        "source_ids": [
+          "crm",
+          "snow"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: the retail earnings and year-to-date cash statements test different horizons.",
+        "transmission": "Trace inventory, payables, tax and investment cash before interpreting household demand or sustainable distributions.",
+        "confidence": "inference",
+        "alternatives": "Seasonality, working-capital timing, store mix or one-off costs may explain the divergence; a single issuer is not a national consumer or sector-return panel.",
+        "source_ids": [
+          "dg"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: infrastructure demand requires independent operating and financing corroboration.",
+        "transmission": "Require memory, packaging, racks, networking, power, cooling and generation delivery evidence, funded commitments and customer economics alongside software results.",
+        "confidence": "inference",
+        "alternatives": "Supplier growth can coexist with weak end-user returns, execution delays, financing pressure or excess capacity. No current NVIDIA order or full core-screen pass follows from these disclosures.",
+        "source_ids": [
+          "snow",
+          "crm"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Operating growth converts to cash",
+        "outcome": "A narrower issuer-specific conclusion becomes supportable.",
+        "trigger": "Comparable subsequent sales, collections, margins and equity-adjustment disclosures corroborate demand.",
+        "invalidation": "Weak collections, dilution or financing burdens contradict the operating narrative.",
+        "horizon": "3 December session through next original issuer updates",
+        "source_ids": [
+          "crm",
+          "snow",
+          "dg"
+        ]
+      },
+      {
+        "name": "Macro and issuer evidence diverge",
+        "outcome": "Market-wide and company-specific conclusions remain separate.",
+        "trigger": "Released services/labour components and cash participation differ from the expected issuer transmission.",
+        "invalidation": "Independent local demand, funding and issuer evidence corroborate the connection.",
+        "horizon": "3–4 December releases and existing post-close review",
+        "source_ids": [
+          "ism",
+          "bls",
+          "nyse"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "3 December 22:00 SGT/09:00 EST Dollar General earnings call: release is available; the future discussion and full outcome are not.",
+        "due_at": "2026-12-03T14:00:00Z",
+        "confirms": "Original discussion explains cash timing, investment and operating trends.",
+        "contradicts": "A scheduled webcast or headline is treated as an already completed explanation.",
+        "source_ids": [
+          "dg-call",
+          "dg"
+        ]
+      },
+      {
+        "signal": "3 December 22:30 SGT/09:30 EST cash open and pre-open expiry: distinguish auctions, early trading and broad cash participation.",
+        "due_at": "2026-12-03T14:30:00Z",
+        "confirms": "Verified cash prices, breadth, volume and issuer evidence corroborate the interpretation.",
+        "contradicts": "Futures, old prices or isolated names are substituted for broad current cash.",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "signal": "3 December 23:00 SGT/10:00 EST ISM services release: check actual dated components and revisions.",
+        "due_at": "2026-12-03T15:00:00Z",
+        "confirms": "Published activity, orders and other components support a material channel.",
+        "contradicts": "Calendar expectations are promoted into released data or enacted policy.",
+        "source_ids": [
+          "ism"
+        ]
+      },
+      {
+        "signal": "4 December 21:30 SGT/08:30 EST November Employment Situation: examine revisions, wages and hours together.",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Comparable labour and operating evidence corroborates demand or financing effects.",
+        "contradicts": "One headline is treated as a policy decision or issuer transaction.",
+        "source_ids": [
+          "bls"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-03T13:04:54Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-12-03",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE core cash anchor; other early phases, individual halts and every auction not comprehensively verified",
+          "status": "verified-session",
+          "source_ids": [
+            "nyse"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Issuer operating and cash contrasts; broad current premarket direction remains unconfirmed.",
+        "indicators": "New original software/retail disclosures and dated prior-close context; no synchronized current breadth, turnover, funding or all-sector panel.",
+        "source_ids": [
+          "crm",
+          "snow",
+          "dg",
+          "ap-final"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Fresh Salesforce and Snowflake results provide issuer evidence; current sector returns and broad demand remain incomplete.",
+          "implication": "Adjusted earnings, recognised sales and collections require separate bridges.",
+          "watchpoint": "Check comparable customer use, margins, dilution and collected cash.",
+          "source_ids": [
+            "crm",
+            "snow"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "Current telecom/media returns, subscribers, advertising and cash coverage remain incomplete.",
+          "implication": "Software consumption cannot establish telecom or advertising economics.",
+          "watchpoint": "Require original operator results, pricing and collections.",
+          "source_ids": [
+            "snow"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No complete current discretionary units, financing, earnings or sector-return panel.",
+          "implication": "One discount retailer is not the full consumer basket.",
+          "watchpoint": "Compare category volumes, financing, margins and cash.",
+          "source_ids": [
+            "dg"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "Dollar General offers a dated retail observation; complete staples returns and margins remain unavailable.",
+          "implication": "Its thirteen-week sales and thirty-nine-week cash cover different horizons.",
+          "watchpoint": "Check comparable inventory, payables and sustainable cash generation.",
+          "source_ids": [
+            "dg"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No synchronized current energy curve, flows or sector-return panel.",
+          "implication": "The retained EIA estimate is lagged physical context.",
+          "watchpoint": "Verify actual stocks, production, shipping and realised prices.",
+          "source_ids": [
+            "eia"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Current deposits, lending, spreads, credit losses and breadth remain incomplete.",
+          "implication": "Future labour data and dated reference rates are not current funding or policy actions.",
+          "watchpoint": "Check funding quotes, volumes, arrears and original decisions.",
+          "source_ids": [
+            "bls",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No complete current clinical, regulatory, reimbursement or cash panel.",
+          "implication": "Defensive classification does not resolve trial or financing risks.",
+          "watchpoint": "Require original decisions, demand and liquidity evidence.",
+          "source_ids": [
+            "nyse"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "No complete current orders, shipment, backlog or margin panel.",
+          "implication": "Foreign nominal trade is not a funded named US contract or collected cash.",
+          "watchpoint": "Verify segment exposure, deliveries and collections.",
+          "source_ids": [
+            "abs"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "Current quantities, inventory, utilisation, realised pricing and margins remain incomplete.",
+          "implication": "Software or AI spending alone cannot certify materials demand.",
+          "watchpoint": "Require named supply exposure and physical/cash evidence.",
+          "source_ids": [
+            "snow",
+            "abs"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct trusts/property rents, occupancy, refinancing and valuations remain incomplete.",
+          "implication": "Retail investment or dated FX is not a verified rent receipt or REIT distribution.",
+          "watchpoint": "Check leases, debt maturity, hedges and coverage.",
+          "source_ids": [
+            "dg",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No new complete commissioning, grid-connection, tariff or project-financing outcome panel.",
+          "implication": "Expected AI power consumption requires funded delivery and cost recovery.",
+          "watchpoint": "Verify access, contracts, commissioning and regulatory treatment.",
+          "source_ids": [
+            "snow"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Software usage and infrastructure spending may matter to exposed suppliers.",
+          "trigger": "Original local orders, delivery, funding and cash evidence confirms a material channel.",
+          "invalidation": "Different customer mix, financing, timing or weak end-user returns contradict the link.",
+          "source_ids": [
+            "crm",
+            "snow"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Local services, infrastructure and retail exposure needs named issuer corroboration.",
+          "trigger": "Segment, lease, funding and collected-cash evidence establishes material exposure.",
+          "invalidation": "Hedges, diversification or missing funded contracts weakens the inference.",
+          "source_ids": [
+            "snow",
+            "dg",
+            "fx"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Later London research can compare US issuer evidence and released macro data with local operations.",
+          "trigger": "Comparable orders, financing and collections corroborate a channel.",
+          "invalidation": "Different timing, customer mix, revisions or operating evidence contradicts it.",
+          "source_ids": [
+            "crm",
+            "ism",
+            "bls"
+          ]
+        }
+      ]
+    }
   }
 ]

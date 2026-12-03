@@ -19,7 +19,7 @@
     "useful": 0,
     "misleading": 0,
     "redundant": 0,
-    "untestable": 9
+    "untestable": 10
   },
   "records": [
     {
@@ -296,6 +296,36 @@
       "outcome": "untestable",
       "telegram_context_published": false,
       "baseline_comparison": "Untestable against normal price/news baseline; no independent conclusion change, predictive performance, identity, direction or causation inferred."
+    },
+    {
+      "checked_at": "2026-12-03T13:02:47Z",
+      "market_session_date": "2026-12-03",
+      "period": "pre",
+      "source_url": "https://darkpoolheatmap.com/heatmap",
+      "source_health": "unavailable",
+      "data_status": "DATA UNAVAILABLE",
+      "access_observations": [
+        "Permitted public page reader exposes title, search/date/sort controls only; no dated ticker rows, displayed observation timestamps, price/volume values or reproducible historical baseline.",
+        "No direct retry of earlier403 denials, browser workaround, undocumented endpoint, raw feed, protected heatmap or invented historical snapshot."
+      ],
+      "displayed_observation_timestamps": [],
+      "release_lag": {
+        "provider_described_minutes": 15,
+        "independently_verified": false,
+        "scope": "Provider-described15minute delay remains unverified; HTTP200 page controls do not establish session coverage, as-of or lag."
+      },
+      "data_coverage_rights": "Dynamic programmatic access, historical baselines, source licensing and redistribution permission unconfirmed; no licensed/reproducible session inputs available. No raw feed or heatmap redistributed.",
+      "sector_or_ticker": null,
+      "normalized_activity_ratio": null,
+      "price_volume_context": "Prior completed US cash session is2December. Its dated final indexes plus newly reviewed original Salesforce, Snowflake and Dollar General disclosures form the independent price/news baseline. No reproducible explicitly dated prior-session/overnight print or matched ticker price-volume baseline is observable.",
+      "print_condition_review": "Late,average-price,closing-cross,FormT and corrections cannot be identified without observable timestamped prints.",
+      "alternative_explanation": "Any later observable concentration could reflect ATS/non-ATS mix, mechanical crosses, reporting delay or corrections; identity and buyer/seller direction are not inferred.",
+      "subsequent_test_horizon": "3December UScash session and existing post-close checkpoint4December06SGT. A later outcome cannot be compared without a reproducible timestamped observation.",
+      "independent_checks_beyond_heatmap": [],
+      "independently_changed_conclusion": false,
+      "outcome": "untestable",
+      "telegram_context_published": false,
+      "baseline_comparison": "DATA UNAVAILABLE; no incremental conclusion change, accuracy, false-positive rate, ratio, directional identity, causation or instrument signal computable."
     }
   ],
   "method_limits": [
@@ -304,5 +334,5 @@
     "Retain useful,misleading,redundant anduntestable comparisons; assess precision/usefulness,noise,false positives,lag andaccess stability after20completed sessions, without treating missing inputs as zeros.",
     "No separate Telegram delivery key, scheduler, message, revision or rerun for this evaluation."
   ],
-  "unobserved_windows_note": "25Novemberpre/post remain unobserved;26NovemberNYSEholiday is not a completed cash session. Completed dates checked24,27,30Novemberand1,2December; nine pre/post access attempts remain untestable with zero reproducible observations.2Decemberpost counts the completed date once; its precheck does not create a second session. No missing history backfilled or counted as a signal."
+  "unobserved_windows_note": "25Novemberpre/post remain unobserved;26NovemberNYSEholiday is not a completed cash session. Completed dates checked24,27,30Novemberand1,2December; ten pre/post access attempts remain untestable with zero reproducible observations.3Decemberpre is an access check for an uncompleted session and does not increment completed-session count. No missing history backfilled or counted as a signal."
 }
