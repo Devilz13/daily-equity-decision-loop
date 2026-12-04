@@ -81934,5 +81934,731 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-04-singapore-open",
+    "title": "Singapore opening context: financial cyber exposure and the local confirmation test",
+    "summary": "The full morning digest carries normal SGX opening coverage. Regulatory customer-data exposure, global upgrade guidance and overnight coordination need separate operating and market confirmation. Normal cash starts09:00SGT; current local breadth, turnover and funding remain unverified. All five market lanes remain DATA INCOMPLETE. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "asia",
+      "global",
+      "singapore",
+      "us",
+      "europe"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-04T00:21:08Z",
+    "updated_at": "2026-12-04T00:21:08Z",
+    "cutoff_at": "2026-12-04T00:21:08Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgx",
+        "title": "Original normal cash09:00/openingroutine08:30 notice; undated publication uses actual review-time placeholder.",
+        "publisher": "SGX Rulebooks",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notices-1",
+        "published_at": "2026-12-04T00:16:23Z",
+        "accessed_at": "2026-12-04T00:16:23Z",
+        "type": "primary"
+      },
+      {
+        "id": "mom",
+        "title": "Original2026 public holiday calendar, no4December holiday; undated publication uses actual review-time placeholder.",
+        "publisher": "Ministry of Manpower Singapore",
+        "url": "https://www.mom.gov.sg/employment-practices/public-holidays",
+        "published_at": "2026-12-04T00:16:23Z",
+        "accessed_at": "2026-12-04T00:16:23Z",
+        "type": "primary"
+      },
+      {
+        "id": "mas",
+        "title": "Original3December statement; regulator attributes firm assurances, investigation ongoing.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-statement-in-response-to-media-queries-regarding-cybersecurity-incidents-at-fis",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-04T00:07:49Z",
+        "type": "primary"
+      },
+      {
+        "id": "joint",
+        "title": "Original2December joint cryptographic/cybersecurity statement; assessment is attributed, not independently reproduced.",
+        "publisher": "ONCD / NSA / CISA",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-04T00:07:49Z",
+        "type": "primary"
+      },
+      {
+        "id": "csa",
+        "title": "Existing14October quantum-safe migration advisory, freshly read; dates and CII/other-organisation distinctions retained.",
+        "publisher": "Cyber Security Agency of Singapore",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/advisory-on-quantum-safe-migration-for-organisations/",
+        "published_at": "2026-10-14",
+        "accessed_at": "2026-12-04T00:08:56Z",
+        "type": "primary"
+      },
+      {
+        "id": "meeting",
+        "title": "Original overnight ministerial readout; event3December23:00JST, exact publication minute not certified.",
+        "publisher": "Japan Ministry of Finance",
+        "url": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T23:00:36Z",
+        "type": "primary"
+      },
+      {
+        "id": "bok",
+        "title": "Original December statistical calendar and change/embargo notes; undated page uses actual check-time placeholder.",
+        "publisher": "Bank of Korea",
+        "url": "https://www.bok.or.kr/eng/stats/statsPublictSchdul/listCldr.do?date=2026-12&menuNo=400359",
+        "published_at": "2026-12-03T23:00:36Z",
+        "accessed_at": "2026-12-03T23:00:36Z",
+        "type": "primary"
+      },
+      {
+        "id": "rbi",
+        "title": "Original MPC schedule2–4December; no result or exact announcement hour specified.",
+        "publisher": "Reserve Bank of India",
+        "url": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=62422",
+        "published_at": "2026-03-23",
+        "accessed_at": "2026-12-03T23:00:36Z",
+        "type": "primary"
+      },
+      {
+        "id": "bls",
+        "title": "Original December calendar, November Employment Situation4December08:30Eastern; still future.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-03T23:00:36Z",
+        "type": "primary"
+      },
+      {
+        "id": "ap",
+        "title": "Dated final 3 December cash-index table; exact publication minute not displayed in reader. Only closing table facts adopted.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-0db2db40f8cd6c091c4a099bd5dea407",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T22:06:23Z",
+        "type": "secondary"
+      },
+      {
+        "id": "docu",
+        "title": "Original investor-linked Exhibit99.1 Q3 FY2027 results; quarter ended31October, financial tables and reconciliations, pages1/10 visually checked.",
+        "publisher": "Docusign Inc.",
+        "url": "https://s21.q4cdn.com/706790701/files/doc_earnings/2027/q3/earnings-result/3Q27-Earnings-Release.pdf",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T22:06:23Z",
+        "type": "primary"
+      },
+      {
+        "id": "kr",
+        "title": "Original issuer-distributed Q3 FY2026 release and financial tables; quarter ended 7 November, separate year-to-date cash statement.",
+        "publisher": "The Kroger Co. via PR Newswire",
+        "url": "https://www.prnewswire.com/news-releases/kroger-reports-third-quarter-2026-results-and-updates-guidance-for-2026-302956067.html",
+        "published_at": "2026-12-03T11:45:00Z",
+        "accessed_at": "2026-12-03T22:06:23Z",
+        "type": "primary"
+      },
+      {
+        "id": "fx",
+        "title": "FreshHTTP200 XML still carries3December reference rates; not live Singapore opening quotes or orders.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-04T00:16:07Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec1541617",
+        "title": "Altimeter Capital Management, LP — original recent submission index; latest13F unchanged, not a holdings-line/archive comparison.",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-04T00:08:14Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec1709323",
+        "title": "Himalaya Capital Management LLC — original recent submission index; latest13F unchanged, not a holdings-line/archive comparison.",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-04T00:08:20Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec1647251",
+        "title": "TCI Fund Management Ltd — original recent submission index; latest13F unchanged, not a holdings-line/archive comparison.",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-04T00:08:25Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec1697868",
+        "title": "Valley Forge Capital Management, LP — original recent submission index; latest13F unchanged, not a holdings-line/archive comparison.",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-04T00:08:31Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "SGX’s original normal-session notice starts the opening routine08:30SGT and cash trading09:00SGT. The2026official holiday list has no4December holiday. This verifies the normal anchor, not individual halts, auction executions or current opening prices. Normal Singapore opening Telegram is this full daily edition; no second session message.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "mom"
+        ]
+      },
+      {
+        "text": "The dedicated local cyber report distinguishes verified customer-data exposure, firm-attributed assurances and continuing investigation. Confidentiality, operating continuity and asset safety are separate outcomes; no blanket bank-parent loss is established.",
+        "kind": "fact",
+        "source_ids": [
+          "mas"
+        ]
+      },
+      {
+        "text": "New US security guidance and the overnight Japan–US ministerial readout are policy and risk context. They do not establish new intervention, local cyber losses or named supplier revenue. Earlier original USissuer accounts and3December cash benchmarks retain their source clocks and fiscal periods.",
+        "kind": "fact",
+        "source_ids": [
+          "joint",
+          "meeting",
+          "ap",
+          "docu",
+          "kr"
+        ]
+      },
+      {
+        "text": "FreshECBXML at00:16:07UTC still carries3December reference rates, not an executable Singapore opening quote. Korean credit, RBI’s final meeting date and USlabour data remain prospective at the cutoff; a calendar is not an outcome.",
+        "kind": "fact",
+        "source_ids": [
+          "fx",
+          "bok",
+          "rbi",
+          "bls"
+        ]
+      },
+      {
+        "text": "All four exact legal filers were checked this morning: latest indexed13F-HR filed16November, reporting30September2026; no newer indexed13F. This is recent-disclosure comparison, not completed holdings-line/archive work, current holdings or proof of no trading.",
+        "kind": "fact",
+        "source_ids": [
+          "sec1541617",
+          "sec1709323",
+          "sec1647251",
+          "sec1697868"
+        ]
+      },
+      {
+        "text": "US, Singapore, global ex-US/ex-Singapore, directREITs/property trusts and funds/ETFs independently remain DATA INCOMPLETE. No verified current private holdings/risk inputs, action labels, targets, conviction score or complete screen is established. Asia171/US170 are reused; no expired alert or heatmap paragraph is added. Market image unavailable.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "ap"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: operational continuity and confidentiality are different outcomes.",
+        "transmission": "Follow verified notification scope, remediation, customer impacts and collected costs before inferring economic materiality.",
+        "confidence": "inference",
+        "alternatives": "Initial assurances can be revised; data exposure need not imply lost assets, completed fraudulent transfers or lasting operating impairment.",
+        "source_ids": [
+          "mas"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: migration can change compliance, compatibility and capital-allocation priorities without establishing a realised breach.",
+        "transmission": "Check funded inventories, vendor readiness, testing, procurement and implementation before inferring supplier revenue or customer returns.",
+        "confidence": "inference",
+        "alternatives": "Phased replacements, existing budgets, algorithm uncertainty, integration cost and competitive pricing can prevent headline urgency becoming incremental profit.",
+        "source_ids": [
+          "joint",
+          "csa"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: scheduled credit and policy releases require both actual outcomes and comparable underlying definitions.",
+        "transmission": "Compare sector loan stocks, changes, classification, revisions, borrower demand and costs before linking to investment or earnings.",
+        "confidence": "inference",
+        "alternatives": "Reclassification, repayments, seasonal timing or policy expectations can separate credit aggregates from new expenditure and cash conversion.",
+        "source_ids": [
+          "bok",
+          "rbi"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Exposure is contained",
+        "outcome": "A narrower remediation and customer-risk assessment becomes possible.",
+        "trigger": "Original follow-up gives stable scope, verified containment and costs.",
+        "invalidation": "New evidence expands exposure or confirms unauthorised transactions or operational effects.",
+        "horizon": "4December review through subsequent original regulator/operator disclosures",
+        "source_ids": [
+          "mas"
+        ]
+      },
+      {
+        "name": "Calendars and actual demand diverge",
+        "outcome": "Keep policy expectations, credit aggregates and issuer demand separate.",
+        "trigger": "Released lending components, actual policy text or later labour data contradict the headline narrative.",
+        "invalidation": "Comparable demand, financing and cash independently corroborate a material local channel.",
+        "horizon": "4December Korean credit, Indian policy and US labour releases",
+        "source_ids": [
+          "bok",
+          "rbi",
+          "bls"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "4December11:00SGT/12:00KST scheduled Q3industrial loans: verify the original released table, revisions and sector definitions.",
+        "due_at": "2026-12-04T03:00:00Z",
+        "confirms": "Comparable lending components and issuer activity substantiate a demand/financing link.",
+        "contradicts": "A publication calendar becomes a released result, or a loan stock becomes new funded spending.",
+        "source_ids": [
+          "bok"
+        ]
+      },
+      {
+        "signal": "4December19:00SGT existing Asia close review: check RBI’s actual outcome and new primary market-coordination disclosures. This is an editorial review time, not a verified RBI announcement hour.",
+        "due_at": "2026-12-04T11:00:00Z",
+        "confirms": "Published decision, conditions and operational evidence support a specific transmission.",
+        "contradicts": "Meeting dates, expectations or a press statement become an enacted or executed outcome without evidence.",
+        "source_ids": [
+          "rbi",
+          "meeting"
+        ]
+      },
+      {
+        "signal": "4December21:30SGT/08:30EST November Employment Situation: read actual revisions, wages and hours after release.",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Comparable labour and issuer-demand evidence support the interpretation.",
+        "contradicts": "A scheduled event or older claims is treated as the new payroll result.",
+        "source_ids": [
+          "bls"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-04T00:21:08Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-12-04",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX normal cash anchor; individual halts and auction executions not comprehensively checked",
+          "status": "verified-session",
+          "source_ids": [
+            "sgx",
+            "mom"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Dated mixed US cash context; no current verified Singapore participation panel.",
+        "indicators": "Earlier final US benchmark signs, new original regulator/authority evidence and dated referenceFX; local opening breadth, turnover and funding remain incomplete.",
+        "source_ids": [
+          "ap",
+          "mas",
+          "meeting",
+          "fx"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Earlier original USsoftware accounts are available; complete local orders, final returns and matched price/volume are not.",
+          "implication": "A foreign software result does not establish local AIcapital returns or semiconductor demand.",
+          "watchpoint": "Verify customer funding, HBM/memory, foundry/packaging, racks, networking, power/grid, cooling, generation deliveries and cash.",
+          "source_ids": [
+            "docu"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No complete current local subscriber, advertising, media margins or price/volume panel.",
+          "implication": "Financial cybersecurity discussion does not establish telecom orders or an operator incident.",
+          "watchpoint": "Require original customer, cost, security and collections evidence.",
+          "source_ids": [
+            "meeting"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Regional volumes, financing, wages, margins and current return panels remain incomplete.",
+          "implication": "Overseas accounts and exchange-rate communication are not household discretionary purchasing power.",
+          "watchpoint": "Compare local units, costs, credit and cash conversion.",
+          "source_ids": [
+            "bls"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "USgrocery accounts are dated foreign context; current local staples volume, margin and return panels remain missing.",
+          "implication": "A single foreign retailer does not establish Asian consumption or realised pricing.",
+          "watchpoint": "Verify comparable local demand, inputs and collections.",
+          "source_ids": [
+            "kr"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No complete current regional physical-flow, inventory, curve and realised-margin panel.",
+          "implication": "Currency communication is not evidence of disrupted energy supply.",
+          "watchpoint": "Require dated shipments, supply, actual pricing and costs.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Local financial cyber exposure is confirmed in an original regulatory statement; complete sector funding, credit, costs and returns are missing.",
+          "implication": "The named firms and regulator’s attributed assurances must not be mapped indiscriminately to other banks or inferred losses.",
+          "watchpoint": "Verify scope, actual transactions, remediation costs and comparable original issuer evidence.",
+          "source_ids": [
+            "mas",
+            "bok"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "Current trial, regulatory, reimbursement, cash and return panels are incomplete.",
+          "implication": "A currency or defensive-sector narrative does not resolve clinical and financing risk.",
+          "watchpoint": "Require original decisions, funded demand and liquidity evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Complete local orders, capacity, deliveries, funded backlog and return panels remain unavailable.",
+          "implication": "A loan aggregate or policy expectation is not an executed supplier contract.",
+          "watchpoint": "Verify named orders, financing, milestones, acceptance and cash.",
+          "source_ids": [
+            "bok",
+            "rbi"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No complete current local shipment, inventory, utilisation, cost and margin panel.",
+          "implication": "Credit or software themes do not establish physical materials demand.",
+          "watchpoint": "Check actual orders, volumes, prices and collections.",
+          "source_ids": [
+            "bok"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct property/trust occupancy, rents, refinancing and distribution coverage are incomplete.",
+          "implication": "Policy communication and dated reference FX are not rent receipts or refinancing completion.",
+          "watchpoint": "Verify leases, hedges, maturities and cash coverage.",
+          "source_ids": [
+            "rbi",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "Regional funded construction, grid access, commissioning, tariff and financing evidence is incomplete.",
+          "implication": "Demand themes require funded delivery and recoverable costs.",
+          "watchpoint": "Require project finance, connections, commissioning and regulatory recovery.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Local financial resilience and global migration planning may affect exposed regional counterparties.",
+          "trigger": "Named exposure, actual remediation, funded projects and costs establish materiality.",
+          "invalidation": "Preventive communication, no relevant exposure or routine replacement explains the narrative.",
+          "source_ids": [
+            "mas",
+            "joint",
+            "csa"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Asian financing and demand may transmit through exposed European issuers.",
+          "trigger": "Comparable original orders, funding, delivery and collections confirm a channel.",
+          "invalidation": "Currency hedges, different geography, weak conversion or absent orders contradict the connection.",
+          "source_ids": [
+            "bok",
+            "rbi",
+            "meeting"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "US–Japan coordination and later regional releases can be compared with USissuer activity and scheduled labour evidence.",
+          "trigger": "Actual authority operations, comparable demand and matched market/issuer evidence corroborate exposure.",
+          "invalidation": "Communication alone, index composition, different customers or reporting dates weakens it.",
+          "source_ids": [
+            "meeting",
+            "bls",
+            "docu"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-04-singapore-financial-data-exposure",
+    "title": "Singapore financial cyber review: exposure and operating continuity differ",
+    "summary": "New regulatory evidence confirms customer-data exposure while attributing operating and asset assurances to the firms; investigation remains open.",
+    "channel": "cybersecurity",
+    "regions": [
+      "global",
+      "us",
+      "singapore",
+      "asia",
+      "europe"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "cyber-frontier"
+    ],
+    "format": "short",
+    "published_at": "2026-12-04T00:21:08Z",
+    "updated_at": "2026-12-04T00:21:08Z",
+    "cutoff_at": "2026-12-04T00:21:08Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "mas",
+        "title": "Original3December statement; regulator attributes firm assurances, investigation ongoing.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-statement-in-response-to-media-queries-regarding-cybersecurity-incidents-at-fis",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-04T00:07:49Z",
+        "type": "primary"
+      },
+      {
+        "id": "intrusion",
+        "title": "Required discovery page checked; loading shell lacks a reproducible current alert body. Undated publication uses check-time placeholder.",
+        "publisher": "Cybersecurity Ventures",
+        "url": "https://cybersecurityventures.com/intrusion-daily-cyber-threat-alert/",
+        "published_at": "2026-12-04T00:07:49Z",
+        "accessed_at": "2026-12-04T00:07:49Z",
+        "type": "secondary"
+      },
+      {
+        "id": "st",
+        "title": "Required cyber discovery index read; leads checked against originals, no paywalled article adopted. Undated publication uses check-time placeholder.",
+        "publisher": "The Straits Times",
+        "url": "https://www.straitstimes.com/tags/cyber-security",
+        "published_at": "2026-12-04T00:07:49Z",
+        "accessed_at": "2026-12-04T00:07:49Z",
+        "type": "secondary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "MAS’s3December statement confirms unauthorised access and customer-data exfiltration at Azalea Investment Management and UOB Kay Hian. It attributes to the firms that assets are safe, no unauthorised transactions have been identified and operations continue normally. Root-cause investigations remain ongoing; no independently verified final loss or complete forensic account is established.",
+        "kind": "fact",
+        "source_ids": [
+          "mas"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: operational continuity and confidentiality are different outcomes.",
+        "transmission": "Follow verified notification scope, remediation, customer impacts and collected costs before inferring economic materiality.",
+        "confidence": "inference",
+        "alternatives": "Initial assurances can be revised; data exposure need not imply lost assets, completed fraudulent transfers or lasting operating impairment.",
+        "source_ids": [
+          "mas"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Exposure is contained",
+        "outcome": "A narrower remediation and customer-risk assessment becomes possible.",
+        "trigger": "Original follow-up gives stable scope, verified containment and costs.",
+        "invalidation": "New evidence expands exposure or confirms unauthorised transactions or operational effects.",
+        "horizon": "4December review through subsequent original regulator/operator disclosures",
+        "source_ids": [
+          "mas"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "4December19SGT editorial review for original regulator/operator follow-up; no promised disclosure time.",
+        "due_at": "2026-12-04T11:00:00Z",
+        "confirms": "Dated evidence resolves scope, controls and costs.",
+        "contradicts": "Normal operations is treated as proof no information was exposed.",
+        "source_ids": [
+          "mas"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-04T00:21:08Z"
+    },
+    "material_reason": null
+  },
+  {
+    "id": "2026-12-04-cryptographic-migration-evidence",
+    "title": "Cryptographic migration: urgency, assessment limits and existing Singapore milestones",
+    "summary": "The new US joint statement adds policy urgency; existing Singapore guidance remains a phased planning framework, not proof of a present universal break.",
+    "channel": "cybersecurity",
+    "regions": [
+      "global",
+      "us",
+      "singapore",
+      "asia",
+      "europe"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "cyber-frontier"
+    ],
+    "format": "short",
+    "published_at": "2026-12-04T00:21:08Z",
+    "updated_at": "2026-12-04T00:21:08Z",
+    "cutoff_at": "2026-12-04T00:21:08Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "joint",
+        "title": "Original2December joint cryptographic/cybersecurity statement; assessment is attributed, not independently reproduced.",
+        "publisher": "ONCD / NSA / CISA",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-04T00:07:49Z",
+        "type": "primary"
+      },
+      {
+        "id": "csa",
+        "title": "Existing14October quantum-safe migration advisory, freshly read; dates and CII/other-organisation distinctions retained.",
+        "publisher": "Cyber Security Agency of Singapore",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/advisory-on-quantum-safe-migration-for-organisations/",
+        "published_at": "2026-10-14",
+        "accessed_at": "2026-12-04T00:08:56Z",
+        "type": "primary"
+      },
+      {
+        "id": "intrusion",
+        "title": "Required discovery page checked; loading shell lacks a reproducible current alert body. Undated publication uses check-time placeholder.",
+        "publisher": "Cybersecurity Ventures",
+        "url": "https://cybersecurityventures.com/intrusion-daily-cyber-threat-alert/",
+        "published_at": "2026-12-04T00:07:49Z",
+        "accessed_at": "2026-12-04T00:07:49Z",
+        "type": "secondary"
+      },
+      {
+        "id": "st",
+        "title": "Required cyber discovery index read; leads checked against originals, no paywalled article adopted. Undated publication uses check-time placeholder.",
+        "publisher": "The Straits Times",
+        "url": "https://www.straitstimes.com/tags/cyber-security",
+        "published_at": "2026-12-04T00:07:49Z",
+        "accessed_at": "2026-12-04T00:07:49Z",
+        "type": "secondary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "The2December ONCD/NSA/CISA joint statement says AI-company discoveries affect some cryptography, while assessing no immediate and widespread threat. It urges faster security upgrades. This is an attributed official assessment, not a DEDL reproduction, universal cryptographic failure or confirmed Singapore breach.",
+        "kind": "fact",
+        "source_ids": [
+          "joint"
+        ]
+      },
+      {
+        "text": "CSA’s14October guidance calls for migration plans by end2027, a2031CII migration target and encouraged2035completion for other exposed organisations. Scope and guidance status differ; this is not a newly enacted4December blanket deadline. The earlier CIRG assessment remains separately dated research context.",
+        "kind": "fact",
+        "source_ids": [
+          "csa"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: migration can change compliance, compatibility and capital-allocation priorities without establishing a realised breach.",
+        "transmission": "Check funded inventories, vendor readiness, testing, procurement and implementation before inferring supplier revenue or customer returns.",
+        "confidence": "inference",
+        "alternatives": "Phased replacements, existing budgets, algorithm uncertainty, integration cost and competitive pricing can prevent headline urgency becoming incremental profit.",
+        "source_ids": [
+          "joint",
+          "csa"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Phased upgrades gain funded evidence",
+        "outcome": "A narrower infrastructure and supplier-demand case can be evaluated.",
+        "trigger": "Original funded projects, tested compatibility and delivered services are documented.",
+        "invalidation": "Planning announcements, uncosted roadmaps or unresolved performance constraints remain the only evidence.",
+        "horizon": "Next documented budgets/vendor updates through end2027 planning horizon",
+        "source_ids": [
+          "joint",
+          "csa"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "31December2027 editorial check of migration-plan evidence against CSA’s stated end2027 planning horizon, not a universal deployment deadline.",
+        "due_at": "2027-12-31T10:00:00Z",
+        "confirms": "Documented ownership, inventories, vendor plans and testing establish practical progress.",
+        "contradicts": "A planning target becomes proof of completed protection or supplier cash.",
+        "source_ids": [
+          "csa"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-04T00:21:08Z"
+    },
+    "material_reason": null
   }
 ]
