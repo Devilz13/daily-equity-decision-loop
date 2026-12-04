@@ -83136,5 +83136,485 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-04-singapore-close",
+    "title": "Singapore post-close: reserve-list changes are not STI additions",
+    "summary": "SGX’s normal Trade at Close ended 17:16 SGT; this briefing is queued for the existing 18:16 target. FTSE Russell confirms unchanged STI constituents and reserve-list changes effective 21 December. MAS’s 3 December data-exposure statement remains unchanged. Current final STI, breadth, turnover and sector returns are unverified; conflicting/stale figures are excluded. All 11 sectors and five independent DATA INCOMPLETE lanes retained. London 173 and daily 172 reused. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-04T10:04:47Z",
+    "updated_at": "2026-12-04T10:04:47Z",
+    "cutoff_at": "2026-12-04T10:04:47Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgx",
+        "title": "Official normal session: continuous trading ends 17:00, closing routine 17:06, Trade at Close ends 17:16. Undated page uses actual review-time publication placeholder.",
+        "publisher": "SGX Rulebooks",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notices-1",
+        "type": "primary",
+        "published_at": "2026-12-04T10:04:47Z",
+        "accessed_at": "2026-12-04T10:04:47Z"
+      },
+      {
+        "id": "mom",
+        "title": "Official 2026 public-holiday calendar has no 4 December holiday. Undated page uses actual review-time publication placeholder.",
+        "publisher": "Ministry of Manpower Singapore",
+        "url": "https://www.mom.gov.sg/employment-practices/public-holidays",
+        "type": "primary",
+        "published_at": "2026-12-04T10:04:47Z",
+        "accessed_at": "2026-12-04T10:04:47Z"
+      },
+      {
+        "id": "review",
+        "title": "Original 3 December STI quarterly review: unchanged constituents, different reserve list, future effective date.",
+        "publisher": "FTSE Russell / LSEG",
+        "url": "https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2026/straits-times-index-quarterly-review-december-2026",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-04T10:04:47Z"
+      },
+      {
+        "id": "mas",
+        "title": "Original 3 December statement freshly reread, unchanged: data exfiltration and firm-attributed assurances; root-cause work ongoing.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-statement-in-response-to-media-queries-regarding-cybersecurity-incidents-at-fis",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-04T10:04:47Z"
+      },
+      {
+        "id": "sgx-panel",
+        "title": "Official homepage public reader exposes unsupported-browser shell; search index shows 3 December data, not current 4 December finals. Undated page uses actual review-time placeholder.",
+        "publisher": "SGX",
+        "url": "https://www.sgx.com/?lang=en",
+        "type": "primary",
+        "published_at": "2026-12-04T10:04:47Z",
+        "accessed_at": "2026-12-04T10:04:47Z"
+      },
+      {
+        "id": "vendor-gap",
+        "title": "Opened page labels CFD-based coverage and contains conflicting daily changes/as-of context; not adopted as official 4 December cash close. Undated current page uses actual review-time placeholder.",
+        "publisher": "Trading Economics",
+        "url": "https://tradingeconomics.com/singapore/stock-market",
+        "type": "secondary",
+        "published_at": "2026-12-04T10:04:47Z",
+        "accessed_at": "2026-12-04T10:04:47Z"
+      },
+      {
+        "id": "yahoo-gap",
+        "title": "Discovery date row seen, but original historical/quote readers inaccessible; current final/as-of confirmation incomplete. Undated page uses actual review-time placeholder.",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ESTI/history/",
+        "type": "secondary",
+        "published_at": "2026-12-04T10:04:47Z",
+        "accessed_at": "2026-12-04T10:04:47Z"
+      },
+      {
+        "id": "bls",
+        "title": "Original December release calendar, last modified 9 November: November Employment Situation 4 December 08:30Eastern, still future.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-04T10:04:47Z"
+      },
+      {
+        "id": "sia",
+        "title": "Original 1 December conditional funding announcement freshly reread; no new completion confirmation adopted.",
+        "publisher": "Singapore Airlines Limited via SGXNet",
+        "url": "https://links.sgx.com/FileOpen/AI%20Equity%20Raising%201Dec26.ashx?App=Announcement&FileID=913257",
+        "type": "primary",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-04T10:04:47Z"
+      },
+      {
+        "id": "fx",
+        "title": "FreshHTTP200 XML still carries 3 December reference rates; not live Singapore opening quotes or orders.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-04T00:16:07Z",
+        "type": "primary"
+      },
+      {
+        "id": "bok-loans",
+        "title": "Original 4 December Q3 industrial-loans release: headline and component amounts read; attached detailed PDF not independently retrieved.",
+        "publisher": "Bank of Korea",
+        "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?depth=201264&menuNo=201264&nttId=11067436&programType=newsData&relate=Y",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-04T07:02:30Z"
+      },
+      {
+        "id": "diary",
+        "title": "Original financial diary: interim announcement 9 December; future dates subject to change. Undated page uses actual review-time publication placeholder.",
+        "publisher": "Berkeley Group",
+        "url": "https://www.berkeleygroup.co.uk/investors/financial-diary",
+        "type": "primary",
+        "published_at": "2026-12-04T07:02:30Z",
+        "accessed_at": "2026-12-04T07:02:30Z"
+      },
+      {
+        "id": "sere",
+        "title": "Original issuer SENS notice 26 November via public distributor; SERE/SCD same ISIN, future results/webcast schedule only.",
+        "publisher": "Schroder European Real Estate Investment Trust plc via JSE SENS / Listcorp",
+        "url": "https://www.listcorp.com/jse/scd/schroeder-european-reit/news/notice-of-full-year-results-3443624.html",
+        "type": "primary",
+        "published_at": "2026-11-26",
+        "accessed_at": "2026-12-04T07:02:30Z"
+      },
+      {
+        "id": "rbi-gap",
+        "title": "4 December indexed developmental/regulatory statement; original body inaccessible to public reader. No policy numbers, implementation conditions or outcome adopted.",
+        "publisher": "Reserve Bank of India",
+        "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64118",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-04T07:02:30Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "The desk-local session date is 4 December. Official SGX phase rules end normal continuous trading at 17:00 SGT, closing routine at 17:06 and Trade at Close at 17:16. The official 2026 holiday list has no 4 December holiday. The guarded close-summary target is 18:16 SGT, expiry 19:16. This verifies the regular anchor, not every security’s halt status, auction execution or final index print. Actual cutoff precedes 18:16; the existing guarded route waits until the target.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "mom"
+        ]
+      },
+      {
+        "text": "FTSE Russell’s original 3 December quarterly review makes no change to the STI’s 30 constituents. NetLink NBN Trust replaces Olam Group on the reserve list, effective at the start of business 21 December; next review March 2027. Reserve-list entry is not present or guaranteed future index inclusion. The notice supplies no current price, order-size or realised fund-flow observation.",
+        "kind": "fact",
+        "source_ids": [
+          "review"
+        ]
+      },
+      {
+        "text": "MAS’s 3 December statement was reread and remains unchanged: unauthorised system access and customer personal-data exfiltration at Azalea Investment Management and UOB Kay Hian. Asset-safety, no identified unauthorised transactions and normal-operation assurances are attributed to those firms. Forensic/root-cause work continues. No new final investigation finding, quantified loss or UOB bank-parent loss is established; the morning’s structured cyber report is reused.",
+        "kind": "fact",
+        "source_ids": [
+          "mas"
+        ]
+      },
+      {
+        "text": "Current final STI, breadth and turnover were not verified. SGX’s homepage reader exposes an unsupported-browser shell, and indexed data are dated 3 December. An opened CFD-based vendor page has conflicting daily-change/as-of context; Yahoo discovery and inaccessible original readers do not independently certify a final 4 December cash value. None is promoted to a current official close. No undocumented endpoint, copied heatmap/chart, changed credentials or access-control bypass is used.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-panel",
+          "vendor-gap",
+          "yahoo-gap"
+        ]
+      },
+      {
+        "text": "The earlier London report’s original BOK credit release, Berkeley diary correction and SERE notice retain their original clocks. A result notice is not current accounts; a lagged loan balance is not live demand. The RBI original-result-body gap remains unresolved. ECB’s 3 December references retain this morning’s 00:16:07 UTC access time and are not Singapore closing quotes. No unchanged numeric issuer tables are repeated.",
+        "kind": "fact",
+        "source_ids": [
+          "bok-loans",
+          "diary",
+          "sere",
+          "rbi-gap",
+          "fx"
+        ]
+      },
+      {
+        "text": "The original SIA filing is still dated 1 December; conditional funding authority is not new completed payment. BLS’s November Employment Situation is still scheduled 4 December 08:30 EST/21:30 SGT. London GMT and New York EST were independently checked. These observations do not establish why Singapore stocks moved today.",
+        "kind": "fact",
+        "source_ids": [
+          "sia",
+          "bls"
+        ]
+      },
+      {
+        "text": "US, Singapore, global ex-US/ex-Singapore, direct listed REITs/property trusts, and funds/ETFs independently remain DATA INCOMPLETE. No completed core-screen pass, conviction score, verified current private holdings/risk input, action label, target or trade is established. Safe market-image attachment remains unavailable; original text and mobile-readable sector cards continue.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-panel",
+          "fx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: reserve-list eligibility changes which non-constituent might replace an ineligible member.",
+        "transmission": "Any actual future benchmark-linked demand would depend on a subsequent formal inclusion, product holdings and replication choices.",
+        "confidence": "inference",
+        "alternatives": "No constituent changed in this review; ordinary news, liquidity or positioning can explain price changes without a mechanical inclusion flow.",
+        "source_ids": [
+          "review"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: an exposure incident can create costs while operations continue.",
+        "transmission": "Remediation, customer retention and oversight require company-specific evidence before an earnings or supplier conclusion.",
+        "confidence": "inference",
+        "alternatives": "Containment and existing controls may limit financial effects; attributed assurances are not completed independent forensics.",
+        "source_ids": [
+          "mas"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: policy and rate-sensitive company theses require correct observation clocks.",
+        "transmission": "Compare actual labour revisions and local customer/funding evidence when released.",
+        "confidence": "inference",
+        "alternatives": "Currency hedges, domestic news, accounting and unrelated positioning can dominate; no current market cause is established here.",
+        "source_ids": [
+          "bls",
+          "fx"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Evidence confirms a specific change",
+        "outcome": "A narrower local operating or benchmark hypothesis becomes supportable.",
+        "trigger": "Original issuer/administrator evidence and correctly dated market observations agree.",
+        "invalidation": "No formal membership change, financial effect or comparable price evidence emerges.",
+        "horizon": "Next material original notice and next Singapore daily review",
+        "source_ids": [
+          "review",
+          "mas",
+          "sgx-panel"
+        ]
+      },
+      {
+        "name": "Closing evidence remains incomplete",
+        "outcome": "Retain incomplete sentiment and independent screen statuses.",
+        "trigger": "Final synchronized prices, breadth, cash and valuation inputs remain unavailable.",
+        "invalidation": "Reproducible final-session data and original financial evidence resolve the gaps.",
+        "horizon": "Next due Asia/evening checkpoint and next Singapore edition",
+        "source_ids": [
+          "sgx-panel",
+          "vendor-gap",
+          "fx"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "4 December 19:00 SGT Asia-close/evening review: reconcile this report’s live marker and exact guarded receipt without resending its key.",
+        "due_at": "2026-12-04T11:00:00Z",
+        "confirms": "Exact live page and accepted key/message ID are verified; new market data have correct session/as-of.",
+        "contradicts": "A pending ref, deployment alone, opening quote or conflicting vendor row is treated as final acceptance/data.",
+        "source_ids": [
+          "sgx",
+          "sgx-panel"
+        ]
+      },
+      {
+        "signal": "4 December 08:30 EST/21:30 SGT November US employment: compare original payrolls, revisions, wages and hours.",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Comparable components corroborate a demand/funding interpretation.",
+        "contradicts": "Consensus, one component or an unreleased calendar is treated as a policy decision.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "5 December 08:00 SGT daily review: check original material local issuer/incident updates; this is an editorial checkpoint, not a promised issuer announcement.",
+        "due_at": "2026-12-05T00:00:00Z",
+        "confirms": "Dated new evidence changes actual operating, cash or incident scope.",
+        "contradicts": "An unchanged prior authority or assurance is relabelled as new completion or final forensics.",
+        "source_ids": [
+          "mas",
+          "sia"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-04T10:04:47Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-12-04",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX regular cash/TAC anchor; individual halts and final prints not comprehensively verified",
+          "status": "verified-session",
+          "source_ids": [
+            "sgx",
+            "mom"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Singapore closing cash risk appetite DATA INCOMPLETE.",
+        "indicators": "No verified current final STI, matched breadth/turnover, volatility, funding or 11-sector return panel. Reserve eligibility and incident assurances are not observed closing sentiment proxies.",
+        "source_ids": [
+          "sgx-panel",
+          "vendor-gap",
+          "review",
+          "mas"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No verified final Singapore technology return, matched orders, utilisation and cash panel.",
+          "implication": "Overseas credit or AI narratives cannot establish local chip orders or sector leadership.",
+          "watchpoint": "Require actual supplier deliveries, customer use, power/packaging bottlenecks and cash conversion.",
+          "source_ids": [
+            "sgx-panel"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "NetLink NBN Trust enters the STI reserve list under the dated review; no current final telecom-sector price panel.",
+          "implication": "Reserve eligibility is distinct from actual STI membership or measured passive buying.",
+          "watchpoint": "Check the effective-date notice and original operating cash/capex evidence.",
+          "source_ids": [
+            "review"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No current matched Singapore unit-volume, price/mix, margins and final-sector panel.",
+          "implication": "A benchmark reserve-list adjustment does not measure household demand.",
+          "watchpoint": "Require original issuer sales, costs, inventory and collections.",
+          "source_ids": [
+            "sgx-panel"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "Current local volume, pricing and input-cost comparisons are incomplete.",
+          "implication": "No defensive rotation is certified without comparable closing observations.",
+          "watchpoint": "Check original issuer units, cost pass-through and cash margins.",
+          "source_ids": [
+            "sgx-panel"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No synchronized current oil/gas settlement, physical-disruption or local realised-margin panel.",
+          "implication": "Neither a credit release nor transport funding authority establishes a new supply shock.",
+          "watchpoint": "Verify dated physical deliveries, settlements, hedges and actual issuer cash.",
+          "source_ids": [
+            "sgx-panel",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "MAS’s unchanged statement separates customer-data exposure from firm-attributed operating and asset assurances; bank funding/credit/return panel incomplete.",
+          "implication": "Confidentiality, transaction integrity and operating continuity require separate tests.",
+          "watchpoint": "Require original investigation updates and quantified financial effects before changing a company thesis.",
+          "source_ids": [
+            "mas"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No newly verified Singapore clinical/regulator outcome paired with complete current valuation and final-price evidence.",
+          "implication": "A bounded evidence gap does not establish absence of news or sector defensiveness.",
+          "watchpoint": "Use original decision dates, endpoints and commercial conditions.",
+          "source_ids": [
+            "sgx-panel"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Prior SIA/Air India funding authority remains conditional in the original 1 December filing; no new paid tranche adopted.",
+          "implication": "Approval, accounting materiality and cash cost are different measures.",
+          "watchpoint": "Track original clearance, actual tranches, subsequent operating cash and capital requirements.",
+          "source_ids": [
+            "sia"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No matched current Singapore commodity quantities, prices, inventories and realised-margin panel.",
+          "implication": "A benchmark review or lagged financing balance cannot establish supplier demand.",
+          "watchpoint": "Require named customer exposure, physical deliveries and issuer cash.",
+          "source_ids": [
+            "sgx-panel",
+            "bok-loans"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct Singapore trust occupancy, rental collection, refinancing, cash-distribution and current valuation panel incomplete.",
+          "implication": "Being on an index reserve list does not certify rental income or a direct-REIT screen pass.",
+          "watchpoint": "Verify tenant credit, maturities, financing cost and actual distribution coverage.",
+          "source_ids": [
+            "review",
+            "sgx-panel"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No new verified local energisation, regulated-return decision or matched power-curve/cash panel.",
+          "implication": "Infrastructure interest does not establish connected capacity, delivered power or collected utility revenue.",
+          "watchpoint": "Require connection dates, funded capex, actual tariffs and customer cash.",
+          "source_ids": [
+            "sgx-panel",
+            "fx"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Singapore incident, financing and benchmark context need identifiable regional exposures.",
+          "trigger": "Original regional issuer customer, cash or financing evidence establishes a material link.",
+          "invalidation": "Geography, hedges, timing or no actual contractual exposure breaks the link.",
+          "source_ids": [
+            "mas",
+            "sia",
+            "review"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "London’s accepted pre-open 173 remains dated context; current European trading is a separate observation window.",
+          "trigger": "Named issuer cash/funding and properly timed local prices substantiate an exposure.",
+          "invalidation": "A Singapore notice or lagged Asian balance is treated as a current European return or cause.",
+          "source_ids": [
+            "diary",
+            "sere",
+            "fx"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Tonight’s labour release and US pre-open require fresh original evidence at their existing checkpoint.",
+          "trigger": "Actual labour/issuer data and current local market observations corroborate a thesis.",
+          "invalidation": "A future release or Singapore reserve list is presented as current US flow.",
+          "source_ids": [
+            "bls",
+            "review",
+            "fx"
+          ]
+        }
+      ]
+    }
   }
 ]
