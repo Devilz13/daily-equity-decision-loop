@@ -85407,5 +85407,502 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-04-europe-close",
+    "title": "London close: narrow benchmark evidence and revised US labour data",
+    "summary": "London 4 December post-close, evidence through 01:06 SGT on 5 December. Released US labour data and fresh ECB references replace calendar and stale-rate context. London benchmark evidence is narrow; SERE/RELX original-result access remains incomplete. All 11 sectors and five independent DATA INCOMPLETE lanes retained. Accepted US pre-open 177 and Issue 080/172 are reused. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "europe"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-04T17:06:40Z",
+    "updated_at": "2026-12-04T17:06:40Z",
+    "cutoff_at": "2026-12-04T17:06:40Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "lse",
+        "title": "Original business-day calendar readable again: no 4 December holiday/half-day. Undated page uses actual review-completion time as publication placeholder.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-12-04T17:06:40Z",
+        "accessed_at": "2026-12-04T17:06:40Z"
+      },
+      {
+        "id": "hours",
+        "title": "Original FAQ states normal 08:00–16:30 London hours. Undated page uses actual review-completion time as publication placeholder.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing",
+        "type": "primary",
+        "published_at": "2026-12-04T17:06:40Z",
+        "accessed_at": "2026-12-04T17:06:40Z"
+      },
+      {
+        "id": "bls",
+        "title": "Original November 2026 Employment Situation, released 4 December 08:30 EST; household and establishment measures and revisions read.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+        "type": "primary",
+        "published_at": "2026-12-04T13:30:00Z",
+        "accessed_at": "2026-12-04T17:05:10Z"
+      },
+      {
+        "id": "fx",
+        "title": "Direct HTTP 200 at 17:06:03 UTC carries 4 December reference rates; not executable cash-close quotes.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-04T17:06:03Z"
+      },
+      {
+        "id": "closing-context",
+        "title": "Only the short closing benchmark statement is adopted; no broad sector, causal, private-company, cyber or current US price claims.",
+        "publisher": "The Guardian",
+        "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+        "type": "secondary",
+        "published_at": "2026-12-04T16:36:00Z",
+        "accessed_at": "2026-12-04T17:06:40Z"
+      },
+      {
+        "id": "market-gap",
+        "title": "Official equity reader exposes navigation without current numerical panel; indexed prior-date chart is not a current close. Undated page uses actual review-completion time as publication placeholder.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/market-data/equity?lang=en",
+        "type": "primary",
+        "published_at": "2026-12-04T17:06:40Z",
+        "accessed_at": "2026-12-04T17:06:40Z"
+      },
+      {
+        "id": "sere-gap",
+        "title": "RNS 8836F indexed as 4 December 07:00 GMT FY results; original full text/financial tables not retrieved by public reader. No numerical results adopted.",
+        "publisher": "Schroder European Real Estate Investment Trust plc via RNS / London South East",
+        "url": "https://www.lse.co.uk/rns/SERE/final-results-meytb3kyfwmcikj.html",
+        "type": "primary",
+        "published_at": "2026-12-04T07:00:00Z",
+        "accessed_at": "2026-12-04T17:06:40Z"
+      },
+      {
+        "id": "relx-gap",
+        "title": "RNS 8786F indexed as 4 December 07:00 GMT buyback announcement; original full body/SEC exhibit reader inaccessible. No completion amount or future allocation adopted.",
+        "publisher": "RELX plc via RNS / London South East",
+        "url": "https://www.lse.co.uk/rns/REL/non-discretionary-share-buyback-programme-i7wdja8kivquup4.html",
+        "type": "primary",
+        "published_at": "2026-12-04T07:00:00Z",
+        "accessed_at": "2026-12-04T17:06:40Z"
+      },
+      {
+        "id": "berkeley",
+        "title": "Original issuer RNS 4931F, 2 December 07:00 GMT, publicly distributed via London South East; trading update, not complete interim accounts.",
+        "publisher": "Berkeley Group Holdings plc via RNS / London South East",
+        "url": "https://www.lse.co.uk/rns/trading-statement-yfcw4go48ralkf2.html",
+        "type": "primary",
+        "published_at": "2026-12-02T07:00:00Z",
+        "accessed_at": "2026-12-04T07:02:30Z"
+      },
+      {
+        "id": "diary",
+        "title": "Original financial diary: interim announcement 9 December; future dates subject to change. Undated page uses actual review-time publication placeholder.",
+        "publisher": "Berkeley Group",
+        "url": "https://www.berkeleygroup.co.uk/investors/financial-diary",
+        "type": "primary",
+        "published_at": "2026-12-04T07:02:30Z",
+        "accessed_at": "2026-12-04T07:02:30Z"
+      },
+      {
+        "id": "alstom",
+        "title": "Original 3 December issuer announcement: Southeastern contracts, component scope and future order-booking period.",
+        "publisher": "Alstom",
+        "url": "https://www.alstom.com/press-releases-news/2026/12/alstom-secures-ps17-billion-eur19-billion-contracts-transformation-southeasterns-metro-fleet-united-kingdom",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T17:06:22Z",
+        "type": "primary"
+      },
+      {
+        "id": "dft",
+        "title": "Original government confirmation published 2 December; future entry into service from 2032 remains an expectation.",
+        "publisher": "UK Department for Transport",
+        "url": "https://www.gov.uk/government/news/biggest-ever-order-of-new-great-british-railways-trains-for-better-journeys-on-countrys-busiest-commuter-lines",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-03T17:06:22Z",
+        "type": "primary"
+      },
+      {
+        "id": "path",
+        "title": "Original 3 December Q3 FY2027 results, financial tables and reconciliations; exact publication minute unverified. Prepared release is not completed Q&A evidence.",
+        "publisher": "UiPath, Inc.",
+        "url": "https://ir.uipath.com/news/detail/485/uipath-reports-third-quarter-fiscal-2027-financial-results",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-04T13:03:38Z"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "Original December meeting calendar and decision/press-conference clocks. Undated page uses actual review-time publication placeholder.",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "type": "primary",
+        "published_at": "2026-12-04T11:01:10Z",
+        "accessed_at": "2026-12-04T11:01:10Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Desk-local session date is 4 December; publication is 5 December in Singapore. Original LSE calendar and FAQ support regular 08:00–16:30 GMT cash hours, ending 00:30 SGT. The guarded close target is 01:30 SGT, expiry 02:30 SGT. London GMT and New York EST are independent. The London anchor is verified; continental exceptions, individual halts and every final auction execution are not comprehensively verified.",
+        "kind": "fact",
+        "source_ids": [
+          "lse",
+          "hours"
+        ]
+      },
+      {
+        "text": "The Guardian reports a rounded FTSE 100 closing level of 10,976 on 4 December.",
+        "kind": "fact",
+        "source_ids": [
+          "closing-context"
+        ]
+      },
+      {
+        "text": "This is narrow benchmark evidence. A synchronized final continental-index, breadth, turnover, volatility, credit, rates and all-eleven-sector return panel remains unavailable. The official equity reader exposes navigation without a current numerical panel, while indexed chart values predate this close. No stale chart, intraday peak, foreign CFD or one benchmark is promoted into the missing panel.",
+        "kind": "fact",
+        "source_ids": [
+          "market-gap",
+          "hours"
+        ]
+      },
+      {
+        "text": "BLS’s 4 December 08:30 EST release reports November nonfarm payroll employment essentially unchanged at −6,000 and unemployment little changed at 4.0%. Private nonfarm hourly earnings rose 0.2% to US$38.10, up 3.0% year-on-year; average weekly hours remained 34.4. September was revised from +60,000 to +3,000 and October from +165,000 to +144,000: combined −78,000 versus prior estimates. Household and establishment surveys differ. These are released estimates, not a Federal Reserve decision or a measured London-price cause.",
+        "kind": "fact",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "text": "Fresh ECB XML at 17:06:03 UTC carries 4 December reference rates per euro: USD 1.0801, GBP 0.83413, SGD 1.4002 and JPY 173.95. Reference rates are dated benchmarks, not executable London close prices, proprietary orders or a synchronized funding panel. Earlier reports retain their prior reference dates and access clocks.",
+        "kind": "fact",
+        "source_ids": [
+          "fx"
+        ]
+      },
+      {
+        "text": "SERE/SCD’s FY-results RNS and RELX’s buyback RNS are indexed today, but the original full bodies and financial tables were not retrieved through the permitted public readers. This advances discovery beyond the morning results notice, without certifying financial amounts, completed disposals, cash receipts, dividend coverage or buyback funding. The RELX issuer register exposes an embedded news frame, not a readable announcement body. A missing reader response is not proof of non-publication.",
+        "kind": "fact",
+        "source_ids": [
+          "sere-gap",
+          "relx-gap"
+        ]
+      },
+      {
+        "text": "Previously verified Berkeley trading-update/9 December diary, Alstom/DfT rail project and UiPath disclosures retain their original periods and source clocks; unchanged numerical tables are not replayed. All five independent US, Singapore, global ex-US/ex-Singapore, direct listed REIT/property-trust and funds/ETF lanes remain DATA INCOMPLETE. No verified current private holdings/risk inputs, completed core-screen pass, conviction score, action label, target or trade is established. Market image unavailable.",
+        "kind": "fact",
+        "source_ids": [
+          "berkeley",
+          "diary",
+          "alstom",
+          "dft",
+          "path"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: labour estimates affect operating and discount-rate hypotheses only through verified exposures.",
+        "transmission": "Compare released wages, hours, revisions and later issuer orders or cash with actual customer and financing channels.",
+        "confidence": "inference",
+        "alternatives": "Survey composition, seasonal adjustment, revisions, currency hedges and other news can dominate; one monthly estimate does not establish policy or a market-price cause.",
+        "source_ids": [
+          "bls",
+          "fed-calendar"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: currency translation and transaction exposure require separate tests.",
+        "transmission": "An issuer’s reporting currency, geographic receipts, costs and hedges determine whether reference-rate changes matter.",
+        "confidence": "inference",
+        "alternatives": "A reference fixing differs from executable funding and hedged realised rates; stronger nominal translated earnings need not mean better operating cash.",
+        "source_ids": [
+          "fx",
+          "berkeley"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: property and capital-return announcements need a complete cash bridge.",
+        "transmission": "For property, reconcile rent, valuation, borrowing and completed sale receipts; for repurchases, separate funded capital return from operating performance and share-count effects.",
+        "confidence": "inference",
+        "alternatives": "An indexed headline, disposal plan or repurchase authority can be mistaken for completion; debt, taxes, costs and timing can offset apparent value.",
+        "source_ids": [
+          "sere-gap",
+          "relx-gap"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Operating confirmation",
+        "outcome": "A narrower issuer-specific conclusion becomes supportable.",
+        "trigger": "Readable original accounts reconcile operating performance, financing and actual cash, with comparable local market observations.",
+        "invalidation": "Only a headline, valuation movement, authority or planned transaction supports the thesis.",
+        "horizon": "Next material original issuer release and subsequent reported cash period",
+        "source_ids": [
+          "sere-gap",
+          "relx-gap",
+          "berkeley"
+        ]
+      },
+      {
+        "name": "Macro transmission remains mixed",
+        "outcome": "Labour, currency and issuer conclusions remain separate.",
+        "trigger": "Revisions or verified exposure differ from a simple rates-and-demand narrative.",
+        "invalidation": "Comparable original operating and funding evidence independently confirms the proposed channel.",
+        "horizon": "4 December US cash close and 8–9 December Fed meeting",
+        "source_ids": [
+          "bls",
+          "fx",
+          "fed-calendar"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "4 December 17:30 GMT /5 December 01:30 SGT London post-close delivery: reconcile this exact report, live marker and accepted key; expiry 02:30 SGT.",
+        "due_at": "2026-12-04T17:30:00Z",
+        "confirms": "Exact live report and actual Telegram acceptance ID are verified.",
+        "contradicts": "A deployment or pending reservation alone is treated as acceptance.",
+        "source_ids": [
+          "lse",
+          "hours"
+        ]
+      },
+      {
+        "signal": "4 December 17:00 EST /5 December 06:00 SGT US post-close: verify final cash observations and original labour components; preserve the earlier pre-open cutoff and receipt.",
+        "due_at": "2026-12-04T22:00:00Z",
+        "confirms": "Correctly timed final observations and issuer evidence independently support an interpretation.",
+        "contradicts": "Intraday or European observations are presented as a completed US close.",
+        "source_ids": [
+          "bls",
+          "fed-calendar"
+        ]
+      },
+      {
+        "signal": "9 December Berkeley interim results: issuer date subject to change; 07:00 GMT is an editorial review checkpoint, not a certified announcement hour.",
+        "due_at": "2026-12-09T07:00:00Z",
+        "confirms": "Original interim accounts reconcile bookings, completions, margins and cash.",
+        "contradicts": "The older calendar lead or trading update is used as full accounts.",
+        "source_ids": [
+          "diary"
+        ]
+      },
+      {
+        "signal": "9 December 14:00 EST /10 December 03:00 SGT FOMC decision; press conference 14:30 EST /03:30 SGT. Outcome unassumed.",
+        "due_at": "2026-12-09T19:00:00Z",
+        "confirms": "Original policy wording and projections substantiate the decision.",
+        "contradicts": "Labour estimates or a foreign central-bank action is treated as a Fed outcome.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-04T17:06:40Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-12-04",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "LSE regular London cash anchor; continental exceptions, individual halts and final auction executions not comprehensively verified",
+          "status": "verified-session",
+          "source_ids": [
+            "lse",
+            "hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Narrow closing context; broader European risk appetite DATA INCOMPLETE.",
+        "indicators": "A full synchronized breadth, turnover, volatility and funding panel is unavailable. Released labour estimates and reference currencies are context, not investor-flow measurements.",
+        "source_ids": [
+          "market-gap",
+          "bls",
+          "fx"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Earlier UiPath actuals are dated US issuer evidence; current European technology orders, cash and return panels are incomplete.",
+          "implication": "One software issuer does not certify broad European AI demand or sector leadership.",
+          "watchpoint": "Verify customer use, renewals, reconciled cash and hardware memory/packaging/racks/networking/power/cooling delivery.",
+          "source_ids": [
+            "path",
+            "market-gap"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No complete current European advertising, subscriber, pricing, margins and cash panel.",
+          "implication": "Software usage or a cryptographic-risk headline does not establish communications-sector earnings.",
+          "watchpoint": "Require original customer metrics, costs, capital spending and collections.",
+          "source_ids": [
+            "market-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Berkeley’s dated trading update remains context; no new complete sector units, financing and cash panel.",
+          "implication": "One housebuilder and a US labour estimate do not measure all European household spending.",
+          "watchpoint": "Check actual reservations versus completions, cancellations, financing and realised margins.",
+          "source_ids": [
+            "berkeley",
+            "diary",
+            "bls"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "Current European unit volumes, price/mix, input costs and sector returns remain incomplete.",
+          "implication": "A benchmark observation or FX fixing does not certify defensive rotation or pricing power.",
+          "watchpoint": "Compare original volumes, inventory, costs and collected cash.",
+          "source_ids": [
+            "fx",
+            "market-gap"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No synchronized European physical-flow, settlement, hedge and realised-margin panel.",
+          "implication": "Reference FX and labour estimates do not prove an energy disruption or cash windfall.",
+          "watchpoint": "Require dated supply, inventory, physical quantities and realised cash margins.",
+          "source_ids": [
+            "fx",
+            "bls"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Current European deposit/funding repricing, credit losses and sector returns are incomplete.",
+          "implication": "An overseas employment estimate cannot establish a bank’s net interest income or a policy decision.",
+          "watchpoint": "Check actual funding mix, asset quality, hedges and repricing schedules.",
+          "source_ids": [
+            "bls",
+            "fx",
+            "fed-calendar"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No newly verified complete European clinical/regulatory outcome with matched cash and valuation evidence.",
+          "implication": "Labour-sector classifications or defensive descriptions do not certify clinical success or issuer profitability.",
+          "watchpoint": "Require original endpoints, reimbursement terms, decision dates and financing.",
+          "source_ids": [
+            "bls",
+            "market-gap"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Accepted Alstom/DfT project context retains its original clock; current broad orders, margins and cash are incomplete.",
+          "implication": "A multi-year contract is not delivered capacity, current revenue or a named Asian supplier receipt.",
+          "watchpoint": "Verify funded milestones, production, acceptance and payments without double-counting source chains.",
+          "source_ids": [
+            "alstom",
+            "dft"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No complete current European physical volumes, inventories, realised prices or margin panel.",
+          "implication": "Foreign macro estimates and planned projects cannot establish a named materials supplier’s demand.",
+          "watchpoint": "Require original quantities, customer mix, cost and cash evidence.",
+          "source_ids": [
+            "bls",
+            "alstom",
+            "market-gap"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "SERE’s current FY-results announcement was discovered; original full accounts remain unreadable here.",
+          "implication": "A discovery lead is not verified rent, NAV, completed sale cash, refinancing or distribution coverage.",
+          "watchpoint": "Obtain original tables and reconcile operating cash, valuations, borrowing, disposals and distributions.",
+          "source_ids": [
+            "sere-gap",
+            "diary"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No newly verified European grid energisation, tariff, regulated-return or project-cash panel.",
+          "implication": "Infrastructure or AI demand themes do not certify connected capacity or recovered investment.",
+          "watchpoint": "Require actual connection and commissioning dates, funded capex and regulatory cash recovery.",
+          "source_ids": [
+            "alstom",
+            "market-gap"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "us",
+          "scenario": "Released labour evidence is current, but the US cash session is not yet complete at this London cutoff.",
+          "trigger": "Correctly dated US final observations, issuer demand and funding corroborate a material channel.",
+          "invalidation": "European context, old cash prices or intraday quotes substitute for a completed US close.",
+          "source_ids": [
+            "bls",
+            "fx",
+            "path"
+          ]
+        },
+        {
+          "market": "asia",
+          "scenario": "European demand, currency and project exposures remain conditional for Asian suppliers.",
+          "trigger": "A named local order, delivery, hedge and collected-cash link is verified.",
+          "invalidation": "No actual exposure, different sourcing, timing or financing breaks the inferred channel.",
+          "source_ids": [
+            "alstom",
+            "dft",
+            "fx"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Property, financing and industrial connections need Singapore issuer-specific evidence.",
+          "trigger": "Original local tenant/customer receipts, funding and contract conversion substantiate material exposure.",
+          "invalidation": "Diversification, hedges, no funded contract or different customers offsets the overseas narrative.",
+          "source_ids": [
+            "sere-gap",
+            "alstom",
+            "fx"
+          ]
+        }
+      ]
+    }
   }
 ]
