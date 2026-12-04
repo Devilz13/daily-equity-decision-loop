@@ -20,7 +20,7 @@
     "useful": 0,
     "misleading": 0,
     "redundant": 0,
-    "untestable": 11
+    "untestable": 12
   },
   "records": [
     {
@@ -357,6 +357,37 @@
       "outcome": "untestable",
       "telegram_context_published": false,
       "baseline_comparison": "DATA UNAVAILABLE; no incremental conclusion change, accuracy, false-positive rate, ratio, directional identity, causation or instrument signal computable."
+    },
+    {
+      "checked_at": "2026-12-04T13:02:29Z",
+      "market_session_date": "2026-12-04",
+      "period": "pre",
+      "source_url": "https://darkpoolheatmap.com/heatmap",
+      "source_health": "unavailable",
+      "data_status": "DATA UNAVAILABLE",
+      "access_observations": [
+        "Permitted public page reader exposed title, date/search/sort controls only; no dated ticker rows, displayed observation timestamps, reproducible values or baseline.",
+        "No direct retry of earlier403denials, browser workaround, undocumented endpoint, raw feed, protected heatmap or historical reconstruction.",
+        "FINRA public transparency reference reviewed; no licensed aggregate or current-session print inputs adopted. Weekly ATS/non-ATS aggregates are not live session prints."
+      ],
+      "displayed_observation_timestamps": [],
+      "release_lag": {
+        "provider_described_minutes": 15,
+        "independently_verified": false,
+        "scope": "Provider-described15minute delay remains unverified; HTTP200 page controls do not establish session coverage, as-of or lag."
+      },
+      "data_coverage_rights": "Dynamic programmatic access, historical baselines, source licensing and redistribution permission unconfirmed; no licensed/reproducible session inputs available. No raw feed or heatmap redistributed.",
+      "sector_or_ticker": null,
+      "normalized_activity_ratio": null,
+      "price_volume_context": "Prior completed US cash session is3December. Its dated final-index record and newly reviewed original UiPath/Ulta accounts form the independent news baseline. November labour data remains future at this check. No reproducible explicitly dated prior-session/overnight print or matched ticker price-volume baseline is observable.",
+      "print_condition_review": "Late,average-price,closing-cross,FormT and corrected prints cannot be identified without observable session/as-of timestamped data; no inference of institutional identity, direction, accumulation, distribution, support or resistance.",
+      "alternative_explanation": "Any later observable concentration could reflect ATS/non-ATS mix, mechanical crosses, reporting delay or corrections; identity and buyer/seller direction are not inferred.",
+      "subsequent_test_horizon": "4December UScash session and existing post-close checkpoint5December06SGT. No subsequent observation comparison can be computed without reproducible session/as-of inputs.",
+      "independent_checks_beyond_heatmap": [],
+      "independently_changed_conclusion": false,
+      "outcome": "untestable",
+      "telegram_context_published": false,
+      "baseline_comparison": "DATA UNAVAILABLE; no incremental conclusion change, ratio, historical snapshot, accuracy, false-positive rate, institutional identity, direction, causation or instrument signal computable."
     }
   ],
   "method_limits": [
@@ -365,5 +396,5 @@
     "Retain useful,misleading,redundant anduntestable comparisons; assess precision/usefulness,noise,false positives,lag andaccess stability after20completed sessions, without treating missing inputs as zeros.",
     "No separate Telegram delivery key, scheduler, message, revision or rerun for this evaluation."
   ],
-  "unobserved_windows_note": "25Novemberpre/post remain unobserved;26NovemberNYSEholiday is not a completed cash session. Completed dates checked24,27,30Novemberand1,2,3December; eleven pre/post access attempts remain untestable with zero reproducible observations. Count3Decemberonce after its completed cash session, not once per access attempt. No missing history backfilled or counted as a signal."
+  "unobserved_windows_note": "25Novemberpre/post remain unobserved;26NovemberNYSEholiday is not a completed cash session. Completed dates checked24,27,30Novemberand1,2,3December remain six unique dates. Twelve pre/post access attempts, including4Decemberpre, are untestable with zero reproducible observations.4December is not yet a completed cash session and is not added to the completed-date count. No missing history backfilled or counted as a signal."
 }

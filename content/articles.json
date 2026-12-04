@@ -84890,5 +84890,522 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-04-us-open",
+    "title": "US pre-open: automation and retail cash tests before the jobs release",
+    "summary": "US 4 December pre-open, evidence through 21:06 SGT. Newly read UiPath and Ulta results separate growth, GAAP/non-GAAP profit, share-count effects and actual cash. November US employment is still due 08:30 EST/21:30 SGT at this cutoff. Current premarket prices/breadth remain unverified; all 11 sectors and five independent market lanes retain gaps. Evening 176/Asia 175/daily 172 are reused. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "us"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-04T13:06:07Z",
+    "updated_at": "2026-12-04T13:06:07Z",
+    "cutoff_at": "2026-12-04T13:06:07Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nyse",
+        "title": "Original holiday/early-close calendar and 09:30–16:00 Eastern core cash hours; no 4 December holiday/half-day. Undated page uses actual review-time publication placeholder.",
+        "publisher": "New York Stock Exchange",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-12-04T13:06:07Z",
+        "accessed_at": "2026-12-04T13:06:07Z"
+      },
+      {
+        "id": "bls",
+        "title": "Original December calendar, last modified 9 November; November Employment Situation 4 December 08:30Eastern, still future at cutoff.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-04T13:06:07Z"
+      },
+      {
+        "id": "path",
+        "title": "Original 3 December Q3 FY2027 results, financial tables and reconciliations; exact publication minute unverified. Prepared release is not completed Q&A evidence.",
+        "publisher": "UiPath, Inc.",
+        "url": "https://ir.uipath.com/news/detail/485/uipath-reports-third-quarter-fiscal-2027-financial-results",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-04T13:03:38Z"
+      },
+      {
+        "id": "ulta",
+        "title": "Original 3 December Q3 FY2026 results; quarter ended 31 October and separate 39-week cash statement.",
+        "publisher": "Ulta Beauty, Inc.",
+        "url": "https://www.ulta.com/investor/news-events/press-releases/detail/239/ulta-beauty-announces-third-quarter-fiscal-2026-results-and",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-04T13:03:38Z"
+      },
+      {
+        "id": "ulta-sec",
+        "title": "Same issuer release furnished as Exhibit 99.1; financial and 39-week cash tables read. Same evidence chain, not independent confirmation.",
+        "publisher": "Ulta Beauty via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/ulta-ex99d1.htm",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-04T13:03:38Z"
+      },
+      {
+        "id": "market-gap",
+        "title": "Earlier-Friday live-news discovery, original reader inaccessible; no current quote, alleged private-company result or market cause adopted. Undated reader uses actual check-time publication placeholder.",
+        "publisher": "Yahoo Finance",
+        "url": "https://ca.finance.yahoo.com/news/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html/",
+        "type": "secondary",
+        "published_at": "2026-12-04T13:06:07Z",
+        "accessed_at": "2026-12-04T13:06:07Z"
+      },
+      {
+        "id": "ap",
+        "title": "Dated final 3 December cash-index table; exact publication minute not displayed in reader. Only closing table facts adopted.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-0db2db40f8cd6c091c4a099bd5dea407",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T22:06:23Z",
+        "type": "secondary"
+      },
+      {
+        "id": "kr",
+        "title": "Original issuer-distributed Q3 FY2026 release and financial tables; quarter ended 7 November, separate year-to-date cash statement.",
+        "publisher": "The Kroger Co. via PR Newswire",
+        "url": "https://www.prnewswire.com/news-releases/kroger-reports-third-quarter-2026-results-and-updates-guidance-for-2026-302956067.html",
+        "published_at": "2026-12-03T11:45:00Z",
+        "accessed_at": "2026-12-03T22:06:23Z",
+        "type": "primary"
+      },
+      {
+        "id": "docu",
+        "title": "Original investor-linked Exhibit 99.1 Q3 FY2027 results; quarter ended 31 October, financial tables and reconciliations, pages 1/10 visually checked.",
+        "publisher": "Docusign Inc.",
+        "url": "https://s21.q4cdn.com/706790701/files/doc_earnings/2027/q3/earnings-result/3Q27-Earnings-Release.pdf",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T22:06:23Z",
+        "type": "primary"
+      },
+      {
+        "id": "dol",
+        "title": "Original 3 December 08:30 EST weekly claims PDF; first page visually checked, initial/continued dates and revisions distinct.",
+        "publisher": "US Department of Labor",
+        "url": "https://www.dol.gov/ui/data.pdf",
+        "published_at": "2026-12-03T13:30:00Z",
+        "accessed_at": "2026-12-03T17:06:22Z",
+        "type": "primary"
+      },
+      {
+        "id": "rbi-resolution",
+        "title": "Original 4 December resolution body now readable: policy decision, differing votes and stance; not a forecast or earlier calendar.",
+        "publisher": "Reserve Bank of India",
+        "url": "https://www.rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=64116",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-04T11:01:10Z"
+      },
+      {
+        "id": "nikkei",
+        "title": "Official 4 December close and named subindex/volatility snapshots; broad regional and causal interpretation remain limited.",
+        "publisher": "Nikkei Indexes",
+        "url": "https://indexes.nikkei.co.jp/en/nkave",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-04T11:01:10Z"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "Original December meeting calendar and decision/press-conference clocks. Undated page uses actual review-time publication placeholder.",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "type": "primary",
+        "published_at": "2026-12-04T11:01:10Z",
+        "accessed_at": "2026-12-04T11:01:10Z"
+      },
+      {
+        "id": "bok-calendar",
+        "title": "Original December statistical calendar; schedules subject to change, not results. Undated page uses actual review-time publication placeholder.",
+        "publisher": "Bank of Korea",
+        "url": "https://www.bok.or.kr/eng/stats/statsPublictSchdul/listCldr.do?date=2026-12&menuNo=400359",
+        "type": "primary",
+        "published_at": "2026-12-04T11:01:10Z",
+        "accessed_at": "2026-12-04T11:01:10Z"
+      },
+      {
+        "id": "diary",
+        "title": "Original financial diary: interim announcement 9 December; future dates subject to change. Undated page uses actual review-time publication placeholder.",
+        "publisher": "Berkeley Group",
+        "url": "https://www.berkeleygroup.co.uk/investors/financial-diary",
+        "type": "primary",
+        "published_at": "2026-12-04T07:02:30Z",
+        "accessed_at": "2026-12-04T07:02:30Z"
+      },
+      {
+        "id": "sere",
+        "title": "Original issuer SENS notice 26 November via public distributor; SERE/SCD same ISIN, future results/webcast schedule only.",
+        "publisher": "Schroder European Real Estate Investment Trust plc via JSE SENS / Listcorp",
+        "url": "https://www.listcorp.com/jse/scd/schroeder-european-reit/news/notice-of-full-year-results-3443624.html",
+        "type": "primary",
+        "published_at": "2026-11-26",
+        "accessed_at": "2026-12-04T07:02:30Z"
+      },
+      {
+        "id": "fx",
+        "title": "FreshHTTP200 XML still carries 3 December reference rates; not live Singapore opening quotes or orders.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-04T00:16:07Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Desk-local session date is 4 December. NYSE’s original calendar supports regular 09:30–16:00 EST cash hours, with no listed 4 December holiday/early close. Pre-open target 08:30 EST/21:30 SGT, cash open 09:30 EST/22:30 SGT; the alert expires at cash open. Earlier order-entry/extended-hours phases are separate. London GMT and New York EST were checked independently; individual halts and auction executions are not comprehensively verified.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "text": "UiPath’s 3 December Q3 FY2027 release covers 31 October 2026. Revenue is US$ 461 million (+12%); ARR is US$ 1.998 billion (+12%), not recognised quarterly revenue or cash. GAAP operating income US$ 80 million differs from US$ 133 million non-GAAP. Quarter operating cash US$ 46 million and non-GAAP adjusted free cash US$ 47 million are different measures. Q4 revenue US$ 502–507 million is guidance, with management flagging incremental FX headwinds. Forward non-GAAP-to-GAAP reconciliation is unavailable without unreasonable effort; no independent future GAAP profit is invented.",
+        "kind": "fact",
+        "source_ids": [
+          "path"
+        ]
+      },
+      {
+        "text": "Ulta’s 3 December release covers 13 weeks ended 31 October 2026: sales US$ 3,081.5 million (+7.8%), comparable sales +5.8%, transactions +4.0%, net income US$ 251.7 million (+9.0%) and diluted EPS US$ 5.90 (+14.8%). Diluted share count fell 5.1%, so EPS growth is not wholly profit growth. Separately, the 39-week statement reports operating cash US$ 510.073 million and capex US$ 234.121 million; these are not quarterly cash totals. Year-end EPS US$ 29.05–29.25 is management guidance. The furnished SEC exhibit is the same issuer evidence chain.",
+        "kind": "fact",
+        "source_ids": [
+          "ulta",
+          "ulta-sec"
+        ]
+      },
+      {
+        "text": "The prior 3 December cash benchmark record remains the dated baseline, with mixed signs across named indexes; existing Kroger/Docusign accounts and DOL claims retain their original periods and check clocks. The newly read issuer releases do not establish the cause of an earlier cash move. Complete call Q&A, current ticker reactions and a synchronized US futures/breadth/turnover/volatility/Treasury/FX/commodity panel are not verified. Inaccessible live-news discovery is not promoted into a current quote or confirmation of alleged private-company results.",
+        "kind": "fact",
+        "source_ids": [
+          "ap",
+          "kr",
+          "docu",
+          "dol",
+          "market-gap"
+        ]
+      },
+      {
+        "text": "Earlier verified Japanese benchmark observations and RBI resolution retain their evening source clocks and jurisdiction. They are not current US prices, universal sector returns or a Fed decision. ECB’s 3 December reference sheet retains 00:16:07 UTC access, not a current executable FX quote. All five independent US, Singapore, global ex-US/ex-Singapore, direct REIT/property-trust and funds/ETF lanes remain DATA INCOMPLETE. Current verified private holdings/risk inputs are unavailable; no action label, target, conviction score, completed core-screen pass or trade is established. Market image unavailable.",
+        "kind": "fact",
+        "source_ids": [
+          "nikkei",
+          "rbi-resolution",
+          "fx"
+        ]
+      },
+      {
+        "text": "BLS’s original calendar still schedules November Employment Situation for 4 December 08:30 EST/21:30 SGT, after this evidence cutoff. No payroll, unemployment, wage/hours or revision figure from that release is known here. Upcoming 8 December productivity, 8–9 December FOMC and 10 December CPI/real earnings retain their official prospective dates; a calendar is not an outcome.",
+        "kind": "fact",
+        "source_ids": [
+          "bls",
+          "fed-calendar"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: recurring software metrics require a cash and cost test.",
+        "transmission": "Customer retention, deployment and renewals can affect future revenue and collections; exclusions and currency can change reported comparisons.",
+        "confidence": "inference",
+        "alternatives": "Timing, mix, FX, stock compensation or working capital can separate headline growth from cash. No current price response or general AI demand is measured.",
+        "source_ids": [
+          "path"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: retailer EPS growth needs its numerator, denominator and financing assessed separately.",
+        "transmission": "Transactions, price/mix, inventory and actual cash conversion determine the operating case; repurchases alter shares outstanding.",
+        "confidence": "inference",
+        "alternatives": "Seasonality, debt-funded capital allocation, costs or share count can explain differences without a proportionate broad demand change.",
+        "source_ids": [
+          "ulta",
+          "ulta-sec"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: labour data can change demand and discount-rate assumptions only after release.",
+        "transmission": "Original wages, hours, employment and revisions should be compared with actual issuer/customer/funding exposures.",
+        "confidence": "inference",
+        "alternatives": "Composition, revisions, already priced expectations, hedges or other news can dominate; no mechanical policy or price direction follows.",
+        "source_ids": [
+          "bls",
+          "fed-calendar"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Operating evidence corroborates growth",
+        "outcome": "A narrower company research thesis becomes supportable.",
+        "trigger": "Original customer activity, reconciled earnings and later cash agree.",
+        "invalidation": "Retention, cash conversion, costs or financing diverge from the growth headline.",
+        "horizon": "Next material issuer disclosure and subsequent reported period",
+        "source_ids": [
+          "path",
+          "ulta",
+          "ulta-sec"
+        ]
+      },
+      {
+        "name": "Macro or valuation offsets operating progress",
+        "outcome": "A strong company report can coexist with uncertain market pricing.",
+        "trigger": "New official labour/funding evidence or verified valuation inputs alter expectations.",
+        "invalidation": "Comparable data and cash evidence do not support the proposed offset.",
+        "horizon": "4 December labour release and cash session; 8–9 December Fed meeting",
+        "source_ids": [
+          "bls",
+          "fed-calendar",
+          "market-gap"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "4 December 08:30 EST/21:30 SGT November Employment Situation: obtain the original release and distinguish payrolls, unemployment, wages/hours and revisions.",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Comparable original components corroborate demand/funding interpretation.",
+        "contradicts": "A forecast, earlier month or one component is called the released result or a Fed decision.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "4 December 09:30 EST/22:30 SGT US cash open: verify actual prices, breadth and volume only after observations exist; this pre-open alert expires then.",
+        "due_at": "2026-12-04T14:30:00Z",
+        "confirms": "Correctly dated local market observations corroborate an operating hypothesis.",
+        "contradicts": "Prior close, overseas snapshot or an unverified futures quote substitutes for the cash open.",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "signal": "4 December 17:00 EST /5 December 06:00 SGT existing US post-close review: reconcile original labour outcomes and this report’s accepted delivery without resending its key.",
+        "due_at": "2026-12-04T22:00:00Z",
+        "confirms": "Exact live marker/key/message ID and properly dated final observations are verified.",
+        "contradicts": "Deployment alone, a pending ref or stale data is treated as acceptance or a final close.",
+        "source_ids": [
+          "nyse",
+          "bls"
+        ]
+      },
+      {
+        "signal": "9 December 14:00 EST /10 December 03:00 SGT FOMC decision for 8–9 December meeting; press conference 14:30 EST/03:30 SGT. Outcome unassumed.",
+        "due_at": "2026-12-09T19:00:00Z",
+        "confirms": "Original policy wording and projections substantiate the decision.",
+        "contradicts": "Another central bank’s action, rhetoric or futures pricing is treated as a Fed decision.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-04T13:06:07Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-12-04",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE regular cash anchor; individual halts and auction executions not comprehensively verified",
+          "status": "verified-session",
+          "source_ids": [
+            "nyse"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Current US pre-open cash risk appetite DATA INCOMPLETE.",
+        "indicators": "Prior 3 December mixed cash benchmarks are dated context. Current synchronized premarket/futures prices, breadth, turnover and funding proxies are unverified; issuer results and overseas observations are not substitute sentiment measurements.",
+        "source_ids": [
+          "ap",
+          "market-gap",
+          "nikkei"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "New UiPath accounts distinguish recurring-revenue metrics, GAAP/non-GAAP profit and operating cash; no matched current US technology sector price/volume panel.",
+          "implication": "Company execution and adjusted profitability do not certify broad AI demand or current sector leadership.",
+          "watchpoint": "Check renewals, actual customer use, cash conversion and exclusions; hardware demand still needs memory/packaging/racks/networking/power/cooling corroboration.",
+          "source_ids": [
+            "path",
+            "docu"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "Current US advertising, subscriber, pricing and cash-capex comparisons are incomplete.",
+          "implication": "An overseas technology-index decline or automation issuer release cannot establish communications earnings.",
+          "watchpoint": "Require original operating metrics, actual capital intensity and comparable current prices.",
+          "source_ids": [
+            "nikkei",
+            "market-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Ulta reports higher transactions and comparable sales; EPS and share-count effects need separate accounting/cash checks.",
+          "implication": "One beauty retailer is not all US consumer demand or a current sector-return panel.",
+          "watchpoint": "Compare actual units, margins, inventory, holiday demand and financing.",
+          "source_ids": [
+            "ulta",
+            "ulta-sec"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "Prior original Kroger results retain their actual fiscal periods and source clock; no new complete staples cash/volume/return panel.",
+          "implication": "A dated retailer result cannot establish today’s defensive rotation.",
+          "watchpoint": "Require comparable units, input costs, inventory and operating cash.",
+          "source_ids": [
+            "kr",
+            "market-gap"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No synchronized current US energy settlement, physical-flow, hedge and issuer-margin panel.",
+          "implication": "A foreign policy decision or reference FX does not establish a supply disruption or cash windfall.",
+          "watchpoint": "Check actual flows, inventories, dated settlements and realised cash margins.",
+          "source_ids": [
+            "rbi-resolution",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "US funding, deposit repricing and credit-loss comparisons are incomplete; RBI’s earlier decision is a separate jurisdiction.",
+          "implication": "Another central bank’s move does not establish Fed policy or US bank margins.",
+          "watchpoint": "Check actual rate/funding evidence and the forthcoming US labour release, then issuer exposures.",
+          "source_ids": [
+            "rbi-resolution",
+            "bls",
+            "fed-calendar"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No newly verified complete US trial/regulator/reimbursement outcome with current valuation and price context.",
+          "implication": "A bounded evidence gap does not prove an absence of clinical or corporate activity.",
+          "watchpoint": "Use original endpoints, decision dates, commercial conditions and financing.",
+          "source_ids": [
+            "nyse",
+            "market-gap"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "No complete current US orders, shipment, capex and collected-cash panel.",
+          "implication": "Automation product announcements are not a machinery supplier’s booked revenue or delivered capacity.",
+          "watchpoint": "Require named customer orders, delivery milestones, funding and cash conversion.",
+          "source_ids": [
+            "path",
+            "market-gap"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No synchronized current US physical quantities, inventories, realised prices or margin panel.",
+          "implication": "Japanese benchmark losses or lagged credit do not establish a named materials supplier’s demand.",
+          "watchpoint": "Require original quantities, customer mix, prices and actual cash.",
+          "source_ids": [
+            "nikkei",
+            "market-gap"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct listed trust rent collection, occupancy, refinancing, distribution coverage and valuation remain incomplete.",
+          "implication": "A policy narrative or scheduled overseas result is not a US direct-REIT screen pass.",
+          "watchpoint": "Verify tenant credit, maturity/cost schedules and actual distribution cash coverage.",
+          "source_ids": [
+            "sere",
+            "fed-calendar",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No newly verified US grid energisation, regulated-return outcome or matched power-price/cash panel.",
+          "implication": "AI interest or funding commitments do not certify connected capacity, delivered power or utility revenue.",
+          "watchpoint": "Require connection/commissioning dates, funded capex, tariffs and customer cash.",
+          "source_ids": [
+            "market-gap",
+            "fed-calendar"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "US automation/retail and future labour evidence may transmit through identifiable supplier/customer/currency channels.",
+          "trigger": "Named Asian issuer orders, use, funding and cash corroborate material exposure.",
+          "invalidation": "Domestic demand, different customers, hedges or no relevant contract breaks the link.",
+          "source_ids": [
+            "path",
+            "ulta",
+            "bls"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Local suppliers, exporters, banks and direct trusts need their own exposure/cash tests.",
+          "trigger": "Original Singapore issuer customer, financing and collected-cash evidence confirms a link.",
+          "invalidation": "Hedges, fixed funding, geography or no actual exposure offsets the US narrative.",
+          "source_ids": [
+            "path",
+            "ulta-sec",
+            "bls",
+            "fx"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Current European trading and later issuer results remain distinct from US pre-open expectations.",
+          "trigger": "Named local orders, currency/funding and correctly timed market observations substantiate exposure.",
+          "invalidation": "A scheduled result, US issuer headline or old reference quote substitutes for current European cash.",
+          "source_ids": [
+            "diary",
+            "sere",
+            "bls",
+            "fx"
+          ]
+        }
+      ]
+    }
   }
 ]
