@@ -85904,5 +85904,481 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-04-us-close",
+    "title": "US close: concentrated losses and an after-close NVIDIA filing",
+    "summary": "Delayed 06:00 SGT US post-close briefing. US 4 December close, evidence through 05:58 SGT on 5 December. Major benchmarks fell, with concentration and breadth requiring separate tests. NVIDIA’s newly verified late-filing notice arrived after cash closed; company controls disclosures are distinct from historical financial misstatements. All 11 sectors and five independent DATA INCOMPLETE lanes retained. London 178/US pre-open 177 and Issue 080/172 reused. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "us"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-04T22:01:39Z",
+    "updated_at": "2026-12-04T22:01:39Z",
+    "cutoff_at": "2026-12-04T21:58:58Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nyse",
+        "title": "Original holiday/early-close calendar and 09:30–16:00 EST cash hours; no 4 December exception. Undated page uses actual review-completion time as publication placeholder.",
+        "publisher": "New York Stock Exchange",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-12-04T21:58:58Z",
+        "accessed_at": "2026-12-04T21:58:58Z"
+      },
+      {
+        "id": "ap",
+        "title": "Original final 4 December cash-index table read via direct public HTTP 200 after page-reader failure; body publication minute not displayed. Only dated closing facts adopted.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+        "type": "secondary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-04T21:58:27Z"
+      },
+      {
+        "id": "nvda-index",
+        "title": "Original SEC submissions JSON verifies legal CIK, form, accession, acceptance timestamp and primary document; recent-index comparison is not an exhaustive archive audit.",
+        "publisher": "NVIDIA Corporation via SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+        "type": "primary",
+        "published_at": "2026-12-04T21:45:13Z",
+        "accessed_at": "2026-12-04T21:56:56Z"
+      },
+      {
+        "id": "nvda-nt",
+        "title": "Original Form 12b-25 / NT 10-Q, accession 0001045810-26-000095, read via direct public HTTP 200; period ended 25 October 2026. Issuer statements are not SEC verification.",
+        "publisher": "NVIDIA Corporation via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "type": "primary",
+        "published_at": "2026-12-04T21:45:13Z",
+        "accessed_at": "2026-12-04T21:58:17Z"
+      },
+      {
+        "id": "bls",
+        "title": "Original November Employment Situation rechecked; released 4 December 08:30 EST. Household and establishment measures and revisions remain distinct.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+        "type": "primary",
+        "published_at": "2026-12-04T13:30:00Z",
+        "accessed_at": "2026-12-04T21:58:58Z"
+      },
+      {
+        "id": "path",
+        "title": "Original 3 December Q3 FY2027 results, financial tables and reconciliations; exact publication minute unverified. Prepared release is not completed Q&A evidence.",
+        "publisher": "UiPath, Inc.",
+        "url": "https://ir.uipath.com/news/detail/485/uipath-reports-third-quarter-fiscal-2027-financial-results",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-04T13:03:38Z"
+      },
+      {
+        "id": "ulta",
+        "title": "Original 3 December Q3 FY2026 results; quarter ended 31 October and separate 39-week cash statement.",
+        "publisher": "Ulta Beauty, Inc.",
+        "url": "https://www.ulta.com/investor/news-events/press-releases/detail/239/ulta-beauty-announces-third-quarter-fiscal-2026-results-and",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-04T13:03:38Z"
+      },
+      {
+        "id": "ulta-sec",
+        "title": "Same issuer release furnished as Exhibit 99.1; financial and 39-week cash tables read. Same evidence chain, not independent confirmation.",
+        "publisher": "Ulta Beauty via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/ulta-ex99d1.htm",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-04T13:03:38Z"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "Original December meeting calendar and decision/press-conference clocks. Undated page uses actual review-time publication placeholder.",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "type": "primary",
+        "published_at": "2026-12-04T11:01:10Z",
+        "accessed_at": "2026-12-04T11:01:10Z"
+      },
+      {
+        "id": "rbi-resolution",
+        "title": "Original 4 December resolution body now readable: policy decision, differing votes and stance; not a forecast or earlier calendar.",
+        "publisher": "Reserve Bank of India",
+        "url": "https://www.rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=64116",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-04T11:01:10Z"
+      },
+      {
+        "id": "nikkei",
+        "title": "Official 4 December close and named subindex/volatility snapshots; broad regional and causal interpretation remain limited.",
+        "publisher": "Nikkei Indexes",
+        "url": "https://indexes.nikkei.co.jp/en/nkave",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-04T11:01:10Z"
+      },
+      {
+        "id": "fx",
+        "title": "Direct HTTP 200 at 17:06:03 UTC carries 4 December reference rates; not executable cash-close quotes.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-04T17:06:03Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Desk-local session date is 4 December; publication is 5 December in Singapore. NYSE’s original calendar supports regular 09:30–16:00 EST cash hours, ending 05:00 SGT. Guarded post-close target 06:00 SGT, expiry 07:00 SGT. London GMT and New York EST are independent. Individual halts, all auction executions and extended-hours observations are not comprehensively verified.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "text": "AP’s final 4 December table: S&P 500 7,297.07, down 108.91/1.5%; Dow 50,760.79, down 396.08/0.8%; Nasdaq Composite 24,186.78, down 586.24/2.4%; Russell 2000 2,772.90, down 5.79/0.2%. AP reports more S&P constituents rose than fell. These benchmark and limited breadth facts do not supply a synchronized eleven-sector, turnover, volatility, credit or rates panel.",
+        "kind": "fact",
+        "source_ids": [
+          "ap"
+        ]
+      },
+      {
+        "text": "The original SEC index for NVIDIA Corporation, CIK 0001045810, lists NT 10-Q accession 0001045810-26-000095 accepted 4 December 21:45:13 UTC /16:45:13 EST /5 December 05:45:13 SGT. The underlying quarterly period ended 25 October 2026. Acceptance was after the 16:00 EST cash close; earlier rumours and that later official document cannot be assigned one observation time. A recent-index check is distinct from a full filing archive comparison.",
+        "kind": "fact",
+        "source_ids": [
+          "nvda-index",
+          "nyse"
+        ]
+      },
+      {
+        "text": "NVIDIA’s notice says its continuing investigation and further reporting work prevent timely completion of the quarterly report. The issuer identifies governance, disclosure-escalation and internal-control weaknesses, and says earlier specified controls-effectiveness conclusions and the auditor’s controls report should not be relied upon. It says the weaknesses did not cause misstatements in previously issued historical consolidated financial statements; that is different from a clean current-controls conclusion or a guarantee against future errors. Certain controlled-product shipments in Taiwan and related reporting implications remain under review. The issuer intends to file within the elected extension; completion is not established. SEC receipt does not verify management’s statements.",
+        "kind": "fact",
+        "source_ids": [
+          "nvda-nt"
+        ]
+      },
+      {
+        "text": "BLS’s released November estimates remain the original labour baseline: near-flat payrolls, lower prior-month estimates, a separate household unemployment measure, and distinct earnings/hours observations. The earlier London report’s sourced numbers are not replayed unchanged. No payroll estimate establishes a Federal Reserve decision, an issuer cash outcome or a unique market-price cause. The forthcoming 8–9 December meeting remains prospective.",
+        "kind": "fact",
+        "source_ids": [
+          "bls",
+          "fed-calendar"
+        ]
+      },
+      {
+        "text": "Earlier UiPath and Ulta accounts retain their actual fiscal periods, GAAP/non-GAAP and share-count/cash distinctions and original access clocks. The ECB 4 December reference sheet retains its 17:06:03 UTC check and is not a later executable FX quote. Prior RBI and Nikkei observations retain their jurisdiction and evening clocks; they are not current US sector returns, prices or a Fed outcome.",
+        "kind": "fact",
+        "source_ids": [
+          "path",
+          "ulta",
+          "ulta-sec",
+          "fx",
+          "rbi-resolution",
+          "nikkei"
+        ]
+      },
+      {
+        "text": "US, Singapore, global ex-US/ex-Singapore, direct listed REIT/property-trust and funds/ETF remain five separate DATA INCOMPLETE lanes. Complete current universe, valuation, issuer cash and financing comparisons are not reproducible here. No completed core-screen pass, conviction score, verified current private holdings/risk inputs, action label, target or trade is established. Market image unavailable.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse",
+          "fx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: market concentration and operating evidence need separate tests.",
+        "transmission": "Compare index weights with a complete breadth, volume and sector panel before diagnosing broad risk appetite or customer demand.",
+        "confidence": "inference",
+        "alternatives": "Composition, valuation, hedging, unrelated news and timing can produce different benchmark and constituent outcomes; observed co-movement does not identify a sole cause.",
+        "source_ids": [
+          "ap",
+          "nyse"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: disclosure reliability is a separate research risk from product demand.",
+        "transmission": "Read the eventual original quarterly report, reconciliations and remediation evidence alongside cash and customer disclosures.",
+        "confidence": "inference",
+        "alternatives": "A filing process, a proposed remedy or an accounting review is neither completed remediation nor proof of a particular loss, restatement or criminal finding.",
+        "source_ids": [
+          "nvda-index"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: labour estimates can alter demand and funding hypotheses through identifiable exposures.",
+        "transmission": "Check later revisions, actual wages/hours, customer orders, realised financing and collected cash together.",
+        "confidence": "inference",
+        "alternatives": "Survey composition, timing, currency hedges, already priced expectations or other news can offset a simple rates narrative.",
+        "source_ids": [
+          "bls",
+          "fed-calendar",
+          "fx"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Evidence narrows the thesis",
+        "outcome": "Issuer-specific research becomes supportable with a clear cash and reporting bridge.",
+        "trigger": "Original accounts, reconciliations, customer use and financing independently agree.",
+        "invalidation": "Only a stock-price move, announcement or missing report supports the claim.",
+        "horizon": "Next material original issuer disclosure and subsequent reported period",
+        "source_ids": [
+          "nvda-index",
+          "path",
+          "ulta-sec"
+        ]
+      },
+      {
+        "name": "Macro and company evidence diverge",
+        "outcome": "Broad market interpretation remains conditional.",
+        "trigger": "Actual operating cash, funding or later revisions fail to corroborate the headline.",
+        "invalidation": "Comparable independent operating and market observations establish the proposed channel.",
+        "horizon": "Next US cash session and 8–9 December Fed meeting",
+        "source_ids": [
+          "bls",
+          "fed-calendar",
+          "fx"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "5 December 06:00 SGT existing US post-close delivery, key us/2026-12-04/close; expiry 07:00 SGT. Verify exact live marker and actual acceptance ID.",
+        "due_at": "2026-12-04T22:00:00Z",
+        "confirms": "Actual accepted receipt ties this report and commit to the single key.",
+        "contradicts": "Deployment or a pending reservation alone is called acceptance.",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "signal": "5 December 08:00 SGT daily branch: review subsequent official filings and completed-week evidence without changing earlier cutoffs or resending accepted sessions.",
+        "due_at": "2026-12-05T00:00:00Z",
+        "confirms": "New original documents substantiate changed findings with actual timestamps.",
+        "contradicts": "A filing intention or old discovery lead is treated as completed evidence.",
+        "source_ids": [
+          "nvda-index"
+        ]
+      },
+      {
+        "signal": "9 December 20:00 SGT editorial check of NVIDIA’s original reporting update; this is a review checkpoint, not a certified filing acceptance time.",
+        "due_at": "2026-12-09T12:00:00Z",
+        "confirms": "The original completed quarterly report and relevant explanations are available.",
+        "contradicts": "An extension intention or notice substitutes for the completed report.",
+        "source_ids": [
+          "nvda-index"
+        ]
+      },
+      {
+        "signal": "9 December 14:00 EST /10 December 03:00 SGT FOMC decision; press conference 14:30 EST /03:30 SGT. No outcome assumed.",
+        "due_at": "2026-12-09T19:00:00Z",
+        "confirms": "Original policy statement and projections substantiate the decision.",
+        "contradicts": "Labour estimates, futures or a foreign policy action is treated as the Fed outcome.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-04T22:01:39Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-12-04",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE regular cash anchor; individual halts, every auction execution and extended hours not comprehensively verified",
+          "status": "verified-session",
+          "source_ids": [
+            "nyse"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Benchmark direction is observed; aggregate risk appetite remains DATA INCOMPLETE.",
+        "indicators": "Index weighting and limited constituent breadth differ. No synchronized complete turnover, volatility, funding and eleven-sector panel; no institutional flow or buyer/seller identity follows.",
+        "source_ids": [
+          "ap",
+          "nyse"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "NVIDIA has a newly verified late-filing notice; the full current reporting and US sector panel remain incomplete.",
+          "implication": "Product demand, reporting reliability and a price move require separate evidence.",
+          "watchpoint": "Read original subsequent filings and test actual cash/customer use plus memory, packaging, racks, networking, power, cooling and generation delivery.",
+          "source_ids": [
+            "nvda-index",
+            "path"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No complete current advertising, subscriber, pricing and cash-capex panel.",
+          "implication": "A software or chipmaker disclosure is not communications-sector earnings.",
+          "watchpoint": "Require original customer metrics, costs, capital intensity and collections.",
+          "source_ids": [
+            "path",
+            "nyse"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Earlier Ulta accounts retain their fiscal period and EPS/share-count distinctions; current broad units, financing and valuation coverage incomplete.",
+          "implication": "One beauty retailer and labour estimates do not measure all household demand.",
+          "watchpoint": "Check comparable transactions, margins, inventory and cash conversion.",
+          "source_ids": [
+            "ulta",
+            "ulta-sec",
+            "bls"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "Current verified staples unit-volume, price/mix and margin coverage is incomplete.",
+          "implication": "A defensive label or labour headline is not measured pricing power or sector leadership.",
+          "watchpoint": "Require comparable original volumes, input costs, inventory and cash.",
+          "source_ids": [
+            "bls",
+            "nyse"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No synchronized final physical-flow, settlement, hedge and realised-margin panel.",
+          "implication": "Reference FX and labour estimates do not establish a supply disruption or windfall.",
+          "watchpoint": "Verify dated inventories, actual flows, issuer hedges and collected cash.",
+          "source_ids": [
+            "fx",
+            "bls"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Current deposit repricing, funding mix, credit losses and valuation comparisons incomplete.",
+          "implication": "Labour estimates are not a bank margin or policy decision.",
+          "watchpoint": "Check actual refinancing, asset quality, funding and original policy wording.",
+          "source_ids": [
+            "bls",
+            "fed-calendar"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No complete current issuer clinical/regulatory/reimbursement outcome with cash and valuation evidence.",
+          "implication": "Employment classifications do not establish a clinical result or commercial return.",
+          "watchpoint": "Use original endpoints, dates, reimbursement conditions and funding.",
+          "source_ids": [
+            "bls",
+            "nyse"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Current broad orders, shipments, capex and collected-cash comparisons incomplete.",
+          "implication": "An AI or macro theme is not a named funded order or delivery.",
+          "watchpoint": "Require original orders, execution milestones, customer acceptance and cash.",
+          "source_ids": [
+            "path",
+            "nyse"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "Current physical quantities, inventory, realised price and cash-margin coverage incomplete.",
+          "implication": "A foreign benchmark observation or new financing does not establish supplier demand.",
+          "watchpoint": "Require actual volumes, customer exposure, costs and receipts.",
+          "source_ids": [
+            "nikkei",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct trust rent collection, occupancy, refinancing, distribution coverage and valuation incomplete.",
+          "implication": "A broad discount-rate narrative is not a direct-REIT screen pass.",
+          "watchpoint": "Reconcile tenant credit, maturities, hedges and actual distribution cash.",
+          "source_ids": [
+            "bls",
+            "fed-calendar",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No newly verified complete grid commissioning, regulated-return or power-price/cash panel.",
+          "implication": "AI interest or funding commitments do not certify connected capacity or utility revenue.",
+          "watchpoint": "Require connection dates, funded capex, tariffs, delivered power and cash recovery.",
+          "source_ids": [
+            "path",
+            "fed-calendar"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Supplier and currency channels require named Asian issuer confirmation.",
+          "trigger": "Original orders, end-use, funding, delivery and collected cash establish material exposure.",
+          "invalidation": "No actual customer link, different sourcing, hedges or timing breaks the narrative.",
+          "source_ids": [
+            "nvda-index",
+            "path",
+            "fx"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Local banks, suppliers and direct trusts need their own customer and cash evidence.",
+          "trigger": "Verified Singapore issuer exposure, financing and receipts corroborate a material effect.",
+          "invalidation": "Billing geography, an offshore narrative or a foreign price move substitutes for actual local operations.",
+          "source_ids": [
+            "nvda-index",
+            "bls",
+            "fx"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "The earlier accepted London close is a separate completed session, with its original cutoff retained.",
+          "trigger": "Original European orders, customer use, funding and cash verify a transmission channel.",
+          "invalidation": "A later US filing or an old reference quote is relabelled as known before the London close.",
+          "source_ids": [
+            "nvda-index",
+            "bls",
+            "fx"
+          ]
+        }
+      ]
+    }
   }
 ]
