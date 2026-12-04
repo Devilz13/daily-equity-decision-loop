@@ -82660,5 +82660,481 @@
       "reviewed_at": "2026-12-04T00:21:08Z"
     },
     "material_reason": null
+  },
+  {
+    "id": "2026-12-04-europe-open",
+    "title": "London pre-open: lagged Korean credit and a corrected housing-results date",
+    "summary": "Delayed 15:00 SGT briefing before London’s 08:00 GMT /16:00 SGT cash open. BOK’s new Q3 loan release is lagged credit evidence; Berkeley’s 2 December update is distinct from interim results now scheduled 9 December. SERE’s results notice supplies a catalyst, not current accounts. RBI result-body and current European price/breadth gaps remain. All 11 sectors and five independent DATA INCOMPLETE lanes retained. Issue 080/message 172 is reused. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "europe"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-04T07:02:30Z",
+    "updated_at": "2026-12-04T07:02:30Z",
+    "cutoff_at": "2026-12-04T07:02:30Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "lse",
+        "title": "Official business-day calendar: no 4 December holiday/half-day listed. Undated page uses actual review-time publication placeholder.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-12-04T07:02:30Z",
+        "accessed_at": "2026-12-04T07:02:30Z"
+      },
+      {
+        "id": "hours",
+        "title": "Official FAQ: normal London cash 08:00–16:30; undated page uses actual review-time publication placeholder.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing",
+        "type": "primary",
+        "published_at": "2026-12-04T07:02:30Z",
+        "accessed_at": "2026-12-04T07:02:30Z"
+      },
+      {
+        "id": "bok-loans",
+        "title": "Original 4 December Q3 industrial-loans release: headline and component amounts read; attached detailed PDF not independently retrieved.",
+        "publisher": "Bank of Korea",
+        "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?depth=201264&menuNo=201264&nttId=11067436&programType=newsData&relate=Y",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-04T07:02:30Z"
+      },
+      {
+        "id": "berkeley",
+        "title": "Original issuer RNS 4931F, 2 December 07:00 GMT, publicly distributed via London South East; trading update, not complete interim accounts.",
+        "publisher": "Berkeley Group Holdings plc via RNS / London South East",
+        "url": "https://www.lse.co.uk/rns/trading-statement-yfcw4go48ralkf2.html",
+        "type": "primary",
+        "published_at": "2026-12-02T07:00:00Z",
+        "accessed_at": "2026-12-04T07:02:30Z"
+      },
+      {
+        "id": "diary",
+        "title": "Original financial diary: interim announcement 9 December; future dates subject to change. Undated page uses actual review-time publication placeholder.",
+        "publisher": "Berkeley Group",
+        "url": "https://www.berkeleygroup.co.uk/investors/financial-diary",
+        "type": "primary",
+        "published_at": "2026-12-04T07:02:30Z",
+        "accessed_at": "2026-12-04T07:02:30Z"
+      },
+      {
+        "id": "sere",
+        "title": "Original issuer SENS notice 26 November via public distributor; SERE/SCD same ISIN, future results/webcast schedule only.",
+        "publisher": "Schroder European Real Estate Investment Trust plc via JSE SENS / Listcorp",
+        "url": "https://www.listcorp.com/jse/scd/schroeder-european-reit/news/notice-of-full-year-results-3443624.html",
+        "type": "primary",
+        "published_at": "2026-11-26",
+        "accessed_at": "2026-12-04T07:02:30Z"
+      },
+      {
+        "id": "rbi-gap",
+        "title": "4 December indexed developmental/regulatory statement; original body inaccessible to public reader. No policy numbers, implementation conditions or outcome adopted.",
+        "publisher": "Reserve Bank of India",
+        "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64118",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-04T07:02:30Z"
+      },
+      {
+        "id": "bls",
+        "title": "Original December release calendar, last modified 9 November: November Employment Situation 4 December 08:30Eastern.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-04T07:02:30Z"
+      },
+      {
+        "id": "meeting",
+        "title": "Original overnight ministerial readout; event 3 December 23:00JST, exact publication minute not certified.",
+        "publisher": "Japan Ministry of Finance",
+        "url": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T23:00:36Z",
+        "type": "primary"
+      },
+      {
+        "id": "fx",
+        "title": "FreshHTTP200 XML still carries 3 December reference rates; not live Singapore opening quotes or orders.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-04T00:16:07Z",
+        "type": "primary"
+      },
+      {
+        "id": "ajb",
+        "title": "Original issuer RNS6849F, 3 December 07:00 GMT, distributed publicly via London South East; FYended 30 September, full financial/cash tables read.",
+        "publisher": "AJ Bell plc via RNS/London South East",
+        "url": "https://www.lse.co.uk/rns/AJB/final-results-qne1ixcv16914k3.html",
+        "published_at": "2026-12-03T07:00:00Z",
+        "accessed_at": "2026-12-03T17:06:22Z",
+        "type": "primary"
+      },
+      {
+        "id": "alstom",
+        "title": "Original 3 December issuer announcement: Southeastern contracts, component scope and future order-booking period.",
+        "publisher": "Alstom",
+        "url": "https://www.alstom.com/press-releases-news/2026/12/alstom-secures-ps17-billion-eur19-billion-contracts-transformation-southeasterns-metro-fleet-united-kingdom",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-03T17:06:22Z",
+        "type": "primary"
+      },
+      {
+        "id": "dft",
+        "title": "Original government confirmation published 2 December; future entry into service from 2032 remains an expectation.",
+        "publisher": "UK Department for Transport",
+        "url": "https://www.gov.uk/government/news/biggest-ever-order-of-new-great-british-railways-trains-for-better-journeys-on-countrys-busiest-commuter-lines",
+        "published_at": "2026-12-02",
+        "accessed_at": "2026-12-03T17:06:22Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "The desk-local date is 4 December. Official LSE calendar/FAQ support a regular 08:00–16:30 GMT cash session: open 16:00 SGT, normal pre-open target 15:00 SGT, expiry 16:00 SGT. London GMT and New York EST were checked independently. Publication carries its actual cutoff and is delayed relative to 15:00. This verifies the London anchor; continental exceptions, security-specific halts, auction executions and opening prints are not comprehensively verified.",
+        "kind": "fact",
+        "source_ids": [
+          "lse",
+          "hours"
+        ]
+      },
+      {
+        "text": "BOK’s 4 December original headline reports end-Q3 industrial loans of depository corporations at KRW 2,098.9 trillion, up KRW 34.1 trillion quarter-on-quarter versus KRW 30.7 trillion in Q2. Reported increases include manufacturing 10.9, services 21.4, working capital 22.3 and facilities 11.7 trillion. Rounded components need not exactly sum. These are end-September balances/increases, not today’s lending, realised investment, borrower cash receipts or loan quality. Detailed attachment review remains incomplete.",
+        "kind": "fact",
+        "source_ids": [
+          "bok-loans"
+        ]
+      },
+      {
+        "text": "Berkeley’s issuer RNS 4931F is dated 2 December 07:00 GMT and precedes complete interim accounts for the six months ended 31 October. It reports approximately £178 million pretax profit and £329 million ending net cash; underlying reservations value was about 15% lower year-to-date and 25% lower over the last three months. FY27 pretax profit around £265 million is management guidance. The issuer anticipates near-term margins below its historic range. These measures are not cash flow or current share-price returns.",
+        "kind": "fact",
+        "source_ids": [
+          "berkeley"
+        ]
+      },
+      {
+        "text": "Berkeley’s own diary now schedules interim results for 9 December, subject to change; the 2 December update confirms that date. An older 4 December calendar lead is superseded. SERE/LSE and SCD/JSE identify the same Schroder European Real Estate Investment Trust, ISIN GB00BY7R8K77. Its 26 November notice schedules FY results for the 12 months ended 30 September on 4 December, with webcast 09:00 GMT/17:00 SGT. Current actual tables were not retrieved; no result, NAV, dividend or failure to release is inferred.",
+        "kind": "fact",
+        "source_ids": [
+          "diary",
+          "berkeley",
+          "sere"
+        ]
+      },
+      {
+        "text": "RBI’s 4 December governor/developmental-policy pages were discovered, but their original bodies were inaccessible to the public reader. No repo-rate number, stance, enacted foreign-investment change or implementation date is adopted from snippets. This is a result-access gap, not an assertion that the decision is still future. BLS’s November Employment Situation is still scheduled 4 December 08:30 EST/21:30 SGT.",
+        "kind": "fact",
+        "source_ids": [
+          "rbi-gap",
+          "bls"
+        ]
+      },
+      {
+        "text": "The earlier accepted London-close AJ Bell/Alstom/DfT evidence and morning MOF readout retain their original clocks; no unchanged financial tables are replayed. The 3 December ECB reference series was checked at 00:16:07 UTC this morning and is not a current London FX quote. No synchronized European futures, final Asian close, breadth, turnover, volatility, funding or 11-sector returns panel is certified here. Prior observations are not advanced to the new cutoff.",
+        "kind": "fact",
+        "source_ids": [
+          "ajb",
+          "alstom",
+          "dft",
+          "meeting",
+          "fx"
+        ]
+      },
+      {
+        "text": "US, Singapore, global ex-US/ex-Singapore, direct listed REITs/property trusts, and funds/ETFs remain five separate DATA INCOMPLETE lanes. No completed core-screen pass, conviction score, current verified private holdings/risk inputs, action label, target or trade is established. The market-image attachment route remains unavailable; original text and mobile-readable sector cards continue.",
+        "kind": "fact",
+        "source_ids": [
+          "hours",
+          "fx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: a larger lagged Korean credit increment can frame financing questions for exposed European issuers.",
+        "transmission": "Test actual borrower orders, investment delivery and repayment before inferring European sales or earnings.",
+        "confidence": "inference",
+        "alternatives": "Refinancing, working capital and credit supply can increase balances without stronger final demand.",
+        "source_ids": [
+          "bok-loans"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: weaker reservations can constrain a housebuilder’s operating plans.",
+        "transmission": "Completions, working capital and funding can affect actual cash and delivery.",
+        "confidence": "inference",
+        "alternatives": "Timing, cancellations, geography and balance-sheet resources can weaken a simple reservations-to-earnings relationship; no current price cause is measured.",
+        "source_ids": [
+          "berkeley"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: upcoming labour and issuer releases can change rate-sensitive company assumptions.",
+        "transmission": "Compare actual wage/hours revisions, cash earnings and refinancing terms with issuer exposures.",
+        "confidence": "inference",
+        "alternatives": "Currency, customer mix, accounting and existing hedges can dominate a broad interest-rate narrative.",
+        "source_ids": [
+          "bls",
+          "sere",
+          "fx"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Local confirmation — conditional",
+        "outcome": "A narrower company thesis becomes supportable after original accounts and current market evidence agree.",
+        "trigger": "Comparable issuer cash, customer and London breadth/turnover observations corroborate an operating change.",
+        "invalidation": "Cash, funding or demand evidence diverges from the headline.",
+        "horizon": "4 December London cash session and next original results",
+        "source_ids": [
+          "hours",
+          "sere",
+          "diary"
+        ]
+      },
+      {
+        "name": "Transmission unconfirmed",
+        "outcome": "Overseas aggregates remain context and local conclusions remain incomplete.",
+        "trigger": "No identifiable customer, currency or financing exposure confirms a material effect.",
+        "invalidation": "Original issuer disclosures and comparable local evidence establish the link.",
+        "horizon": "Next due European close and material primary releases",
+        "source_ids": [
+          "bok-loans",
+          "fx",
+          "hours"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "4 December 08:00 GMT/16:00 SGT London cash: establish actual prices, breadth and turnover after observation, not from this pre-open context.",
+        "due_at": "2026-12-04T08:00:00Z",
+        "confirms": "Comparable local observations corroborate a company hypothesis.",
+        "contradicts": "Stale references or future opening prints are represented as observed.",
+        "source_ids": [
+          "lse",
+          "hours"
+        ]
+      },
+      {
+        "signal": "4 December 09:00 GMT/17:00 SGT SERE webcast: obtain original FY accounts and distinguish rent/cash, valuations and distributions.",
+        "due_at": "2026-12-04T09:00:00Z",
+        "confirms": "Readable current tables reconcile operating cash and funding.",
+        "contradicts": "A results notice or valuation gain is treated as collected cash.",
+        "source_ids": [
+          "sere"
+        ]
+      },
+      {
+        "signal": "4 December 08:30 EST/21:30 SGT US employment: inspect original November payrolls, revisions, wages and hours.",
+        "due_at": "2026-12-04T13:30:00Z",
+        "confirms": "Comparable components corroborate a demand/funding interpretation.",
+        "contradicts": "Consensus or one component is presented as a policy decision.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "9 December Berkeley interim results: issuer date subject to change; exact release hour unverified. This due_at is an editorial review checkpoint, not a certified announcement clock.",
+        "due_at": "2026-12-09T07:00:00Z",
+        "confirms": "Current original interim accounts reconcile sales, margins and cash.",
+        "contradicts": "The older 4 December lead or a trading update substitutes for full accounts.",
+        "source_ids": [
+          "diary"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-04T07:02:30Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-12-04",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "LSE regular cash anchor; continental venues and individual halts not comprehensively verified",
+          "status": "verified-session",
+          "source_ids": [
+            "lse",
+            "hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Current European cash risk appetite DATA INCOMPLETE before the London open.",
+        "indicators": "No synchronized current price, breadth, turnover, volatility or credit-spread panel. Dated issuer guidance and loan balances are not current investor sentiment proxies.",
+        "source_ids": [
+          "hours",
+          "fx"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No synchronized European hardware/software price, orders or cash panel. Prior ministerial AI/cyber discussion is policy context.",
+          "implication": "A risk discussion does not establish an incident, supplier sale or sector leadership.",
+          "watchpoint": "Check issuer order conversion, power availability, commissioning and free cash flow.",
+          "source_ids": [
+            "meeting",
+            "hours"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "Current European advertising, subscriber and platform-margin data incomplete.",
+          "implication": "No aggregate credit statistic establishes advertising demand or platform pricing.",
+          "watchpoint": "Require comparable subscriber/ad volumes, acquisition cost and cash margins.",
+          "source_ids": [
+            "hours"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Berkeley reports weaker reservations in its dated trading update; no current sector opening panel.",
+          "implication": "One London housing issuer does not measure all European household demand.",
+          "watchpoint": "Distinguish bookings, completions, cancellations, funding costs and realised margins.",
+          "source_ids": [
+            "berkeley",
+            "diary"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No current matched European unit-volume, price/mix and market-breadth panel.",
+          "implication": "Defensive leadership and household resilience remain unverified.",
+          "watchpoint": "Compare actual volumes, input costs, inventory and cash conversion.",
+          "source_ids": [
+            "hours"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No synchronized current oil/gas settlements, European energy equities or physical-disruption evidence.",
+          "implication": "Neither a policy calendar nor lending growth proves a supply shock or energy-cost saving.",
+          "watchpoint": "Verify dated physical flows, issuer hedges and realised cash margins.",
+          "source_ids": [
+            "hours"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "BOK reports increased lagged industrial lending; current credit quality and European bank funding panel incomplete.",
+          "implication": "Loan balances do not establish bank profit, borrower quality or current flows.",
+          "watchpoint": "Require loss provisions, funding mix, borrower repayment and comparable European exposures.",
+          "source_ids": [
+            "bok-loans"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No new independently verified European trial/regulator outcome with a complete current valuation panel.",
+          "implication": "A bounded coverage gap is not proof that no clinical or corporate news exists.",
+          "watchpoint": "Check original endpoints, decision dates, commercial conditions and valuation.",
+          "source_ids": [
+            "hours"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Accepted prior Alstom/Southeastern project context is retained with its original access clock. No new broad orders/returns panel.",
+          "implication": "Previously announced contracts require delivery, accounting and cash tests.",
+          "watchpoint": "Check milestone execution, financing and supplier cash; do not double-count issuer/government notices.",
+          "source_ids": [
+            "alstom",
+            "dft"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No matched current European metal prices, shipment volumes or sector margin panel.",
+          "implication": "Financing and development plans cannot establish realised materials demand.",
+          "watchpoint": "Require issuer-specific quantities, inventories, prices and margins.",
+          "source_ids": [
+            "hours"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "SERE results/webcast are scheduled today; current result tables were not retrieved. Berkeley is a housebuilder, not a direct REIT screen pass.",
+          "implication": "A notice is not occupancy, collected rent, NAV or distribution coverage.",
+          "watchpoint": "Verify full accounts, lease cash, valuation assumptions and refinancing before comparison.",
+          "source_ids": [
+            "sere",
+            "diary"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No fresh verified European grid energisation, regulated-return decision or comparable power-price panel.",
+          "implication": "Planned infrastructure and financing do not certify connected capacity or collected revenue.",
+          "watchpoint": "Require power/cooling delivery, connection dates, funding and tariff cash.",
+          "source_ids": [
+            "hours"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Lagged financing data supply context; current regional market conclusions remain conditional.",
+          "trigger": "Named supplier/customer cash evidence and comparable local prices establish exposure.",
+          "invalidation": "Financing or timing dominates without a demand change.",
+          "source_ids": [
+            "bok-loans",
+            "meeting"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "European property and infrastructure exposures require Singapore issuer-specific rent, contract and funding checks.",
+          "trigger": "Actual local cash/customer evidence identifies a material channel.",
+          "invalidation": "Hedges, geography or financing offset the overseas narrative.",
+          "source_ids": [
+            "sere",
+            "alstom",
+            "dft"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Accepted 3 December close 170 remains the dated baseline; tonight’s employment release is a separate future catalyst.",
+          "trigger": "Original US labour/issuer evidence and current prices confirm a demand or discount-rate thesis.",
+          "invalidation": "A European notice or lagged Asian balance is relabelled as current US flow.",
+          "source_ids": [
+            "bls",
+            "fx"
+          ]
+        }
+      ]
+    }
   }
 ]
