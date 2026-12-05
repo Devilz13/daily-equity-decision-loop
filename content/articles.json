@@ -86380,5 +86380,193 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-05-singapore-quantum-migration-clarification",
+    "title": "Singapore quantum-safe migration: unchanged deadlines, evolving research",
+    "summary": "CSA’s 4 December clarification keeps existing migration milestones while distinguishing theoretical research from present practical compromise.",
+    "channel": "cybersecurity",
+    "regions": [
+      "singapore",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "cybersecurity",
+      "cyber-frontier"
+    ],
+    "format": "material-update",
+    "published_at": "2026-12-05T00:10:14Z",
+    "updated_at": "2026-12-05T00:10:14Z",
+    "cutoff_at": "2026-12-05T00:10:14Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "csa-clarification",
+        "title": "Singapore quantum-safe migration: unchanged deadlines, evolving research",
+        "publisher": "Cyber Security Agency of Singapore",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-020/",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-05T00:02:36Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "CSA says the latest research does not establish a practical break of the recommended post-quantum standards.",
+        "kind": "fact",
+        "source_ids": [
+          "csa-clarification"
+        ]
+      },
+      {
+        "text": "The agency retains end-2031 migration for Critical Information Infrastructure owners and encourages other organisations to complete by 2035, earlier where feasible.",
+        "kind": "fact",
+        "source_ids": [
+          "csa-clarification"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Operational evidence before an investment conclusion",
+        "transmission": "DEDL inference: prioritised inventories, compatibility testing and crypto-agility can sustain implementation work; local guidance is direct Singapore planning context.",
+        "confidence": "inference",
+        "alternatives": "Existing budgets, phased replacement and implementation costs can absorb vendor opportunities; guidance is not incremental supplier revenue or a confirmed breach.",
+        "source_ids": [
+          "csa-clarification"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Implementation and scope test",
+        "outcome": "Materiality changes only when original operating evidence changes.",
+        "trigger": "A dated original update on scope, funded work or restoration.",
+        "invalidation": "No verified incremental scope, cost or funded delivery emerges.",
+        "horizon": "Next original update and next scheduled daily review.",
+        "source_ids": [
+          "csa-clarification"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Verify any subsequent CSA revision and documented funded implementation, rather than treating research headlines as changed deadlines.",
+        "due_at": "2026-12-06T00:00:00Z",
+        "confirms": "Dated original evidence with consistent scope and observation time.",
+        "contradicts": "Scope narrows, the claim is withdrawn or operational impact is not established.",
+        "source_ids": [
+          "csa-clarification"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-05T00:10:14Z"
+    }
+  },
+  {
+    "id": "2026-12-05-woolworths-customer-data-incident",
+    "title": "Woolworths customer database incident: affected count remains under assessment",
+    "summary": "The operator confirms unauthorised database access and restricted rewards access; its approximate database size is not a confirmed affected-customer count.",
+    "channel": "cybersecurity",
+    "regions": [
+      "asia",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "cybersecurity"
+    ],
+    "format": "material-update",
+    "published_at": "2026-12-05T00:10:14Z",
+    "updated_at": "2026-12-05T00:10:14Z",
+    "cutoff_at": "2026-12-05T00:10:14Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "woolworths-original",
+        "title": "Woolworths customer database incident: affected count remains under assessment",
+        "publisher": "Woolworths Group",
+        "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-05T00:02:36Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Woolworths’ 4 December statement reports unauthorised customer-database access, containment and restricted Everyday Rewards app and website access.",
+        "kind": "fact",
+        "source_ids": [
+          "woolworths-original"
+        ]
+      },
+      {
+        "text": "The database holds approximately 14 million Australian records; the affected-customer count is still being assessed. The issuer says card, bank and password information and New Zealand customers are not affected.",
+        "kind": "fact",
+        "source_ids": [
+          "woolworths-original"
+        ]
+      },
+      {
+        "text": "The operator says shopping and points earning can continue and authorities were notified. These are attributed operator statements, not independent forensic certification.",
+        "kind": "fact",
+        "source_ids": [
+          "woolworths-original"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Operational evidence before an investment conclusion",
+        "transmission": "DEDL inference: investigation, customer support and remediation can create costs. Singapore transmission through retail systems, service providers or privacy controls is conditional; no Singapore victim is verified.",
+        "confidence": "inference",
+        "alternatives": "A contained system and continuing retail operations can limit disruption. Database scale alone cannot establish loss, liability, an all-retail shutdown or sector-wide earnings impact.",
+        "source_ids": [
+          "woolworths-original"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Implementation and scope test",
+        "outcome": "Materiality changes only when original operating evidence changes.",
+        "trigger": "A dated original update on scope, funded work or restoration.",
+        "invalidation": "No verified incremental scope, cost or funded delivery emerges.",
+        "horizon": "Next original update and next scheduled daily review.",
+        "source_ids": [
+          "woolworths-original"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Check the operator’s next scope, recovery and cost disclosure; confirmation of actual affected numbers can change materiality in either direction.",
+        "due_at": "2026-12-06T00:00:00Z",
+        "confirms": "Dated original evidence with consistent scope and observation time.",
+        "contradicts": "Scope narrows, the claim is withdrawn or operational impact is not established.",
+        "source_ids": [
+          "woolworths-original"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-05T00:10:14Z"
+    }
   }
 ]
