@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "completed_week_key": "US-AWARDS-WEEK-END-2026-11-27",
+  "completed_week_key": "US-AWARDS-WEEK-END-2026-12-04",
   "status": "checked-incomplete",
-  "checked_at": "2026-11-28T00:04:12Z",
-  "action_date_start": "2026-11-23",
-  "action_date_end": "2026-11-27",
+  "checked_at": "2026-12-05T00:12:17Z",
+  "action_date_start": "2026-11-30",
+  "action_date_end": "2026-12-04",
   "source_url": "https://api.usaspending.gov/api/v2/search/spending_by_transaction/",
   "request": {
     "filters": {
@@ -16,8 +16,8 @@
       ],
       "time_period": [
         {
-          "start_date": "2026-11-23",
-          "end_date": "2026-11-27"
+          "start_date": "2026-11-30",
+          "end_date": "2026-12-04"
         }
       ]
     },
@@ -37,122 +37,346 @@
     "order": "desc"
   },
   "fetched_actions": 100,
-  "last_returned_transaction_amount": 4311060.0,
+  "last_returned_transaction_amount": 3687903.24,
   "above_floor_actions": [
     {
-      "Award ID": "89303924FEM400054",
-      "Mod": "P00062",
-      "Recipient Name": "CENTRAL PLATEAU CLEANUP COMPANY, LLC",
-      "Action Date": "2026-11-23",
-      "Transaction Amount": 101808889.24,
-      "Awarding Agency": "Department of Energy",
-      "Awarding Sub Agency": "Department of Energy",
-      "Award Type": "DELIVERY ORDER",
-      "generated_internal_id": "CONT_AWD_89303924FEM400054_8900_89303320DEM000030_8900",
-      "internal_id": 292037750
-    },
-    {
-      "Award ID": "75FCMC26C0015",
+      "Award ID": "70CDCR26C00000016",
       "Mod": "P00003",
-      "Recipient Name": "HEALTHEDGE SOFTWARE, INC.",
-      "Action Date": "2026-11-24",
-      "Transaction Amount": 90575403.24,
-      "Awarding Agency": "Department of Health and Human Services",
-      "Awarding Sub Agency": "Centers for Medicare and Medicaid Services",
+      "Recipient Name": "AMENTUM SERVICES, INC.",
+      "Action Date": "2026-11-30",
+      "Transaction Amount": 910184768.0,
+      "Awarding Agency": "Department of Homeland Security",
+      "Awarding Sub Agency": "U.S. Immigration and Customs Enforcement",
       "Award Type": "DEFINITIVE CONTRACT",
-      "generated_internal_id": "CONT_AWD_75FCMC26C0015_7530_-NONE-_-NONE-",
-      "internal_id": 358871635
+      "generated_internal_id": "CONT_AWD_70CDCR26C00000016_7012_-NONE-_-NONE-",
+      "internal_id": 355995518
     },
     {
-      "Award ID": "36C10X27K0129",
+      "Award ID": "70B01C27F00000003",
       "Mod": "0",
-      "Recipient Name": "MEDLINE INDUSTRIES, LP",
-      "Action Date": "2026-11-24",
-      "Transaction Amount": 87139505.65,
-      "Awarding Agency": "Department of Veterans Affairs",
-      "Awarding Sub Agency": "Department of Veterans Affairs",
-      "Award Type": "DELIVERY ORDER",
-      "generated_internal_id": "CONT_AWD_36C10X27K0129_3600_36C10X23D0032_3600",
-      "internal_id": 367366227
-    },
-    {
-      "Award ID": "DEAC0908SR22470",
-      "Mod": "1170",
-      "Recipient Name": "SAVANNAH RIVER NUCLEAR SOLUTIONS LLC",
-      "Action Date": "2026-11-25",
-      "Transaction Amount": 74908453.18,
-      "Awarding Agency": "Department of Energy",
-      "Awarding Sub Agency": "Department of Energy",
-      "Award Type": "DEFINITIVE CONTRACT",
-      "generated_internal_id": "CONT_AWD_DEAC0908SR22470_8900_-NONE-_-NONE-",
-      "internal_id": 295476437
-    },
-    {
-      "Award ID": "70B02C26F00000258",
-      "Mod": "P00004",
-      "Recipient Name": "ADVANCED TECHNOLOGY SYSTEMS COMPANY, INC. (OF VIRGINIA)",
-      "Action Date": "2026-11-25",
-      "Transaction Amount": 51289213.11,
+      "Recipient Name": "HENSEL PHELPS CONSTRUCTION CO",
+      "Action Date": "2026-11-30",
+      "Transaction Amount": 185861990.0,
       "Awarding Agency": "Department of Homeland Security",
       "Awarding Sub Agency": "U.S. Customs and Border Protection",
       "Award Type": "DELIVERY ORDER",
-      "generated_internal_id": "CONT_AWD_70B02C26F00000258_7014_70B02C23D00000024_7014",
-      "internal_id": 358871293
+      "generated_internal_id": "CONT_AWD_70B01C27F00000003_7014_70B01C26D00000024_7014",
+      "internal_id": 367984446
     },
     {
-      "Award ID": "80NM0026F7025",
-      "Mod": "P00010",
-      "Recipient Name": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
-      "Action Date": "2026-11-24",
-      "Transaction Amount": 50000000.0,
+      "Award ID": "80MSFC20C0052",
+      "Mod": "P00183",
+      "Recipient Name": "THE BOEING COMPANY",
+      "Action Date": "2026-12-01",
+      "Transaction Amount": 168066000.0,
       "Awarding Agency": "National Aeronautics and Space Administration",
       "Awarding Sub Agency": "National Aeronautics and Space Administration",
-      "Award Type": "DELIVERY ORDER",
-      "generated_internal_id": "CONT_AWD_80NM0026F7025_8000_80NM0018D0004_8000",
-      "internal_id": 357468540
+      "Award Type": "DEFINITIVE CONTRACT",
+      "generated_internal_id": "CONT_AWD_80MSFC20C0052_8000_-NONE-_-NONE-",
+      "internal_id": 291816095
     },
     {
-      "Award ID": "140RR027C0003",
+      "Award ID": "70B01C27F00000033",
       "Mod": "0",
-      "Recipient Name": "NW CONSTRUCTION, INC",
-      "Action Date": "2026-11-23",
-      "Transaction Amount": 49123167.0,
-      "Awarding Agency": "Department of the Interior",
-      "Awarding Sub Agency": "Departmental Offices",
-      "Award Type": "DEFINITIVE CONTRACT",
-      "generated_internal_id": "CONT_AWD_140RR027C0003_1406_-NONE-_-NONE-",
-      "internal_id": 367352617
+      "Recipient Name": "WALSH FEDERAL LLC",
+      "Action Date": "2026-11-30",
+      "Transaction Amount": 158773670.0,
+      "Awarding Agency": "Department of Homeland Security",
+      "Awarding Sub Agency": "U.S. Customs and Border Protection",
+      "Award Type": "DELIVERY ORDER",
+      "generated_internal_id": "CONT_AWD_70B01C27F00000033_7014_70B01C26D00000027_7014",
+      "internal_id": 367984448
     },
     {
-      "Award ID": "36C10B24F0305",
-      "Mod": "P00010",
-      "Recipient Name": "VETERANS EZ INFO INC.",
-      "Action Date": "2026-11-24",
-      "Transaction Amount": 43426332.8,
+      "Award ID": "DEAC0500OR22725",
+      "Mod": "1414",
+      "Recipient Name": "UT-BATTELLE LLC",
+      "Action Date": "2026-11-30",
+      "Transaction Amount": 142626441.22,
+      "Awarding Agency": "Department of Energy",
+      "Awarding Sub Agency": "Department of Energy",
+      "Award Type": "DEFINITIVE CONTRACT",
+      "generated_internal_id": "CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-",
+      "internal_id": 295476106
+    },
+    {
+      "Award ID": "693KA826F00088",
+      "Mod": "P00014",
+      "Recipient Name": "ROHDE & SCHWARZ USA, INC.",
+      "Action Date": "2026-12-02",
+      "Transaction Amount": 136011847.45,
+      "Awarding Agency": "Department of Transportation",
+      "Awarding Sub Agency": "Federal Aviation Administration",
+      "Award Type": "DELIVERY ORDER",
+      "generated_internal_id": "CONT_AWD_693KA826F00088_6920_693KA826D00002_6920",
+      "internal_id": 356679759
+    },
+    {
+      "Award ID": "70B01C27F00000004",
+      "Mod": "0",
+      "Recipient Name": "BL HARBERT INTERNATIONAL LLC",
+      "Action Date": "2026-11-30",
+      "Transaction Amount": 112667733.0,
+      "Awarding Agency": "Department of Homeland Security",
+      "Awarding Sub Agency": "U.S. Customs and Border Protection",
+      "Award Type": "DELIVERY ORDER",
+      "generated_internal_id": "CONT_AWD_70B01C27F00000004_7014_70B01C26D00000019_7014",
+      "internal_id": 367984447
+    },
+    {
+      "Award ID": "75FCMC26C0019",
+      "Mod": "P00001",
+      "Recipient Name": "NOVITAS SOLUTIONS, INC.",
+      "Action Date": "2026-11-30",
+      "Transaction Amount": 73036938.0,
+      "Awarding Agency": "Department of Health and Human Services",
+      "Awarding Sub Agency": "Centers for Medicare and Medicaid Services",
+      "Award Type": "DEFINITIVE CONTRACT",
+      "generated_internal_id": "CONT_AWD_75FCMC26C0019_7530_-NONE-_-NONE-",
+      "internal_id": 359713697
+    },
+    {
+      "Award ID": "DEAC0500OR22725",
+      "Mod": "1415",
+      "Recipient Name": "UT-BATTELLE LLC",
+      "Action Date": "2026-11-30",
+      "Transaction Amount": 59660678.46,
+      "Awarding Agency": "Department of Energy",
+      "Awarding Sub Agency": "Department of Energy",
+      "Award Type": "DEFINITIVE CONTRACT",
+      "generated_internal_id": "CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-",
+      "internal_id": 295476106
+    },
+    {
+      "Award ID": "HUDCPHI01077PHIT0001",
+      "Mod": "46",
+      "Recipient Name": "HONEYWELL INC",
+      "Action Date": "2026-12-01",
+      "Transaction Amount": 54710045.61,
+      "Awarding Agency": "Department of Housing and Urban Development",
+      "Awarding Sub Agency": "Department of Housing and Urban Development",
+      "Award Type": "DELIVERY ORDER",
+      "generated_internal_id": "CONT_AWD_HUDCPHI01077PHIT0001_8600_DEAM3699EE73683_8900",
+      "internal_id": 307944043
+    },
+    {
+      "Award ID": "36E77620F0003",
+      "Mod": "P00032",
+      "Recipient Name": "AMERESCO INC",
+      "Action Date": "2026-11-30",
+      "Transaction Amount": 44044318.31,
       "Awarding Agency": "Department of Veterans Affairs",
       "Awarding Sub Agency": "Department of Veterans Affairs",
       "Award Type": "DELIVERY ORDER",
-      "generated_internal_id": "CONT_AWD_36C10B24F0305_3600_47QTCA22D009N_4732",
-      "internal_id": 279970560
+      "generated_internal_id": "CONT_AWD_36E77620F0003_3600_DEAM3609GO29029_8900",
+      "internal_id": 280471247
     },
     {
-      "Award ID": "36C10B25C0022",
-      "Mod": "P00005",
-      "Recipient Name": "DOCUMENT STORAGE SYSTEMS, INC.",
-      "Action Date": "2026-11-24",
-      "Transaction Amount": 41805537.03,
+      "Award ID": "36E77620F0003",
+      "Mod": "P00031",
+      "Recipient Name": "AMERESCO INC",
+      "Action Date": "2026-11-30",
+      "Transaction Amount": 40670137.79,
       "Awarding Agency": "Department of Veterans Affairs",
       "Awarding Sub Agency": "Department of Veterans Affairs",
+      "Award Type": "DELIVERY ORDER",
+      "generated_internal_id": "CONT_AWD_36E77620F0003_3600_DEAM3609GO29029_8900",
+      "internal_id": 280471247
+    },
+    {
+      "Award ID": "89233218CNA000001",
+      "Mod": "P00264",
+      "Recipient Name": "TRIAD NATIONAL SECURITY, LLC",
+      "Action Date": "2026-11-30",
+      "Transaction Amount": 40318185.84,
+      "Awarding Agency": "Department of Energy",
+      "Awarding Sub Agency": "Department of Energy",
       "Award Type": "DEFINITIVE CONTRACT",
-      "generated_internal_id": "CONT_AWD_36C10B25C0022_3600_-NONE-_-NONE-",
-      "internal_id": 279970769
+      "generated_internal_id": "CONT_AWD_89233218CNA000001_8900_-NONE-_-NONE-",
+      "internal_id": 292027610
     }
   ],
   "qualified_leads": [],
   "screen_complete": false,
   "limits": [
-    "New action obligations, not ceiling/options/revenue; no aggregation with lifetime obligations.",
-    "Reporting completeness,listed-parent/market-cap/revenue/backlog/pricing checks remain incomplete; no full90daywindow certification.",
-    "Small-cap research exception remains separate from normal core screen."
+    "New/changed completed-week actions inside90day discovery window; no replay of unchanged prior-week awards or full90day certification.",
+    "Returned transaction amounts do not certify complete award/modification funding or ceiling/options, recognized revenue, cash or backlog. Reporting lag and later revisions remain possible.",
+    "Sorted100 rows reach belowUS$40M;13above-floor action keys unique. Repeated Ameresco and UT-Battelle awards have distinct modifications; no lifetime/ceiling total or duplicated award count inferred.",
+    "No substantiated US$100M–800M listed issuer medical/financial/defence lead: remaining parent,sector,dated cap,new funding,revenue/backlog,relative size,recurrence,pricing/countercase/falsifier inputs incomplete. Zero qualified leads is not no material awards.",
+    "Novitas mapped by original GuideWellSource page to its wholly owned subsidiary; widerGuideWell parent described not-for-profit mutual, no invented listed medicalparent. Ameresco official issuer describes energyinfrastructure; VAcustomer does not establish medicalissuer eligibility.",
+    "Research exception separate from normal core size screen; no high-conviction score/ranking or investment action.",
+    "Do not replay sameweeklydiscovery nextwake; revisit changed evidence or specifically missing qualification inputs only."
+  ],
+  "mapping_checks": [
+    {
+      "recipient": "NOVITAS SOLUTIONS, INC.",
+      "source_url": "https://www.guidewellsource.com/about.html",
+      "outcome": "Original parent text:GuideWellSource wholly ownsNovitas; GuideWell not-for-profitmutual. No listedparent qualification."
+    },
+    {
+      "recipient": "AMERESCO INC",
+      "source_url": "https://www.ameresco.com/ameresco-reports-third-quarter-2026-financial-results/",
+      "outcome": "Originalissuer identifiesAMRC energyinfrastructure; no current qualifyingsector/cap/newfunding/revenue/pricingbridge certified."
+    }
+  ],
+  "previous_completed_weeks": [
+    {
+      "schema_version": "1.0",
+      "completed_week_key": "US-AWARDS-WEEK-END-2026-11-27",
+      "status": "checked-incomplete",
+      "checked_at": "2026-11-28T00:04:12Z",
+      "action_date_start": "2026-11-23",
+      "action_date_end": "2026-11-27",
+      "source_url": "https://api.usaspending.gov/api/v2/search/spending_by_transaction/",
+      "request": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "start_date": "2026-11-23",
+              "end_date": "2026-11-27"
+            }
+          ]
+        },
+        "fields": [
+          "Award ID",
+          "Mod",
+          "Recipient Name",
+          "Action Date",
+          "Transaction Amount",
+          "Awarding Agency",
+          "Awarding Sub Agency",
+          "Award Type"
+        ],
+        "page": 1,
+        "limit": 100,
+        "sort": "Transaction Amount",
+        "order": "desc"
+      },
+      "fetched_actions": 100,
+      "last_returned_transaction_amount": 4311060.0,
+      "above_floor_actions": [
+        {
+          "Award ID": "89303924FEM400054",
+          "Mod": "P00062",
+          "Recipient Name": "CENTRAL PLATEAU CLEANUP COMPANY, LLC",
+          "Action Date": "2026-11-23",
+          "Transaction Amount": 101808889.24,
+          "Awarding Agency": "Department of Energy",
+          "Awarding Sub Agency": "Department of Energy",
+          "Award Type": "DELIVERY ORDER",
+          "generated_internal_id": "CONT_AWD_89303924FEM400054_8900_89303320DEM000030_8900",
+          "internal_id": 292037750
+        },
+        {
+          "Award ID": "75FCMC26C0015",
+          "Mod": "P00003",
+          "Recipient Name": "HEALTHEDGE SOFTWARE, INC.",
+          "Action Date": "2026-11-24",
+          "Transaction Amount": 90575403.24,
+          "Awarding Agency": "Department of Health and Human Services",
+          "Awarding Sub Agency": "Centers for Medicare and Medicaid Services",
+          "Award Type": "DEFINITIVE CONTRACT",
+          "generated_internal_id": "CONT_AWD_75FCMC26C0015_7530_-NONE-_-NONE-",
+          "internal_id": 358871635
+        },
+        {
+          "Award ID": "36C10X27K0129",
+          "Mod": "0",
+          "Recipient Name": "MEDLINE INDUSTRIES, LP",
+          "Action Date": "2026-11-24",
+          "Transaction Amount": 87139505.65,
+          "Awarding Agency": "Department of Veterans Affairs",
+          "Awarding Sub Agency": "Department of Veterans Affairs",
+          "Award Type": "DELIVERY ORDER",
+          "generated_internal_id": "CONT_AWD_36C10X27K0129_3600_36C10X23D0032_3600",
+          "internal_id": 367366227
+        },
+        {
+          "Award ID": "DEAC0908SR22470",
+          "Mod": "1170",
+          "Recipient Name": "SAVANNAH RIVER NUCLEAR SOLUTIONS LLC",
+          "Action Date": "2026-11-25",
+          "Transaction Amount": 74908453.18,
+          "Awarding Agency": "Department of Energy",
+          "Awarding Sub Agency": "Department of Energy",
+          "Award Type": "DEFINITIVE CONTRACT",
+          "generated_internal_id": "CONT_AWD_DEAC0908SR22470_8900_-NONE-_-NONE-",
+          "internal_id": 295476437
+        },
+        {
+          "Award ID": "70B02C26F00000258",
+          "Mod": "P00004",
+          "Recipient Name": "ADVANCED TECHNOLOGY SYSTEMS COMPANY, INC. (OF VIRGINIA)",
+          "Action Date": "2026-11-25",
+          "Transaction Amount": 51289213.11,
+          "Awarding Agency": "Department of Homeland Security",
+          "Awarding Sub Agency": "U.S. Customs and Border Protection",
+          "Award Type": "DELIVERY ORDER",
+          "generated_internal_id": "CONT_AWD_70B02C26F00000258_7014_70B02C23D00000024_7014",
+          "internal_id": 358871293
+        },
+        {
+          "Award ID": "80NM0026F7025",
+          "Mod": "P00010",
+          "Recipient Name": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+          "Action Date": "2026-11-24",
+          "Transaction Amount": 50000000.0,
+          "Awarding Agency": "National Aeronautics and Space Administration",
+          "Awarding Sub Agency": "National Aeronautics and Space Administration",
+          "Award Type": "DELIVERY ORDER",
+          "generated_internal_id": "CONT_AWD_80NM0026F7025_8000_80NM0018D0004_8000",
+          "internal_id": 357468540
+        },
+        {
+          "Award ID": "140RR027C0003",
+          "Mod": "0",
+          "Recipient Name": "NW CONSTRUCTION, INC",
+          "Action Date": "2026-11-23",
+          "Transaction Amount": 49123167.0,
+          "Awarding Agency": "Department of the Interior",
+          "Awarding Sub Agency": "Departmental Offices",
+          "Award Type": "DEFINITIVE CONTRACT",
+          "generated_internal_id": "CONT_AWD_140RR027C0003_1406_-NONE-_-NONE-",
+          "internal_id": 367352617
+        },
+        {
+          "Award ID": "36C10B24F0305",
+          "Mod": "P00010",
+          "Recipient Name": "VETERANS EZ INFO INC.",
+          "Action Date": "2026-11-24",
+          "Transaction Amount": 43426332.8,
+          "Awarding Agency": "Department of Veterans Affairs",
+          "Awarding Sub Agency": "Department of Veterans Affairs",
+          "Award Type": "DELIVERY ORDER",
+          "generated_internal_id": "CONT_AWD_36C10B24F0305_3600_47QTCA22D009N_4732",
+          "internal_id": 279970560
+        },
+        {
+          "Award ID": "36C10B25C0022",
+          "Mod": "P00005",
+          "Recipient Name": "DOCUMENT STORAGE SYSTEMS, INC.",
+          "Action Date": "2026-11-24",
+          "Transaction Amount": 41805537.03,
+          "Awarding Agency": "Department of Veterans Affairs",
+          "Awarding Sub Agency": "Department of Veterans Affairs",
+          "Award Type": "DEFINITIVE CONTRACT",
+          "generated_internal_id": "CONT_AWD_36C10B25C0022_3600_-NONE-_-NONE-",
+          "internal_id": 279970769
+        }
+      ],
+      "qualified_leads": [],
+      "screen_complete": false,
+      "limits": [
+        "New action obligations, not ceiling/options/revenue; no aggregation with lifetime obligations.",
+        "Reporting completeness,listed-parent/market-cap/revenue/backlog/pricing checks remain incomplete; no full90daywindow certification.",
+        "Small-cap research exception remains separate from normal core screen."
+      ]
+    }
   ]
 }
