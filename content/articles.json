@@ -87142,5 +87142,606 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-06-instarem-amaze-service-suspension",
+    "title": "Instarem and Amaze: reported service suspension, assurance versus verified access",
+    "summary": "CNA’s 5 December interview reports suspended access, transfers and Amaze payments. The operator’s assurance about funds is attributed; direct operator pages and restoration remain unverified.",
+    "channel": "cybersecurity",
+    "regions": [
+      "singapore",
+      "asia",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "cybersecurity",
+      "cyber-frontier"
+    ],
+    "format": "material-update",
+    "published_at": "2026-12-06T00:09:58Z",
+    "updated_at": "2026-12-06T00:09:58Z",
+    "cutoff_at": "2026-12-06T00:09:58Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "cna-instarem",
+        "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746",
+        "publisher": "CNA / Mediacorp",
+        "title": "Original CNA report and attributed direct COO response, 5 December 20:11 SGT; operator pages unavailable",
+        "published_at": "2026-12-05T12:11:00Z",
+        "accessed_at": "2026-12-06T00:02:41Z",
+        "type": "secondary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "CNA reports on 5 December at 20:11 SGT that Instarem suspended account access, transfers and Amaze payments. Its named COO attributes the precaution to irregular system activity and says funds were not compromised. This is an attributed interview, not an independent funds audit.",
+        "kind": "fact",
+        "source_ids": [
+          "cna-instarem"
+        ]
+      },
+      {
+        "text": "At this review, the Singapore operator page returned HTTP 503 and the root page HTTP 403. No access-control workaround was attempted. A live restoration notice, breach scope, customer loss and a recovery deadline remain unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "cna-instarem"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Operational availability and integrity are separate questions.",
+        "transmission": "Singapore payment and remittance users may face interruption while underlying bank-card and merchant outcomes require individual confirmation. No bank-wide failure or issuer reward entitlement is inferred.",
+        "alternatives": "Precautionary containment can interrupt a sound funds ledger; conversely an assurance does not demonstrate restored access. A common cause with other incidents is unproven.",
+        "confidence": "inference",
+        "source_ids": [
+          "cna-instarem"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Continuity recovery",
+        "outcome": "Service availability improves without establishing a loss estimate.",
+        "trigger": "Dated operator restoration and confirmed transaction status.",
+        "invalidation": "Further suspension or a contradictory regulator/operator notice.",
+        "horizon": "Next regular edition and material operator update.",
+        "source_ids": [
+          "cna-instarem"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Check original restoration status and any scope revision",
+        "due_at": "2026-12-06T11:00:00Z",
+        "confirms": "Dated operator or regulator notice plus confirmed service state.",
+        "contradicts": "Only reposts, an unavailable page or an unverified customer anecdote.",
+        "source_ids": [
+          "cna-instarem"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-06T00:09:58Z"
+    }
+  },
+  {
+    "id": "2026-12-06-monash-ivf-data-and-continuity",
+    "title": "Monash IVF: patient-data exposure differs from treatment continuity",
+    "summary": "Newly reviewed 4 December issuer evidence describes copied sensitive information while asserting normal treatment and unaffected stored reproductive material. The affected population and cost remain unknown.",
+    "channel": "cybersecurity",
+    "regions": [
+      "asia",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "cybersecurity"
+    ],
+    "format": "material-update",
+    "published_at": "2026-12-06T00:09:58Z",
+    "updated_at": "2026-12-06T00:09:58Z",
+    "cutoff_at": "2026-12-06T00:09:58Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "monash",
+        "url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/",
+        "publisher": "Monash IVF Group",
+        "title": "Original 4 December statement with prior 3 December notice; issuer assertions, not independent forensics",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-06T00:02:41Z",
+        "type": "primary"
+      },
+      {
+        "id": "monash-asx",
+        "url": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077g9l9j6v30cd.pdf",
+        "publisher": "Monash IVF Group via ASX",
+        "title": "Board-authorised 4 December release; same issuer chain, not independent corroboration",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-06T00:02:41Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "The 4 December board-authorised release dates identification to 1–2 December and describes two access paths: social engineering and a website weakness. Preliminary findings include copied health/treatment information for some people, with other personal or financial data potentially involved. The exact population remains under investigation.",
+        "kind": "fact",
+        "source_ids": [
+          "monash-asx"
+        ]
+      },
+      {
+        "text": "The operator’s webpage says treatment continues and stored embryos, eggs and sperm were unaffected. It reports no identified evidence of publication at that stage; that is not proof data will never circulate. The webpage and ASX release are one issuer evidence chain.",
+        "kind": "fact",
+        "source_ids": [
+          "monash"
+        ]
+      },
+      {
+        "text": "This review does not establish which jurisdictions or clinics supplied affected records, compensation, penalties, insurance recovery or financial impact. No Singapore patient exposure is inferred from regional business presence.",
+        "kind": "fact",
+        "source_ids": [
+          "monash-asx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Information confidentiality can fail while clinical continuity is maintained.",
+        "transmission": "Potential notification, support, remediation and regulatory costs require evidence before they become a quantified earnings effect. Asia implications depend on verified affected systems and jurisdictions.",
+        "alternatives": "Containment and continued appointments could limit operating disruption; incomplete forensics can also conceal later scope revisions. Neither establishes security-vendor revenue.",
+        "confidence": "inference",
+        "source_ids": [
+          "monash",
+          "monash-asx"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Scope clarified",
+        "outcome": "Notifications and recovery costs become measurable.",
+        "trigger": "Issuer/regulator publishes affected categories, jurisdiction and comparable expense data.",
+        "invalidation": "No verifiable scope update, or information materially contradicts the preliminary account.",
+        "horizon": "Next material issuer disclosure.",
+        "source_ids": [
+          "monash-asx"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Verify scope, continuity and direct regional exposure",
+        "due_at": "2026-12-07T00:00:00Z",
+        "confirms": "Original dated update supplies affected population/jurisdiction and operational status.",
+        "contradicts": "Only inference from group geography or the absence of published stolen data.",
+        "source_ids": [
+          "monash",
+          "monash-asx"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-06T00:09:58Z"
+    }
+  },
+  {
+    "id": "2026-12-06-singapore-network-and-file-transfer-alerts",
+    "title": "Singapore cyber alerts: exploited network management versus conditional file-transfer risk",
+    "summary": "CSA’s 4 December alerts require product-specific action. Active exploitation is stated for Juniper; Serv-U risks carry platform and privilege conditions. Neither establishes a named Singapore victim or a shared campaign.",
+    "channel": "cybersecurity",
+    "regions": [
+      "singapore",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "cybersecurity",
+      "cyber-frontier"
+    ],
+    "format": "material-update",
+    "published_at": "2026-12-06T00:09:58Z",
+    "updated_at": "2026-12-06T00:09:58Z",
+    "cutoff_at": "2026-12-06T00:09:58Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "csa-juniper",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-174/",
+        "publisher": "Cyber Security Agency of Singapore",
+        "title": "4 December alert: active exploitation distinguished from potential impact",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-06T00:02:41Z",
+        "type": "primary"
+      },
+      {
+        "id": "csa-serv-u",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-175/",
+        "publisher": "Cyber Security Agency of Singapore",
+        "title": "4 December Serv-U alert; platform and privilege conditions matter",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-06T00:02:41Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "CSA’s 4 December Juniper Session Smart Conductor alert explicitly reports exploitation in the wild and advises immediate updating. This is exposure-based urgency, not evidence that every deployment or a named local organisation is compromised.",
+        "kind": "fact",
+        "source_ids": [
+          "csa-juniper"
+        ]
+      },
+      {
+        "text": "CSA’s separate Serv-U alert distinguishes more severe Linux risk from lower Windows risk and contains different privilege preconditions. A vulnerability notice alone does not prove exploitation or a breached customer. No exploit procedure or sensitive indicator is reproduced.",
+        "kind": "fact",
+        "source_ids": [
+          "csa-serv-u"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Administrative control and managed file-transfer functions can transmit an incident across dependent services.",
+        "transmission": "Operators should verify asset/version ownership, approved patching, recovery evidence and compensating controls. DEDL does not infer installed-base exposure or a supplier windfall.",
+        "alternatives": "Unaffected versions, segmentation and fulfilled updates may contain risk; notices about different products are not a demonstrated common attack chain.",
+        "confidence": "inference",
+        "source_ids": [
+          "csa-juniper",
+          "csa-serv-u"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Exposure reduced",
+        "outcome": "Verified remediation lowers an identified operational risk.",
+        "trigger": "Owners validate affected deployments and post-change service/security state.",
+        "invalidation": "Unresolved ownership, unchanged exposed versions or contrary incident evidence.",
+        "horizon": "Next operational review; no public tactical details.",
+        "source_ids": [
+          "csa-juniper",
+          "csa-serv-u"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Check later CSA/vendor revision and material operating impacts",
+        "due_at": "2026-12-07T00:00:00Z",
+        "confirms": "A dated original update changes affected scope or independently evidenced impact.",
+        "contradicts": "Only general cyber headlines or unverified victim claims.",
+        "source_ids": [
+          "csa-juniper",
+          "csa-serv-u"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-06T00:09:58Z"
+    }
+  },
+  {
+    "id": "2026-12-06-week-ahead-evidence-calendar",
+    "title": "Sunday outlook: 7–11 December evidence calendar and exchange-clock limits",
+    "summary": "A five-day calendar for policy, inflation, productivity, Korean external/income data and market access. Future schedules are not outcomes; NSE production phases and direct SGX exception coverage retain verification gaps.",
+    "channel": "markets",
+    "regions": [
+      "global",
+      "us",
+      "europe",
+      "asia",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "weekend-review",
+    "published_at": "2026-12-06T00:09:58Z",
+    "updated_at": "2026-12-06T00:09:58Z",
+    "cutoff_at": "2026-12-06T00:09:58Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "bls-calendar",
+        "title": "December2026 selected-release calendar, last modified9November; Eastern times",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-06T00:01:01Z",
+        "type": "primary"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "December2026 official event calendar; page labels LastUpdate24June2025, freshly retrieved",
+        "publisher": "Board of Governors of the Federal Reserve System",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "published_at": "2025-06-24",
+        "accessed_at": "2026-12-06T00:01:01Z",
+        "type": "primary"
+      },
+      {
+        "id": "bok-calendar",
+        "title": "December2026 statistical schedule; changes/embargo and ECOS notes retained; undated check-time placeholder",
+        "publisher": "Bank of Korea",
+        "url": "https://www.bok.or.kr/eng/stats/statsPublictSchdul/listCldr.do?date=2026-12&menuNo=400359",
+        "published_at": "2026-12-05T11:04:02Z",
+        "accessed_at": "2026-12-06T00:01:01Z",
+        "type": "primary"
+      },
+      {
+        "id": "nasdaq-faq",
+        "title": "December2026 issuer FAQ: announced overnight commencement and unchanged regular crosses; exact publication day unavailable, check-time placeholder",
+        "publisher": "Nasdaq",
+        "url": "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers",
+        "published_at": "2026-12-05T11:05:34Z",
+        "accessed_at": "2026-12-06T00:01:01Z",
+        "type": "primary"
+      },
+      {
+        "id": "nse-mock",
+        "title": "3 December circular CMTR77754: Saturday mock versus announced Monday live changes; operational annex is not a production-clock certificate",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://nsearchives.nseindia.in/content/circulars/CMTR77754.pdf",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-06T00:01:01Z",
+        "type": "primary"
+      },
+      {
+        "id": "nse-hours",
+        "title": "Current market-timings page; undated publication uses recorded check-time placeholder",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://www.nseindia.in/static/market-data/market-timings",
+        "published_at": "2026-12-05T11:04:02Z",
+        "accessed_at": "2026-12-06T00:01:01Z",
+        "type": "primary"
+      },
+      {
+        "id": "jpx",
+        "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
+        "publisher": "Japan Exchange Group",
+        "title": "2026 holidays and weekend rule · undated; recorded retrieval/review clock used as publication placeholder",
+        "published_at": "2026-12-06T00:01:05Z",
+        "accessed_at": "2026-12-06T00:01:05Z",
+        "type": "primary"
+      },
+      {
+        "id": "lse",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "publisher": "London Stock Exchange",
+        "title": "Business-day and holiday/half-day calendar · undated; recorded retrieval/review clock used as publication placeholder",
+        "published_at": "2026-12-06T00:01:05Z",
+        "accessed_at": "2026-12-06T00:01:05Z",
+        "type": "primary"
+      },
+      {
+        "id": "nyse",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "publisher": "New York Stock Exchange",
+        "title": "Core hours and 2026 holiday/early-close calendar · undated; recorded retrieval/review clock used as publication placeholder",
+        "published_at": "2026-12-06T00:01:05Z",
+        "accessed_at": "2026-12-06T00:01:05Z",
+        "type": "primary"
+      },
+      {
+        "id": "sgx",
+        "url": "https://www.sgx.com/securities/trading",
+        "publisher": "Singapore Exchange",
+        "title": "Official securities trading reference; current retrieval displays unsupported-browser shell · undated; recorded retrieval/review clock used as publication placeholder",
+        "published_at": "2026-12-06T00:01:05Z",
+        "accessed_at": "2026-12-06T00:01:05Z",
+        "type": "primary"
+      },
+      {
+        "id": "mom",
+        "url": "https://www.mom.gov.sg/newsroom/press-releases/2025/0616-public-holidays-for-2026",
+        "publisher": "Singapore Ministry of Manpower",
+        "title": "Gazetted 2026 holidays; independently read primary public page",
+        "published_at": "2025-06-16",
+        "accessed_at": "2026-12-06T00:09:58Z",
+        "type": "primary"
+      },
+      {
+        "id": "nse-holidays",
+        "url": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "publisher": "National Stock Exchange of India",
+        "title": "Original 2026 capital-market holiday circular; later amendments remain possible",
+        "published_at": "2025-12-12",
+        "accessed_at": "2026-12-06T00:09:58Z",
+        "type": "primary"
+      },
+      {
+        "id": "nse-faq-index",
+        "url": "https://www.nseindia.in/static/trade/continuous-markets-FAQs",
+        "publisher": "National Stock Exchange of India",
+        "title": "Public FAQ index updated 3 December lists CAS 2.0 applicable 7 December; detailed attachment not verified",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-06T00:09:58Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Monday 2026-12-07: 10:00 SGT: Nasdaq announced expanded overnight start (Sunday 21:00 EST); verify actual commencement.",
+        "kind": "fact",
+        "source_ids": [
+          "nasdaq-faq"
+        ]
+      },
+      {
+        "text": "Tuesday 2026-12-08: 07:00 SGT: Korea October balance of payments, preliminary (08:00 KST). 21:30 SGT: revised US Q3 productivity/costs (08:30 EST).",
+        "kind": "fact",
+        "source_ids": [
+          "bok-calendar",
+          "bls-calendar"
+        ]
+      },
+      {
+        "text": "Wednesday 2026-12-09: 07:00 SGT: Korea Q3 GNI, preliminary. FOMC decision at 14:00 EST rolls to Thursday 10 December 03:00 SGT; press conference 03:30 SGT.",
+        "kind": "fact",
+        "source_ids": [
+          "bok-calendar",
+          "fed-calendar"
+        ]
+      },
+      {
+        "text": "Thursday 2026-12-10: 21:30 SGT: US November CPI and real earnings (08:30 EST); no release result assumed.",
+        "kind": "fact",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "text": "Friday 2026-12-11: Fed calendar: Waller payments discussion 14:00 EST and Cook financial-stability speech 14:15 EST roll to Saturday 12 December 03:00/03:15 SGT.",
+        "kind": "fact",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "text": "Seven-day review, 6–12 December: Sunday and Saturday are regular closed cash days. JPX, LSE and NYSE published calendars show no 7–11 December holiday or early-close exception. NSE’s annual cash holiday circular lists no holiday in that interval. Singapore’s gazetted calendar has none; SGX’s current original page yields a browser shell, so exchange-specific unscheduled exceptions and exact current service phases are not fully recertified.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx",
+          "lse",
+          "nyse",
+          "nse-holidays",
+          "sgx",
+          "mom"
+        ]
+      },
+      {
+        "text": "London GMT (+00:00) and New York EST (−05:00) are independently resolved. Nasdaq’s prospective overnight expansion does not change the NYSE 09:30–16:00 EST core anchor or the existing DEDL schedule. NSE’s 7 December changes require the operative production phases; the 5 December mock and stale generic table do not certify them. Direct governing-circular URLs returned 404/503; the FAQ index confirms applicability but the detailed attachment was not read.",
+        "kind": "fact",
+        "source_ids": [
+          "nasdaq-faq",
+          "nse-mock",
+          "nse-hours",
+          "nse-faq-index"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Scheduled releases can change discount-rate and demand expectations; the direction is conditional.",
+        "transmission": "Banks, exporters, duration-sensitive REITs and funded infrastructure projects react through different rate, currency and cash-flow channels. An inflation surprise does not imply one common sector result.",
+        "alternatives": "Prior positioning, revisions, financing terms and issuer execution can dominate the headline; market-access hours do not prove liquid price discovery.",
+        "confidence": "inference",
+        "source_ids": [
+          "bls-calendar",
+          "fed-calendar",
+          "bok-calendar",
+          "nasdaq-faq"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Evidence alters expectations",
+        "outcome": "Macro and issuer evidence jointly change a valuation assumption.",
+        "trigger": "Comparable official data plus observed market/breadth and issuer fundamentals.",
+        "invalidation": "A headline without corroboration, a revised baseline or unchanged funding conditions.",
+        "horizon": "7–11 December local release dates, with Singapore rollover shown.",
+        "source_ids": [
+          "bls-calendar",
+          "fed-calendar",
+          "bok-calendar"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Verify Nasdaq announced start; regular cash crosses remain unchanged",
+        "due_at": "2026-12-07T02:00:00Z",
+        "confirms": "Exchange confirms commencement and available access.",
+        "contradicts": "Only prospective FAQ language or a broker with no enabled access.",
+        "source_ids": [
+          "nasdaq-faq"
+        ]
+      },
+      {
+        "signal": "Resolve NSE production closing clocks before Monday close",
+        "due_at": "2026-12-07T03:30:00Z",
+        "confirms": "Operative production circular/FAQ specifies continuous, auction and post-close phases.",
+        "contradicts": "Mock timetable or old general page substituted for effective rules.",
+        "source_ids": [
+          "nse-mock",
+          "nse-hours",
+          "nse-faq-index"
+        ]
+      },
+      {
+        "signal": "Korea October balance of payments, preliminary",
+        "due_at": "2026-12-07T23:00:00Z",
+        "confirms": "Original release and revision details.",
+        "contradicts": "Schedule change or report unavailable.",
+        "source_ids": [
+          "bok-calendar"
+        ]
+      },
+      {
+        "signal": "Revised US Q3 productivity and unit labour costs",
+        "due_at": "2026-12-08T13:30:00Z",
+        "confirms": "Original release and revisions support the interpretation.",
+        "contradicts": "Revision or scope contradicts a simple cost narrative.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "FOMC decision and subsequent press conference",
+        "due_at": "2026-12-09T19:00:00Z",
+        "confirms": "Official statement and 19:30 UTC conference.",
+        "contradicts": "Changed event time; forecast presented as decision.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "signal": "US November CPI and real earnings",
+        "due_at": "2026-12-10T13:30:00Z",
+        "confirms": "Original releases with comparable periods and revisions.",
+        "contradicts": "Schedule changes or headline/core/real-nominal confusion.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-06T00:09:58Z"
+    }
   }
 ]
