@@ -1,0 +1,263 @@
+{
+  "checkpoint": "2026-12-06 19:00 Asia/Singapore evening",
+  "target_at": "2026-12-06T11:00:00Z",
+  "deadline_at": "2026-12-06T12:00:00Z",
+  "cutoff_at": "2026-12-06T11:10:39Z",
+  "expected_main": "57f14026a4609c6e5efc3a4204d633be775cc896",
+  "report": "2026-12-06-evening-global-watch",
+  "delivery_key": "evening/2026-12-06/brief",
+  "status": "Prepared; validation,accepted atomic commit,Pages,exact live marker and actual Telegram acceptance remain separate stages.",
+  "morning_reuse": {
+    "issue": 82,
+    "key": "82:2026-12-06:2026-12-06-v1",
+    "message_id": 182,
+    "accepted_at": "2026-12-06T00:12:17.0682982Z",
+    "main": "57f14026a4609c6e5efc3a4204d633be775cc896",
+    "workflow": 47586463414,
+    "deploy_job": 145882527494,
+    "session_job": 145882633615,
+    "workflow_status": "completed success; session job no eligible new report/no message",
+    "live_checked_at": "2026-12-06T11:06:53Z",
+    "live_sha256": "34c0a989e822b45a2160b030136c674aff8de231d2d4c0dde790f66d1bb141cf",
+    "unchanged": true
+  },
+  "redl": [
+    {
+      "cik": "1541617",
+      "outcome": "Altimeter Capital Management, LP; exact CIK 0001541617. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001541617-26-000010. No newer 13F-HR/A in the reviewed recent index. Holdings-line comparison and archive/library work remain incomplete; filing lag is not current ownership and no new filing is not no trading. Study disclosed growth-business and capital-allocation exposures with cycle and survivorship limits.",
+      "source_ids": [
+        "sec1541617"
+      ]
+    },
+    {
+      "cik": "1709323",
+      "outcome": "Himalaya Capital Management LLC; exact CIK 0001709323. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0002043585-26-000030. No newer 13F-HR/A in the reviewed recent index. Holdings-line comparison and archive/library work remain incomplete; filing lag is not current ownership and no new filing is not no trading. Study long-duration business economics and capital allocation; inferred motives are not manager statements.",
+      "source_ids": [
+        "sec1709323"
+      ]
+    },
+    {
+      "cik": "1647251",
+      "outcome": "TCI Fund Management Ltd; exact CIK 0001647251. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001647251-26-000011. No newer 13F-HR/A in the reviewed recent index. Holdings-line comparison and archive/library work remain incomplete; filing lag is not current ownership and no new filing is not no trading. Study business cash generation and capital discipline with disclosure-lag and selection limits.",
+      "source_ids": [
+        "sec1647251"
+      ]
+    },
+    {
+      "cik": "1697868",
+      "outcome": "Valley Forge Capital Management, LP; exact CIK 0001697868. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001697868-26-000007. No newer 13F-HR/A in the reviewed recent index. Holdings-line comparison and archive/library work remain incomplete; filing lag is not current ownership and no new filing is not no trading. Study concentrated business durability while retaining failure/exit and survivorship limits.",
+      "source_ids": [
+        "sec1697868"
+      ]
+    }
+  ],
+  "source_health": [
+    {
+      "id": "fx",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "checked_at": "2026-12-06T11:06:46Z",
+      "status": 200,
+      "final_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "content_type": "text/xml",
+      "bytes": 1547
+    },
+    {
+      "id": "nasdaq-faq",
+      "url": "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers",
+      "checked_at": "2026-12-06T11:06:46Z",
+      "status": 200,
+      "final_url": "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers",
+      "content_type": "application/pdf",
+      "bytes": 1706216
+    },
+    {
+      "id": "bls-calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "checked_at": "2026-12-06T11:06:46Z",
+      "status": 200,
+      "final_url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "content_type": "text/html",
+      "bytes": 56783
+    },
+    {
+      "id": "fed-calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "checked_at": "2026-12-06T11:06:46Z",
+      "status": 200,
+      "final_url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "content_type": "text/html",
+      "bytes": 97055
+    },
+    {
+      "id": "bok-calendar",
+      "url": "https://www.bok.or.kr/eng/stats/statsPublictSchdul/listCldr.do?date=2026-12&menuNo=400359",
+      "checked_at": "2026-12-06T11:06:46Z",
+      "status": 200,
+      "final_url": "https://www.bok.or.kr/eng/stats/statsPublictSchdul/listCldr.do?date=2026-12&menuNo=400359",
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 607062
+    },
+    {
+      "id": "nse-faq",
+      "url": "https://www.nseindia.com/static/trade/continuous-markets-FAQs",
+      "checked_at": "2026-12-06T11:06:46Z",
+      "status": 200,
+      "final_url": "https://www.nseindia.in/static/trade/continuous-markets-FAQs",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 357290
+    },
+    {
+      "id": "cna-instarem",
+      "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746",
+      "checked_at": "2026-12-06T11:06:46Z",
+      "status": 200,
+      "final_url": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 518982
+    },
+    {
+      "id": "monash",
+      "url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/",
+      "checked_at": "2026-12-06T11:06:46Z",
+      "status": 200,
+      "final_url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/",
+      "content_type": "text/html",
+      "bytes": 127622
+    },
+    {
+      "id": "woolworths-faq",
+      "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+      "checked_at": "2026-12-06T11:06:52Z",
+      "status": 200,
+      "final_url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 140025
+    },
+    {
+      "id": "csa-juniper",
+      "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-174/",
+      "checked_at": "2026-12-06T11:06:52Z",
+      "status": 200,
+      "final_url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-174/",
+      "content_type": "text/html",
+      "bytes": 269672
+    },
+    {
+      "id": "csa-servu",
+      "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-175/",
+      "checked_at": "2026-12-06T11:06:52Z",
+      "status": 200,
+      "final_url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-175/",
+      "content_type": "text/html",
+      "bytes": 294173
+    },
+    {
+      "id": "morning",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/06/",
+      "checked_at": "2026-12-06T11:06:53Z",
+      "status": 200,
+      "final_url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/06/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 49173
+    },
+    {
+      "id": "sec1541617",
+      "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+      "checked_at": "2026-12-06T11:06:54Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001541617.json",
+      "content_type": "application/json",
+      "bytes": 23633
+    },
+    {
+      "id": "sec1709323",
+      "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+      "checked_at": "2026-12-06T11:06:55Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001709323.json",
+      "content_type": "application/json",
+      "bytes": 8050
+    },
+    {
+      "id": "sec1647251",
+      "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+      "checked_at": "2026-12-06T11:06:55Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001647251.json",
+      "content_type": "application/json",
+      "bytes": 17024
+    },
+    {
+      "id": "sec1697868",
+      "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+      "checked_at": "2026-12-06T11:06:56Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001697868.json",
+      "content_type": "application/json",
+      "bytes": 8961
+    },
+    {
+      "id": "sec1045810",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "checked_at": "2026-12-06T11:06:56Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "content_type": "application/json",
+      "bytes": 159765
+    },
+    {
+      "id": "nse-cas2",
+      "url": "https://nsearchives.nseindia.com//web/mediaattachment/2026-11/FAQs_for_CM_and_FO_FOR_CAS_2.0_20261109152618.pdf",
+      "checked_at": "2026-12-06T11:07:41Z",
+      "status": 200
+    }
+  ],
+  "calendar": {
+    "date": "2026-12-06",
+    "regular_cash": "Sunday closed at JPX/NSE/SGX/LSE/NYSE; no fictional cash alert. Sunday morning official seven-day review retained with original clocks.",
+    "london_offset": "GMT+00:00",
+    "new_york_offset": "EST-05:00",
+    "nse_production": "Published CAS2.0 Version1 FAQ now HTTP200; production15:30CTS/15:40latest order-entry/15:45matching,15:50–16post-close IST. Check later amendments and actual implementation7December. Full cash-auction matching anchor15:45IST=10:15UTC; one-hour target11:15UTC/19:15SGT fits existing19SGTwake. Cite exact cash_at/source/phase in next report without scheduler change.",
+    "sgx": "Morning unsupported-browser official-page gap retained; no freshness advance."
+  },
+  "bounded_historical_gaps": [
+    "asia/2026-11-27/open",
+    "asia/2026-11-27/close",
+    "singapore/2026-11-27/open",
+    "singapore/2026-11-27/close",
+    "europe/2026-11-27/open"
+  ],
+  "unfinished_keys": [
+    "asia/2026-12-07/close:production-amendment-and-implementation-check",
+    "US-AWARDS-WEEK-END-2026-12-04:qualification-inputs"
+  ],
+  "receipt_reuse": "Prior evening181/US179/London178/restoration69/70 accepted; never resend. Current evening receipt prefix empty before preparation.",
+  "incident_followups": [
+    "2026-12-06-instarem-amaze-service-suspension",
+    "2026-12-05-woolworths-customer-data-incident"
+  ],
+  "new_reports": [
+    "2026-12-06-evening-global-watch",
+    "2026-12-06-nse-closing-auction-production-clock"
+  ],
+  "weekly": "Completed UBER packet reused; awards checked-incomplete, only changed missing qualification inputs next. No repeated scan.",
+  "heatmap": "Outside open-US pre/post window.13untestable checks/seven completed session-date checks/zero reproducible observations unchanged. No paragraph/key/send/revision.",
+  "image": "Guarded attachment unavailable; original text/cards retained.",
+  "recurrence": "Read-only task readback confirmed enabled/active, existing Asia/Singapore BYHOUR0,1,5,6,7,8,14,15,18,19,20,21 unchanged; no mutation.",
+  "privacy": "No private holdings/methods/debate/credentials/personal records/tactical details/scores/actions/targets/trades. No permission/credential/workflow/other-repository/PR2 changes.",
+  "next_action": "Validate coherent batch against expected main; re-read/deduplicate, create exact checked tree/commit and nonforced expected-main update; verify Pages/live marker and original Telegram acceptance key,messageID,time. Do not infer from deployment or retry uncertain delivery.",
+  "validation": {
+    "tests": "53/53 pass",
+    "build": "82 canonical editions;255 reviewed reports",
+    "internal_links": "373 pages pass; allowed public artifact files only",
+    "history": "253 prior report objects preserved except two append-only corrections; all canonical editions,index,revisions,cards,heatmap unchanged",
+    "daily_dry_run": "Unchanged Issue082 key; no daily send selected",
+    "session_selection": [
+      "evening/2026-12-06/brief"
+    ],
+    "report_sha256": "516aaee632b0a9f1961a187e8145b762443a966dbc9a153ef623fd697e6262cf",
+    "live_marker": "3d1a802f29aef04335d7c9fbefac9b05b0fcde60dbb6aeeb7dd5fdd32d1348f6",
+    "factual_review": "Exact legalCIKs/accessions/periods; Friday FX and after-close NVIDIA clock retained. NSE published FAQ applicability/CTS/matching/post-close and disclaimer distinguished. Nasdaq future announcement versus actual session. CNA attributed MAS requirement versus completed finding/restoration. Woolworths operator access statement versus funds/forensic certification. Future macro clocks/independentDST and Singapore rollovers verified. No future outcome or Sunday cash observation invented.",
+    "privacy_review": "Only public-safe evidence metadata, original paraphrases and bounded handoff; no private positions/methods/debate/credentials/personal records/networkparameters/tactical details/orders/actions/targets/scores. No raw/protected feeds or copied assets."
+  }
+}

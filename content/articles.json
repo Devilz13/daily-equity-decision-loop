@@ -86489,7 +86489,7 @@
     ],
     "format": "material-update",
     "published_at": "2026-12-05T00:10:14Z",
-    "updated_at": "2026-12-05T11:09:14Z",
+    "updated_at": "2026-12-06T11:10:39Z",
     "cutoff_at": "2026-12-05T00:10:14Z",
     "status": "published",
     "sources": [
@@ -86509,6 +86509,15 @@
         "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
         "published_at": "2026-12-04",
         "accessed_at": "2026-12-05T11:04:00Z",
+        "type": "primary"
+      },
+      {
+        "id": "woolworths-6dec",
+        "title": "Operator incident page explicitly updated6December; exact update minute unavailable; named access restrictions remain",
+        "publisher": "Woolworths Group",
+        "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+        "published_at": "2026-12-06",
+        "accessed_at": "2026-12-06T11:06:52Z",
         "type": "primary"
       }
     ],
@@ -86577,6 +86586,14 @@
         "source_ids": [
           "woolworths-faq-5dec"
         ]
+      },
+      {
+        "at": "2026-12-06T11:10:39Z",
+        "reason": "The mutable operator page now explicitly dates its update6December; preserve prior publication and observed FAQ history.",
+        "change": "The operator distinguishes physical gift cards and digital cards usable from their issuance email from unavailable Rewards-app access. Bank for Christmas and Rewards app/web restrictions remain. Exact update minute, full restoration, affected count and costs remain unverified. This is an attributed access clarification, not an independent funds or forensic certification.",
+        "source_ids": [
+          "woolworths-6dec"
+        ]
       }
     ],
     "review": {
@@ -86584,7 +86601,7 @@
       "privacy_checked": true,
       "public_safe": true,
       "strategic_only": true,
-      "reviewed_at": "2026-12-05T11:09:14Z"
+      "reviewed_at": "2026-12-06T11:10:39Z"
     }
   },
   {
@@ -87162,7 +87179,7 @@
     ],
     "format": "material-update",
     "published_at": "2026-12-06T00:09:58Z",
-    "updated_at": "2026-12-06T00:09:58Z",
+    "updated_at": "2026-12-06T11:10:39Z",
     "cutoff_at": "2026-12-06T00:09:58Z",
     "status": "published",
     "sources": [
@@ -87173,6 +87190,15 @@
         "title": "Original CNA report and attributed direct COO response, 5 December 20:11 SGT; operator pages unavailable",
         "published_at": "2026-12-05T12:11:00Z",
         "accessed_at": "2026-12-06T00:02:41Z",
+        "type": "secondary"
+      },
+      {
+        "id": "cna-mas-6dec",
+        "title": "CNA original direct responses; published5December20:11SGT, updated6December11:35SGT with MAS response",
+        "publisher": "CNA / Mediacorp",
+        "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746",
+        "published_at": "2026-12-06T03:35:00Z",
+        "accessed_at": "2026-12-06T11:06:46Z",
         "type": "secondary"
       }
     ],
@@ -87226,13 +87252,22 @@
         ]
       }
     ],
-    "corrections": [],
+    "corrections": [
+      {
+        "at": "2026-12-06T11:10:39Z",
+        "reason": "Dated regulatory follow-up after the original morning cutoff; no second incident or delivery key.",
+        "change": "CNA updated its article6December11:35SGT with a direct MAS response: Nium must assess the cause and implement remedies for the disruption. This is attributed reporting, not a completed regulatory finding. Actual restoration, loss and scope remain unverified; the earlier operator-access gap is retained without retry.",
+        "source_ids": [
+          "cna-mas-6dec"
+        ]
+      }
+    ],
     "review": {
       "evidence_checked": true,
       "privacy_checked": true,
       "public_safe": true,
       "strategic_only": true,
-      "reviewed_at": "2026-12-06T00:09:58Z"
+      "reviewed_at": "2026-12-06T11:10:39Z"
     }
   },
   {
@@ -87742,6 +87777,726 @@
       "public_safe": true,
       "strategic_only": true,
       "reviewed_at": "2026-12-06T00:09:58Z"
+    }
+  },
+  {
+    "id": "2026-12-06-evening-global-watch",
+    "title": "Evening global watch: payment oversight, auction clocks and the coming policy week",
+    "summary": "Sunday evening: MAS follow-up adds a regulatory step to the Instarem service disruption, as reported by CNA; restoration remains unverified. NSE’s published CAS 2.0 FAQ now supplies a production timetable for 7 December, distinct from the earlier mock. Nasdaq’s announced overnight start is still ahead at this cutoff. Woolworths adds a dated access update; Monash and CSA product-specific notices remain distinct. All eleven sectors and four REDL filers are reviewed with explicit gaps. Korean releases, US productivity, FOMC and CPI are the dated catalysts. No Sunday cash alert is manufactured. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "global",
+      "us",
+      "europe",
+      "asia",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "evening-brief",
+    "published_at": "2026-12-06T11:10:39Z",
+    "updated_at": "2026-12-06T11:10:39Z",
+    "cutoff_at": "2026-12-06T11:10:39Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nasdaq-faq",
+        "title": "December2026 issuer FAQ: announced overnight commencement and unchanged regular crosses; exact publication day unavailable, check-time placeholder",
+        "publisher": "Nasdaq",
+        "url": "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers",
+        "published_at": "2026-12-06T11:06:46Z",
+        "accessed_at": "2026-12-06T11:06:46Z",
+        "type": "primary"
+      },
+      {
+        "id": "bls-calendar",
+        "title": "December2026 selected-release calendar, last modified9November; Eastern times",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-06T11:06:46Z",
+        "type": "primary"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "December2026 official event calendar; page labels LastUpdate24June2025, freshly retrieved",
+        "publisher": "Board of Governors of the Federal Reserve System",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "published_at": "2025-06-24",
+        "accessed_at": "2026-12-06T11:06:46Z",
+        "type": "primary"
+      },
+      {
+        "id": "bok-calendar",
+        "title": "December2026 statistical schedule; changes/embargo and ECOS notes retained; undated check-time placeholder",
+        "publisher": "Bank of Korea",
+        "url": "https://www.bok.or.kr/eng/stats/statsPublictSchdul/listCldr.do?date=2026-12&menuNo=400359",
+        "published_at": "2026-12-06T11:06:46Z",
+        "accessed_at": "2026-12-06T11:06:46Z",
+        "type": "primary"
+      },
+      {
+        "id": "woolworths-faq",
+        "title": "Operator incident page explicitly updated6December; exact update minute unavailable; named access restrictions remain",
+        "publisher": "Woolworths Group",
+        "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+        "published_at": "2026-12-06",
+        "accessed_at": "2026-12-06T11:06:52Z",
+        "type": "primary"
+      },
+      {
+        "id": "fx",
+        "title": "ECB XML carrying4December reference fix; not live weekend dealing prices",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-06T11:06:46Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec1541617",
+        "title": "Altimeter Capital Management, LP original recent submission index; disclosure comparison only",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-06T11:06:54Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec1709323",
+        "title": "Himalaya Capital Management LLC original recent submission index; disclosure comparison only",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-06T11:06:55Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec1647251",
+        "title": "TCI Fund Management Ltd original recent submission index; disclosure comparison only",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-06T11:06:55Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec1697868",
+        "title": "Valley Forge Capital Management, LP original recent submission index; disclosure comparison only",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-06T11:06:56Z",
+        "type": "primary"
+      },
+      {
+        "id": "nvda-index",
+        "title": "NVIDIA CORP exact CIK1045810 recent index; NT10Q still latest reviewed current-report/quarterly item",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+        "published_at": "2026-12-04T21:45:13Z",
+        "accessed_at": "2026-12-06T11:06:56Z",
+        "type": "primary"
+      },
+      {
+        "id": "us-close",
+        "title": "Previously accepted 2026-12-04-us-close; original evidence clocks retained",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-04-us-close/",
+        "published_at": "2026-12-04T22:01:39Z",
+        "accessed_at": "2026-12-05T11:05:59Z",
+        "type": "primary"
+      },
+      {
+        "id": "europe-close",
+        "title": "Previously accepted 2026-12-04-europe-close; original evidence clocks retained",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-04-europe-close/",
+        "published_at": "2026-12-04T17:06:40Z",
+        "accessed_at": "2026-12-04T17:06:40Z",
+        "type": "primary"
+      },
+      {
+        "id": "nvda-notice",
+        "title": "Original Form 12b-25 / NT 10-Q, accession 0001045810-26-000095, read via direct public HTTP 200; period ended 25 October 2026. Issuer statements are not SEC verification.",
+        "publisher": "NVIDIA Corporation via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "type": "primary",
+        "published_at": "2026-12-04T21:45:13Z",
+        "accessed_at": "2026-12-04T21:58:17Z"
+      },
+      {
+        "id": "nse-faq",
+        "title": "Published FAQ index lists CAS2.0 applicable7December2026; undated check-time placeholder",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://www.nseindia.com/static/trade/continuous-markets-FAQs",
+        "published_at": "2026-12-06T11:06:46Z",
+        "accessed_at": "2026-12-06T11:06:46Z",
+        "type": "primary"
+      },
+      {
+        "id": "nse-cas2",
+        "title": "Version1 CAS2.0 FAQ, updated6November2026, applicable7December; pages4–5 production sessions and explicit diligence disclaimer",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://nsearchives.nseindia.com//web/mediaattachment/2026-11/FAQs_for_CM_and_FO_FOR_CAS_2.0_20261109152618.pdf",
+        "published_at": "2026-11-06",
+        "accessed_at": "2026-12-06T11:07:41Z",
+        "type": "primary"
+      },
+      {
+        "id": "cna-instarem",
+        "title": "CNA original direct responses; published5December20:11SGT, updated6December11:35SGT with MAS response",
+        "publisher": "CNA / Mediacorp",
+        "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746",
+        "published_at": "2026-12-06T03:35:00Z",
+        "accessed_at": "2026-12-06T11:06:46Z",
+        "type": "secondary"
+      },
+      {
+        "id": "monash",
+        "title": "Original4December incident statement, preliminary scope and attributed operating-continuity statements",
+        "publisher": "Monash IVF Group",
+        "url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-06T11:06:46Z",
+        "type": "primary"
+      },
+      {
+        "id": "csa-juniper",
+        "title": "4December alert: Juniper Session Smart Conductor active exploitation",
+        "publisher": "Cyber Security Agency of Singapore",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-174/",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-06T11:06:52Z",
+        "type": "primary"
+      },
+      {
+        "id": "csa-servu",
+        "title": "4December alert: Serv-U distinct platform and privilege conditions",
+        "publisher": "Cyber Security Agency of Singapore",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-175/",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-06T11:06:52Z",
+        "type": "primary"
+      },
+      {
+        "id": "morning",
+        "title": "Canonical Issue082; original morning cutoff and accepted message182 unchanged",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/06/",
+        "published_at": "2026-12-06T00:09:58Z",
+        "accessed_at": "2026-12-06T11:06:53Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Distinct Sunday6December evening briefing, with actual evidence cutoff 2026-12-06T11:10:39Z. Issue082 is already canonical at issues/2026/12/06/ and its original deployment log confirms accepted message182 at08:12:17SGT. Its issue/revision is reused. Sunday has no regular cash session at the four anchors; Friday market observations retain their local dates and original cutoffs. Current intraday quotes, sector returns, breadth and volume are not inferred from the weekend.",
+        "kind": "fact",
+        "source_ids": [
+          "morning",
+          "us-close",
+          "europe-close"
+        ]
+      },
+      {
+        "text": "CNA’s6December11:35SGT update reports MAS requiring Nium to assess the cause and remedy Instarem’s disruption. Restoration remains unverified. A dated follow-up is appended to the existing incident, preserving its original cutoff; operator access failures are retained without retry.",
+        "kind": "fact",
+        "source_ids": [
+          "cna-instarem"
+        ]
+      },
+      {
+        "text": "NSE’s publicly linked CAS2.0 FAQ is now readable: Version1 updated6November, applicable7December. Continuous cash trading ends15:30IST; eligible cash securities then use the closing auction, with order entry ending by15:40 and matching/confirmation through15:45. The post-close session is15:50–16:00IST. These are different phases, not a mock result. Non-F&O cash securities retain the15:30 continuous close; the document separately gives derivatives exceptions. The FAQ advises further diligence and references detailed circulars: a production schedule is now verified, while later amendments and actual implementation remain next-session checks.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-faq",
+          "nse-cas2"
+        ]
+      },
+      {
+        "text": "The NSE production-clock gap is narrowed by a primary published attachment, not an undocumented endpoint or the earlier mock table.15:45IST is18:15SGT and16:00IST is18:30SGT. A full cash-auction summary anchored to completed matching would target19:15SGT one hour later; a post-close summary must identify its different phase. The existing19:00 enclosing wake and release machinery remain unchanged; the next report must cite its precise verified cash_at and phase, and check for amendments rather than silently treating the old15:30 clock as all trading.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-cas2"
+        ]
+      },
+      {
+        "text": "Nasdaq’s freshly read December issuer FAQ still announces the expanded overnight start for6December21:00EST, or7December10:00SGT. At this evening cutoff that start is still in the future. The09:30–16:00EST regular trading session and opening/closing crosses remain unchanged. Announcement is not evidence of actual commencement, universal broker access or equal liquidity; the NYSE cash anchor is unchanged.",
+        "kind": "fact",
+        "source_ids": [
+          "nasdaq-faq"
+        ]
+      },
+      {
+        "text": "Woolworths’ page now explicitly says updated6December. Its gift-card FAQ distinguishes physical-card redemption and using a digital-card issuance email from unavailable access through the Rewards app. Rewards app/web and Bank for Christmas restrictions persist. These are operator statements, not independently certified restoration or quantified loss. The existing incident gets a dated follow-up, not another incident ID.",
+        "kind": "fact",
+        "source_ids": [
+          "woolworths-faq"
+        ]
+      },
+      {
+        "text": "Fresh Monash and CSA pages retain the morning distinctions: preliminary copied patient information versus issuer-asserted treatment continuity, and Juniper active exploitation versus Serv-U’s separate platform/privilege conditions. No new Singapore victim, shared attacker, loss amount or complete restoration is established by these checks. Existing structured reports are reused.",
+        "kind": "fact",
+        "source_ids": [
+          "monash",
+          "csa-juniper",
+          "csa-servu",
+          "morning"
+        ]
+      },
+      {
+        "text": "The fresh NVIDIA CIK1045810 recent index still shows NT10Q0001045810-26-000095 accepted4December21:45:13UTC, after regular cash close. The previously read original covers the25October fiscal period. Filing intent, control remediation and completed filing remain separate. Original-body check times are retained; neither an index date nor SEC acceptance certifies the issuer’s underlying assertions. HBM/memory, foundry/packaging, racks/networking, power/cooling and funded deliveries still need corroborating operating-cash evidence.",
+        "kind": "fact",
+        "source_ids": [
+          "nvda-index",
+          "nvda-notice",
+          "us-close"
+        ]
+      },
+      {
+        "text": "ECB’s freshly read XML still carries4December reference rates perEUR:1.0801USD,1.4002SGD,173.95JPY and0.83413GBP. These are dated reference inputs, not executable Sunday dealing prices or institutional orders. US, Singapore, global ex-US/ex-Singapore, direct REITs and funds/ETFs each remain DATA INCOMPLETE; no complete valuation, position, cost or sector-return panel is manufactured.",
+        "kind": "fact",
+        "source_ids": [
+          "fx",
+          "morning"
+        ]
+      },
+      {
+        "text": "Sentiment and cross-desk handoff: the accepted4December US close supplies dated benchmark/breadth context, not a Sunday mood measure or a fresh sector panel. For Singapore, payment availability and affected customer support are direct operating questions; foreign cost and issuer valuation effects remain conditional on named exposure. For regional Asia, verify NSE production phases and actual Nasdaq overnight commencement before comparing session prices; one venue does not describe the regional basket. For Europe, verified inflation/policy outcomes could transmit through FX, funding and issuer exposure, with hedges, already-priced expectations and local news as countercases. For the US, liquidity and timestamp differences can confound apparent overnight moves; require matched price/volume and original issuer news before attributing a cause.",
+        "kind": "fact",
+        "source_ids": [
+          "us-close",
+          "europe-close",
+          "cna-instarem",
+          "nse-cas2",
+          "nasdaq-faq",
+          "fed-calendar",
+          "fx"
+        ]
+      },
+      {
+        "text": "All four exact REDL recent submission indexes were freshly checked this evening. Their latest indexed13F-HR originals remain filed16November for30September2026. The four rows preserve legal identities, exactCIKs/accessions and why studied. A disclosure-index comparison is completed; holdings-line comparison and archive/library work remain incomplete. No newer filing is not proof of no trade or current ownership.",
+        "kind": "fact",
+        "source_ids": [
+          "sec1541617",
+          "sec1709323",
+          "sec1647251",
+          "sec1697868"
+        ]
+      },
+      {
+        "text": "Coming-week calendars were freshly read: Korean preliminary balance of payments8December08KST/07SGT and Q3GNI9December08KST/07SGT; revised US productivity8December08:30EST/21:30SGT; FOMC9December14EST/10December03SGT followed by14:30EST/03:30SGT conference; NovemberCPI and real earnings10December08:30EST/21:30SGT. Friday11December FedWaller14EST and Cook14:15EST roll into Saturday12December03:00/03:15SGT. Future schedules are not releases or predicted outcomes. LondonGMT and NewYorkEST are independent.",
+        "kind": "fact",
+        "source_ids": [
+          "bok-calendar",
+          "bls-calendar",
+          "fed-calendar"
+        ]
+      },
+      {
+        "text": "Evening desk outcomes: Markets/World Watch/REDL are reviewed here; two existing cyber incidents receive dated follow-ups and the NSE production timetable has its own structured report. Morning Promotions & Cards and full Sunday outlook stand, with remaining access/terms gaps unchanged. Sunday military and Parliament reviews are not scheduled; no material conflict escalation is newly established in this bounded update. Completed-week owner UBER work is already complete; award qualification inputs remain incomplete without repeating the scan. No public private holdings, debate or trading instructions. Market-image attachment route remains unavailable, so original text and sector cards carry the report.",
+        "kind": "fact",
+        "source_ids": [
+          "morning",
+          "nse-cas2",
+          "cna-instarem",
+          "woolworths-faq"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: oversight and customer access can change the evidence burden without proving a loss or a shared cyber campaign.",
+        "transmission": "Service availability, remediation, customer retention and actual expenses require separate dated evidence before any revenue or cash conclusion.",
+        "confidence": "inference",
+        "alternatives": "Precautionary suspension can limit harm; an authority requiring assessment is not a completed finding, penalty or independent funds audit.",
+        "source_ids": [
+          "cna-instarem",
+          "monash"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: correct auction/session labels prevent false cross-period price comparisons.",
+        "transmission": "Separate continuous cash, auction matching, post-close and derivatives observations; compare like venue/session timestamps before assessing price discovery.",
+        "confidence": "inference",
+        "alternatives": "Published readiness may be amended, and a successful mock or extended access does not establish actual volume, liquidity or issuer earnings.",
+        "source_ids": [
+          "nse-cas2",
+          "nasdaq-faq"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: macro surprises can affect funding, currencies and asset valuations, but firm-level cash sensitivity needs evidence.",
+        "transmission": "Policy/inflation expectations may pass through hedges, refinancing and customer demand differently across markets.",
+        "confidence": "inference",
+        "alternatives": "Already priced expectations, revisions, different currencies, timing and company-specific news can offset or dominate.",
+        "source_ids": [
+          "fed-calendar",
+          "bls-calendar",
+          "fx"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Production and service evidence confirms a narrower operational picture",
+        "outcome": "Use verified phase-specific observations; retain unresolved financial exposure.",
+        "trigger": "Original implementation notices and dated restoration/scope evidence substantiate the announced stage.",
+        "invalidation": "Amended clocks, only mock observations, continued restrictions or new scope contradict the stage.",
+        "horizon": "7December venue implementation and next dated issuer/regulator update",
+        "source_ids": [
+          "nse-cas2",
+          "nasdaq-faq",
+          "cna-instarem",
+          "woolworths-faq"
+        ]
+      },
+      {
+        "name": "Economic transmission remains unproven",
+        "outcome": "Keep each of the five market lanes and eleven sector gaps explicit.",
+        "trigger": "No comparable baseline, loss/cost, funding or collected-cash evidence accompanies the announcements.",
+        "invalidation": "Original accounts and independent comparable market evidence establish material transmission.",
+        "horizon": "8–10December macro releases and next original issuer disclosures",
+        "source_ids": [
+          "bls-calendar",
+          "fed-calendar",
+          "nvda-index"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Nasdaq announced start6December21:00EST/7December10:00SGT: verify actual commencement and venue/session labels, not a new regular-cash open.",
+        "due_at": "2026-12-07T02:00:00Z",
+        "confirms": "Original operational notice and actual dated session evidence confirm the announced stage.",
+        "contradicts": "Delay, changed readiness conditions or unavailable broker/data access; do not infer equal liquidity.",
+        "source_ids": [
+          "nasdaq-faq"
+        ]
+      },
+      {
+        "signal": "7December NSE phase verification at09:00IST/11:30SGT: check amendments and distinguish15:30CTS,15:45matching completion and16:00post-close; this is a DEDL check, not the close.",
+        "due_at": "2026-12-07T03:30:00Z",
+        "confirms": "Original production timetable remains operative and the session report cites its exact auction cash_at;19:15SGT follows15:45IST by one hour.",
+        "contradicts": "Later amendment, halt or mismatched segment/phase; retain honest web-only outcome if no verified alert window.",
+        "source_ids": [
+          "nse-cas2",
+          "nse-faq"
+        ]
+      },
+      {
+        "signal": "8December08:00KST/07:00SGT Korean October balance of payments, preliminary; schedule subject to change.",
+        "due_at": "2026-12-07T23:00:00Z",
+        "confirms": "Original comparable external-account components and revisions support transmission.",
+        "contradicts": "An earlier month, industrial-loan balance or forecast substitutes for the release.",
+        "source_ids": [
+          "bok-calendar"
+        ]
+      },
+      {
+        "signal": "8December08:30EST/21:30SGT revised Q3 US Productivity and Costs.",
+        "due_at": "2026-12-08T13:30:00Z",
+        "confirms": "Reconciled output, hours and labour costs support the issuer interpretation.",
+        "contradicts": "Unrevised/forecast numbers or incompatible periods are presented as actuals.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "9December08:00KST/07:00SGT Korean Q3 gross national income, preliminary.",
+        "due_at": "2026-12-08T23:00:00Z",
+        "confirms": "Original real/nominal and income/output tables are compared correctly.",
+        "contradicts": "Prior GDP or a loan stock is substituted for the income release.",
+        "source_ids": [
+          "bok-calendar"
+        ]
+      },
+      {
+        "signal": "9December14:00EST/10December03:00SGT FOMC decision after8–9December meeting; press conference14:30EST/03:30SGT.",
+        "due_at": "2026-12-09T19:00:00Z",
+        "confirms": "Original decision/projections/wording establish the policy outcome.",
+        "contradicts": "Market pricing, rhetoric or another central bank’s decision is substituted.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "signal": "10December08:30EST/21:30SGT November US CPI and real earnings.",
+        "due_at": "2026-12-10T13:30:00Z",
+        "confirms": "Comparable original components substantiate inflation and income claims.",
+        "contradicts": "A forecast, nominal wage or isolated component substitutes for the full release.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "Next original Instarem restoration/scope and MAS follow-up; scheduled DEDL morning review, not a promised operator recovery deadline.",
+        "due_at": "2026-12-07T00:00:00Z",
+        "confirms": "Dated original service/regulator evidence establishes the stage.",
+        "contradicts": "Only a repost, earlier assurance or inaccessible status page.",
+        "source_ids": [
+          "cna-instarem"
+        ]
+      },
+      {
+        "signal": "11December14:00/14:15EST FedWaller/Cook events,12December03:00/03:15SGT: distinguish speaker comments from FOMC policy.",
+        "due_at": "2026-12-11T19:00:00Z",
+        "confirms": "Original remarks and correct Singapore rollover.",
+        "contradicts": "Calendar changes or commentary presented as an enacted decision.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-06T11:10:39Z"
+    },
+    "evening_brief": {
+      "date": "2026-12-06",
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Fresh NVIDIA index still shows the after-close NT10Q; no later quarterly filing is established. CSA separates exploited Juniper software from Serv-U conditions. Current full sector returns/volume, funded demand, HBM/memory, packaging, racks/networking and power/cooling deliveries remain incomplete. Next: original filing/remediation and delivered, collected cash; access expansion or patch urgency alone does not prove earnings.",
+          "source_ids": [
+            "nvda-index",
+            "nvda-notice",
+            "csa-juniper",
+            "csa-servu"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "Subscriber, advertising, network-capex, return and volume panels remain incomplete. CSA’s product notices are specific security evidence, not proof of a telecom operator incident or supplier orders. Next: named exposure, customer activity and collections; remediation themes need actual costs and revenue.",
+          "source_ids": [
+            "csa-juniper",
+            "csa-servu"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Current household financing, units, incentives and margins remain incomplete. Foreign retail rewards restrictions do not measure discretionary purchasing power. Next: compare actual local volumes, credit costs, cancellations and collections; weather, mix and unrelated earnings remain alternatives.",
+          "source_ids": [
+            "woolworths-faq",
+            "bls-calendar"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "Woolworths’6December page adds a specific digital-gift-card access distinction; Rewards restrictions remain. Affected count and economic costs are not established. Continuing shopping can limit disruption while confidentiality and phishing concerns remain. Next: original scope/restoration/cost evidence; database size is not victim count or loss.",
+          "source_ids": [
+            "woolworths-faq"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No synchronized current physical-flow, inventory, curve or realised-margin panel. Dated reference FX and exchange-market changes do not establish supply disruption or cash windfalls. Next: dated quantities, deliveries, hedges and issuer receipts; unrelated prices/costs may dominate.",
+          "source_ids": [
+            "fx"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "CNA’s fresh MAS response adds a cause/remediation assessment requirement for Nium; actual Instarem restoration and financial impact remain unverified. NSE’s published production phases are now distinguishable. Bank funding, credit quality, sector returns and measured fee/cost pass-through remain incomplete. Next: dated operating/regulator disclosures and comparable cash evidence, not an inferred loss or common attacker.",
+          "source_ids": [
+            "cna-instarem",
+            "nse-cas2"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "Monash’s fresh original page retains preliminary copied patient-data scope versus asserted clinical continuity. Jurisdiction, affected population, remediation/insurance costs and current sector valuations remain incomplete. Next: named scope and comparable accounts; normal appointments do not resolve confidentiality risk. No Singapore patient impact is inferred from regional presence.",
+          "source_ids": [
+            "monash"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Current funded orders, acceptance, delivery, capacity and cash panels remain incomplete. Exchange infrastructure readiness does not prove equipment sales or funded supplier backlog. Next: named contracts, milestones and operating collections; plans and ceilings are not cash.",
+          "source_ids": [
+            "nse-cas2",
+            "morning"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "Current shipments, inventories, utilisation, realised pricing and margins remain incomplete. Trading hours and lagged macro data do not establish physical demand. Next: original customer volumes and working-capital/cash evidence; mix and supply costs remain countercases.",
+          "source_ids": [
+            "nasdaq-faq",
+            "bok-calendar"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Trust-level occupancy, collected rents, refinancing, hedges and distribution cover remain incomplete. Wider trading access is not better asset cash yield or completed refinancing. Next: actual leases, maturities, covenant/hedge disclosures and comparable valuations.",
+          "source_ids": [
+            "europe-close",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "Funded grid connections, commissioning, tariffs, capex recovery and current margins remain incomplete. AI-power themes and market-access changes do not certify energised capacity or recovered costs. Next: actual connection dates, financing and regulatory cash recovery; project delay/overbuild remain alternatives.",
+          "source_ids": [
+            "nvda-index",
+            "morning"
+          ]
+        }
+      ],
+      "redl": [
+        {
+          "cik": "1541617",
+          "outcome": "Altimeter Capital Management, LP; exact CIK 0001541617. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001541617-26-000010. No newer 13F-HR/A in the reviewed recent index. Holdings-line comparison and archive/library work remain incomplete; filing lag is not current ownership and no new filing is not no trading. Study disclosed growth-business and capital-allocation exposures with cycle and survivorship limits.",
+          "source_ids": [
+            "sec1541617"
+          ]
+        },
+        {
+          "cik": "1709323",
+          "outcome": "Himalaya Capital Management LLC; exact CIK 0001709323. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0002043585-26-000030. No newer 13F-HR/A in the reviewed recent index. Holdings-line comparison and archive/library work remain incomplete; filing lag is not current ownership and no new filing is not no trading. Study long-duration business economics and capital allocation; inferred motives are not manager statements.",
+          "source_ids": [
+            "sec1709323"
+          ]
+        },
+        {
+          "cik": "1647251",
+          "outcome": "TCI Fund Management Ltd; exact CIK 0001647251. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001647251-26-000011. No newer 13F-HR/A in the reviewed recent index. Holdings-line comparison and archive/library work remain incomplete; filing lag is not current ownership and no new filing is not no trading. Study business cash generation and capital discipline with disclosure-lag and selection limits.",
+          "source_ids": [
+            "sec1647251"
+          ]
+        },
+        {
+          "cik": "1697868",
+          "outcome": "Valley Forge Capital Management, LP; exact CIK 0001697868. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001697868-26-000007. No newer 13F-HR/A in the reviewed recent index. Holdings-line comparison and archive/library work remain incomplete; filing lag is not current ownership and no new filing is not no trading. Study concentrated business durability while retaining failure/exit and survivorship limits.",
+          "source_ids": [
+            "sec1697868"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-nse-closing-auction-production-clock",
+    "title": "NSE’s published CAS2.0 timetable separates continuous cash, matching and post-close",
+    "summary": "A publicly linked primary FAQ, updated6November and applicable7December, resolves the previously unread production timetable. Eligible cash securities have auction matching through15:45IST and post-close15:50–16:00; continuous non-F&O cash still ends15:30. Later amendments and actual implementation need a next-session check. No mock result, completed trade or new scheduler is inferred.",
+    "channel": "markets",
+    "regions": [
+      "asia",
+      "singapore",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "material-update",
+    "published_at": "2026-12-06T11:10:39Z",
+    "updated_at": "2026-12-06T11:10:39Z",
+    "cutoff_at": "2026-12-06T11:10:39Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nse-faq",
+        "title": "Published FAQ index lists CAS2.0 applicable7December2026; undated check-time placeholder",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://www.nseindia.com/static/trade/continuous-markets-FAQs",
+        "published_at": "2026-12-06T11:06:46Z",
+        "accessed_at": "2026-12-06T11:06:46Z",
+        "type": "primary"
+      },
+      {
+        "id": "nse-cas2",
+        "title": "Version1 CAS2.0 FAQ, updated6November2026, applicable7December; pages4–5 production sessions and explicit diligence disclaimer",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://nsearchives.nseindia.com//web/mediaattachment/2026-11/FAQs_for_CM_and_FO_FOR_CAS_2.0_20261109152618.pdf",
+        "published_at": "2026-11-06",
+        "accessed_at": "2026-12-06T11:07:41Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "NSE’s publicly linked CAS2.0 FAQ is now readable: Version1 updated6November, applicable7December. Continuous cash trading ends15:30IST; eligible cash securities then use the closing auction, with order entry ending by15:40 and matching/confirmation through15:45. The post-close session is15:50–16:00IST. These are different phases, not a mock result. Non-F&O cash securities retain the15:30 continuous close; the document separately gives derivatives exceptions. The FAQ advises further diligence and references detailed circulars: a production schedule is now verified, while later amendments and actual implementation remain next-session checks.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-faq",
+          "nse-cas2"
+        ]
+      },
+      {
+        "text": "The NSE production-clock gap is narrowed by a primary published attachment, not an undocumented endpoint or the earlier mock table.15:45IST is18:15SGT and16:00IST is18:30SGT. A full cash-auction summary anchored to completed matching would target19:15SGT one hour later; a post-close summary must identify its different phase. The existing19:00 enclosing wake and release machinery remain unchanged; the next report must cite its precise verified cash_at and phase, and check for amendments rather than silently treating the old15:30 clock as all trading.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-cas2"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: correct auction/session labels prevent false cross-period price comparisons.",
+        "transmission": "Separate continuous cash, auction matching, post-close and derivatives observations; compare like venue/session timestamps before assessing price discovery.",
+        "confidence": "inference",
+        "alternatives": "Published readiness may be amended, and a successful mock or extended access does not establish actual volume, liquidity or issuer earnings.",
+        "source_ids": [
+          "nse-cas2"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Correct phase and actual implementation verified",
+        "outcome": "The next Asia close read can cite a production cash-auction clock and actual observations.",
+        "trigger": "No superseding amendment and original implementation evidence confirms the announced stage.",
+        "invalidation": "A changed clock, halt, inapplicable security or only mock evidence remains.",
+        "horizon": "7December before the next Asia close publication",
+        "source_ids": [
+          "nse-cas2",
+          "nse-faq"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "7December NSE phase verification at09:00IST/11:30SGT: check amendments and distinguish15:30CTS,15:45matching completion and16:00post-close; this is a DEDL check, not the close.",
+        "due_at": "2026-12-07T03:30:00Z",
+        "confirms": "Original production timetable remains operative and the session report cites its exact auction cash_at;19:15SGT follows15:45IST by one hour.",
+        "contradicts": "Later amendment, halt or mismatched segment/phase; retain honest web-only outcome if no verified alert window.",
+        "source_ids": [
+          "nse-cas2",
+          "nse-faq"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-06T11:10:39Z"
     }
   }
 ]
