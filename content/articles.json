@@ -93113,5 +93113,553 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-07-europe-close",
+    "title": "London close: German orders, fresh reference FX and the policy calendar",
+    "summary": "7 December London close, published 8 December in Singapore. Destatis’s October orders release separates a weak monthly reading from a firmer rolling measure excluding large projects; orders, turnover and issuer cash are distinct. ECB now carries 7 December reference FX. The BoE calendar separates lending statistics, regulatory evidence and the 17 December MPC publication. A certified final benchmark and complete European sector/volume panel remain unavailable; stale or conflicting close labels are excluded. All eleven sectors and five independent research lanes retain explicit gaps. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "europe"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-07T17:11:27Z",
+    "updated_at": "2026-12-07T17:11:27Z",
+    "cutoff_at": "2026-12-07T17:11:27Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "lse",
+        "title": "Original business-day calendar, no 7 December holiday/half-day listed; individual unscheduled events not comprehensively verified. Undated page uses actual check time as publication-field placeholder.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-12-07T17:08:04Z",
+        "accessed_at": "2026-12-07T17:08:04Z"
+      },
+      {
+        "id": "hours",
+        "title": "Official FAQ states normal 08:00–16:30 London trading hours; not proof of every auction execution. Undated page uses actual check time as publication-field placeholder.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing",
+        "type": "primary",
+        "published_at": "2026-12-07T17:08:04Z",
+        "accessed_at": "2026-12-07T17:08:04Z"
+      },
+      {
+        "id": "market-panel",
+        "title": "Official equity page returns navigation/disclaimer without a usable current final index/breadth/sector panel. Undated page uses actual check time as publication-field placeholder.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/market-data/equity?lang=en",
+        "type": "primary",
+        "published_at": "2026-12-07T17:08:04Z",
+        "accessed_at": "2026-12-07T17:08:04Z"
+      },
+      {
+        "id": "orders",
+        "title": "Original release423 of 7 December: October provisional real orders, revised September, large-order exclusions, rolling comparisons and separate real turnover; body retrieved HTTP200.",
+        "publisher": "Federal Statistical Office of Germany / Destatis",
+        "url": "https://www.destatis.de/EN/Press/2026/12/PE26_423_421.html",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T17:08:04Z"
+      },
+      {
+        "id": "fx",
+        "title": "Fresh XML now carries 7 December per-euro reference rates; earlier 4 December observations retain their own dates. Not executable London close prices.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T17:08:04Z"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "Original December meeting, press conference and statistical release schedule; not released outcomes. Undated page uses actual check time placeholder.",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "type": "primary",
+        "published_at": "2026-12-07T17:08:04Z",
+        "accessed_at": "2026-12-07T17:08:04Z"
+      },
+      {
+        "id": "bls-calendar",
+        "title": "Original December schedule last modified 9 November; Eastern times.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-07T17:08:04Z"
+      },
+      {
+        "id": "boe-events",
+        "title": "Official calendar for weeks7/14 December: separate MLAR release, committee evidence and 17 December MPC publication; schedules, not outcomes. Undated page uses actual check time placeholder.",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/events/upcoming-events",
+        "type": "primary",
+        "published_at": "2026-12-07T17:08:04Z",
+        "accessed_at": "2026-12-07T17:08:04Z"
+      },
+      {
+        "id": "diary",
+        "title": "Original financial diary:9 December interim announcement for six months ended 31 October; future dates subject to change. Undated page uses actual check time placeholder.",
+        "publisher": "Berkeley Group",
+        "url": "https://www.berkeleygroup.co.uk/investors/financial-diary",
+        "type": "primary",
+        "published_at": "2026-12-07T17:08:10Z",
+        "accessed_at": "2026-12-07T17:08:10Z"
+      },
+      {
+        "id": "tkms-release",
+        "title": "Original German-language FY2025/26 results, financial figures and outlook; summary translated by DEDL. Exact publication minute not certified. Retained original morning check time; not re-fetched for unchanged context.",
+        "publisher": "TKMS AG & Co. KGaA",
+        "url": "https://www.tkmsgroup.com/de/news/artikel/erfolgreichstes-geschaeftsjahr-fuer-tkms-auftragsbestand-umsatz-und-profitabilitaet-steigen-deutlich-weitere-profitabilitaetssteigerung-wird-erwartet",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T07:00:54Z"
+      },
+      {
+        "id": "bailey",
+        "title": "Original speech now readable; the earlier London placeholder remains valid at its own cutoff. Retained original 18:06 SGT evidence clock; no new check or price-causal claim.",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T10:06:09Z"
+      },
+      {
+        "id": "us-live",
+        "title": "Existing 2026-12-07-us-open; earlier cutoff/original evidence clocks apply. Publication is separate from Telegram acceptance.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-us-open/",
+        "type": "primary",
+        "published_at": "2026-12-07T13:08:01Z",
+        "accessed_at": "2026-12-07T17:08:10Z"
+      },
+      {
+        "id": "evening-live",
+        "title": "Existing 2026-12-07-evening-global-watch; earlier cutoff/original evidence clocks apply. Publication is separate from Telegram acceptance.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-evening-global-watch/",
+        "type": "primary",
+        "published_at": "2026-12-07T11:15:37Z",
+        "accessed_at": "2026-12-07T17:08:10Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Desk-local session date is Monday 7 December; this report is published 8 December in Singapore. The original LSE calendar and FAQ support normal 08:00–16:30 GMT cash hours, with no listed 7 December closure or half-day. Anchor close 00:30 SGT; guarded target 01:30 SGT, expiry 02:30 SGT. London is GMT and New York independently EST. The anchor verifies normal clock/calendar, not every final auction, halt, continental exception or unscheduled change.",
+        "kind": "fact",
+        "source_ids": [
+          "lse",
+          "hours"
+        ]
+      },
+      {
+        "text": "Destatis release423, published 7 December, reports October provisional real manufacturing orders down3.1% month on month after seasonal/calendar adjustment, or5.9% excluding large-scale orders. The August–October three-month comparison fell5.0%; excluding large orders it rose0.7%. September was revised to+4.9% from+4.4%. Domestic orders fell10.5% while foreign orders rose2.1%. October real turnover separately fell1.0% month on month. These are German reference-period aggregates, not December demand, cash receipts or company earnings.",
+        "kind": "fact",
+        "source_ids": [
+          "orders"
+        ]
+      },
+      {
+        "text": "ECB’s fresh XML now carries 7 December reference rates per euro: USD1.0865, GBP0.83670, SGD1.4051 and JPY174.31. The prior reports’4 December fixings remain accurate at their own check times. This advances the reference date; it is not an executable London closing quote, measured proprietary flow, a central-bank decision or a synchronized funding panel.",
+        "kind": "fact",
+        "source_ids": [
+          "fx"
+        ]
+      },
+      {
+        "text": "The official equity page did not expose a usable final 7 December FTSE/continental benchmark, breadth, turnover or full eleven-sector return panel. Discovery pages mix earlier intraday rows, Friday closes, incompatible timestamps and internally inconsistent regional signs. No such figure, foreign CFD or a current-date label is adopted as a certified final cash close. Aggregate risk appetite and sector leadership remain DATA INCOMPLETE.",
+        "kind": "fact",
+        "source_ids": [
+          "market-panel",
+          "hours"
+        ]
+      },
+      {
+        "text": "The BoE calendar lists 8 December 09:30 GMT /17:30 SGT Q3 Mortgage Lenders and Administrators statistics,9 December 10:00 GMT /18:00 SGT regulatory-sandbox committee evidence, and 17 December 12:00 GMT /20:00 SGT MPC summary/minutes. These are separate events. Earlier Bailey text and TKMS annual results retain their original observed clocks; a future infrastructure target, adjusted annual measure, backlog or customer advance is not today’s new revenue or collected recurring cash. Berkeley’s diary still dates its six-month interim announcement 9 December, subject to change; no new result or full Q&A is inferred.",
+        "kind": "fact",
+        "source_ids": [
+          "boe-events",
+          "bailey",
+          "tkms-release",
+          "diary"
+        ]
+      },
+      {
+        "text": "The Fed calendar still schedules 7 December 15:00 EST /8 December 04:00 SGT consumer credit, the8–9 December meeting and 9 December 14:00 EST /10 December 03:00 SGT decision, followed by 03:30 SGT press conference. BLS lists 8 December 08:30 EST /21:30 SGT productivity/cost revisions and 10 December at the same clock CPI/real earnings. These remain future outcomes at this cutoff. New York’s 7 December cash session is still underway; the earlier US pre-open report is not a final US close or current intraday quote panel.",
+        "kind": "fact",
+        "source_ids": [
+          "fed-calendar",
+          "bls-calendar",
+          "us-live"
+        ]
+      },
+      {
+        "text": "US, Singapore, global ex-US/ex-Singapore, direct listed REIT/property trusts and funds/ETF remain five independent DATA INCOMPLETE lanes. Current whole-universe valuations, funding and issuer-cash comparisons are incomplete. No completed core-screen pass, conviction score, verified current private holdings/risk inputs, action label, target range or trade is established. Market image unavailable: no safe guarded attachment route is established.",
+        "kind": "fact",
+        "source_ids": [
+          "market-panel",
+          "fx"
+        ]
+      },
+      {
+        "text": "CanonicalIssue083, the existing evening/Asia close and all prior accepted keys are reused. USpre-open key us/2026-12-07/open remains pending after its original 21:30:02 SGT UNKNOWN acceptance; no accepted message ID/time was observed. The reservation is retained, without rerun, resend, key/revision change, manual Telegram or a repeated blocked channel read. This independent London-close product has its own existing guard/key.",
+        "kind": "fact",
+        "source_ids": [
+          "us-live",
+          "evening-live"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: a weak monthly orders print can alter industrial demand assumptions, with composition and timing important.",
+        "transmission": "Compare broad and ex-large-order rolling measures, actual backlog conversion, realized margins and cash before extrapolating to a named supplier.",
+        "confidence": "inference",
+        "alternatives": "Large projects, booking timing, revisions and geography can produce different monthly/rolling signals. Positive ex-large-order rolling growth and foreign orders qualify a simple collapse narrative; no unique equity-price cause is established.",
+        "source_ids": [
+          "orders"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: currency and future policy can affect issuer translation and financing.",
+        "transmission": "Check actual currency exposures, hedges, maturities, pricing and cash collections after the relevant release.",
+        "confidence": "inference",
+        "alternatives": "Local costs, hedges, geographic mix and already-priced expectations can offset a reference-rate move. A fixing is not an executable funding quote; scheduled policy is not an outcome.",
+        "source_ids": [
+          "fx",
+          "boe-events",
+          "fed-calendar"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: company order books and regulatory infrastructure plans require operating tests.",
+        "transmission": "Require funded delivery, customer acceptance, recurring economics and collected cash, keeping adjusted/statutory and advance-payment distinctions.",
+        "confidence": "inference",
+        "alternatives": "Execution, capex, margin mix, financing, legal adoption or customer timing can prevent the projected benefit. Backlog, annual advances and future tokenisation targets are not proof of current issuer returns.",
+        "source_ids": [
+          "tkms-release",
+          "bailey",
+          "diary"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Operating evidence corroborates a demand change",
+        "outcome": "A narrower company/sector research assessment improves.",
+        "trigger": "Later original orders, volumes, margins and cash consistently corroborate the proposed transmission.",
+        "invalidation": "Revisions, large projects, foreign demand or cash conversion contradict the initial inference.",
+        "horizon": "Next original industrial/issuer updates after 7 December",
+        "source_ids": [
+          "orders",
+          "tkms-release"
+        ]
+      },
+      {
+        "name": "Comparable market evidence remains missing",
+        "outcome": "Retain explicit market/sector gaps despite available economic data.",
+        "trigger": "Only stale, intraday or inconsistent closing labels remain available.",
+        "invalidation": "Dated final comparable benchmark, breadth, turnover and sector inputs resolve the gaps.",
+        "horizon": "Next existing market review with proper local session dates",
+        "source_ids": [
+          "market-panel",
+          "hours"
+        ]
+      },
+      {
+        "name": "Future policy/results change financing assumptions",
+        "outcome": "Reassess issuer exposure after actual outcomes, rather than from a calendar.",
+        "trigger": "Original policy/credit/results releases and reconciliations substantiate a change.",
+        "invalidation": "Only an expected decision, an event date or unreconciled adjusted guidance supports it.",
+        "horizon": "8–10 December releases and 17 December BoE publication",
+        "source_ids": [
+          "fed-calendar",
+          "bls-calendar",
+          "boe-events",
+          "diary"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "8 December 01:30 SGT London-close guarded target; expiry 02:30 SGT. Verify exact live marker and actual acceptance, not deployment alone.",
+        "due_at": "2026-12-07T17:30:00Z",
+        "confirms": "Original released components, revisions, definitions and actual issuer exposure corroborate the interpretation.",
+        "contradicts": "A forecast, scheduled event, unmatched period or unverified quote is treated as the outcome or a unique price cause.",
+        "source_ids": [
+          "lse",
+          "hours"
+        ]
+      },
+      {
+        "signal": "7 December 15:00 EST /8 December 04:00 SGT consumer credit.",
+        "due_at": "2026-12-07T20:00:00Z",
+        "confirms": "Original released components, revisions, definitions and actual issuer exposure corroborate the interpretation.",
+        "contradicts": "A forecast, scheduled event, unmatched period or unverified quote is treated as the outcome or a unique price cause.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "signal": "8 December 09:30 GMT /17:30 SGT Q3 Mortgage Lenders and Administrators statistics.",
+        "due_at": "2026-12-08T09:30:00Z",
+        "confirms": "Original released components, revisions, definitions and actual issuer exposure corroborate the interpretation.",
+        "contradicts": "A forecast, scheduled event, unmatched period or unverified quote is treated as the outcome or a unique price cause.",
+        "source_ids": [
+          "boe-events"
+        ]
+      },
+      {
+        "signal": "8 December 08:30 EST /21:30 SGT Q3 productivity and labour-cost revisions.",
+        "due_at": "2026-12-08T13:30:00Z",
+        "confirms": "Original released components, revisions, definitions and actual issuer exposure corroborate the interpretation.",
+        "contradicts": "A forecast, scheduled event, unmatched period or unverified quote is treated as the outcome or a unique price cause.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "9 December 10:00 GMT /18:00 SGT committee evidence on regulatory sandboxes; not an MPC decision.",
+        "due_at": "2026-12-09T10:00:00Z",
+        "confirms": "Original released components, revisions, definitions and actual issuer exposure corroborate the interpretation.",
+        "contradicts": "A forecast, scheduled event, unmatched period or unverified quote is treated as the outcome or a unique price cause.",
+        "source_ids": [
+          "boe-events"
+        ]
+      },
+      {
+        "signal": "9 December 14:00 EST /10 December 03:00 SGT FOMC decision, press conference 03:30 SGT.",
+        "due_at": "2026-12-09T19:00:00Z",
+        "confirms": "Original released components, revisions, definitions and actual issuer exposure corroborate the interpretation.",
+        "contradicts": "A forecast, scheduled event, unmatched period or unverified quote is treated as the outcome or a unique price cause.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "signal": "10 December 08:30 EST /21:30 SGT CPI and real earnings.",
+        "due_at": "2026-12-10T13:30:00Z",
+        "confirms": "Original released components, revisions, definitions and actual issuer exposure corroborate the interpretation.",
+        "contradicts": "A forecast, scheduled event, unmatched period or unverified quote is treated as the outcome or a unique price cause.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "17 December 12:00 GMT /20:00 SGT BoE MPC summary and minutes.",
+        "due_at": "2026-12-17T12:00:00Z",
+        "confirms": "Original released components, revisions, definitions and actual issuer exposure corroborate the interpretation.",
+        "contradicts": "A forecast, scheduled event, unmatched period or unverified quote is treated as the outcome or a unique price cause.",
+        "source_ids": [
+          "boe-events"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-07T17:11:27Z"
+    },
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-12-07",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "London Stock Exchange normal GMT cash anchor; continental/individual exceptions and final auction executions not comprehensively verified.",
+          "status": "verified-session",
+          "source_ids": [
+            "lse",
+            "hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "European aggregate closing risk appetite DATA INCOMPLETE.",
+        "indicators": "Official calendar/clock, new German orders/turnover and fresh ECB reference FX; no certified final benchmark, synchronized breadth/turnover/volatility/credit or eleven-sector return panel.",
+        "source_ids": [
+          "lse",
+          "hours",
+          "orders",
+          "fx",
+          "market-panel"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Earlier verified US reporting/control and extended-hours context retains its pre-open cutoff; no complete current European software/hardware orders, returns, volume or cash panel.",
+          "implication": "A foreign issuer or access change does not certify European technology demand or earnings.",
+          "watchpoint": "Verify actual customer spending, HBM/memory, foundry/packaging, racks/network, power/grid/cooling, delivery and collected cash.",
+          "source_ids": [
+            "us-live",
+            "market-panel"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No synchronized European subscriber, advertising, pricing, capex, margin and cash panel.",
+          "implication": "Infrastructure policy and overseas narratives are conditional context.",
+          "watchpoint": "Require original demand, pricing, capital spending and cash data.",
+          "source_ids": [
+            "market-panel",
+            "bailey"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "German aggregate orders add a dated demand signal; no complete issuer units, price/mix, financing, costs or sector returns.",
+          "implication": "A reference-month manufacturing aggregate is not a current retail or auto profit result.",
+          "watchpoint": "Check company-specific demand, inventory, financing and cash conversion.",
+          "source_ids": [
+            "orders",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No complete comparable volumes, mix, input costs, inventory and collections panel.",
+          "implication": "A defensive label or exchange-rate fixing is not pricing power.",
+          "watchpoint": "Verify underlying volumes, realized margins and collected cash.",
+          "source_ids": [
+            "market-panel",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No synchronized London-close realized fuel prices, quantities, inventories, issuer margins and cash panel.",
+          "implication": "Industrial demand or geopolitical narratives do not quantify an energy issuer’s receipts.",
+          "watchpoint": "Require original flows, contracts, pricing, funding and actual cash.",
+          "source_ids": [
+            "orders",
+            "market-panel"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "BoE calendar distinguishes lending statistics, committee evidence and the later MPC publication; current bank credit/funding and returns remain incomplete.",
+          "implication": "A scheduled regulatory event is not enacted economics or a measured credit outcome.",
+          "watchpoint": "Check original credit/funding, capital requirements, execution and recurring receipts.",
+          "source_ids": [
+            "boe-events",
+            "bailey",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No complete current trials, regulatory decisions, reimbursement, utilization, costs and cash panel.",
+          "implication": "Industrial aggregates and broad risk narratives cannot establish a health-care issuer event.",
+          "watchpoint": "Require original issuer/regulator outcomes and comparable financial evidence.",
+          "source_ids": [
+            "market-panel",
+            "boe-events"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "October orders and separate turnover are now available; the monthly and rolling ex-large-order measures differ. Earlier TKMS context remains dated, not new cash evidence.",
+          "implication": "Project timing and advance payments can separate bookings from delivered revenue and recurring cash.",
+          "watchpoint": "Verify funded backlog conversion, delivery, margins, capex and collections.",
+          "source_ids": [
+            "orders",
+            "tkms-release"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No complete issuer quantities, inventories, realized prices, costs and cash panel.",
+          "implication": "One country’s order mix cannot establish a European supplier contract or sector return.",
+          "watchpoint": "Require named exposure, actual volumes, costs and collected cash.",
+          "source_ids": [
+            "orders",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Berkeley’s 9 December interim date is confirmed in its diary; new accounts, direct REIT rents, occupancy, refinancing and distributions remain incomplete.",
+          "implication": "An announcement date and policy expectations are not current property cash flows.",
+          "watchpoint": "Read original results when released; check leases, maturities, hedges and distribution coverage.",
+          "source_ids": [
+            "diary",
+            "boe-events",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No complete funded grid capex, commissioning, tariff recovery, load and operating-cash panel.",
+          "implication": "AI or manufacturing demand does not prove energized capacity or regulated returns.",
+          "watchpoint": "Verify contracted load, connections, capex funding, regulation and recovered cash.",
+          "source_ids": [
+            "us-live",
+            "orders",
+            "boe-events"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "us",
+          "scenario": "European industrial demand, reference FX and future policy are context while the US cash session remains underway; no final US close inferred.",
+          "trigger": "Original named issuer/customer exposure, demand, funding, delivery and collected cash confirm a material channel.",
+          "invalidation": "Different customers, geography, currency, project timing, costs or funding breaks the inference.",
+          "source_ids": [
+            "orders",
+            "fx",
+            "fed-calendar",
+            "us-live"
+          ]
+        },
+        {
+          "market": "asia",
+          "scenario": "German orders and currency conditions can transmit through identified exporters and supply chains.",
+          "trigger": "Original named issuer/customer exposure, demand, funding, delivery and collected cash confirm a material channel.",
+          "invalidation": "Different customers, geography, currency, project timing, costs or funding breaks the inference.",
+          "source_ids": [
+            "orders",
+            "fx",
+            "tkms-release"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Local financing, industrial/logistics and infrastructure exposure needs named counterparties and actual receipts; earlier accepted evening/local reports retain their own cutoffs.",
+          "trigger": "Original named issuer/customer exposure, demand, funding, delivery and collected cash confirm a material channel.",
+          "invalidation": "Different customers, geography, currency, project timing, costs or funding breaks the inference.",
+          "source_ids": [
+            "orders",
+            "fx",
+            "bailey",
+            "evening-live"
+          ]
+        }
+      ]
+    }
   }
 ]

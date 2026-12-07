@@ -1,0 +1,181 @@
+{
+  "checkpoint": "8December2026 01:00SGT /7December Londonclose",
+  "expected_main_sha": "c6a57e91e6d1f78c246b47e54edab0d4f230e537",
+  "cutoff_at": "2026-12-07T17:11:27Z",
+  "report": "2026-12-07-europe-close",
+  "delivery_key": "europe/2026-12-07/close",
+  "target_at": "2026-12-07T17:30:00Z",
+  "expiry_at": "2026-12-07T18:30:00Z",
+  "status": "Reviewed draft; accepted commit, Pages and Telegram receipt not yet confirmed",
+  "calendar": {
+    "london": "GMT UTC+0",
+    "new_york": "EST UTC-5",
+    "session_date": "2026-12-07",
+    "normal_cash_close": "16:30GMT /8December00:30SGT",
+    "sources": [
+      {
+        "id": "lse",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "checked_at": "2026-12-07T17:08:04Z",
+        "status": 200,
+        "final_url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days"
+      },
+      {
+        "id": "hours",
+        "url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing",
+        "checked_at": "2026-12-07T17:08:04Z",
+        "status": 200,
+        "final_url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing"
+      }
+    ],
+    "limits": "Normal London anchor; individual auctions, halts, unscheduled and continental exceptions incomplete"
+  },
+  "source_health": [
+    {
+      "id": "lse",
+      "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+      "checked_at": "2026-12-07T17:08:04Z",
+      "status": 200,
+      "final_url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days"
+    },
+    {
+      "id": "hours",
+      "url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing",
+      "checked_at": "2026-12-07T17:08:04Z",
+      "status": 200,
+      "final_url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing"
+    },
+    {
+      "id": "market-panel",
+      "url": "https://www.londonstockexchange.com/en/market-data/equity?lang=en",
+      "checked_at": "2026-12-07T17:08:04Z",
+      "status": 200,
+      "final_url": "https://www.londonstockexchange.com/en/market-data/equity?lang=en"
+    },
+    {
+      "id": "orders",
+      "url": "https://www.destatis.de/EN/Press/2026/12/PE26_423_421.html",
+      "checked_at": "2026-12-07T17:08:04Z",
+      "status": 200,
+      "final_url": "https://www.destatis.de/EN/Press/2026/12/PE26_423_421.html"
+    },
+    {
+      "id": "fx",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "checked_at": "2026-12-07T17:08:04Z",
+      "status": 200,
+      "final_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+    },
+    {
+      "id": "fed-calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "checked_at": "2026-12-07T17:08:04Z",
+      "status": 200,
+      "final_url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+    },
+    {
+      "id": "bls-calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "checked_at": "2026-12-07T17:08:04Z",
+      "status": 200,
+      "final_url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+    },
+    {
+      "id": "boe-events",
+      "url": "https://www.bankofengland.co.uk/events/upcoming-events",
+      "checked_at": "2026-12-07T17:08:04Z",
+      "status": 200,
+      "final_url": "https://www.bankofengland.co.uk/events/upcoming-events"
+    },
+    {
+      "id": "diary",
+      "url": "https://www.berkeleygroup.co.uk/investors/financial-diary",
+      "checked_at": "2026-12-07T17:08:10Z",
+      "status": 200,
+      "final_url": "https://www.berkeleygroup.co.uk/investors/financial-diary"
+    },
+    {
+      "id": "us-live",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-us-open/",
+      "checked_at": "2026-12-07T17:08:10Z",
+      "status": 200,
+      "final_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-us-open/"
+    },
+    {
+      "id": "evening-live",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-evening-global-watch/",
+      "checked_at": "2026-12-07T17:08:10Z",
+      "status": 200,
+      "final_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-evening-global-watch/"
+    }
+  ],
+  "retained_originals": [
+    {
+      "id": "tkms-release",
+      "accessed_at": "2026-12-07T07:00:54Z",
+      "url": "https://www.tkmsgroup.com/de/news/artikel/erfolgreichstes-geschaeftsjahr-fuer-tkms-auftragsbestand-umsatz-und-profitabilitaet-steigen-deutlich-weitere-profitabilitaetssteigerung-wird-erwartet"
+    },
+    {
+      "id": "bailey",
+      "accessed_at": "2026-12-07T10:06:09Z",
+      "url": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg"
+    }
+  ],
+  "quote_quality": {
+    "final_panel": "DATA INCOMPLETE",
+    "official_reader": "Navigation/disclaimer without usable final values",
+    "discovery": "Earlier intraday/vendor rows, old-date closes, incompatible timestamps and a closing-card header/body with opposite German signs were not promoted as certified final prices. No numerical discovery quote adopted."
+  },
+  "canonical": {
+    "issue": 83,
+    "path": "issues/2026/12/07/",
+    "key": "83:2026-12-07:2026-12-07-v1",
+    "receipt": 185,
+    "next": "8December08:00daily not due at this checkpoint"
+  },
+  "receipt_reconciliation": {
+    "us_key": "us/2026-12-07/open",
+    "status": "UNKNOWN unchanged",
+    "run": 47827520852,
+    "job": 146657859673,
+    "logged_at": "2026-12-07T13:30:02.1596598Z",
+    "message_id": null,
+    "accepted_at": null,
+    "pending_commit": "a588c940f1471b419fe664c82232007005de7aff",
+    "action": "Pending retained. No repeat channel access after403, no resend/rerun/key change/manualpost/approval takeover.",
+    "last_maintenance_run": 47831660363,
+    "maintenance_session_job": 146672136177,
+    "maintenance_outcome": "No eligible new market session reports; no Telegram message sent."
+  },
+  "accepted_reuse": "Daily185,Londonopen186,SGclose187,evening188,Asiaclose189,Asiaopen184 and Issue064/restoration accepted receipts; never resend",
+  "intervening_audit": "All7December Asia/SG/London opens,SG/Asia closes,evening and USopen web report exist. US acceptance remains unconfirmed; Londonclose is only new key. No8Decemberdaily/evening or USpostclose is due yet. No historical observations reconstructed.",
+  "expired_keys": [
+    "asia/2026-11-27/open",
+    "asia/2026-11-27/close",
+    "singapore/2026-11-27/open",
+    "singapore/2026-11-27/close",
+    "europe/2026-11-27/open"
+  ],
+  "owner_and_desk_status": "Five research lanes DATAINCOMPLETE. No verified current holdings/risk inputs or portfolio labels/trades.8Decemberdaily Parliamentary/cyber/card work stays morning branch; Military next9December,conflict week0/5. WeeklyUBER/USAspending completed-week gaps retained; no duplicate scan or public private debate.",
+  "heatmap": "Outside existing USpre/post research window; unchanged14untestable checks/sevencompletedUSdates/zeroobservations. Do not recheck, append, increment or send a paragraph here.",
+  "next_action": "Validate coherent batch against pinned main; re-read/deduplicate, publish exact checked connector tree/commit/nonforced expected ref. Verify Pages/exact marker and actual guarded acceptance after01:30SGT, before02:30expiry. KeepUSpending reservation. Next independent USclose target8December06:00SGT; recurrence/schedule unchanged.",
+  "validation": {
+    "tests": "53/53 pass",
+    "build": "83 preserved canonical editions,268 reviewed reports",
+    "links": "387pages internal anchors/public artifact pass",
+    "history": "Published history preserved against pinned main",
+    "daily_dry_run": "Issue083/revision unchanged; no daily send",
+    "context_editorial": "Current coverage read; only Londonclose new, full11sectors/fiveindependentgaps/alternatives/scenarios/dates/spillovers/imagegap",
+    "diff": "git diff --check pass",
+    "selector": "Only europe/2026-12-07/close",
+    "immutable": "267prior report objects,83canonicaleditions/index/cards/USheatmapevaluation unchanged"
+  },
+  "factual_privacy_review": {
+    "reviewed_at": "2026-12-07T17:12:33Z",
+    "facts": "Londonregularcalendar/16:30GMT target verified fromoriginal/en paths; independentLondonGMT/NewYorkEST; date7Decemberlocalversus8DecemberSingapore. GermanprovisionalOctoberorders, revisedSeptember anddifferentmonthly/rolling/large-order bases checked againstoriginalbody; turnovernotorders/cash. ECB7DecemberXML values checked; referencefixnotexecutableclose. BoEschedules andUSprospectiveclock arithmetic checked; no timetable treatedasoutcome. Stale/conflictingmarketdiscoveryexcluded; no certifiedfinalbenchmarkclaimed. TKMS/Baileyoriginalclocksretained, no refetchclaim. USpending andnoacceptedID verified fromoriginalstoppedjob/refs; no non-deliveryinference orretry.",
+    "privacy": "Onlypublicissuer/statistical/calendar evidence andpublic-safe deliverymetadata. No credentials/chatIDs/privateholdings/methods/scores/unpublisheddebate/personaldetails/tacticalcontent ortrades."
+  },
+  "live_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-europe-close/",
+  "marker": "<meta name=\"dedl-session-report\" content=\"0d0b3779bff2fc8b04d30633a30251a74e1d91824448a47ec213e43ce31a4db1\">",
+  "validated_live_sha256": "2baffc95928593d658b8e01cabc73bba8ba723e57136d52eb2ed077e1543cd88"
+}
