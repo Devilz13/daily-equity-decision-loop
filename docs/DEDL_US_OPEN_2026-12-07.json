@@ -6,7 +6,7 @@
   "delivery_key": "us/2026-12-07/open",
   "target_at": "2026-12-07T13:30:00Z",
   "cash_open_expiry": "2026-12-07T14:30:00Z",
-  "status": "reviewed draft; accepted commit/Pages/Telegram not yet confirmed",
+  "status": "Published and exact live report verified; Telegram acceptance UNKNOWN. Pending reservation retained; no resend.",
   "calendar": {
     "source": {
       "id": "nyse",
@@ -201,7 +201,7 @@
     "Current sources do not establish legal allegations, shared cyber attacker, quantified loss, unique market causation or completed forecast outcomes"
   ],
   "owner_duties": "Morning/19:00desk outcomes retained; Military next9December, Parliament next8December; conflict week0/5; private weeklyUBER and completed-weekUSAspending qualification gaps unchanged; no optional rescan or public private debate.",
-  "next_action": "Validate exact coherent batch against expected main, re-read/deduplicate, publish atomic connector tree/commit/nonforced ref. Verify Pages and exact live marker, wait existing guard until21:30SGT, then record actual acceptance key+ID+time without retry. Subsequent existing Londonclose target8December01:30SGT and USclose06:00SGT; no new scheduler.",
+  "next_action": "Retain published report and pending key. At next existing checkpoint reconcile only changed accepted refs/original receipt evidence; do not resend uncertain request. Continue independent due London/US close products within their existing clocks. Report this blocker again only if it changes. Existing recurrence stays enabled and schedule unchanged.",
   "validation": {
     "tests": "53/53 pass",
     "build": "83 preserved canonical editions, 267 reviewed reports",
@@ -221,5 +221,42 @@
   },
   "live_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-us-open/",
   "marker": "<meta name=\"dedl-session-report\" content=\"1d311bd654d27c12a1ac0e9c8eae31279b1ba337df90ddb832aff273abdd0962\">",
-  "validated_live_sha256": "b7c55599bf2850188a785f64db76d97488b99788697fe52a3ee8b4ffdf4fc741"
+  "validated_live_sha256": "b7c55599bf2850188a785f64db76d97488b99788697fe52a3ee8b4ffdf4fc741",
+  "publication": {
+    "main_sha": "a588c940f1471b419fe664c82232007005de7aff",
+    "tree_sha": "da99c35823c66f20160277e468216204001d6416",
+    "workflow_run": 47827520852,
+    "deploy_job": 146657584815,
+    "deployment_status": "completed/success",
+    "live_checked_at": "2026-12-07T13:10:42.737460Z",
+    "live_http_status": 200,
+    "live_sha256": "b7c55599bf2850188a785f64db76d97488b99788697fe52a3ee8b4ffdf4fc741",
+    "marker_verified": true,
+    "daily_delivery": "Issue/revision unchanged; no Telegram message sent"
+  },
+  "delivery": {
+    "key": "us/2026-12-07/open",
+    "session_job": 146657859673,
+    "job_status": "completed/failure",
+    "status": "UNKNOWN",
+    "logged_at": "2026-12-07T13:30:02.1596598Z",
+    "message_id": null,
+    "acceptance_time": null,
+    "evidence": "Original job says Telegram acceptance UNKNOWN; reservation retained. No accepted receipt ref observed.",
+    "pending_ref": "refs/tags/dedl-session-telegram/v1/us/2026-12-07/open/pending",
+    "pending_commit": "a588c940f1471b419fe664c82232007005de7aff",
+    "public_channel_check": {
+      "url": "https://t.me/s/DEDLMarketBrief",
+      "checked_at": "2026-12-07T13:30:45.533610Z",
+      "result": "HTTP403 after public-reader inaccessible; no later request or alternate route"
+    },
+    "cause": "Transport/response acceptance unconfirmed; no cause inferred from generic catch path",
+    "retry": "None. Do not rerun, change key/revision, clear reservation, use manual Telegram or take over an approval."
+  },
+  "maintenance": {
+    "base_sha": "a588c940f1471b419fe664c82232007005de7aff",
+    "purpose": "Record changed UNKNOWN acceptance without sending",
+    "validation": "53/53 tests, daily dry run, build,386page links/public artifact, editorial/context/history/diff checks pass; selector empty; all reports/issues/cards/evaluation unchanged",
+    "privacy": "Only public report/key/commit/jobs and masked generic error outcome; no chat IDs, credentials or private details."
+  }
 }
