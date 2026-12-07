@@ -86489,7 +86489,7 @@
     ],
     "format": "material-update",
     "published_at": "2026-12-05T00:10:14Z",
-    "updated_at": "2026-12-06T11:10:39Z",
+    "updated_at": "2026-12-07T11:15:37Z",
     "cutoff_at": "2026-12-05T00:10:14Z",
     "status": "published",
     "sources": [
@@ -86519,6 +86519,15 @@
         "published_at": "2026-12-06",
         "accessed_at": "2026-12-06T11:06:52Z",
         "type": "primary"
+      },
+      {
+        "id": "woolworths-7dec",
+        "title": "Operator page explicitly updated 7 December; exact update minute unavailable",
+        "publisher": "Woolworths Group",
+        "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T11:06:37Z"
       }
     ],
     "claims": [
@@ -86594,6 +86603,14 @@
         "source_ids": [
           "woolworths-6dec"
         ]
+      },
+      {
+        "at": "2026-12-07T11:15:37Z",
+        "reason": "Dated 7 December operator update; preserve original incident, cutoff and prior access history.",
+        "change": "Bank for Christmas redemption is now available, while relocking, balance management and other Rewards functions remain restricted. A sample claimed to concern customers has appeared online; the operator explicitly says it is unverified and under priority investigation. No sample was accessed or reproduced. These attributed updates are not full restoration, an independently confirmed leak count or forensic certification.",
+        "source_ids": [
+          "woolworths-7dec"
+        ]
       }
     ],
     "review": {
@@ -86601,7 +86618,7 @@
       "privacy_checked": true,
       "public_safe": true,
       "strategic_only": true,
-      "reviewed_at": "2026-12-06T11:10:39Z"
+      "reviewed_at": "2026-12-07T11:15:37Z"
     }
   },
   {
@@ -91181,6 +91198,1358 @@
           ]
         }
       ]
+    }
+  },
+  {
+    "id": "2026-12-07-evening-global-watch",
+    "title": "Evening global watch: India’s auction clock, Singapore retail and distinct cyber recovery tests",
+    "summary": "Monday evening: India’s reported closing benchmarks rose, while full regional breadth and sector returns remain incomplete. NSE confirms CAS 2.0 is live; completed auction matching sets a distinct 19:15 SGT Asia-close target. Singapore’s October retail release is now public. Woolworths adds partial rewards recovery and an unverified sample claim; iChange and Instarem remain distinct. CSA warns about retired Apache Submarine. All eleven sectors and four exact REDL filers are checked. Korea/Japan releases, US productivity, FOMC and CPI are dated watchpoints. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "global",
+      "singapore",
+      "asia",
+      "us",
+      "europe"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "evening-brief",
+    "published_at": "2026-12-07T11:15:37Z",
+    "updated_at": "2026-12-07T11:15:37Z",
+    "cutoff_at": "2026-12-07T11:15:37Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nse-cas2",
+        "title": "CAS 2.0 Version 1 production phases, pages 4–5; applicable 7 December",
+        "publisher": "NSE",
+        "url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-11/FAQs_for_CM_and_FO_FOR_CAS_2.0_20261109152618.pdf",
+        "type": "primary",
+        "published_at": "2026-11-06",
+        "accessed_at": "2026-12-07T11:06:30Z"
+      },
+      {
+        "id": "nse-live",
+        "title": "CMTR77754: 3 December go-live notice; Saturday mock table is distinct",
+        "publisher": "NSE",
+        "url": "https://nsearchives.nseindia.com/content/circulars/CMTR77754.pdf",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-07T11:06:30Z"
+      },
+      {
+        "id": "nse-holiday",
+        "title": "Official 2026 cash-market holidays; no 7 December closure",
+        "publisher": "NSE",
+        "url": "https://nsearchives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "type": "primary",
+        "published_at": "2025-12-12",
+        "accessed_at": "2026-12-07T11:06:30Z"
+      },
+      {
+        "id": "jpx-calendar",
+        "title": "Official holiday calendar; individual halts not comprehensively checked (undated: publication field uses actual check time)",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
+        "type": "primary",
+        "published_at": "2026-12-07T11:06:30Z",
+        "accessed_at": "2026-12-07T11:06:30Z"
+      },
+      {
+        "id": "fx",
+        "title": "XML still carries 4 December reference fix; not executable prices",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-07T11:06:30Z"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "December official events; dates are schedules, not released results (undated: publication field uses actual check time)",
+        "publisher": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "type": "primary",
+        "published_at": "2026-12-07T11:06:30Z",
+        "accessed_at": "2026-12-07T11:06:30Z"
+      },
+      {
+        "id": "bls-calendar",
+        "title": "December release calendar, updated 9 November; Eastern times",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-07T11:06:30Z"
+      },
+      {
+        "id": "bok-calendar",
+        "title": "December release schedule; Korean local times, publication day unavailable (undated: publication field uses actual check time)",
+        "publisher": "Bank of Korea",
+        "url": "https://www.bok.or.kr/eng/stats/statsPublictSchdul/listCldr.do?date=2026-12&menuNo=400359",
+        "type": "primary",
+        "published_at": "2026-12-07T11:06:30Z",
+        "accessed_at": "2026-12-07T11:06:30Z"
+      },
+      {
+        "id": "nvda-index",
+        "title": "Exact CIK 1045810 recent index; no new quarterly accounts inferred",
+        "publisher": "NVIDIA via SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-07T11:06:34Z"
+      },
+      {
+        "id": "woolworths",
+        "title": "Operator page explicitly updated 7 December; exact update minute unavailable",
+        "publisher": "Woolworths Group",
+        "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T11:06:37Z"
+      },
+      {
+        "id": "india-close",
+        "title": "Reported 7 December closing benchmarks; updated 16:11 IST; not official auction execution data",
+        "publisher": "Moneycontrol",
+        "url": "https://www.moneycontrol.com/news/business/markets/taking-stock-markets-extend-gains-nifty-above-25-900-sensex-rises-681-points-14097881.html",
+        "type": "secondary",
+        "published_at": "2026-12-07T10:41:00Z",
+        "accessed_at": "2026-12-07T11:06:38Z"
+      },
+      {
+        "id": "sec1541617",
+        "title": "Altimeter Capital Management, LP original recent submission index; disclosure comparison only",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-07T11:06:34Z"
+      },
+      {
+        "id": "sec1709323",
+        "title": "Himalaya Capital Management LLC original recent submission index; disclosure comparison only",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-07T11:06:34Z"
+      },
+      {
+        "id": "sec1647251",
+        "title": "TCI Fund Management Ltd original recent submission index; disclosure comparison only",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-07T11:06:36Z"
+      },
+      {
+        "id": "sec1697868",
+        "title": "Valley Forge Capital Management, LP original recent submission index; disclosure comparison only",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-07T11:06:36Z"
+      },
+      {
+        "id": "csa-submarine",
+        "title": "7 December alert AL2026-176: unsupported Apache Submarine; no verified local victim",
+        "publisher": "Cyber Security Agency of Singapore",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-176/",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T11:08:29Z"
+      },
+      {
+        "id": "apache-attic",
+        "title": "Submarine retired May 2024; Attic is an archive, not a supported replacement",
+        "publisher": "Apache Software Foundation",
+        "url": "https://attic.apache.org/projects/submarine.html",
+        "type": "primary",
+        "published_at": "2026-12-07T11:08:29Z",
+        "accessed_at": "2026-12-07T11:08:29Z"
+      },
+      {
+        "id": "intraco-pdf",
+        "title": "Original 6 December issuer announcement; event 4 December and partial restoration as of announcement, not a current all-clear",
+        "publisher": "Intraco Limited via SGXNet",
+        "url": "https://links.sgx.com/FileOpen/Intraco%20Cyber%20Incident%20SGX%20Announcement%2006122026%20.ashx?App=Announcement&FileID=914568",
+        "type": "primary",
+        "published_at": "2026-12-06",
+        "accessed_at": "2026-12-07T11:09:12Z"
+      },
+      {
+        "id": "retail",
+        "title": "October 2026 release embargoed 7 December 13:00 SGT. Public web-reader original reviewed before direct HTTP 403. accessed_at is review completion; exact reader retrieval second unavailable. Direct request 11:08:29Z returned 403 and was not retried.",
+        "publisher": "Singapore Department of Statistics",
+        "url": "https://www.singstat.gov.sg/files/1cb9bae2-6c84-4d98-b86f-aa6e2c728bf6.pdf",
+        "type": "primary",
+        "published_at": "2026-12-07T05:00:00Z",
+        "accessed_at": "2026-12-07T11:15:37Z"
+      },
+      {
+        "id": "nvda-notice",
+        "title": "Original Form 12b-25 / NT 10-Q, accession 0001045810-26-000095, read via direct public HTTP 200; period ended 25 October 2026. Issuer statements are not SEC verification.",
+        "publisher": "NVIDIA Corporation via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "type": "primary",
+        "published_at": "2026-12-04T21:45:13Z",
+        "accessed_at": "2026-12-04T21:58:17Z"
+      },
+      {
+        "id": "sgx-close-live",
+        "title": "Accepted Singapore close report, cutoff 18:09 SGT, message 187; original source clocks remain there",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-singapore-close/",
+        "type": "primary",
+        "published_at": "2026-12-07T10:09:00Z",
+        "accessed_at": "2026-12-07T11:06:38Z"
+      },
+      {
+        "id": "daily-live",
+        "title": "Canonical Issue 083; accepted message 185, reused without resend",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/07/",
+        "type": "primary",
+        "published_at": "2026-12-07T00:25:04Z",
+        "accessed_at": "2026-12-07T11:06:38Z"
+      },
+      {
+        "id": "cna-instarem",
+        "title": "CNA original direct responses; published5December20:11SGT, updated6December11:35SGT with MAS response",
+        "publisher": "CNA / Mediacorp",
+        "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746",
+        "type": "secondary",
+        "published_at": "2026-12-06T03:35:00Z",
+        "accessed_at": "2026-12-07T11:06:38Z"
+      },
+      {
+        "id": "monash",
+        "title": "Original4December incident statement, preliminary scope and attributed operating-continuity statements",
+        "publisher": "Monash IVF Group",
+        "url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-07T11:06:37Z"
+      },
+      {
+        "id": "esri-gdp",
+        "title": "Official national-accounts schedule;8December08:50JST second preliminaryQ3 GDP and FY2025annual estimates; publication-day unavailable, actual check-time placeholder; retained morning original evidence clock, not re-fetched in evening",
+        "publisher": "Cabinet Office of Japan / ESRI",
+        "url": "https://www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html",
+        "published_at": "2026-12-06T23:02:49Z",
+        "accessed_at": "2026-12-06T23:02:49Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "All five independent lanes—US, Singapore, global ex-US/ex-Singapore, direct REIT/property trusts, and funds/ETFs—remain DATA INCOMPLETE. A foreign closing benchmark, sector theme or disclosure check is not a completed core screen. No verified current private holdings and risk inputs support portfolio action labels, target ranges or trades. Market image unavailable: no safe guarded attachment route is established.",
+        "kind": "fact",
+        "source_ids": [
+          "daily-live",
+          "sgx-close-live"
+        ]
+      },
+      {
+        "text": "NSE’s 3 December notice explicitly makes CAS 2.0 LIVE from 7 December. The production FAQ distinguishes 15:30 IST continuous cash end, auction order entry through 15:40 and matching/confirmation through 15:45; post-close runs 15:50–16:00. Non-F&O cash remains distinct. This report anchors to completed auction matching/confirmation at 15:45 IST /18:15 SGT: target 19:15, expiry 20:15 SGT. The Saturday mock table is not production evidence; actual per-security executions and comprehensive later amendments were not verified. The detailed CMTR77355 attachment returned 404; regional coverage remains partial.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-cas2",
+          "nse-live",
+          "nse-holiday"
+        ]
+      },
+      {
+        "text": "Moneycontrol’s 7 December 16:11 IST closing report gives Nifty 50 at 25,921.20, up 222.30 points (0.87%), and Sensex at 84,478.13, up 681.19 (0.81%). These are attributed Indian benchmark observations, not primary auction execution files, measured investor flows, whole-Asia breadth or an eleven-sector return panel.",
+        "kind": "fact",
+        "source_ids": [
+          "india-close"
+        ]
+      },
+      {
+        "text": "Singapore’s October release was embargoed until 7 December 13:00 SGT: nominal retail sales rose 1.5% year on year and 1.6% seasonally adjusted month on month; F&B sales rose 0.8% year on year. Petrol-station value growth was mainly higher prices. Reference month, announcement day, nominal sales, volume and issuer profit remain distinct. Original public-reader text was reviewed before direct access returned 403; the denial was not retried or bypassed.",
+        "kind": "fact",
+        "source_ids": [
+          "retail"
+        ]
+      },
+      {
+        "text": "Woolworths’ explicitly dated 7 December update says Bank for Christmas redemption is now possible, while balance management, relocking and other Rewards functions remain restricted. The company says a sample claimed to concern customers was published online but remains unverified. This is a dated follow-up to the existing incident, not a new confirmed leak count or forensic certification; no sample is accessed or reproduced.",
+        "kind": "fact",
+        "source_ids": [
+          "woolworths"
+        ]
+      },
+      {
+        "text": "CSA’s 7 December Apache Submarine warning concerns unsupported software. ASF’s original retirement page confirms the project retired in May 2024; Apache Attic is an archive, not a maintained replacement. No local victim, attributed attack or sector benefit is verified. Intraco’s iChange filing and the earlier Instarem/Nium report concern distinct operators; full card restoration is not established at this cutoff.",
+        "kind": "fact",
+        "source_ids": [
+          "csa-submarine",
+          "apache-attic",
+          "intraco-pdf",
+          "cna-instarem"
+        ]
+      },
+      {
+        "text": "Fresh ECB XML still carries 4 December per-euro reference rates: USD 1.0801, GBP 0.83413, SGD 1.4002 and JPY 173.95. These are dated fixings, not current executable FX. NVIDIA’s exact CIK index still lists the 4 December NT 10-Q; original notice/body time and 25 October period remain unchanged. No new quarterly filing, completed remediation, restatement or price cause is inferred.",
+        "kind": "fact",
+        "source_ids": [
+          "fx",
+          "nvda-index",
+          "nvda-notice"
+        ]
+      },
+      {
+        "text": "This is the distinct 7 December evening product with actual cutoff 2026-12-07T11:15:37Z. Canonical Issue 083 is already accepted as message 185; London open 186 and Singapore close 187 are reused without resend. No current final SGX value is adopted from inconsistent vendor percentages or earlier timestamped panels. Monday military review was completed in the daily branch; next review 9 December. Parliament next 8 December; conflict week 7–13 December remains 0/5 and no all-clear is inferred. Existing Promotions & Cards, private owner work and weekly contract-lead gaps retain their evidence clocks. No optional rescan precedes the due release.",
+        "kind": "fact",
+        "source_ids": [
+          "daily-live",
+          "sgx-close-live"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: market structure can change how closing prices form.",
+        "transmission": "Eligible NSE cash securities now have distinct auction matching and confirmation phases; verify actual results separately from timetable.",
+        "confidence": "inference",
+        "alternatives": "Benchmark gains may reflect earnings, positioning or valuation; an auction launch alone does not identify the cause or create institutional direction.",
+        "source_ids": [
+          "nse-cas2",
+          "nse-live",
+          "india-close"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: service interruption and recovery can change operational costs and customer behaviour.",
+        "transmission": "Test issuer-specific restoration, remediation, reconciliation and collected cash; Singapore exposure must be identified directly.",
+        "confidence": "inference",
+        "alternatives": "Containment, unaffected services, mix or timing can limit costs. Independent incidents and a claimed sample do not establish a shared attacker or sector earnings.",
+        "source_ids": [
+          "intraco-pdf",
+          "woolworths",
+          "csa-submarine"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: upcoming macro releases can change discount-rate and demand assumptions.",
+        "transmission": "Compare actual revisions and policy wording to prior assumptions and issuer exposure.",
+        "confidence": "inference",
+        "alternatives": "Currency, funding, geography, pricing and company execution can offset an aggregate signal; calendars are not outcomes.",
+        "source_ids": [
+          "fed-calendar",
+          "bls-calendar",
+          "bok-calendar",
+          "esri-gdp"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Evidence improves",
+        "outcome": "A narrower issuer or market conclusion becomes supportable.",
+        "trigger": "Dated original results, cash or restoration evidence corroborates the proposed transmission.",
+        "invalidation": "Only publicity, a schedule or an unverified claim supports it.",
+        "horizon": "Next original disclosure and existing scheduled checkpoint",
+        "source_ids": [
+          "intraco-pdf",
+          "fed-calendar"
+        ]
+      },
+      {
+        "name": "Aggregate signal remains incomplete",
+        "outcome": "Retain explicit research gaps and independent statuses.",
+        "trigger": "Comparable final breadth, volume, sector and operating evidence remains missing.",
+        "invalidation": "Consistent dated inputs establish the missing coverage.",
+        "horizon": "Next scheduled market review with desk-local session dates",
+        "source_ids": [
+          "nse-cas2",
+          "fx"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "8 December 08:00 KST /07:00 SGT: Korea October preliminary balance of payments.",
+        "due_at": "2026-12-07T23:00:00Z",
+        "confirms": "Read the dated original outcome, definitions and revisions before changing the conclusion.",
+        "contradicts": "A scheduled event, partial service recovery or unrelated price move is treated as a confirmed result.",
+        "source_ids": [
+          "bok-calendar"
+        ]
+      },
+      {
+        "signal": "8 December 08:50 JST /07:50 SGT: Japan Q3 second preliminary GDP; distinguish revisions and real versus nominal measures.",
+        "due_at": "2026-12-07T23:50:00Z",
+        "confirms": "Read the dated original outcome, definitions and revisions before changing the conclusion.",
+        "contradicts": "A scheduled event, partial service recovery or unrelated price move is treated as a confirmed result.",
+        "source_ids": [
+          "esri-gdp"
+        ]
+      },
+      {
+        "signal": "8 December 08:30 EST /21:30 SGT: Q3 US productivity and labour-cost revisions.",
+        "due_at": "2026-12-08T13:30:00Z",
+        "confirms": "Read the dated original outcome, definitions and revisions before changing the conclusion.",
+        "contradicts": "A scheduled event, partial service recovery or unrelated price move is treated as a confirmed result.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "9 December 08:00 KST /07:00 SGT: Korea Q3 preliminary gross national income.",
+        "due_at": "2026-12-08T23:00:00Z",
+        "confirms": "Read the dated original outcome, definitions and revisions before changing the conclusion.",
+        "contradicts": "A scheduled event, partial service recovery or unrelated price move is treated as a confirmed result.",
+        "source_ids": [
+          "bok-calendar"
+        ]
+      },
+      {
+        "signal": "9 December 14:00 EST /10 December 03:00 SGT: FOMC decision, with press conference at 03:30 SGT.",
+        "due_at": "2026-12-09T19:00:00Z",
+        "confirms": "Read the dated original outcome, definitions and revisions before changing the conclusion.",
+        "contradicts": "A scheduled event, partial service recovery or unrelated price move is treated as a confirmed result.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "signal": "10 December 08:30 EST /21:30 SGT: November CPI and real earnings.",
+        "due_at": "2026-12-10T13:30:00Z",
+        "confirms": "Read the dated original outcome, definitions and revisions before changing the conclusion.",
+        "contradicts": "A scheduled event, partial service recovery or unrelated price move is treated as a confirmed result.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "11 December 14:00 and 14:15 EST /12 December 03:00 and 03:15 SGT: Waller and Cook scheduled remarks.",
+        "due_at": "2026-12-11T19:00:00Z",
+        "confirms": "Read the dated original outcome, definitions and revisions before changing the conclusion.",
+        "contradicts": "A scheduled event, partial service recovery or unrelated price move is treated as a confirmed result.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-07T11:15:37Z"
+    },
+    "evening_brief": {
+      "date": "2026-12-07",
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "NVIDIA’s exact recent index still shows the 4 December NT 10-Q; no newer quarterly accounts established. HBM/memory, foundry/packaging, racks/network, power and cooling delivery/cash remain unverified. CSA adds an unsupported-software warning, not an AI revenue signal. Next: Require original filing, delivered orders, customer acceptance and collected cash.",
+          "source_ids": [
+            "nvda-index",
+            "nvda-notice",
+            "csa-submarine"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No synchronized subscriber, advertising, capex, pricing and operating-cash panel was obtained. Cyber incident reports do not establish telecom/media sector returns. Next: Check original demand, pricing, funding and cash metrics.",
+          "source_ids": [
+            "nse-cas2",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Singapore October nominal retail grew 1.5% year on year; seasonally adjusted monthly growth was 1.6%. This is a lagged aggregate, not current issuer profit or a December spending measure. Next: Separate units, price/mix, margins and household financing.",
+          "source_ids": [
+            "retail"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "Woolworths’ 7 December operator update changes rewards redemption access while retaining restrictions; its claimed sample remains unverified. No sector-wide earnings effect or Singapore customer impact follows. Next: Verify restoration scope, incurred costs and cash, not a defensive label.",
+          "source_ids": [
+            "woolworths"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "Singapore’s petrol-station sales value increase is principally price-driven in the original release; it is not evidence of a matching fuel-volume or margin gain. Current oil/gas flows and sector returns remain incomplete. Next: Check volumes, realized prices, input costs and collected receipts.",
+          "source_ids": [
+            "retail",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Intraco’s original 6 December announcement concerns iChange and a 4 December shutdown; partial recovery is distinct from full card restoration. Instarem/Nium is a separate incident. Whole-sector funding, credit and price panels remain incomplete. Next: Require dated service status, reconciliation, costs and original financial disclosures.",
+          "source_ids": [
+            "intraco-pdf",
+            "cna-instarem"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "Monash’s earlier preliminary scope and attributed treatment continuity remain distinct. No new comprehensive patient, capacity, cost or sector-return panel was obtained; Singapore implications are conditional. Next: Check original affected scope and operational/cash outcomes; preserve patient privacy.",
+          "source_ids": [
+            "monash",
+            "sgx-close-live"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Singapore’s earlier accepted report establishes specific listings and corporate context, not regional factory orders, robotics contracts or backlog conversion. No full current sector panel. Next: Verify funded orders, delivery, acceptance, margins and receipts.",
+          "source_ids": [
+            "sgx-close-live",
+            "nse-cas2"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No synchronized quantities, inventories, realized commodity prices, costs and cash panel; AI and infrastructure themes do not establish supplier contracts. Next: Require actual issuer exposure and comparable volume/cash evidence.",
+          "source_ids": [
+            "nvda-index",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct REIT/property-trust rent, occupancy, refinancing and distribution coverage are incomplete. Lagged reference FX and upcoming policy decisions cannot substitute for current property cash flows. Next: Check leases, maturities, hedges and distribution coverage.",
+          "source_ids": [
+            "fx",
+            "fed-calendar"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "Grid commissioning, funded capex, tariffs, cost recovery and cash coverage remain incomplete. AI demand cannot certify energized capacity or regulated returns. Next: Verify connections, project acceptance, regulation and recovered cash.",
+          "source_ids": [
+            "nvda-index",
+            "fed-calendar"
+          ]
+        }
+      ],
+      "redl": [
+        {
+          "cik": "1541617",
+          "outcome": "Altimeter Capital Management, LP; exact CIK 0001541617. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001541617-26-000010. No newer 13F-HR/A in the reviewed recent index. Holdings-line comparison and archive/library work remain incomplete; filing lag is not current ownership and no new filing is not no trading. Study disclosed growth-business and capital-allocation exposures with cycle and survivorship limits.",
+          "source_ids": [
+            "sec1541617"
+          ]
+        },
+        {
+          "cik": "1709323",
+          "outcome": "Himalaya Capital Management LLC; exact CIK 0001709323. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0002043585-26-000030. No newer 13F-HR/A in the reviewed recent index. Holdings-line comparison and archive/library work remain incomplete; filing lag is not current ownership and no new filing is not no trading. Study long-duration business economics and capital allocation; inferred motives are not manager statements.",
+          "source_ids": [
+            "sec1709323"
+          ]
+        },
+        {
+          "cik": "1647251",
+          "outcome": "TCI Fund Management Ltd; exact CIK 0001647251. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001647251-26-000011. No newer 13F-HR/A in the reviewed recent index. Holdings-line comparison and archive/library work remain incomplete; filing lag is not current ownership and no new filing is not no trading. Study business cash generation and capital discipline with disclosure-lag and selection limits.",
+          "source_ids": [
+            "sec1647251"
+          ]
+        },
+        {
+          "cik": "1697868",
+          "outcome": "Valley Forge Capital Management, LP; exact CIK 0001697868. Latest indexed 13F-HR filed 2026-11-16, holdings as of 2026-09-30, accession 0001697868-26-000007. No newer 13F-HR/A in the reviewed recent index. Holdings-line comparison and archive/library work remain incomplete; filing lag is not current ownership and no new filing is not no trading. Study concentrated business durability while retaining failure/exit and survivorship limits.",
+          "source_ids": [
+            "sec1697868"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-07-asia-close",
+    "title": "Asia close: reported Indian gains after the live auction transition",
+    "summary": "7 December regional close: Moneycontrol reports Nifty 50 +0.87% and Sensex +0.81%; this is narrow Indian benchmark evidence, not a whole-Asia breadth or sector signal. NSE’s production CAS 2.0 timetable and 3 December go-live notice support the completed matching/confirmation anchor at 18:15 SGT, targeting 19:15 SGT. Actual auction executions and full regional coverage remain incomplete. Singapore retail and distinct cyber recovery updates provide operating context. All eleven sectors and five independent research lanes retain explicit gaps. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "global",
+      "singapore",
+      "asia",
+      "us",
+      "europe"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-07T11:15:37Z",
+    "updated_at": "2026-12-07T11:15:37Z",
+    "cutoff_at": "2026-12-07T11:15:37Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nse-cas2",
+        "title": "CAS 2.0 Version 1 production phases, pages 4–5; applicable 7 December",
+        "publisher": "NSE",
+        "url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-11/FAQs_for_CM_and_FO_FOR_CAS_2.0_20261109152618.pdf",
+        "type": "primary",
+        "published_at": "2026-11-06",
+        "accessed_at": "2026-12-07T11:06:30Z"
+      },
+      {
+        "id": "nse-live",
+        "title": "CMTR77754: 3 December go-live notice; Saturday mock table is distinct",
+        "publisher": "NSE",
+        "url": "https://nsearchives.nseindia.com/content/circulars/CMTR77754.pdf",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-07T11:06:30Z"
+      },
+      {
+        "id": "nse-holiday",
+        "title": "Official 2026 cash-market holidays; no 7 December closure",
+        "publisher": "NSE",
+        "url": "https://nsearchives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "type": "primary",
+        "published_at": "2025-12-12",
+        "accessed_at": "2026-12-07T11:06:30Z"
+      },
+      {
+        "id": "jpx-calendar",
+        "title": "Official holiday calendar; individual halts not comprehensively checked (undated: publication field uses actual check time)",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
+        "type": "primary",
+        "published_at": "2026-12-07T11:06:30Z",
+        "accessed_at": "2026-12-07T11:06:30Z"
+      },
+      {
+        "id": "fx",
+        "title": "XML still carries 4 December reference fix; not executable prices",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-07T11:06:30Z"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "December official events; dates are schedules, not released results (undated: publication field uses actual check time)",
+        "publisher": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "type": "primary",
+        "published_at": "2026-12-07T11:06:30Z",
+        "accessed_at": "2026-12-07T11:06:30Z"
+      },
+      {
+        "id": "bls-calendar",
+        "title": "December release calendar, updated 9 November; Eastern times",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-07T11:06:30Z"
+      },
+      {
+        "id": "bok-calendar",
+        "title": "December release schedule; Korean local times, publication day unavailable (undated: publication field uses actual check time)",
+        "publisher": "Bank of Korea",
+        "url": "https://www.bok.or.kr/eng/stats/statsPublictSchdul/listCldr.do?date=2026-12&menuNo=400359",
+        "type": "primary",
+        "published_at": "2026-12-07T11:06:30Z",
+        "accessed_at": "2026-12-07T11:06:30Z"
+      },
+      {
+        "id": "nvda-index",
+        "title": "Exact CIK 1045810 recent index; no new quarterly accounts inferred",
+        "publisher": "NVIDIA via SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-07T11:06:34Z"
+      },
+      {
+        "id": "woolworths",
+        "title": "Operator page explicitly updated 7 December; exact update minute unavailable",
+        "publisher": "Woolworths Group",
+        "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T11:06:37Z"
+      },
+      {
+        "id": "india-close",
+        "title": "Reported 7 December closing benchmarks; updated 16:11 IST; not official auction execution data",
+        "publisher": "Moneycontrol",
+        "url": "https://www.moneycontrol.com/news/business/markets/taking-stock-markets-extend-gains-nifty-above-25-900-sensex-rises-681-points-14097881.html",
+        "type": "secondary",
+        "published_at": "2026-12-07T10:41:00Z",
+        "accessed_at": "2026-12-07T11:06:38Z"
+      },
+      {
+        "id": "sec1541617",
+        "title": "Altimeter Capital Management, LP original recent submission index; disclosure comparison only",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-07T11:06:34Z"
+      },
+      {
+        "id": "sec1709323",
+        "title": "Himalaya Capital Management LLC original recent submission index; disclosure comparison only",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-07T11:06:34Z"
+      },
+      {
+        "id": "sec1647251",
+        "title": "TCI Fund Management Ltd original recent submission index; disclosure comparison only",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-07T11:06:36Z"
+      },
+      {
+        "id": "sec1697868",
+        "title": "Valley Forge Capital Management, LP original recent submission index; disclosure comparison only",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-07T11:06:36Z"
+      },
+      {
+        "id": "csa-submarine",
+        "title": "7 December alert AL2026-176: unsupported Apache Submarine; no verified local victim",
+        "publisher": "Cyber Security Agency of Singapore",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-176/",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T11:08:29Z"
+      },
+      {
+        "id": "apache-attic",
+        "title": "Submarine retired May 2024; Attic is an archive, not a supported replacement",
+        "publisher": "Apache Software Foundation",
+        "url": "https://attic.apache.org/projects/submarine.html",
+        "type": "primary",
+        "published_at": "2026-12-07T11:08:29Z",
+        "accessed_at": "2026-12-07T11:08:29Z"
+      },
+      {
+        "id": "intraco-pdf",
+        "title": "Original 6 December issuer announcement; event 4 December and partial restoration as of announcement, not a current all-clear",
+        "publisher": "Intraco Limited via SGXNet",
+        "url": "https://links.sgx.com/FileOpen/Intraco%20Cyber%20Incident%20SGX%20Announcement%2006122026%20.ashx?App=Announcement&FileID=914568",
+        "type": "primary",
+        "published_at": "2026-12-06",
+        "accessed_at": "2026-12-07T11:09:12Z"
+      },
+      {
+        "id": "retail",
+        "title": "October 2026 release embargoed 7 December 13:00 SGT. Public web-reader original reviewed before direct HTTP 403. accessed_at is review completion; exact reader retrieval second unavailable. Direct request 11:08:29Z returned 403 and was not retried.",
+        "publisher": "Singapore Department of Statistics",
+        "url": "https://www.singstat.gov.sg/files/1cb9bae2-6c84-4d98-b86f-aa6e2c728bf6.pdf",
+        "type": "primary",
+        "published_at": "2026-12-07T05:00:00Z",
+        "accessed_at": "2026-12-07T11:15:37Z"
+      },
+      {
+        "id": "nvda-notice",
+        "title": "Original Form 12b-25 / NT 10-Q, accession 0001045810-26-000095, read via direct public HTTP 200; period ended 25 October 2026. Issuer statements are not SEC verification.",
+        "publisher": "NVIDIA Corporation via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "type": "primary",
+        "published_at": "2026-12-04T21:45:13Z",
+        "accessed_at": "2026-12-04T21:58:17Z"
+      },
+      {
+        "id": "sgx-close-live",
+        "title": "Accepted Singapore close report, cutoff 18:09 SGT, message 187; original source clocks remain there",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-singapore-close/",
+        "type": "primary",
+        "published_at": "2026-12-07T10:09:00Z",
+        "accessed_at": "2026-12-07T11:06:38Z"
+      },
+      {
+        "id": "daily-live",
+        "title": "Canonical Issue 083; accepted message 185, reused without resend",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/07/",
+        "type": "primary",
+        "published_at": "2026-12-07T00:25:04Z",
+        "accessed_at": "2026-12-07T11:06:38Z"
+      },
+      {
+        "id": "cna-instarem",
+        "title": "CNA original direct responses; published5December20:11SGT, updated6December11:35SGT with MAS response",
+        "publisher": "CNA / Mediacorp",
+        "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746",
+        "type": "secondary",
+        "published_at": "2026-12-06T03:35:00Z",
+        "accessed_at": "2026-12-07T11:06:38Z"
+      },
+      {
+        "id": "monash",
+        "title": "Original4December incident statement, preliminary scope and attributed operating-continuity statements",
+        "publisher": "Monash IVF Group",
+        "url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-07T11:06:37Z"
+      },
+      {
+        "id": "esri-gdp",
+        "title": "Official national-accounts schedule;8December08:50JST second preliminaryQ3 GDP and FY2025annual estimates; publication-day unavailable, actual check-time placeholder; retained morning original evidence clock, not re-fetched in evening",
+        "publisher": "Cabinet Office of Japan / ESRI",
+        "url": "https://www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html",
+        "published_at": "2026-12-06T23:02:49Z",
+        "accessed_at": "2026-12-06T23:02:49Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "All five independent lanes—US, Singapore, global ex-US/ex-Singapore, direct REIT/property trusts, and funds/ETFs—remain DATA INCOMPLETE. A foreign closing benchmark, sector theme or disclosure check is not a completed core screen. No verified current private holdings and risk inputs support portfolio action labels, target ranges or trades. Market image unavailable: no safe guarded attachment route is established.",
+        "kind": "fact",
+        "source_ids": [
+          "daily-live",
+          "sgx-close-live"
+        ]
+      },
+      {
+        "text": "NSE’s 3 December notice explicitly makes CAS 2.0 LIVE from 7 December. The production FAQ distinguishes 15:30 IST continuous cash end, auction order entry through 15:40 and matching/confirmation through 15:45; post-close runs 15:50–16:00. Non-F&O cash remains distinct. This report anchors to completed auction matching/confirmation at 15:45 IST /18:15 SGT: target 19:15, expiry 20:15 SGT. The Saturday mock table is not production evidence; actual per-security executions and comprehensive later amendments were not verified. The detailed CMTR77355 attachment returned 404; regional coverage remains partial.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-cas2",
+          "nse-live",
+          "nse-holiday"
+        ]
+      },
+      {
+        "text": "Moneycontrol’s 7 December 16:11 IST closing report gives Nifty 50 at 25,921.20, up 222.30 points (0.87%), and Sensex at 84,478.13, up 681.19 (0.81%). These are attributed Indian benchmark observations, not primary auction execution files, measured investor flows, whole-Asia breadth or an eleven-sector return panel.",
+        "kind": "fact",
+        "source_ids": [
+          "india-close"
+        ]
+      },
+      {
+        "text": "Singapore’s October release was embargoed until 7 December 13:00 SGT: nominal retail sales rose 1.5% year on year and 1.6% seasonally adjusted month on month; F&B sales rose 0.8% year on year. Petrol-station value growth was mainly higher prices. Reference month, announcement day, nominal sales, volume and issuer profit remain distinct. Original public-reader text was reviewed before direct access returned 403; the denial was not retried or bypassed.",
+        "kind": "fact",
+        "source_ids": [
+          "retail"
+        ]
+      },
+      {
+        "text": "Woolworths’ explicitly dated 7 December update says Bank for Christmas redemption is now possible, while balance management, relocking and other Rewards functions remain restricted. The company says a sample claimed to concern customers was published online but remains unverified. This is a dated follow-up to the existing incident, not a new confirmed leak count or forensic certification; no sample is accessed or reproduced.",
+        "kind": "fact",
+        "source_ids": [
+          "woolworths"
+        ]
+      },
+      {
+        "text": "CSA’s 7 December Apache Submarine warning concerns unsupported software. ASF’s original retirement page confirms the project retired in May 2024; Apache Attic is an archive, not a maintained replacement. No local victim, attributed attack or sector benefit is verified. Intraco’s iChange filing and the earlier Instarem/Nium report concern distinct operators; full card restoration is not established at this cutoff.",
+        "kind": "fact",
+        "source_ids": [
+          "csa-submarine",
+          "apache-attic",
+          "intraco-pdf",
+          "cna-instarem"
+        ]
+      },
+      {
+        "text": "Fresh ECB XML still carries 4 December per-euro reference rates: USD 1.0801, GBP 0.83413, SGD 1.4002 and JPY 173.95. These are dated fixings, not current executable FX. NVIDIA’s exact CIK index still lists the 4 December NT 10-Q; original notice/body time and 25 October period remain unchanged. No new quarterly filing, completed remediation, restatement or price cause is inferred.",
+        "kind": "fact",
+        "source_ids": [
+          "fx",
+          "nvda-index",
+          "nvda-notice"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: market structure can change how closing prices form.",
+        "transmission": "Eligible NSE cash securities now have distinct auction matching and confirmation phases; verify actual results separately from timetable.",
+        "confidence": "inference",
+        "alternatives": "Benchmark gains may reflect earnings, positioning or valuation; an auction launch alone does not identify the cause or create institutional direction.",
+        "source_ids": [
+          "nse-cas2",
+          "nse-live",
+          "india-close"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: service interruption and recovery can change operational costs and customer behaviour.",
+        "transmission": "Test issuer-specific restoration, remediation, reconciliation and collected cash; Singapore exposure must be identified directly.",
+        "confidence": "inference",
+        "alternatives": "Containment, unaffected services, mix or timing can limit costs. Independent incidents and a claimed sample do not establish a shared attacker or sector earnings.",
+        "source_ids": [
+          "intraco-pdf",
+          "woolworths",
+          "csa-submarine"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: upcoming macro releases can change discount-rate and demand assumptions.",
+        "transmission": "Compare actual revisions and policy wording to prior assumptions and issuer exposure.",
+        "confidence": "inference",
+        "alternatives": "Currency, funding, geography, pricing and company execution can offset an aggregate signal; calendars are not outcomes.",
+        "source_ids": [
+          "fed-calendar",
+          "bls-calendar",
+          "bok-calendar",
+          "esri-gdp"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Evidence improves",
+        "outcome": "A narrower issuer or market conclusion becomes supportable.",
+        "trigger": "Dated original results, cash or restoration evidence corroborates the proposed transmission.",
+        "invalidation": "Only publicity, a schedule or an unverified claim supports it.",
+        "horizon": "Next original disclosure and existing scheduled checkpoint",
+        "source_ids": [
+          "intraco-pdf",
+          "fed-calendar"
+        ]
+      },
+      {
+        "name": "Aggregate signal remains incomplete",
+        "outcome": "Retain explicit research gaps and independent statuses.",
+        "trigger": "Comparable final breadth, volume, sector and operating evidence remains missing.",
+        "invalidation": "Consistent dated inputs establish the missing coverage.",
+        "horizon": "Next scheduled market review with desk-local session dates",
+        "source_ids": [
+          "nse-cas2",
+          "fx"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "8 December 08:00 KST /07:00 SGT: Korea October preliminary balance of payments.",
+        "due_at": "2026-12-07T23:00:00Z",
+        "confirms": "Read the dated original outcome, definitions and revisions before changing the conclusion.",
+        "contradicts": "A scheduled event, partial service recovery or unrelated price move is treated as a confirmed result.",
+        "source_ids": [
+          "bok-calendar"
+        ]
+      },
+      {
+        "signal": "8 December 08:50 JST /07:50 SGT: Japan Q3 second preliminary GDP; distinguish revisions and real versus nominal measures.",
+        "due_at": "2026-12-07T23:50:00Z",
+        "confirms": "Read the dated original outcome, definitions and revisions before changing the conclusion.",
+        "contradicts": "A scheduled event, partial service recovery or unrelated price move is treated as a confirmed result.",
+        "source_ids": [
+          "esri-gdp"
+        ]
+      },
+      {
+        "signal": "8 December 08:30 EST /21:30 SGT: Q3 US productivity and labour-cost revisions.",
+        "due_at": "2026-12-08T13:30:00Z",
+        "confirms": "Read the dated original outcome, definitions and revisions before changing the conclusion.",
+        "contradicts": "A scheduled event, partial service recovery or unrelated price move is treated as a confirmed result.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "9 December 08:00 KST /07:00 SGT: Korea Q3 preliminary gross national income.",
+        "due_at": "2026-12-08T23:00:00Z",
+        "confirms": "Read the dated original outcome, definitions and revisions before changing the conclusion.",
+        "contradicts": "A scheduled event, partial service recovery or unrelated price move is treated as a confirmed result.",
+        "source_ids": [
+          "bok-calendar"
+        ]
+      },
+      {
+        "signal": "9 December 14:00 EST /10 December 03:00 SGT: FOMC decision, with press conference at 03:30 SGT.",
+        "due_at": "2026-12-09T19:00:00Z",
+        "confirms": "Read the dated original outcome, definitions and revisions before changing the conclusion.",
+        "contradicts": "A scheduled event, partial service recovery or unrelated price move is treated as a confirmed result.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "signal": "10 December 08:30 EST /21:30 SGT: November CPI and real earnings.",
+        "due_at": "2026-12-10T13:30:00Z",
+        "confirms": "Read the dated original outcome, definitions and revisions before changing the conclusion.",
+        "contradicts": "A scheduled event, partial service recovery or unrelated price move is treated as a confirmed result.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "11 December 14:00 and 14:15 EST /12 December 03:00 and 03:15 SGT: Waller and Cook scheduled remarks.",
+        "due_at": "2026-12-11T19:00:00Z",
+        "confirms": "Read the dated original outcome, definitions and revisions before changing the conclusion.",
+        "contradicts": "A scheduled event, partial service recovery or unrelated price move is treated as a confirmed result.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-07T11:15:37Z"
+    },
+    "market_read": {
+      "market": "asia",
+      "session_date": "2026-12-07",
+      "calendar_status": "partial",
+      "exchanges": [
+        {
+          "name": "NSE production cash auction matching/confirmation complete at 15:45 IST; no listed 7 December holiday. Wider regional basket and individual exceptions remain incomplete.",
+          "status": "verified-session",
+          "source_ids": [
+            "nse-cas2",
+            "nse-live",
+            "nse-holiday"
+          ]
+        },
+        {
+          "name": "JPX normal weekday: no 7 December holiday in official calendar; individual halts not comprehensively verified.",
+          "status": "verified-session",
+          "source_ids": [
+            "jpx-calendar"
+          ]
+        }
+      ],
+      "telegram_clock": {
+        "cash_at": "2026-12-07T10:15:00Z",
+        "source_id": "nse-cas2"
+      },
+      "sentiment": {
+        "assessment": "Reported Indian benchmark gains; whole-Asia risk appetite DATA INCOMPLETE.",
+        "indicators": "Attributed final Nifty/Sensex observations; incomplete synchronized breadth, volume, volatility and eleven-sector returns. Production clock is not an auction result.",
+        "source_ids": [
+          "india-close",
+          "nse-cas2"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "NVIDIA’s exact recent index still shows the 4 December NT 10-Q; no newer quarterly accounts established. HBM/memory, foundry/packaging, racks/network, power and cooling delivery/cash remain unverified. CSA adds an unsupported-software warning, not an AI revenue signal.",
+          "implication": "The named evidence supports only its stated scope; it does not certify sector performance or an investment screen.",
+          "watchpoint": "Require original filing, delivered orders, customer acceptance and collected cash.",
+          "source_ids": [
+            "nvda-index",
+            "nvda-notice",
+            "csa-submarine"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No synchronized subscriber, advertising, capex, pricing and operating-cash panel was obtained. Cyber incident reports do not establish telecom/media sector returns.",
+          "implication": "The named evidence supports only its stated scope; it does not certify sector performance or an investment screen.",
+          "watchpoint": "Check original demand, pricing, funding and cash metrics.",
+          "source_ids": [
+            "nse-cas2",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Singapore October nominal retail grew 1.5% year on year; seasonally adjusted monthly growth was 1.6%. This is a lagged aggregate, not current issuer profit or a December spending measure.",
+          "implication": "The named evidence supports only its stated scope; it does not certify sector performance or an investment screen.",
+          "watchpoint": "Separate units, price/mix, margins and household financing.",
+          "source_ids": [
+            "retail"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "Woolworths’ 7 December operator update changes rewards redemption access while retaining restrictions; its claimed sample remains unverified. No sector-wide earnings effect or Singapore customer impact follows.",
+          "implication": "The named evidence supports only its stated scope; it does not certify sector performance or an investment screen.",
+          "watchpoint": "Verify restoration scope, incurred costs and cash, not a defensive label.",
+          "source_ids": [
+            "woolworths"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "Singapore’s petrol-station sales value increase is principally price-driven in the original release; it is not evidence of a matching fuel-volume or margin gain. Current oil/gas flows and sector returns remain incomplete.",
+          "implication": "The named evidence supports only its stated scope; it does not certify sector performance or an investment screen.",
+          "watchpoint": "Check volumes, realized prices, input costs and collected receipts.",
+          "source_ids": [
+            "retail",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Intraco’s original 6 December announcement concerns iChange and a 4 December shutdown; partial recovery is distinct from full card restoration. Instarem/Nium is a separate incident. Whole-sector funding, credit and price panels remain incomplete.",
+          "implication": "The named evidence supports only its stated scope; it does not certify sector performance or an investment screen.",
+          "watchpoint": "Require dated service status, reconciliation, costs and original financial disclosures.",
+          "source_ids": [
+            "intraco-pdf",
+            "cna-instarem"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "Monash’s earlier preliminary scope and attributed treatment continuity remain distinct. No new comprehensive patient, capacity, cost or sector-return panel was obtained; Singapore implications are conditional.",
+          "implication": "The named evidence supports only its stated scope; it does not certify sector performance or an investment screen.",
+          "watchpoint": "Check original affected scope and operational/cash outcomes; preserve patient privacy.",
+          "source_ids": [
+            "monash",
+            "sgx-close-live"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Singapore’s earlier accepted report establishes specific listings and corporate context, not regional factory orders, robotics contracts or backlog conversion. No full current sector panel.",
+          "implication": "The named evidence supports only its stated scope; it does not certify sector performance or an investment screen.",
+          "watchpoint": "Verify funded orders, delivery, acceptance, margins and receipts.",
+          "source_ids": [
+            "sgx-close-live",
+            "nse-cas2"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No synchronized quantities, inventories, realized commodity prices, costs and cash panel; AI and infrastructure themes do not establish supplier contracts.",
+          "implication": "The named evidence supports only its stated scope; it does not certify sector performance or an investment screen.",
+          "watchpoint": "Require actual issuer exposure and comparable volume/cash evidence.",
+          "source_ids": [
+            "nvda-index",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct REIT/property-trust rent, occupancy, refinancing and distribution coverage are incomplete. Lagged reference FX and upcoming policy decisions cannot substitute for current property cash flows.",
+          "implication": "The named evidence supports only its stated scope; it does not certify sector performance or an investment screen.",
+          "watchpoint": "Check leases, maturities, hedges and distribution coverage.",
+          "source_ids": [
+            "fx",
+            "fed-calendar"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "Grid commissioning, funded capex, tariffs, cost recovery and cash coverage remain incomplete. AI demand cannot certify energized capacity or regulated returns.",
+          "implication": "The named evidence supports only its stated scope; it does not certify sector performance or an investment screen.",
+          "watchpoint": "Verify connections, project acceptance, regulation and recovered cash.",
+          "source_ids": [
+            "nvda-index",
+            "fed-calendar"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "us",
+          "scenario": "Asian benchmark context precedes the US cash session; productivity, FOMC and CPI remain future catalysts.",
+          "trigger": "Dated original issuer exposure, funding, demand or cash evidence confirms a material transmission.",
+          "invalidation": "Different customers, currency, timing, costs or funding breaks the proposed link.",
+          "source_ids": [
+            "india-close",
+            "bls-calendar",
+            "fed-calendar"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Asian demand and cash formation are conditional context for European issuers; no common cause or current European return is established.",
+          "trigger": "Dated original issuer exposure, funding, demand or cash evidence confirms a material transmission.",
+          "invalidation": "Different customers, currency, timing, costs or funding breaks the proposed link.",
+          "source_ids": [
+            "nse-cas2",
+            "retail",
+            "fx"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Singapore’s lagged retail aggregate and operator-specific service incidents need local cash and cost confirmation.",
+          "trigger": "Dated original issuer exposure, funding, demand or cash evidence confirms a material transmission.",
+          "invalidation": "Different customers, currency, timing, costs or funding breaks the proposed link.",
+          "source_ids": [
+            "retail",
+            "intraco-pdf",
+            "sgx-close-live"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-07-apache-submarine-retirement-risk",
+    "title": "Apache Submarine: retirement changes the remediation test",
+    "summary": "CSA’s 7 December warning concerns an unsupported machine-learning platform. Apache Attic is the project archive, not a supported replacement; no Singapore victim is established.",
+    "channel": "cybersecurity",
+    "regions": [
+      "global",
+      "singapore",
+      "asia"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "cybersecurity"
+    ],
+    "format": "short",
+    "published_at": "2026-12-07T11:15:37Z",
+    "updated_at": "2026-12-07T11:15:37Z",
+    "cutoff_at": "2026-12-07T11:15:37Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "csa-submarine",
+        "title": "7 December alert AL2026-176: unsupported Apache Submarine; no verified local victim",
+        "publisher": "Cyber Security Agency of Singapore",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-176/",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T11:08:29Z"
+      },
+      {
+        "id": "apache-attic",
+        "title": "Submarine retired May 2024; Attic is an archive, not a supported replacement",
+        "publisher": "Apache Software Foundation",
+        "url": "https://attic.apache.org/projects/submarine.html",
+        "type": "primary",
+        "published_at": "2026-12-07T11:08:29Z",
+        "accessed_at": "2026-12-07T11:08:29Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "CSA warns of critical improper authentication in Apache Submarine and says no security patch is planned because the project is retired. ASF confirms retirement in May 2024. The relevant response is migration to a supported alternative; interim controls do not repair the underlying defect.",
+        "kind": "fact",
+        "source_ids": [
+          "csa-submarine",
+          "apache-attic"
+        ]
+      },
+      {
+        "text": "Apache Attic preserves retired projects; it is not itself a maintained replacement platform. The two originals share a software lineage, not independent confirmation of an incident. No exploited Singapore organization, operational loss or vendor earnings benefit is established. Strategic implication: organizations should verify their own exposure and supported migration path; ownership, cost and change-management evidence determine materiality.",
+        "kind": "fact",
+        "source_ids": [
+          "csa-submarine",
+          "apache-attic"
+        ]
+      }
+    ],
+    "causation": [],
+    "scenarios": [],
+    "watchpoints": [],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-07T11:15:37Z"
+    }
+  },
+  {
+    "id": "2026-12-07-ichange-service-restoration-review",
+    "title": "iChange: partial recovery is distinct from card restoration",
+    "summary": "Review of Intraco’s 6 December SGX filing: the precautionary shutdown dates to 4 December; card restoration was still in progress at the filing’s cutoff. This is distinct from Nium’s Instarem.",
+    "channel": "cybersecurity",
+    "regions": [
+      "global",
+      "singapore",
+      "asia"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "cybersecurity"
+    ],
+    "format": "short",
+    "published_at": "2026-12-07T11:15:37Z",
+    "updated_at": "2026-12-07T11:15:37Z",
+    "cutoff_at": "2026-12-07T11:15:37Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "intraco-pdf",
+        "title": "Original 6 December issuer announcement; event 4 December and partial restoration as of announcement, not a current all-clear",
+        "publisher": "Intraco Limited via SGXNet",
+        "url": "https://links.sgx.com/FileOpen/Intraco%20Cyber%20Incident%20SGX%20Announcement%2006122026%20.ashx?App=Announcement&FileID=914568",
+        "type": "primary",
+        "published_at": "2026-12-06",
+        "accessed_at": "2026-12-07T11:09:12Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Intraco’s 6 December announcement concerns its 64.6%-owned iChange subsidiary. It dates the precautionary card, remittance and wallet shutdown to 4 December after a provider alert. At the announcement cutoff, app, wallet and remittance services were restored while card services were still being restored with the processing partner. No later full restoration is verified here.",
+        "kind": "fact",
+        "source_ids": [
+          "intraco-pdf"
+        ]
+      },
+      {
+        "text": "The issuer identified unauthorized access to certain database environments; whether customer information was accessed remained under investigation. Ringfenced funds are an issuer assurance, not independent zero-loss certification. External forensic appointment was being arranged; financial impact awaited restoration, investigation and partner reconciliation. DEDL inference: recovery scope, costs and reconciled cash matter more than a generic payments narrative. No attacker, common cause, customer identity or quantified loss is inferred.",
+        "kind": "fact",
+        "source_ids": [
+          "intraco-pdf"
+        ]
+      }
+    ],
+    "causation": [],
+    "scenarios": [],
+    "watchpoints": [],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-07T11:15:37Z"
     }
   }
 ]

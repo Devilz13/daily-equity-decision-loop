@@ -1,0 +1,339 @@
+{
+  "checkpoint": "2026-12-07 19:00 Asia/Singapore evening and regional close",
+  "cutoff_at": "2026-12-07T11:15:37Z",
+  "expected_main_sha": "12000381154fb968787a98331e479a3cdc39c181",
+  "products": [
+    {
+      "id": "2026-12-07-evening-global-watch",
+      "key": "evening/2026-12-07/brief",
+      "target": "2026-12-07T11:00:00Z",
+      "expiry": "2026-12-07T12:00:00Z",
+      "status": "reviewed-draft; deployment and acceptance not yet confirmed",
+      "live_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-evening-global-watch/",
+      "marker": "<meta name=\"dedl-session-report\" content=\"6354e8651d1cc860617c52be9530b4e3906ff0f4112c2d4e08fcb0c04d26d0a0\">",
+      "validated_live_sha256": "ec4996e65c31a62196193abbd2f258e7ea2a610b55d2f5957874fd6338432920"
+    },
+    {
+      "id": "2026-12-07-asia-close",
+      "key": "asia/2026-12-07/close",
+      "target": "2026-12-07T11:15:00Z",
+      "expiry": "2026-12-07T12:15:00Z",
+      "status": "reviewed-draft; deployment and acceptance not yet confirmed",
+      "live_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-asia-close/",
+      "marker": "<meta name=\"dedl-session-report\" content=\"d41bad03faebc2e7855ce177e307d3414056e1ce2a9b6cb3a968a44122384604\">",
+      "validated_live_sha256": "e2e5b152d5425f8f758b5844721f1c63aff12a4e2247dfae3d170e367a1eabc8"
+    }
+  ],
+  "reused_receipts": [
+    {
+      "key": "83:2026-12-07:2026-12-07-v1",
+      "message_id": 185,
+      "accepted_at": "2026-12-07T00:35:00.8221091Z"
+    },
+    {
+      "key": "europe/2026-12-07/open",
+      "message_id": 186,
+      "accepted_at": "2026-12-07T07:07:13.9559931Z"
+    },
+    {
+      "key": "singapore/2026-12-07/close",
+      "message_id": 187,
+      "accepted_at": "2026-12-07T10:16:01.9501113Z",
+      "commit": "12000381154fb968787a98331e479a3cdc39c181",
+      "run_id": 47797482252,
+      "deploy_job": 146554771399,
+      "session_job": 146555044299,
+      "accepted_receipt": "7ab6d6e3cc5cf51f010cfba88efaa955e722d783"
+    }
+  ],
+  "source_health": [
+    {
+      "id": "nse-faq",
+      "url": "https://www.nseindia.com/static/trade/continuous-markets-FAQs",
+      "checked_at": "2026-12-07T11:06:30Z",
+      "status": 200,
+      "final_url": "https://www.nseindia.in/static/trade/continuous-markets-FAQs"
+    },
+    {
+      "id": "nse-cas2",
+      "url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-11/FAQs_for_CM_and_FO_FOR_CAS_2.0_20261109152618.pdf",
+      "checked_at": "2026-12-07T11:06:30Z",
+      "status": 200,
+      "final_url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-11/FAQs_for_CM_and_FO_FOR_CAS_2.0_20261109152618.pdf"
+    },
+    {
+      "id": "nse-guidelines",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR77355.pdf",
+      "checked_at": "2026-12-07T11:06:30Z",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "nse-live",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR77754.pdf",
+      "checked_at": "2026-12-07T11:06:30Z",
+      "status": 200,
+      "final_url": "https://nsearchives.nseindia.com/content/circulars/CMTR77754.pdf"
+    },
+    {
+      "id": "nse-holiday",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR71775.pdf",
+      "checked_at": "2026-12-07T11:06:30Z",
+      "status": 200,
+      "final_url": "https://nsearchives.nseindia.com/content/circulars/CMTR71775.pdf"
+    },
+    {
+      "id": "nse-circulars",
+      "url": "https://www.nseindia.com/resources/exchange-communication-circulars",
+      "checked_at": "2026-12-07T11:06:30Z",
+      "status": 200,
+      "final_url": "https://www.nseindia.in/resources/exchange-communication-circulars"
+    },
+    {
+      "id": "nse-panel",
+      "url": "https://www.nseindia.com/market-data/live-equity-market",
+      "checked_at": "2026-12-07T11:06:30Z",
+      "status": 200,
+      "final_url": "https://www.nseindia.in/market-data/live-equity-market"
+    },
+    {
+      "id": "jpx-calendar",
+      "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
+      "checked_at": "2026-12-07T11:06:30Z",
+      "status": 200,
+      "final_url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
+    },
+    {
+      "id": "fx",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "checked_at": "2026-12-07T11:06:30Z",
+      "status": 200,
+      "final_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+    },
+    {
+      "id": "fed-calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "checked_at": "2026-12-07T11:06:30Z",
+      "status": 200,
+      "final_url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+    },
+    {
+      "id": "bls-calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "checked_at": "2026-12-07T11:06:30Z",
+      "status": 200,
+      "final_url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+    },
+    {
+      "id": "bok-calendar",
+      "url": "https://www.bok.or.kr/eng/stats/statsPublictSchdul/listCldr.do?date=2026-12&menuNo=400359",
+      "checked_at": "2026-12-07T11:06:30Z",
+      "status": 200,
+      "final_url": "https://www.bok.or.kr/eng/stats/statsPublictSchdul/listCldr.do?date=2026-12&menuNo=400359"
+    },
+    {
+      "id": "esri-calendar",
+      "url": "https://www.esri.cao.go.jp/en/stat/stat-schedule-e.html",
+      "checked_at": "2026-12-07T11:06:34Z",
+      "status": 200,
+      "final_url": "https://www.esri.cao.go.jp/en/stat/stat-schedule-e.html"
+    },
+    {
+      "id": "nvda-index",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "checked_at": "2026-12-07T11:06:34Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001045810.json"
+    },
+    {
+      "id": "sec1541617",
+      "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+      "checked_at": "2026-12-07T11:06:34Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001541617.json"
+    },
+    {
+      "id": "sec1709323",
+      "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+      "checked_at": "2026-12-07T11:06:34Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001709323.json"
+    },
+    {
+      "id": "sec1647251",
+      "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+      "checked_at": "2026-12-07T11:06:36Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001647251.json"
+    },
+    {
+      "id": "sec1697868",
+      "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+      "checked_at": "2026-12-07T11:06:36Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001697868.json"
+    },
+    {
+      "id": "csa-index",
+      "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/",
+      "checked_at": "2026-12-07T11:06:37Z",
+      "status": 200,
+      "final_url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/"
+    },
+    {
+      "id": "woolworths",
+      "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+      "checked_at": "2026-12-07T11:06:37Z",
+      "status": 200,
+      "final_url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+    },
+    {
+      "id": "monash",
+      "url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/",
+      "checked_at": "2026-12-07T11:06:37Z",
+      "status": 200,
+      "final_url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/"
+    },
+    {
+      "id": "cna-instarem",
+      "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746",
+      "checked_at": "2026-12-07T11:06:38Z",
+      "status": 200,
+      "final_url": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746"
+    },
+    {
+      "id": "bailey",
+      "url": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
+      "checked_at": "2026-12-07T11:06:38Z",
+      "status": 200,
+      "final_url": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg"
+    },
+    {
+      "id": "sgx-close-live",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-singapore-close/",
+      "checked_at": "2026-12-07T11:06:38Z",
+      "status": 200,
+      "final_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-singapore-close/"
+    },
+    {
+      "id": "daily-live",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/07/",
+      "checked_at": "2026-12-07T11:06:38Z",
+      "status": 200,
+      "final_url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/07/"
+    },
+    {
+      "id": "india-close",
+      "url": "https://www.moneycontrol.com/news/business/markets/taking-stock-markets-extend-gains-nifty-above-25-900-sensex-rises-681-points-14097881.html",
+      "checked_at": "2026-12-07T11:06:38Z",
+      "status": 200,
+      "final_url": "https://www.moneycontrol.com/news/business/markets/taking-stock-markets-extend-gains-nifty-above-25-900-sensex-rises-681-points-14097881.html"
+    },
+    {
+      "id": "sg-close-discovery",
+      "url": "https://sg.finance.yahoo.com/news/singapore-shares-decline-ai-sector-093814709.html",
+      "checked_at": "2026-12-07T11:06:39Z",
+      "status": 200,
+      "final_url": "https://sg.finance.yahoo.com/news/singapore-shares-decline-ai-sector-093814709.html"
+    },
+    {
+      "id": "retail",
+      "url": "https://www.singstat.gov.sg/news/monthly-retail-sales-index-and-food-beverage-services-index-oct2026",
+      "checked_at": "2026-12-07T11:08:29Z",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "retail-pdf",
+      "url": "https://www.singstat.gov.sg/files/1cb9bae2-6c84-4d98-b86f-aa6e2c728bf6.pdf",
+      "checked_at": "2026-12-07T11:08:29Z",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "csa-submarine",
+      "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-176/",
+      "checked_at": "2026-12-07T11:08:29Z",
+      "status": 200,
+      "final_url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-176/"
+    },
+    {
+      "id": "apache-attic",
+      "url": "https://attic.apache.org/projects/submarine.html",
+      "checked_at": "2026-12-07T11:08:29Z",
+      "status": 200,
+      "final_url": "https://attic.apache.org/projects/submarine.html"
+    },
+    {
+      "id": "intraco-announcement",
+      "url": "https://links.sgx.com/1.0.0/corporate-announcements/ZT7QSN9Q5QCWMRWT/919afed3ac5966fcce0446993b012544c65ea11557b86d602582aa2769f9306a",
+      "checked_at": "2026-12-07T11:08:29Z",
+      "status": 200,
+      "final_url": "https://links.sgx.com/1.0.0/corporate-announcements/ZT7QSN9Q5QCWMRWT/919afed3ac5966fcce0446993b012544c65ea11557b86d602582aa2769f9306a"
+    },
+    {
+      "id": "tfex",
+      "url": "https://www.tfex.co.th/en/about/holiday",
+      "checked_at": "2026-12-07T11:08:29Z",
+      "status": 200,
+      "final_url": "https://www.tfex.co.th/en/about/holiday"
+    },
+    {
+      "id": "intraco-pdf",
+      "url": "https://links.sgx.com/1.0.0/corporate-announcements/ZT7QSN9Q5QCWMRWT/914568_Intraco%20Cyber%20Incident%20SGX%20Announcement%2006122026%20.pdf",
+      "checked_at": "2026-12-07T11:09:12Z",
+      "status": 200,
+      "final_url": "https://links.sgx.com/FileOpen/Intraco%20Cyber%20Incident%20SGX%20Announcement%2006122026%20.ashx?App=Announcement&FileID=914568"
+    }
+  ],
+  "retail_access": {
+    "public_reader_original": "Observed before direct denial; exact retrieval second not exposed",
+    "reader_retrieval_at": null,
+    "review_completed_at": "2026-12-07T11:15:37Z",
+    "direct_request": "HTTP 403 at 11:08:29Z; no retry or alternative route afterward"
+  },
+  "calendar": {
+    "asia_cash_at": "2026-12-07T10:15:00Z",
+    "phase": "NSE production cash auction matching/confirmation completed; distinct from 16:00 post-close end",
+    "status": "partial",
+    "detail_circular": "CMTR77355 PDF HTTP404; no complete later-amendment or per-security execution verification",
+    "london": "GMT",
+    "new_york": "EST"
+  },
+  "five_lanes": "US, Singapore, global ex-US/ex-Singapore, direct REIT/property trusts, funds/ETF: DATA INCOMPLETE",
+  "history": {
+    "canonical_issue": "083 issues/2026/12/07/",
+    "intervening_audit": "Three current opens and SGX close exist with accepted receipts; no other elapsed current window silently omitted.",
+    "unresolved_expired_keys": [
+      "asia/2026-11-27/open",
+      "asia/2026-11-27/close",
+      "singapore/2026-11-27/open",
+      "singapore/2026-11-27/close",
+      "europe/2026-11-27/open"
+    ],
+    "restoration_issue064": "Existing accepted issue and London receipts reused; never resend"
+  },
+  "owner_duties": {
+    "private_watchlist": "No verified current holdings/risk inputs; no action labels, private portfolio publication or extra scan",
+    "weekly_uber": "Completed week 4 December private work retained; no public debate",
+    "usaspending": "Completed week 4 December checked-incomplete qualification inputs; no duplicate scan",
+    "heatmap": "Not due at evening; unchanged 13 untestable pre/post checks across seven completed US dates, zero reproducible observations; next existing US pre-open window",
+    "military": "Monday reviewed in daily; next 9 December",
+    "parliament": "Next 8 December",
+    "conflict": "Week 7–13 December 0/5; no all-clear",
+    "promotions": "Existing morning review and gaps retain timestamps; no new certification"
+  },
+  "next_action": "Validate complete batch, re-read main and exact keys, atomically publish through connector; verify Pages marker and accepted ID/time for each key. No resend on uncertainty. Next existing US pre-open target 21:30 SGT; unchanged recurrence.",
+  "factual_review": {
+    "reviewed_at": "2026-12-07T11:17:15Z",
+    "outcome": "Corrected GDP citation to original national-accounts schedule with retained 23:02:49Z morning check; business-statistics schedule does not establish GDP. Corrected Korean date arithmetic before validation. Intraco event and filing dates separated; Woolworths sample unverified; CSA Attic is an archive; no current final SGX value or undisclosed holdings inferred. No credentials, private positions/methods, unpublished debate, raw cyber sample or tactical detail."
+  },
+  "validation": {
+    "tests": "53/53 passed",
+    "build": "83 canonical editions, 266 reviewed reports",
+    "links": "385 pages, all internal links and anchors pass",
+    "history": "Published history preserved against expected main",
+    "diff": "git diff --check passed",
+    "context": "No overdue current weekday targets; historical five keys retained",
+    "editorial": "All 11 sectors and exact four REDL rows; due desks and promotions gaps retained",
+    "daily_dry_run": "Issue 083 unchanged; no daily resend",
+    "separate_factual_privacy_review": "Passed with explicit GDP-source correction and retained original evidence clock"
+  }
+}
