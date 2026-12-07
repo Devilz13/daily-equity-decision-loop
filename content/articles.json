@@ -93661,5 +93661,467 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-07-us-close",
+    "title": "US close: broad index losses, Tesla talks end and credit growth slows",
+    "summary": "Delayed 06:00 SGT US post-close briefing for 7 December. S&P 500 −1.0%, Dow −0.7%, Nasdaq −1.5%, Russell 2000 −1.7% in AP’s final cash table. Tesla’s original filing ends combination talks; NVIDIA reporting risks remain distinct from product demand. October consumer credit grew at a 1.4% annual rate, with revolving credit contracting. Sector-wide coverage and five independent research lanes remain DATA INCOMPLETE. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "us"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-07T22:10:54Z",
+    "updated_at": "2026-12-07T22:10:54Z",
+    "cutoff_at": "2026-12-07T22:10:54Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nyse",
+        "title": "Original holiday/early-close calendar and normal cash hours reviewed in public reader; no 7 December exception. Undated page uses actual review-completion time as publication placeholder.",
+        "publisher": "New York Stock Exchange",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-12-07T22:10:54Z",
+        "accessed_at": "2026-12-07T22:10:54Z"
+      },
+      {
+        "id": "ap",
+        "title": "Original dated final 7 December cash-index table; direct public HTTP 200 after page-reader internal error. Page metadata has no explicit timezone; date-only publication avoids inventing one.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b",
+        "type": "secondary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T22:07:28Z"
+      },
+      {
+        "id": "ap-main",
+        "title": "Original updated 7 December closing report, direct HTTP 200. Publisher metadata modified 21:55:14 without explicit zone; figures are attributed closing-story observations, not synchronized ticks. Corrected policy wording noted; no rate outcome inferred.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4",
+        "type": "secondary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T22:07:28Z"
+      },
+      {
+        "id": "g19",
+        "title": "Original October G.19 release dated 7 December read through permitted public reader before direct HTTP 403; no retry or bypass after denial. Retrieval second not exposed; actual review completion used.",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/releases/g19/current/",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T22:10:54Z"
+      },
+      {
+        "id": "nvda-index",
+        "title": "Exact NVIDIA CIK 0001045810 recent submissions index: new Form 144 after cash close, retained NT 10-Q; index comparison is not a complete archive audit or proof of a sale.",
+        "publisher": "NVIDIA Corporation via SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+        "type": "primary",
+        "published_at": "2026-12-07T21:43:21Z",
+        "accessed_at": "2026-12-07T22:07:17Z"
+      },
+      {
+        "id": "nvda-nt",
+        "title": "Original NT 10-Q accession 0001045810-26-000095 rechecked HTTP 200; quarterly period ended 25 October. Issuer assertions are not SEC findings.",
+        "publisher": "NVIDIA Corporation via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "type": "primary",
+        "published_at": "2026-12-04T21:45:13Z",
+        "accessed_at": "2026-12-07T22:08:17Z"
+      },
+      {
+        "id": "tsla-index",
+        "title": "Exact Tesla CIK 0001318605 recent index; 7 December 8-K and separate after-close Form 144; no executed transaction inferred from index.",
+        "publisher": "Tesla, Inc. via SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+        "type": "primary",
+        "published_at": "2026-12-07T21:18:35Z",
+        "accessed_at": "2026-12-07T22:07:18Z"
+      },
+      {
+        "id": "tsla",
+        "title": "Original 7 December Item 8.01, accession 0001628280-26-077532; accepted 11:45:20 UTC, before cash open. Same issuer/index evidence chain.",
+        "publisher": "Tesla, Inc. via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+        "type": "primary",
+        "published_at": "2026-12-07T11:45:20Z",
+        "accessed_at": "2026-12-07T22:08:18Z"
+      },
+      {
+        "id": "bls-calendar",
+        "title": "Original December release calendar reviewed in public reader; all listed times Eastern. Review completion is an undated-page placeholder.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-12-07T22:10:54Z",
+        "accessed_at": "2026-12-07T22:10:54Z"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "Retained earlier original check; no fresh access claimed. Original December meeting, press conference and statistical release schedule; not released outcomes. Undated page uses actual check time placeholder.",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "type": "primary",
+        "published_at": "2026-12-07T17:08:04Z",
+        "accessed_at": "2026-12-07T17:08:04Z"
+      },
+      {
+        "id": "fx",
+        "title": "Retained earlier original check; no fresh access claimed. Fresh XML now carries 7 December per-euro reference rates; earlier 4 December observations retain their own dates. Not executable London close prices.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T17:08:04Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Desk-local cash session is 7 December; this report is prepared on 8 December in Singapore. NYSE regular cash ended at 16:00 EST /05:00 SGT; post-close target 06:00 SGT and expiry 07:00 SGT. New York EST and London GMT are independent. Extended trading is separate from the cash close; individual halts and every auction execution remain unverified. This briefing is delayed and uses its actual evidence cutoff.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "text": "AP’s dated final cash table: S&P 500 7,222.54, down 74.53/1.0%; Dow 50,420.61, down 340.18/0.7%; Nasdaq Composite 23,826.04, down 360.74/1.5%; Russell 2000 2,725.26, down 47.65/1.7%. These are 7 December closing figures, not futures or after-hours quotations. The four-index decline is observable; a complete constituent breadth, turnover and eleven-sector panel is unavailable.",
+        "kind": "fact",
+        "source_ids": [
+          "ap"
+        ]
+      },
+      {
+        "text": "AP’s updated closing account reports Tesla −10.4%, Micron −6.7%, Broadcom −2.2%, Caterpillar −3.9%, United Airlines −4.6% and FedEx −4.7%. It reports Brent $89.89/barrel, down 1.9%, and the US ten-year Treasury yield 5.00% versus 5.01% late Friday. Exact instrument observation minutes and synchronized quote coverage are not supplied, so these are attributed closing-story context, not certified common-time settlements. Its policy-language correction is not an official Fed decision.",
+        "kind": "fact",
+        "source_ids": [
+          "ap-main"
+        ]
+      },
+      {
+        "text": "Tesla’s original Item 8.01 says the special committees could not agree terms, including valuation; combination discussions ended, the Tesla special committee dissolved and its advisers’ engagements ended. This is neither a completed combination nor new standalone operating accounts. The 8-K acceptance was 7 December 11:45:20 UTC, before cash opened. The index separately lists Form 144 accepted 21:18:35 UTC, after cash closed; an index entry does not establish an executed sale or its market effect.",
+        "kind": "fact",
+        "source_ids": [
+          "tsla",
+          "tsla-index",
+          "nyse"
+        ]
+      },
+      {
+        "text": "NVIDIA’s current recent index retains the 4 December NT 10-Q and shows a separate Form 144 accepted 7 December 21:43:21 UTC, after cash close. No newer completed quarterly report is established by this bounded index comparison; it is not an archive audit or proof of completed sales. The rechecked notice concerns the quarter ended 25 October: ongoing reporting work and investigation, material internal-control weaknesses, specified controls-report non-reliance and controlled-product shipment review. Management says historical consolidated financial statements were not misstated, while acknowledging future error risk. Intention to file within an extension is not completion; no personal allegations or unverified loss estimate adopted.",
+        "kind": "fact",
+        "source_ids": [
+          "nvda-index",
+          "nvda-nt",
+          "nyse"
+        ]
+      },
+      {
+        "text": "The Fed’s 7 December G.19 release covers provisional October consumer credit: seasonally adjusted growth 1.4% at a simple annual rate, revolving −2.6%, nonrevolving +2.8%. September total growth is revised 6.0%. These are annualized monthly rates, not monthly percentage changes or December spending. The series excludes loans secured by real estate; credit outstanding and changes are different measures. No claim about borrower distress, mortgage credit or a lender’s earnings follows directly.",
+        "kind": "fact",
+        "source_ids": [
+          "g19"
+        ]
+      },
+      {
+        "text": "Forthcoming official calendar: 8 December 08:30 EST /21:30 SGT third-quarter productivity and costs revisions; FOMC 8–9 December, decision 9 December 14:00 EST /10 December 03:00 SGT and press conference 03:30 SGT; November CPI and real earnings 10 December 08:30 EST /21:30 SGT. These are scheduled releases, with no outcome assumed. Fed calendar retains its earlier 17:08 UTC check after this run’s direct 403; no later access claimed. ECB 7 December reference FX likewise retains its earlier check and is not an executable current quote.",
+        "kind": "fact",
+        "source_ids": [
+          "bls-calendar",
+          "fed-calendar",
+          "fx"
+        ]
+      },
+      {
+        "text": "US, Singapore, global ex-US/ex-Singapore, direct listed REIT/property-trust and funds/ETF remain five independent DATA INCOMPLETE research lanes. Complete universe, valuation, cash, financing and current private holdings/risk inputs are unavailable. A benchmark fall is not a core-screen pass, conviction score, portfolio action or trade. Market image unavailable: no verified guarded attachment route and licensed complete market snapshot.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: company disclosure and deal-premium risks can amplify concentration effects.",
+        "transmission": "Compare index weights and repricing with eventual original accounts, customer use and collected cash.",
+        "confidence": "inference",
+        "alternatives": "The filing predates this session; valuation, positioning, policy expectations and unrelated news can also explain co-movement. Neither timing nor an after-close Form 144 proves a single cause or completed sale.",
+        "source_ids": [
+          "ap",
+          "tsla",
+          "nvda-nt"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: slower October credit growth could moderate credit-sensitive demand.",
+        "transmission": "Test subsequent consumer volumes and lender losses against comparable credit vintages and later revisions.",
+        "confidence": "inference",
+        "alternatives": "Repayments, timing, mix and revisions can alter aggregates without new distress; a two-month annualized-rate contrast does not isolate demand or credit supply.",
+        "source_ids": [
+          "g19"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: lower oil and a nearly unchanged long yield can offset some funding and input-cost pressure.",
+        "transmission": "Check issuer hedge terms, realised prices, actual refinancing and receipts before translating reported market context into margins.",
+        "confidence": "inference",
+        "alternatives": "Weak demand, currency changes, inventories and already hedged costs can reverse the apparent benefit; no synchronized cross-asset panel establishes causation.",
+        "source_ids": [
+          "ap-main",
+          "fx"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Company evidence narrows the decline",
+        "outcome": "Issuer-specific research becomes supportable without assuming a market-wide demand collapse.",
+        "trigger": "Original cash, reporting remediation and customer use confirm a bounded operating impact.",
+        "invalidation": "Missing accounts, weak collections or verified supplier effects broaden the risk.",
+        "horizon": "Next original issuer reporting update and next comparable US session",
+        "source_ids": [
+          "tsla",
+          "nvda-nt"
+        ]
+      },
+      {
+        "name": "Macro pressure broadens",
+        "outcome": "Financing and household-demand hypotheses require closer company-level checks.",
+        "trigger": "Later credit, inflation and funding evidence agree with weaker realised demand.",
+        "invalidation": "Revisions, actual volumes or credit performance contradict the proposed channel.",
+        "horizon": "8–10 December official releases and subsequent comparable reporting period",
+        "source_ids": [
+          "g19",
+          "bls-calendar",
+          "fed-calendar"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "8 December 07:00 SGT existing Asia pre-open and 08:00 SGT canonical daily: test actual regional issuer/price transmission; no relabelled overnight flows.",
+        "due_at": "2026-12-07T23:00:00Z",
+        "confirms": "New dated local observations and named issuer exposure support the channel.",
+        "contradicts": "A US index fall substitutes for observed Asia or Singapore results.",
+        "source_ids": [
+          "nyse",
+          "ap"
+        ]
+      },
+      {
+        "signal": "8 December 08:30 EST /21:30 SGT Q3 productivity and costs revisions; compare periods and definitions.",
+        "due_at": "2026-12-08T13:30:00Z",
+        "confirms": "Original revised release supports an identifiable unit-cost channel.",
+        "contradicts": "A scheduled release is described as an observed outcome.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "9 December 14:00 EST /10 December 03:00 SGT FOMC statement; press conference 03:30 SGT.",
+        "due_at": "2026-12-09T19:00:00Z",
+        "confirms": "Original statement, projections and actual financing support the interpretation.",
+        "contradicts": "News commentary or futures expectations are called an official decision.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "signal": "10 December 08:30 EST /21:30 SGT November CPI and real earnings, with actual release and revision checks.",
+        "due_at": "2026-12-10T13:30:00Z",
+        "confirms": "Released components and real purchasing-power evidence corroborate demand/price transmission.",
+        "contradicts": "October credit quantities are treated as November inflation or December spending.",
+        "source_ids": [
+          "bls-calendar",
+          "g19"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-07T22:10:54Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-12-07",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE regular cash anchor; individual halts and every auction execution not comprehensively verified",
+          "status": "verified-session",
+          "source_ids": [
+            "nyse"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "All four major benchmarks declined; full breadth and aggregate risk appetite remain DATA INCOMPLETE.",
+        "indicators": "Small caps and the Nasdaq fell more than the Dow; complete constituents, sector returns, turnover, volatility and funding panel unavailable. Index composition and issuer-specific risk remain alternatives.",
+        "source_ids": [
+          "ap"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Micron and Broadcom fell in AP’s closing account; NVIDIA reporting remains incomplete. No full sector return/volume panel.",
+          "implication": "A chip share move does not establish customer capex, product cash or a sector-wide outcome.",
+          "watchpoint": "Read completed filings and test HBM, packaging, racks, networking, power, cooling and generation delivery against customer use and collected cash.",
+          "source_ids": [
+            "ap-main",
+            "nvda-nt"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No complete current advertising, subscriber, pricing or cash-capex panel.",
+          "implication": "AI demand commentary cannot establish platform earnings or funding.",
+          "watchpoint": "Check original customer metrics, capex, costs and collections in the next issuer release.",
+          "source_ids": [
+            "nvda-nt"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Tesla’s combination talks ended; October revolving credit contracted at an annual rate. Broad sector units/valuation incomplete.",
+          "implication": "Deal repricing and aggregate credit are distinct from Tesla deliveries or all household spending.",
+          "watchpoint": "Require standalone margins, units, inventory and cash; test later credit revisions.",
+          "source_ids": [
+            "tsla",
+            "g19"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No complete current volume, price/mix or cash-margin panel.",
+          "implication": "Credit growth alone cannot identify a defensive-sector winner or pricing power.",
+          "watchpoint": "Compare original unit volumes, input costs, inventory and collections.",
+          "source_ids": [
+            "g19"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "AP reports lower Brent; synchronized settlement, physical-flow and issuer hedge coverage incomplete.",
+          "implication": "A reported oil decline does not establish improved producer cash or disrupted supply.",
+          "watchpoint": "Check dated inventories, realised prices, actual flows and hedge-adjusted receipts.",
+          "source_ids": [
+            "ap-main"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "October credit composition is verified; deposit pricing, credit losses and bank valuation comparisons incomplete.",
+          "implication": "Credit quantity is not a lending margin, loss rate or policy decision.",
+          "watchpoint": "Reconcile funding mix, delinquencies, provisions and original policy wording.",
+          "source_ids": [
+            "g19",
+            "fed-calendar"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No new complete clinical, regulatory, reimbursement and valuation panel.",
+          "implication": "A broad equity decline cannot establish a product failure or commercial return.",
+          "watchpoint": "Require original endpoints, approval scope, reimbursement and cash runway.",
+          "source_ids": [
+            "nyse"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "AP reports declines in Caterpillar, United and FedEx; complete orders/volume/cash comparisons unavailable.",
+          "implication": "Several shares declining is not proof of canceled orders, weaker travel or parcel volumes.",
+          "watchpoint": "Test funded orders, load/volume, pricing, actual delivery and collections.",
+          "source_ids": [
+            "ap-main"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No complete physical quantity, inventory, realised price and cash-margin panel.",
+          "implication": "Cheaper oil and foreign reference FX do not demonstrate materials demand or profits.",
+          "watchpoint": "Require named customers, realised volumes, costs and cash in original accounts.",
+          "source_ids": [
+            "fx"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct-trust rent collection, occupancy, maturities and distribution coverage incomplete.",
+          "implication": "G.19 excludes real-estate-secured loans; it cannot establish mortgage or direct-REIT health.",
+          "watchpoint": "Reconcile tenant credit, actual refinancing, hedges and distribution cash.",
+          "source_ids": [
+            "g19",
+            "fed-calendar"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No complete funded grid, connection, tariff or commissioning evidence.",
+          "implication": "An AI infrastructure theme does not certify delivered power or regulated cash recovery.",
+          "watchpoint": "Require connection dates, funded capex, regulatory decisions and receipts.",
+          "source_ids": [
+            "nvda-nt",
+            "fed-calendar"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "US chip and financing risks could affect named Asian suppliers; no current regional price move assumed.",
+          "trigger": "Original local orders, customer concentration, delivery and cash demonstrate material exposure.",
+          "invalidation": "Different customer mix, hedges or unchanged realised demand contradict the proposed channel.",
+          "source_ids": [
+            "nvda-nt",
+            "ap"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Local banks, suppliers and direct trusts need their own funding and customer evidence.",
+          "trigger": "Singapore issuer disclosures link changes in demand, financing or receipts to actual local operations.",
+          "invalidation": "Foreign prices or billing geography replace a verified operating link.",
+          "source_ids": [
+            "g19",
+            "nvda-nt"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Later US observations can inform the next European session; London’s earlier cutoff remains unchanged.",
+          "trigger": "Original European order, credit, hedge and cash evidence corroborate a material effect.",
+          "invalidation": "After-close US filings are presented as known before London closed or old FX becomes a new tick.",
+          "source_ids": [
+            "tsla-index",
+            "nvda-index",
+            "fx"
+          ]
+        }
+      ]
+    }
   }
 ]

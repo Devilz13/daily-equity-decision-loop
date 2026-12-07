@@ -1,0 +1,183 @@
+{
+  "checkpoint": "8 December 2026 06:00 SGT /7 December US close",
+  "expected_main_sha": "b6c99253d195edaed043e31ca6cd922bd45f860e",
+  "cutoff_at": "2026-12-07T22:10:54Z",
+  "report": "2026-12-07-us-close",
+  "delivery_key": "us/2026-12-07/close",
+  "target_at": "2026-12-07T22:00:00Z",
+  "expiry_at": "2026-12-07T23:00:00Z",
+  "status": "Reviewed draft; accepted commit, Pages and Telegram acceptance require verification",
+  "calendar": {
+    "session_date": "2026-12-07",
+    "cash_close": "16:00 EST /8 December 05:00 SGT",
+    "new_york": "EST UTC-5",
+    "london": "GMT UTC+0",
+    "source_url": "https://www.nyse.com/trade/hours-calendars",
+    "checked_at": "2026-12-07T22:10:54Z",
+    "limits": "Normal anchor verified; individual halts, auctions and unscheduled exceptions not exhaustive"
+  },
+  "source_health": [
+    {
+      "id": "apfinal",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-d6b55f296c12d0c2611bacf28426635b",
+      "status": 200,
+      "checked_at": "2026-12-07T22:07:28.863066+00:00",
+      "bytes": 759853
+    },
+    {
+      "id": "apmain",
+      "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+      "status": 200,
+      "checked_at": "2026-12-07T22:07:28.868917+00:00",
+      "bytes": 848172
+    },
+    {
+      "id": "nvindex",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "status": 200,
+      "checked_at": "2026-12-07T22:07:17.745058+00:00",
+      "bytes": 159917
+    },
+    {
+      "id": "tsindex",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "status": 200,
+      "checked_at": "2026-12-07T22:07:18.028956+00:00",
+      "bytes": 162712
+    },
+    {
+      "id": "fedcal",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "status": 403,
+      "checked_at": "2026-12-07T22:07:17.866611+00:00",
+      "bytes": 17
+    },
+    {
+      "id": "nvnt",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "status": 200,
+      "checked_at": "2026-12-07T22:08:17.904794+00:00",
+      "bytes": 43761
+    },
+    {
+      "id": "ts8k",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+      "status": 200,
+      "checked_at": "2026-12-07T22:08:18.000680+00:00",
+      "bytes": 22864
+    },
+    {
+      "id": "g19",
+      "url": "https://www.federalreserve.gov/releases/g19/current/",
+      "status": 403,
+      "checked_at": "2026-12-07T22:08:18.737073+00:00",
+      "bytes": 17
+    },
+    {
+      "id": "londonlive",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-europe-close/",
+      "status": 200,
+      "checked_at": "2026-12-07T22:08:15.764620+00:00",
+      "bytes": 48930
+    },
+    {
+      "id": "usopenlive",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-us-open/",
+      "status": 200,
+      "checked_at": "2026-12-07T22:08:15.780694+00:00",
+      "bytes": 45756
+    }
+  ],
+  "reader_sources": [
+    {
+      "url": "https://darkpoolheatmap.com/heatmap",
+      "checked_at": "2026-12-07T22:10:54Z",
+      "observation": "Public reader controls only; no dated data"
+    }
+  ],
+  "source_limits": "AP original HTTP 200 after reader internal errors. Fed G.19 original reader body available before direct 403; no subsequent direct request or bypass. Fed calendar direct 403: retain original 17:08 UTC check. No Reuters/Broadcom/channel-denial retry. Numeric quote observation minutes unavailable; attributed closing account, not synchronized settlement. New Form 144 indexes are not executed-sale evidence.",
+  "canonical": {
+    "issue": 83,
+    "path": "issues/2026/12/07/",
+    "key": "83:2026-12-07:2026-12-07-v1",
+    "message_id": 185,
+    "next": "8 December canonical daily due 08:00 SGT; not yet due"
+  },
+  "receipt_reconciliation": {
+    "london": {
+      "key": "europe/2026-12-07/close",
+      "report": "2026-12-07-europe-close",
+      "main_sha": "b6c99253d195edaed043e31ca6cd922bd45f860e",
+      "cutoff_at": "2026-12-07T17:11:27Z",
+      "workflow": 47876319362,
+      "deployment_job": 146828843364,
+      "session_job": 146829269078,
+      "status": "accepted",
+      "message_id": 190,
+      "accepted_at": "2026-12-07T17:30:02.0864171Z",
+      "durable_at": "2026-12-07T17:30:03.4971720Z",
+      "tag": "3e8d77c2e703b0b2d62e8de8e5b201d932d0c0af",
+      "live_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-europe-close/",
+      "live_sha256": "2baffc95928593d658b8e01cabc73bba8ba723e57136d52eb2ed077e1543cd88",
+      "live_checked_at": "2026-12-07T22:08:15.764620Z"
+    },
+    "us_open": {
+      "key": "us/2026-12-07/open",
+      "status": "UNKNOWN unchanged; pending retained",
+      "pending_commit": "a588c940f1471b419fe664c82232007005de7aff",
+      "workflow": 47827520852,
+      "session_job": 146657859673,
+      "logged_at": "2026-12-07T13:30:02.1596598Z",
+      "message_id": null,
+      "accepted_at": null,
+      "action": "No retry, rerun, key/revision change, pending removal or repeated denied channel read",
+      "live_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-us-open/",
+      "live_checked_at": "2026-12-07T22:08:15.780694Z",
+      "live_sha256": "b7c55599bf2850188a785f64db76d97488b99788697fe52a3ee8b4ffdf4fc741"
+    }
+  },
+  "accepted_reuse": "Daily185,London186,SGclose187,evening188,Asia189,Londonclose190,Asiaopen184 and Issue064/restoration receipts; never resend",
+  "intervening_audit": "All 7 December prior session reports exist; Londonclose190 accepted, USopen remains uncertain. Only us/2026-12-07/close new. 05:00 SGT spare check made no research/commit/send. No invented earlier observations or back-send.",
+  "expired_keys": [
+    "asia/2026-11-27/open",
+    "asia/2026-11-27/close",
+    "singapore/2026-11-27/open",
+    "singapore/2026-11-27/close",
+    "europe/2026-11-27/open"
+  ],
+  "heatmap": {
+    "source_url": "https://darkpoolheatmap.com/heatmap",
+    "checked_at": "2026-12-07T22:10:54Z",
+    "status": "DATA UNAVAILABLE",
+    "completed_sessions_checked": 8,
+    "untestable_checks": 15,
+    "reproducible_observations": 0,
+    "telegram_context_published": false,
+    "next": "Continue existing pre/post windows; evaluate after 20 unique completed session dates without invented performance"
+  },
+  "owner_desk_status": "No verified current private holdings/risk inputs or owner action labels. Morning Parliamentary/cyber/cards/watchlist remain 08:00 branch, Military next9December, conflictweek0/5. Weekly UBER/USAspending status retained; no optional rescan.",
+  "next_action": "Run all release checks and separate factual/privacy review, re-read main/dedup, exact connector tree/commit/nonforced expected-head update; verify Pages, exact live hash/marker and actual accepted key+message ID/time before 07:00 SGT expiry. Keep prior US pending. Next existing Asia pre-open07:00 and daily08:00 SGT.",
+  "recurrence": "Sole existing master enabled and schedule unchanged; no replacement/watchdog/permissions/credentials/workflow/other-repo/PR2/manualTelegram/trades",
+  "marker": "<meta name=\"dedl-session-report\" content=\"653e46ec7cd3f5f005c03472476e544b326820daab092c06bac80ef3bd53bd88\">",
+  "live_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-us-close/",
+  "validated_live_sha256": "96e4cd2eace2c993774e69d8c1f49132d5ba06d14c359a8ef6585dd0b31230b3",
+  "validation": {
+    "tests": "53/53 pass",
+    "build": "83 preserved canonical editions,269 reviewed reports",
+    "links": "388 pages; all internal links/anchors and public-artifact checks pass",
+    "history": "Published history preserved against expected main",
+    "daily_dry_run": "Issue083/revision unchanged; no daily send",
+    "context_editorial": "Read; current USclose only. Morning due desk gaps retained for08:00 branch.",
+    "diff": "git diff --check pass",
+    "selector": [
+      "us/2026-12-07/close"
+    ],
+    "immutable": "268 prior report objects,83 canonical editions/issues index/cards and14 prior heatmap records unchanged",
+    "snapshot": "All160 connector blobs, exact base tree and original commit verified"
+  },
+  "factual_privacy_review": {
+    "reviewed_at": "2026-12-07T22:12:19Z",
+    "facts": "Final AP dated table reconciles four benchmarks; updated original closing account treated as attributed, not synchronized settlement. Index form/accession/acceptance and CIK1045810/1318605 checked, Form144 not executed-sale proof; no newer NVIDIA10Q established. Tesla original Item8.01 and NVIDIA reporting/controls notice re-read, historical-account misstatement differs from control weakness, no personal allegations. G19 October provisional annualized simple rates, revised September comparison and mortgage exclusion checked against original reader body; unavailable direct route not retried. Future BLS/Fed dates and independent EST/GMT/SGT arithmetic checked. Original retained Fed/ECB clocks unchanged. No fictional historical observations or receipt inference.",
+    "privacy": "Only public issuer/statistical/calendar facts and public-safe delivery metadata. No credentials/chatIDs/private holdings/methods/scores/unpublished owner debate/personal details/tactical content or trades. Heatmap controls-only check has no copied asset or raw feed, ratio or invented performance."
+  }
+}

@@ -10,9 +10,10 @@
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-07"
   ],
-  "completed_sessions_checked": 7,
+  "completed_sessions_checked": 8,
   "sessions_with_reproducible_observations": 0,
   "status": "observational-in-progress",
   "counting_rule": "Count each completed New York cash-session date once across pre/post records. Access failures remain untestable attempts, not observed signals or performance samples. Never backfill unobserved pre-open history.",
@@ -21,7 +22,7 @@
     "useful": 0,
     "misleading": 0,
     "redundant": 0,
-    "untestable": 14
+    "untestable": 15
   },
   "records": [
     {
@@ -451,6 +452,36 @@
       "outcome": "untestable",
       "telegram_context_published": false,
       "baseline_comparison": "DATA UNAVAILABLE; no incremental conclusion versus price/news baseline. No ratio, snapshot, buyer/seller direction, institutional identity, causation, predictive result or instrument signal computed."
+    },
+    {
+      "checked_at": "2026-12-07T22:10:54Z",
+      "market_session_date": "2026-12-07",
+      "period": "post",
+      "source_url": "https://darkpoolheatmap.com/heatmap",
+      "source_health": "unavailable",
+      "data_status": "DATA UNAVAILABLE",
+      "access_observations": [
+        "Fresh permitted public reader exposes only title/search/date/sort controls; no dated ticker/sector values, displayed observation timestamps, print conditions or reproducible baseline. Reader labels crawl today; this is not a verified session observation. checked_at is actual review completion; reader retrieval second not exposed.",
+        "No direct retry of earlier 403 denials, browser workaround, undocumented endpoint, protected heatmap/raw feed or historical reconstruction. No new FINRA numerical input adopted; delayed weekly aggregates would not be live session prints."
+      ],
+      "displayed_observation_timestamps": [],
+      "release_lag": {
+        "provider_described_minutes": 15,
+        "independently_verified": false,
+        "scope": "Provider-described 15-minute delay remains unverified; publicly readable controls do not establish session coverage, observation as-of or release lag."
+      },
+      "data_coverage_rights": "Dynamic programmatic access, historical baselines, source licensing and redistribution permission unconfirmed; no licensed/reproducible session inputs available. No raw feed or heatmap redistributed.",
+      "sector_or_ticker": null,
+      "normalized_activity_ratio": null,
+      "price_volume_context": "Completed 7 December US cash session: independently read AP final indexes and original Tesla/NVIDIA filings plus October Fed credit release form the price/news baseline. No matching timestamped off-exchange print, activity ratio or ticker-volume baseline is observable.",
+      "print_condition_review": "Late,average-price,closing-cross,FormT and corrected prints cannot be identified without observable session/as-of timestamped data; no inference of institutional identity, direction, accumulation, distribution, support or resistance.",
+      "alternative_explanation": "Any later observable concentration could reflect ATS/non-ATS mix, mechanical crosses, reporting delay or corrections; identity and buyer/seller direction are not inferred.",
+      "subsequent_test_horizon": "Next comparable completed US session 8 December and subsequent original issuer evidence at existing checkpoints only. No outcome comparison can be computed without reproducible observations.",
+      "independent_checks_beyond_heatmap": [],
+      "independently_changed_conclusion": false,
+      "outcome": "untestable",
+      "telegram_context_published": false,
+      "baseline_comparison": "DATA UNAVAILABLE; no independently changed conclusion versus price/news baseline, no ratio, snapshot, institutional identity, direction, causation or predictive result. No Telegram paragraph."
     }
   ],
   "method_limits": [
@@ -459,5 +490,5 @@
     "Retain useful,misleading,redundant anduntestable comparisons; assess precision/usefulness,noise,false positives,lag andaccess stability after20completed sessions, without treating missing inputs as zeros.",
     "No separate Telegram delivery key, scheduler, message, revision or rerun for this evaluation."
   ],
-  "unobserved_windows_note": "25Novemberpre/post remain unobserved;26NovemberNYSEholiday is not a completed cash session. Completed dates checked24,27,30November and1,2,3,4December are seven unique dates. Thirteen pre/post access attempts are untestable with zero reproducible observations. Date checks are not observed signals or performance samples; no missing history backfilled."
+  "unobserved_windows_note": "25 November pre/post remain unobserved; 26 November NYSE holiday excluded. Eight unique completed dates checked: 24,27,30 November and 1,2,3,4,7 December. Fifteen pre/post checks are untestable, with zero reproducible observations. Completed-date checks are not observed signals or performance samples; no missing history backfilled."
 }
