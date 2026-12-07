@@ -90095,5 +90095,595 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-07-europe-open",
+    "title": "London pre-open: profit versus cash, Japan’s October demand and a pending policy speech",
+    "summary": "London cash opens at 08:00 GMT /16:00 SGT. New TKMS results separate profit growth from cash conversion; Japan’s consumption and cycle releases cover October. Bailey’s tokenised-markets text is still due at 09:15 GMT. Current European prices and breadth remain unverified; all 11 sectors and five DATA INCOMPLETE lanes are retained. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "europe",
+      "global",
+      "us",
+      "asia",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-07T07:04:11Z",
+    "updated_at": "2026-12-07T07:04:11Z",
+    "cutoff_at": "2026-12-07T07:04:11Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "lse",
+        "title": "Official business-day calendar: no 7 December closure or half-day listed. Undated page: actual check time is a publication-field placeholder.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-12-07T06:59:30Z",
+        "accessed_at": "2026-12-07T06:59:30Z"
+      },
+      {
+        "id": "hours",
+        "title": "Official FAQ gives normal 08:00–16:30 London trading hours. Undated page: actual check time is a publication-field placeholder.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing",
+        "type": "primary",
+        "published_at": "2026-12-07T06:59:30Z",
+        "accessed_at": "2026-12-07T06:59:30Z"
+      },
+      {
+        "id": "tkms-release",
+        "title": "Original German-language FY2025/26 results, financial figures and outlook; summary translated by DEDL. Exact publication minute not certified.",
+        "publisher": "TKMS AG & Co. KGaA",
+        "url": "https://www.tkmsgroup.com/de/news/artikel/erfolgreichstes-geschaeftsjahr-fuer-tkms-auftragsbestand-umsatz-und-profitabilitaet-steigen-deutlich-weitere-profitabilitaetssteigerung-wird-erwartet",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T07:00:54Z"
+      },
+      {
+        "id": "boj-cai",
+        "title": "Original 7 December consumption release index, compilation and revision notices.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T06:59:30Z"
+      },
+      {
+        "id": "boj-chart",
+        "title": "Original real-consumption chart and definitions; numerical table visually checked. Q4 is October only.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/research/research_data/cai/cai.pdf",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T06:59:30Z"
+      },
+      {
+        "id": "boj-data",
+        "title": "Original workbook, monthly and quarterly sheets; definitions and October rows checked against chart.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/research/research_data/cai/cai.xlsx",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T06:59:30Z"
+      },
+      {
+        "id": "esri",
+        "title": "Original October preliminary release dated 7 December; official coincident assessment.",
+        "publisher": "Japan Cabinet Office / ESRI",
+        "url": "https://www.esri.cao.go.jp/en/stat/di/di-e.html",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T06:59:30Z"
+      },
+      {
+        "id": "esri-data",
+        "title": "Original historical workbook, regular composite-index columns, 2020=100; October and September rows checked, not no-outlier-reference or diffusion columns.",
+        "publisher": "Japan Cabinet Office / ESRI",
+        "url": "https://www.esri.cao.go.jp/jp/stat/di/1207ci.xlsx",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T06:59:30Z"
+      },
+      {
+        "id": "boe-events",
+        "title": "Official upcoming events last updated 4 December; separate speech, committee-evidence and MPC dates.",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/events/upcoming-events",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-07T06:59:30Z"
+      },
+      {
+        "id": "bailey",
+        "title": "Official 7 December speech page currently says text will be published at 09:15; no substantive speech text yet.",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T06:59:30Z"
+      },
+      {
+        "id": "fx",
+        "title": "Fresh direct HTTP 200 XML still carries 4 December per-euro reference observations; not executable quotes.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-07T06:59:30Z"
+      },
+      {
+        "id": "bls-calendar",
+        "title": "Official December calendar, last modified 9 November; release clocks are Eastern Time.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-07T06:59:35Z"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "Official December meeting, press-conference and statistical-release dates; no outcome inferred. Undated page: actual check time is a publication-field placeholder.",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "type": "primary",
+        "published_at": "2026-12-07T06:59:36Z",
+        "accessed_at": "2026-12-07T06:59:36Z"
+      },
+      {
+        "id": "diary",
+        "title": "Official diary: interim results for six months ending 31 October due 9 December, subject to change. Undated page: actual check time is a publication-field placeholder.",
+        "publisher": "Berkeley Group",
+        "url": "https://www.berkeleygroup.co.uk/investors/financial-diary",
+        "type": "primary",
+        "published_at": "2026-12-07T06:59:36Z",
+        "accessed_at": "2026-12-07T06:59:36Z"
+      },
+      {
+        "id": "market-gap",
+        "title": "Official equity reader returns navigation without a usable synchronized current index/sector/breadth panel. Undated page: actual check time is a publication-field placeholder.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/market-data/equity?lang=en",
+        "type": "primary",
+        "published_at": "2026-12-07T06:59:37Z",
+        "accessed_at": "2026-12-07T06:59:37Z"
+      },
+      {
+        "id": "nvda-index",
+        "title": "Fresh recent-filings index still lists 4 December NT 10-Q; earlier original notice clock is retained separately, not advanced.",
+        "publisher": "NVIDIA via SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-07T06:59:38Z"
+      },
+      {
+        "id": "tun",
+        "title": "Issuer investor page retrieved, but no verified current interim financial tables obtained. Marketing and historical material are not a result substitute. Undated page: actual check time is a publication-field placeholder.",
+        "publisher": "Tungsten West",
+        "url": "https://www.tungstenwest.com/investors",
+        "type": "primary",
+        "published_at": "2026-12-07T06:59:37Z",
+        "accessed_at": "2026-12-07T06:59:37Z"
+      },
+      {
+        "id": "closing-context",
+        "title": "Retained prior-check Friday rounded benchmark context only; not rechecked or represented as Monday quotes.",
+        "publisher": "The Guardian",
+        "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+        "type": "secondary",
+        "published_at": "2026-12-04T16:36:00Z",
+        "accessed_at": "2026-12-04T17:06:40Z"
+      },
+      {
+        "id": "sdi-reports",
+        "title": "Direct request returned HTTP 403; no current financial body verified, no retry or bypass. Undated page uses actual request time as publication-field placeholder.",
+        "publisher": "SDI Group",
+        "url": "https://sdigroup.com/investors/reports-presentations/",
+        "type": "primary",
+        "published_at": "2026-12-07T07:01:04Z",
+        "accessed_at": "2026-12-07T07:01:04Z"
+      },
+      {
+        "id": "sdi-calendar",
+        "title": "Direct request returned HTTP 403; no current financial body verified, no retry or bypass. Undated page uses actual request time as publication-field placeholder.",
+        "publisher": "SDI Group",
+        "url": "https://sdigroup.com/investors/financial-calendar/",
+        "type": "primary",
+        "published_at": "2026-12-07T07:01:13Z",
+        "accessed_at": "2026-12-07T07:01:13Z"
+      },
+      {
+        "id": "rns-index",
+        "title": "Direct request returned HTTP 403; no current financial body verified, no retry or bypass. Undated page uses actual request time as publication-field placeholder.",
+        "publisher": "London South East",
+        "url": "https://www.lse.co.uk/rns/",
+        "type": "secondary",
+        "published_at": "2026-12-07T06:59:36Z",
+        "accessed_at": "2026-12-07T06:59:36Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Desk-local session date is Monday 7 December. The official London calendar and hours support normal 08:00–16:30 GMT cash trading. The pre-open target is 07:00 GMT /15:00 SGT, with cash open at 16:00 SGT. This report uses its actual cutoff and is delayed relative to the target; it does not claim earlier observations. London is GMT and New York independently EST. Continental exceptions, individual halts and unscheduled changes are not comprehensively verified.",
+        "kind": "fact",
+        "source_ids": [
+          "lse",
+          "hours"
+        ]
+      },
+      {
+        "text": "TKMS’s 7 December FY2025/26 release reports revenue €2.697 billion, adjusted EBIT €176 million and adjusted margin 6.5%. Free cash flow fell to €304 million from €784 million; customer advances affect both periods. Backlog was about €24.6 billion at September-end. FY2026/27 guidance is sales growth of 2–5%, adjusted margin above 7% and capex around €300 million versus €233 million. These are issuer-reported adjusted measures and forecasts; the full statutory reconciliation remains a gap here.",
+        "kind": "fact",
+        "source_ids": [
+          "tkms-release"
+        ]
+      },
+      {
+        "text": "The BOJ’s 7 December chart reports October real consumption up 0.4% month-on-month, or 0.3% after travel-balance adjustment. Q4 growth of 0.1% in both series covers October only, not a completed quarter. The adjusted series excludes inbound tourism and includes outbound tourism. Some missing latest-month component inputs are extrapolated from the previous month. The workbook and chart agree at displayed rounding. This is lagged consumption research, not a GDP result, policy decision, current retail sales or European revenue.",
+        "kind": "fact",
+        "source_ids": [
+          "boj-cai",
+          "boj-chart",
+          "boj-data"
+        ]
+      },
+      {
+        "text": "ESRI’s 7 December October preliminary release labels the coincident assessment “Improving”. The regular 2020=100 composite series gives leading 117.3 versus September 116.9, coincident 119.2 versus 118.8, and lagging 112.0 versus 113.9. These are distinct indexes and index-point changes, not growth percentages or diffusion readings. Preliminary estimates remain revisable; a broad cycle assessment is not proof of a named exporter’s orders.",
+        "kind": "fact",
+        "source_ids": [
+          "esri",
+          "esri-data"
+        ]
+      },
+      {
+        "text": "The Bank of England lists Bailey’s tokenised-markets speech for today 09:15 GMT /17:15 SGT; the speech page still contains a future-publication notice. Its event register lists several speakers at the same event without certifying a separate 10:30 speech time for Breeden. Her committee evidence is listed for 9 December 10:00 GMT. The MPC summary/minutes are scheduled for 17 December 12:00 GMT, not today. An event listing proves neither remarks already delivered nor enacted policy.",
+        "kind": "fact",
+        "source_ids": [
+          "boe-events",
+          "bailey"
+        ]
+      },
+      {
+        "text": "Fresh ECB XML remains dated 4 December: per euro, USD 1.0801, GBP 0.83413, SGD 1.4002 and JPY 173.95. These are dated reference fixings, not Monday tradable prices, orders or a synchronized funding panel. The retained Friday London report cites a rounded FTSE 100 close of 10,976; its original source clock is unchanged. No certified current European futures, breadth, turnover, volatility or full eleven-sector returns were obtained.",
+        "kind": "fact",
+        "source_ids": [
+          "fx",
+          "closing-context",
+          "market-gap"
+        ]
+      },
+      {
+        "text": "Berkeley’s original diary still schedules interim results for 9 December, subject to change; a diary is not released accounts and no release hour is certified. Tungsten West’s retrieved issuer page does not supply verified current interim tables. SDI’s reports/calendar requests and the London South East RNS index returned HTTP 403; they were not retried or bypassed. Search or cached notice discovery is not a current full-results check. No new issuer revenue or cash is inferred from those gaps.",
+        "kind": "fact",
+        "source_ids": [
+          "diary",
+          "tun",
+          "sdi-reports",
+          "sdi-calendar",
+          "rns-index"
+        ]
+      },
+      {
+        "text": "NVIDIA’s freshly read SEC index still lists the 4 December NT 10-Q. The original notice and prior reporting-period clock remain unchanged; no new filed quarterly financial statements, financing outcome or current market-price cause is established by the index. The full HBM/memory, foundry/packaging, racks, networking, power/grid, cooling and generation cash-conversion chain still needs independent current evidence.",
+        "kind": "fact",
+        "source_ids": [
+          "nvda-index"
+        ]
+      },
+      {
+        "text": "All five independent US, Singapore, global ex-US/ex-Singapore, direct listed REIT/property-trust and funds/ETF lanes remain DATA INCOMPLETE. The morning edition and accepted Asia briefing are reused. No current verified private holdings or risk inputs support action labels, targets, core-screen passes, conviction scores or trades. Market image unavailable: no guarded attachment route is established.",
+        "kind": "fact",
+        "source_ids": [
+          "market-gap",
+          "fx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: earnings and cash conversion can diverge.",
+        "transmission": "Compare working capital, advances and capital spending before extrapolating profit.",
+        "confidence": "inference",
+        "alternatives": "Payment timing or project mix can dominate a single year; backlog is not collected cash.",
+        "source_ids": [
+          "tkms-release"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: Japanese household activity can inform exposure checks for European consumer suppliers.",
+        "transmission": "Verify named geography, customer sales, price/mix and receipts before attributing an earnings effect.",
+        "confidence": "inference",
+        "alternatives": "Travel adjustments, extrapolation, revisions, different customer mix and FX hedging can break the aggregate-to-issuer link.",
+        "source_ids": [
+          "boj-chart",
+          "boj-data",
+          "esri"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: tokenisation policy may affect financial-market infrastructure over time.",
+        "transmission": "Read actual rules, eligibility, settlement and operational conditions before assessing intermediary adoption or costs.",
+        "confidence": "inference",
+        "alternatives": "A speech can restate existing work; implementation, demand, legal conditions and issuer economics may differ from the theme.",
+        "source_ids": [
+          "boe-events",
+          "bailey"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Operating confirmation — conditional",
+        "outcome": "A narrower issuer-specific conclusion becomes supportable.",
+        "trigger": "Comparable original accounts, cash bridges and observed local demand corroborate an operating change.",
+        "invalidation": "Accounting, timing, advances or one aggregate explains the apparent improvement instead.",
+        "horizon": "7 December London cash session and next original results",
+        "source_ids": [
+          "tkms-release",
+          "boj-chart",
+          "diary"
+        ]
+      },
+      {
+        "name": "Policy theme remains preliminary",
+        "outcome": "Infrastructure implications stay conditional.",
+        "trigger": "Only a future speech listing or broad technological ambition is available.",
+        "invalidation": "Published substantive rules, funded adoption and independently verified costs or receipts establish a material channel.",
+        "horizon": "Bailey publication at 09:15 GMT and next existing European close review",
+        "source_ids": [
+          "bailey",
+          "boe-events"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "7 December 09:15 GMT /17:15 SGT Bailey speech: read actual text at the next due review; no extra send.",
+        "due_at": "2026-12-07T09:15:00Z",
+        "confirms": "Published wording and implementation conditions support a specific infrastructure implication.",
+        "contradicts": "An event placeholder or third-party speech clock is treated as delivered policy.",
+        "source_ids": [
+          "bailey",
+          "boe-events"
+        ]
+      },
+      {
+        "signal": "8 December 08:30 EST /21:30 SGT Q3 US productivity and costs revision.",
+        "due_at": "2026-12-08T13:30:00Z",
+        "confirms": "Original revisions and definitions support comparable unit-cost analysis.",
+        "contradicts": "A calendar becomes an actual result or a direct European price cause.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "9 December Berkeley interim results: date confirmed; 07:00 GMT is an editorial review checkpoint, not a certified release hour.",
+        "due_at": "2026-12-09T07:00:00Z",
+        "confirms": "Original accounts reconcile reservations, completions, margins and cash.",
+        "contradicts": "A diary or earlier trading statement substitutes for full accounts.",
+        "source_ids": [
+          "diary"
+        ]
+      },
+      {
+        "signal": "9 December 14:00 EST /10 December 03:00 SGT FOMC decision, then 14:30 EST /03:30 SGT press conference.",
+        "due_at": "2026-12-09T19:00:00Z",
+        "confirms": "Original statement, projections and actual remarks support the policy interpretation.",
+        "contradicts": "Prior labour estimates or foreign policy events are treated as a decided Fed outcome.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "signal": "10 December 08:30 EST /21:30 SGT November CPI and real earnings.",
+        "due_at": "2026-12-10T13:30:00Z",
+        "confirms": "Released components, revisions and real-versus-nominal definitions are checked.",
+        "contradicts": "Scheduled numbers or consensus are reported as outcomes.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-07T07:04:11Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-12-07",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "LSE normal London cash anchor; continental exceptions, individual halts and unscheduled changes not comprehensively verified",
+          "status": "verified-session",
+          "source_ids": [
+            "lse",
+            "hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "European pre-open risk appetite DATA INCOMPLETE; verified company and macro contrasts remain distinct from flows.",
+        "indicators": "Dated Friday benchmark context, released issuer earnings/cash, October Japanese indicators and old reference FX; no synchronized current futures, breadth, turnover, volatility or funding panel.",
+        "source_ids": [
+          "closing-context",
+          "tkms-release",
+          "boj-chart",
+          "esri-data",
+          "fx",
+          "market-gap"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "NVIDIA’s current index still has the NT 10-Q; European technology orders, cash and return coverage remains incomplete.",
+          "implication": "An index update is not completed quarterly accounts or proof of AI customer returns.",
+          "watchpoint": "Verify original filings and memory/packaging/racks/network/power/cooling/generation deliveries and cash.",
+          "source_ids": [
+            "nvda-index",
+            "market-gap"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No synchronized current European telecom, advertising or subscriber cash panel.",
+          "implication": "Tokenised settlement does not establish network or advertising economics.",
+          "watchpoint": "Require original customer metrics, pricing, capex and receipts.",
+          "source_ids": [
+            "bailey",
+            "market-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Released Japanese consumption is lagged context; current European units, margins and financing remain incomplete.",
+          "implication": "Country aggregates need a named customer and geography bridge.",
+          "watchpoint": "Check comparable issuer sales, cancellations, mix, costs and cash.",
+          "source_ids": [
+            "boj-chart",
+            "diary"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No complete current European volume, price/mix and margin panel.",
+          "implication": "Aggregate consumption is not a company’s pricing power.",
+          "watchpoint": "Verify local volumes, inputs, inventory and collected cash.",
+          "source_ids": [
+            "boj-chart",
+            "market-gap"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "Current physical flows, settlement, hedges and realized-margin coverage is incomplete.",
+          "implication": "Reference FX or a demand indicator cannot prove a disruption or windfall.",
+          "watchpoint": "Require dated supply, inventories, physical quantities and realized margins.",
+          "source_ids": [
+            "fx",
+            "esri"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "A tokenised-markets speech is scheduled; no delivered policy text or complete bank funding/credit panel is verified.",
+          "implication": "Event participation is not a rule change, adopted infrastructure or earnings.",
+          "watchpoint": "Read final conditions and actual issuer adoption, costs and funding.",
+          "source_ids": [
+            "bailey",
+            "boe-events"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No newly verified complete European clinical, regulatory, reimbursement and cash outcome panel.",
+          "implication": "A defensive label does not resolve clinical or financing risk.",
+          "watchpoint": "Require original endpoints, decisions, reimbursement conditions and financing.",
+          "source_ids": [
+            "market-gap"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "New TKMS results are available; broad sector returns remain incomplete.",
+          "implication": "Company execution cannot certify the sector.",
+          "watchpoint": "Check comparable cash and margins.",
+          "source_ids": [
+            "tkms-release",
+            "market-gap"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "Current quantities, inventory, realized prices and issuer cash remain incomplete.",
+          "implication": "A cycle aggregate or project narrative is not a named supplier order.",
+          "watchpoint": "Verify contract quantities, customer exposure, costs and collections.",
+          "source_ids": [
+            "esri",
+            "tun"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Berkeley’s result date is confirmed; current property/trust rents, refinancing and distribution coverage remain incomplete.",
+          "implication": "Housebuilder activity and direct REIT cash flows are different.",
+          "watchpoint": "Require original accounts, leases, maturities, hedges and coverage.",
+          "source_ids": [
+            "diary",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No newly verified current grid connection, tariff, commissioning or project-cash panel.",
+          "implication": "AI or industrial demand themes do not certify connected capacity or recovered investment.",
+          "watchpoint": "Check funded capex, energisation, tariffs and cash recovery.",
+          "source_ids": [
+            "nvda-index",
+            "market-gap"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "us",
+          "scenario": "European issuer and infrastructure evidence may inform exposure questions before the US cash session.",
+          "trigger": "Named US customer, financing, contract or adoption evidence confirms material exposure.",
+          "invalidation": "Different geography, timing, funding or an unpublished policy text breaks the link.",
+          "source_ids": [
+            "tkms-release",
+            "bailey",
+            "fed-calendar"
+          ]
+        },
+        {
+          "market": "asia",
+          "scenario": "Japan’s released indicators provide dated demand context for exposed Asian suppliers.",
+          "trigger": "Comparable local customer sales, order conversion, hedges and receipts confirm transmission.",
+          "invalidation": "Revisions, tourism scope, different sourcing or payment timing explain the aggregate instead.",
+          "source_ids": [
+            "boj-chart",
+            "esri-data",
+            "fx"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "European and Japanese demand or infrastructure changes are conditional Singapore research leads.",
+          "trigger": "Original Singapore issuer segments, contracts, funding and collected cash establish material exposure.",
+          "invalidation": "No named local link, offsetting hedges, different customers or unfunded plans weaken the thesis.",
+          "source_ids": [
+            "bailey",
+            "esri",
+            "fx"
+          ]
+        }
+      ]
+    }
   }
 ]

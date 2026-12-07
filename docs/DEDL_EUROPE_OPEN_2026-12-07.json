@@ -1,0 +1,262 @@
+{
+  "checkpoint": "London pre-open 7 December 2026",
+  "cutoff_at": "2026-12-07T07:04:11Z",
+  "expected_main": "9fde786069e518b0b7dc99b2d6e8bec868cbf6dd",
+  "expected_tree": "a17574c853194cc7c1c2062abe6a5900ed8d7d43",
+  "report_id": "2026-12-07-europe-open",
+  "delivery_key": "europe/2026-12-07/open",
+  "target_at": "2026-12-07T07:00:00Z",
+  "cash_open_at": "2026-12-07T08:00:00Z",
+  "expiry_at": "2026-12-07T08:00:00Z",
+  "calendar": "Official LSE regular weekday/calendar and FAQ checked; independent London GMT and New York EST. Regional basket and individual exceptions remain incomplete.",
+  "prior_receipts": [
+    {
+      "checkpoint": "7 December canonical daily /normal SGX open",
+      "cutoff_at": "2026-12-07T00:25:04Z",
+      "main": "9fde786069e518b0b7dc99b2d6e8bec868cbf6dd",
+      "report": "issues/2026/12/07/",
+      "workflow": 47723309339,
+      "deploy_job": 146315732578,
+      "session_job": 146315888380,
+      "workflow_status": "success",
+      "key": "83:2026-12-07:2026-12-07-v1",
+      "message_id": 185,
+      "acceptance_log_at": "2026-12-07T00:35:00.8221091Z",
+      "session_status": "No eligible new session reports; no separate message.",
+      "outcome": "Reconciled original acceptance log; reuse, no resend."
+    },
+    {
+      "key": "asia/2026-12-07/open",
+      "message_id": 184,
+      "accepted_at": "2026-12-06T23:07:53.5076544Z",
+      "main": "bd287f938df0c7cd61ac05871eb9b8cff852b8b4",
+      "workflow": 47714253848,
+      "deploy_job": 146286720515,
+      "session_job": 146286855359,
+      "accepted_tag": "29a0c811b276ee5d31fc049eba66e051c1d2e803",
+      "live_sha256": "51269a88a7d5c9ef7b7cc08a516dba29c6cd70b1a2372df2a27ac7e20aeb7780",
+      "cutoff_at": "2026-12-06T23:05:43Z"
+    },
+    {
+      "key": "evening/2026-12-06/brief",
+      "message_id": 183,
+      "accepted_at": "2026-12-06T11:13:31.6892563Z"
+    },
+    {
+      "key": "82:2026-12-06:2026-12-06-v1",
+      "message_id": 182,
+      "accepted_at": "2026-12-06T00:12:17.0682982Z"
+    }
+  ],
+  "source_health": [
+    {
+      "id": "lse",
+      "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+      "checked_at": "2026-12-07T06:59:30Z",
+      "status": 200,
+      "final_url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days"
+    },
+    {
+      "id": "hours",
+      "url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing",
+      "checked_at": "2026-12-07T06:59:30Z",
+      "status": 200,
+      "final_url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing"
+    },
+    {
+      "id": "boj-cai",
+      "url": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
+      "checked_at": "2026-12-07T06:59:30Z",
+      "status": 200,
+      "final_url": "https://www.boj.or.jp/en/research/research_data/cai/index.htm"
+    },
+    {
+      "id": "boj-chart",
+      "url": "https://www.boj.or.jp/en/research/research_data/cai/cai.pdf",
+      "checked_at": "2026-12-07T06:59:30Z",
+      "status": 200,
+      "final_url": "https://www.boj.or.jp/en/research/research_data/cai/cai.pdf"
+    },
+    {
+      "id": "boj-data",
+      "url": "https://www.boj.or.jp/en/research/research_data/cai/cai.xlsx",
+      "checked_at": "2026-12-07T06:59:30Z",
+      "status": 200,
+      "final_url": "https://www.boj.or.jp/en/research/research_data/cai/cai.xlsx"
+    },
+    {
+      "id": "esri",
+      "url": "https://www.esri.cao.go.jp/en/stat/di/di-e.html",
+      "checked_at": "2026-12-07T06:59:30Z",
+      "status": 200,
+      "final_url": "https://www.esri.cao.go.jp/en/stat/di/di-e.html"
+    },
+    {
+      "id": "esri-data",
+      "url": "https://www.esri.cao.go.jp/jp/stat/di/1207ci.xlsx",
+      "checked_at": "2026-12-07T06:59:30Z",
+      "status": 200,
+      "final_url": "https://www.esri.cao.go.jp/jp/stat/di/1207ci.xlsx"
+    },
+    {
+      "id": "fx",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "checked_at": "2026-12-07T06:59:30Z",
+      "status": 200,
+      "final_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+    },
+    {
+      "id": "boe-events",
+      "url": "https://www.bankofengland.co.uk/events/upcoming-events",
+      "checked_at": "2026-12-07T06:59:30Z",
+      "status": 200,
+      "final_url": "https://www.bankofengland.co.uk/events/upcoming-events"
+    },
+    {
+      "id": "bailey",
+      "url": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
+      "checked_at": "2026-12-07T06:59:30Z",
+      "status": 200,
+      "final_url": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg"
+    },
+    {
+      "id": "bls-calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "checked_at": "2026-12-07T06:59:35Z",
+      "status": 200,
+      "final_url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+    },
+    {
+      "id": "fed-calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "checked_at": "2026-12-07T06:59:36Z",
+      "status": 200,
+      "final_url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+    },
+    {
+      "id": "diary",
+      "url": "https://www.berkeleygroup.co.uk/investors/financial-diary",
+      "checked_at": "2026-12-07T06:59:36Z",
+      "status": 200,
+      "final_url": "https://www.berkeleygroup.co.uk/investors/financial-diary"
+    },
+    {
+      "id": "rns-index",
+      "url": "https://www.lse.co.uk/rns/",
+      "checked_at": "2026-12-07T06:59:36Z",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "tkms",
+      "url": "https://www.tkmsgroup.com/en/investors",
+      "checked_at": "2026-12-07T06:59:36Z",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "sdi",
+      "url": "https://www.sdigroup.com/investor-relations/",
+      "checked_at": "2026-12-07T06:59:37Z",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "tun",
+      "url": "https://www.tungstenwest.com/investors",
+      "checked_at": "2026-12-07T06:59:37Z",
+      "status": 200,
+      "final_url": "https://www.tungstenwest.com/investors"
+    },
+    {
+      "id": "market-gap",
+      "url": "https://www.londonstockexchange.com/en/market-data/equity?lang=en",
+      "checked_at": "2026-12-07T06:59:37Z",
+      "status": 200,
+      "final_url": "https://www.londonstockexchange.com/en/market-data/equity?lang=en"
+    },
+    {
+      "id": "nvda-index",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "checked_at": "2026-12-07T06:59:38Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001045810.json"
+    },
+    {
+      "id": "tkms-release",
+      "url": "https://www.tkmsgroup.com/de/news/artikel/erfolgreichstes-geschaeftsjahr-fuer-tkms-auftragsbestand-umsatz-und-profitabilitaet-steigen-deutlich-weitere-profitabilitaetssteigerung-wird-erwartet",
+      "checked_at": "2026-12-07T07:00:54Z",
+      "status": 200,
+      "final_url": "https://www.tkmsgroup.com/de/news/artikel/erfolgreichstes-geschaeftsjahr-fuer-tkms-auftragsbestand-umsatz-und-profitabilitaet-steigen-deutlich-weitere-profitabilitaetssteigerung-wird-erwartet"
+    },
+    {
+      "id": "sdi-reports",
+      "url": "https://sdigroup.com/investors/reports-presentations/",
+      "checked_at": "2026-12-07T07:01:04Z",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "sdi-calendar",
+      "url": "https://sdigroup.com/investors/financial-calendar/",
+      "checked_at": "2026-12-07T07:01:13Z",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "tkms-publications",
+      "url": "https://ir.tkmsgroup.com/publications",
+      "checked_at": "2026-12-07T07:01:21Z",
+      "status": 200,
+      "final_url": "https://ir.tkmsgroup.com/publications"
+    }
+  ],
+  "bounded_historical_gaps": [
+    "asia/2026-11-27/open",
+    "asia/2026-11-27/close",
+    "singapore/2026-11-27/open",
+    "singapore/2026-11-27/close",
+    "europe/2026-11-27/open"
+  ],
+  "audit": "All windows since the completed morning are reconciled: Asia and SGX web opens exist; daily key accepted. London is the next due window. No historical observations invented. The legacy 90-minute selector uses 07:45 London; explicit dispatcher 07:00 GMT target governs this run. No scheduler or code change.",
+  "unfinished_keys": [
+    "asia/2026-12-07/close:production-amendment-and-implementation-check",
+    "US-AWARDS-WEEK-END-2026-12-04:qualification-inputs"
+  ],
+  "research_changes": [
+    "New original TKMS financial results reviewed; full statutory reconciliation remains incomplete. Strategic financial coverage only, no operating locations, personnel, weapon specifications or readiness details.",
+    "BOJ and ESRI actual October releases verified; morning schedule-only and earlier source clocks preserved.",
+    "BoE official speech placeholder and future publication clocks distinguished from delivered remarks and policy.",
+    "Current market panel and some issuer results remain gaps; forbidden source responses retained without retry or alternate access."
+  ],
+  "unchanged": "All 260 earlier reports, 83 canonical editions/index/revisions, cards, private weekly status and heatmap evaluation retained. No extra US heatmap check outside its window. No private holdings/actions/targets/scores/methods/debate/credentials/personal/tactical data or trades.",
+  "release_status": "Prepared; validate exact batch, accept atomic checked tree/commit/expected-head ref, then verify Pages, exact live marker and actual Telegram receipt.",
+  "recurrence": "Existing enabled schedule retained unchanged. No replacement, permissions/credential changes, other repository or manual Telegram.",
+  "validation": {
+    "tests": "53/53 passed",
+    "daily_dry_run": "passed; key unchanged, no daily resend",
+    "context_build_links_editorial_history_diff": "passed; 380 pages, allowed public artifacts",
+    "prior_articles_unchanged": 260,
+    "canonical_issues_unchanged": 83,
+    "session_selected_keys": [
+      "europe/2026-12-07/open"
+    ],
+    "factual_privacy": "Separate review completed: exact financial periods, adjusted/statutory limits, profit versus cash/advances and capex, correct October/partial-quarter definitions, regular composite columns versus diffusion/reference series, future speech versus delivered policy, dated FX and benchmark, no stale source-clock advance, explicit access and current-price gaps; public-safe strategic financial content only.",
+    "expected_main": "9fde786069e518b0b7dc99b2d6e8bec868cbf6dd"
+  },
+  "receipt_precheck": "No pending or accepted refs for europe/2026-12-07/open at current main.",
+  "validated_live_sha256": "abfb35e0b908ad685d9ae9ba802e42cbae4d3206181ae0b2e215b48a3e7b9cb6",
+  "validated_session_marker": "dd49dee40a5b06efe20d2e2f17c43a0e4d6b779778c7f560951a0a2c0196aa73",
+  "reconciled_live_pages": [
+    {
+      "path": "issues/2026/12/07/",
+      "sha256": "b32fbfee5255a81545958126cebace7f47b51963a61390b6c17aae0980168053",
+      "checked_at": "2026-12-07T07:04:45Z"
+    },
+    {
+      "path": "reports/2026-12-07-asia-open/",
+      "sha256": "51269a88a7d5c9ef7b7cc08a516dba29c6cd70b1a2372df2a27ac7e20aeb7780",
+      "checked_at": "2026-12-07T07:04:54Z"
+    },
+    {
+      "path": "reports/2026-12-07-singapore-open/",
+      "sha256": "450158d1e8119308cf76bfb84f5386f51a074a500f374bf492df21a803d5e688",
+      "checked_at": "2026-12-07T07:05:02Z"
+    }
+  ]
+}
