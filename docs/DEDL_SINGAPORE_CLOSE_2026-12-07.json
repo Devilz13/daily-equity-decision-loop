@@ -1,0 +1,232 @@
+{
+  "checkpoint": "7 December Singapore post-close",
+  "cutoff_at": "2026-12-07T10:09:00Z",
+  "expected_main": "dc72ec2cd700cfab14b52986a6b6543d76c08d04",
+  "expected_tree": "f5de681991024d22ab3845f6f39ec3addae8cb4e",
+  "report_id": "2026-12-07-singapore-close",
+  "delivery_key": "singapore/2026-12-07/close",
+  "cash_end_at": "2026-12-07T09:16:00Z",
+  "target_at": "2026-12-07T10:16:00Z",
+  "expiry_at": "2026-12-07T11:16:00Z",
+  "calendar": "Fresh official SGX Rulebook and MOM gazette, normal Monday. Individual halts/auctions/unscheduled exceptions incomplete. Independent GMT/EST verified.",
+  "prior_receipts": [
+    {
+      "checkpoint": "7 December London pre-open",
+      "report": "2026-12-07-europe-open",
+      "cutoff_at": "2026-12-07T07:04:11Z",
+      "main": "dc72ec2cd700cfab14b52986a6b6543d76c08d04",
+      "workflow": 47769125674,
+      "deploy_job": 146461105725,
+      "session_job": 146461350033,
+      "workflow_status": "success",
+      "key": "europe/2026-12-07/open",
+      "message_id": 186,
+      "accepted_at": "2026-12-07T07:07:13.9559931Z",
+      "durable_at": "2026-12-07T07:07:15.1142450Z",
+      "accepted_tag": "88721ca48872e87e3213af3f2295b395bee9d53a",
+      "live_sha256": "abfb35e0b908ad685d9ae9ba802e42cbae4d3206181ae0b2e215b48a3e7b9cb6"
+    },
+    {
+      "checkpoint": "7 December canonical daily /normal SGX open",
+      "cutoff_at": "2026-12-07T00:25:04Z",
+      "main": "9fde786069e518b0b7dc99b2d6e8bec868cbf6dd",
+      "report": "issues/2026/12/07/",
+      "workflow": 47723309339,
+      "deploy_job": 146315732578,
+      "session_job": 146315888380,
+      "workflow_status": "success",
+      "key": "83:2026-12-07:2026-12-07-v1",
+      "message_id": 185,
+      "acceptance_log_at": "2026-12-07T00:35:00.8221091Z",
+      "session_status": "No eligible new session reports; no separate message.",
+      "outcome": "Reconciled original acceptance log; reuse, no resend."
+    },
+    {
+      "key": "asia/2026-12-07/open",
+      "message_id": 184,
+      "accepted_at": "2026-12-06T23:07:53.5076544Z",
+      "main": "bd287f938df0c7cd61ac05871eb9b8cff852b8b4",
+      "workflow": 47714253848,
+      "deploy_job": 146286720515,
+      "session_job": 146286855359,
+      "accepted_tag": "29a0c811b276ee5d31fc049eba66e051c1d2e803",
+      "live_sha256": "51269a88a7d5c9ef7b7cc08a516dba29c6cd70b1a2372df2a27ac7e20aeb7780",
+      "cutoff_at": "2026-12-06T23:05:43Z"
+    },
+    {
+      "key": "evening/2026-12-06/brief",
+      "message_id": 183,
+      "accepted_at": "2026-12-06T11:13:31.6892563Z"
+    },
+    {
+      "key": "82:2026-12-06:2026-12-06-v1",
+      "message_id": 182,
+      "accepted_at": "2026-12-06T00:12:17.0682982Z"
+    }
+  ],
+  "source_health": [
+    {
+      "id": "sgx-hours",
+      "url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+      "checked_at": "2026-12-07T10:06:09Z",
+      "status": 200,
+      "final_url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles"
+    },
+    {
+      "id": "mom",
+      "url": "https://www.mom.gov.sg/newsroom/press-releases/2025/0616-public-holidays-for-2026",
+      "checked_at": "2026-12-07T10:06:09Z",
+      "status": 200,
+      "final_url": "https://www.mom.gov.sg/newsroom/press-releases/2025/0616-public-holidays-for-2026"
+    },
+    {
+      "id": "sgx-panel",
+      "url": "https://www.sgx.com/?lang=en",
+      "checked_at": "2026-12-07T10:06:09Z",
+      "status": 200,
+      "final_url": "https://www.sgx.com/?lang=en"
+    },
+    {
+      "id": "sgx-announcements",
+      "url": "https://www.sgx.com/securities/company-announcements",
+      "checked_at": "2026-12-07T10:06:09Z",
+      "status": 200,
+      "final_url": "https://www.sgx.com/securities/company-announcements"
+    },
+    {
+      "id": "sgx-etf",
+      "url": "https://repository.shareinvestor.com/rpt_view.pl/id/515674244.1/type/sgxnet/original_filename/1",
+      "checked_at": "2026-12-07T10:06:09Z",
+      "status": 200,
+      "final_url": "https://repository.shareinvestor.com/rpt_view.pl/id/515674244.1/type/sgxnet/original_filename/1"
+    },
+    {
+      "id": "ifast-etf",
+      "url": "https://www.ifastcorp.com/ifastcorp/mediahubcontent/1547/en/iFAST%20ChinaAMC%20ETFs%20Listing.pdf",
+      "checked_at": "2026-12-07T10:06:09Z",
+      "status": 200,
+      "final_url": "https://www.ifastcorp.com/ifastcorp/mediahubcontent/1547/en/iFAST%20ChinaAMC%20ETFs%20Listing.pdf"
+    },
+    {
+      "id": "qm-page",
+      "url": "https://qandm-dental.listedcompany.com/news.html/id/2637752",
+      "checked_at": "2026-12-07T10:06:09Z",
+      "status": 200,
+      "final_url": "https://qandm-dental.listedcompany.com/news.html/id/2637752"
+    },
+    {
+      "id": "qm-update",
+      "url": "https://qandm-dental.listedcompany.com/newsroom/20261207_075045_QC7_Z2QJ3U3GT5B6171E.1.pdf",
+      "checked_at": "2026-12-07T10:06:09Z",
+      "status": 200,
+      "final_url": "https://qandm-dental.listedcompany.com/newsroom/20261207_075045_QC7_Z2QJ3U3GT5B6171E.1.pdf"
+    },
+    {
+      "id": "bailey",
+      "url": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
+      "checked_at": "2026-12-07T10:06:09Z",
+      "status": 200,
+      "final_url": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg"
+    },
+    {
+      "id": "sembcorp",
+      "url": "https://www.sembcorp.com/sg/news-and-insights/news/2026/sembcorp-strengthens-singapore-s-gas-supply-resilience-through-collaboration-with-petronas/",
+      "checked_at": "2026-12-07T10:06:09Z",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "fx",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "checked_at": "2026-12-07T10:06:14Z",
+      "status": 200,
+      "final_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+    },
+    {
+      "id": "fed-calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "checked_at": "2026-12-07T10:06:14Z",
+      "status": 200,
+      "final_url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+    },
+    {
+      "id": "bls-calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "checked_at": "2026-12-07T10:06:14Z",
+      "status": 200,
+      "final_url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+    },
+    {
+      "id": "nvda-index",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "checked_at": "2026-12-07T10:06:15Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001045810.json"
+    },
+    {
+      "id": "london-live",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-europe-open/",
+      "checked_at": "2026-12-07T10:06:16Z",
+      "status": 200,
+      "final_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-europe-open/"
+    },
+    {
+      "id": "daily-live",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/07/",
+      "checked_at": "2026-12-07T10:06:16Z",
+      "status": 200,
+      "final_url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/07/"
+    }
+  ],
+  "bounded_historical_gaps": [
+    "asia/2026-11-27/open",
+    "asia/2026-11-27/close",
+    "singapore/2026-11-27/open",
+    "singapore/2026-11-27/close",
+    "europe/2026-11-27/open"
+  ],
+  "audit": "All intervening windows since London reconciled. Today Asia/SGX/London opens and canonical edition exist. London 186 and daily 185 original acceptance logs reread; live hashes unchanged. No prior Singapore close report or pending/accepted key. The legacy selector clock is not the official dispatcher target.",
+  "research_outcomes": [
+    "New coordinated exchange/issuer originals confirm listing, not inflows or a core-screen pass; processing-fee promotion not certified and omitted.",
+    "Corporate presentation, historical financial periods, actual completion dates, conditional acquisition and financing distinguished; no new quarterly earnings inferred.",
+    "BoE actual readable text advances the London placeholder only at this check; future aims not implemented Singapore rules.",
+    "Current final market panel unavailable; conflicting/early quote dates and restricted broker commentary excluded. Direct issuer HTTP 403 not retried or bypassed."
+  ],
+  "unchanged": "All 261 prior report objects, 83 canonical editions/index/revisions, cards, private weekly status and heatmap evaluation remain unchanged. No new US heatmap check outside its pre/post window, private positions/methods/debate/credentials/personally identifying/tactical data, scores/targets/actions or trades.",
+  "unfinished_keys": [
+    "asia/2026-12-07/close:production-amendment-and-implementation-check",
+    "US-AWARDS-WEEK-END-2026-12-04:qualification-inputs"
+  ],
+  "next_due": [
+    "Singapore alert must wait until 18:16 SGT via existing guard.",
+    "19:00 SGT distinct evening watch and Asia close branch; verify NSE production amendment/implementation and exact cash phase before selecting close clock.",
+    "US pre-open remains 21:30 EST target; no extra heatmap send."
+  ],
+  "receipt_precheck": "No current key refs at pre-publication lookup.",
+  "release_status": "Prepared; exact checked tree/commit and nonforced expected-main update, then Pages/exact live marker and actual Telegram key/ID/time must be verified.",
+  "recurrence": "Existing enabled recurrence/schedule unchanged; no permission/credential/workflow/repository changes or manual Telegram.",
+  "validation": {
+    "tests": "53/53 passed",
+    "daily_dry_run": "passed; canonical Issue 083 delivery key unchanged",
+    "context_build_links_editorial_history_diff": "passed; 381 pages and allowed public artifacts",
+    "prior_reports_unchanged": 261,
+    "canonical_issues_unchanged": 83,
+    "session_selected_keys": [
+      "singapore/2026-12-07/close"
+    ],
+    "factual_privacy_review": "Separate review completed: exact fund/share-class names and feeder structure, one coordinated listing not two independent demand signals; historical acquisition dates/currencies/completion versus conditions and profit guarantees versus cash; corporate update not new quarterly accounts; newly readable speech versus earlier placeholder and future targets, dated FX, inconsistent final-price evidence and excluded restricted commentary; actual source clocks, normal SGX phases, independent GMT/EST; no private or tactical data."
+  },
+  "validated_live_sha256": "9015847e953c86352962d8c889144706e8ea9cf1c260c6418798e090b3f2c466",
+  "validated_session_marker": "05e464c9f2babe7521364cc82a0abf095041ff984407f5aa363234efbdd98fb6",
+  "reconciled_live_pages": [
+    {
+      "path": "reports/2026-12-07-europe-open/",
+      "sha256": "abfb35e0b908ad685d9ae9ba802e42cbae4d3206181ae0b2e215b48a3e7b9cb6",
+      "checked_at": "2026-12-07T10:06:16Z"
+    },
+    {
+      "path": "issues/2026/12/07/",
+      "sha256": "b32fbfee5255a81545958126cebace7f47b51963a61390b6c17aae0980168053",
+      "checked_at": "2026-12-07T10:06:16Z"
+    }
+  ]
+}

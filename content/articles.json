@@ -90685,5 +90685,502 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-07-singapore-close",
+    "title": "Singapore close: new ETF access, acquisition status and tokenisation conditions",
+    "summary": "SGX’s normal Trade at Close ended at 17:16 SGT. Exchange and issuer originals confirm two China-focused ETF listings; Q&M separates completed and conditional deals. Bailey’s speech is now readable, with future implementation aims. A certified final STI/breadth/sector panel remains unavailable. All 11 sectors and five DATA INCOMPLETE lanes are retained. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "singapore",
+      "asia",
+      "europe",
+      "us",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-07T10:09:00Z",
+    "updated_at": "2026-12-07T10:09:00Z",
+    "cutoff_at": "2026-12-07T10:09:00Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgx-hours",
+        "title": "Official normal cash phases: continuous trading ends 17:00, closing routine ends 17:06, Trade at Close ends 17:16. Undated page uses actual check time as publication-field placeholder.",
+        "publisher": "SGX Rulebooks",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+        "type": "primary",
+        "published_at": "2026-12-07T10:06:09Z",
+        "accessed_at": "2026-12-07T10:06:09Z"
+      },
+      {
+        "id": "mom",
+        "title": "Official 2026 gazetted public holidays; no 7 December public holiday.",
+        "publisher": "Singapore Ministry of Manpower",
+        "url": "https://www.mom.gov.sg/newsroom/press-releases/2025/0616-public-holidays-for-2026",
+        "type": "primary",
+        "published_at": "2025-06-16",
+        "accessed_at": "2026-12-07T10:06:09Z"
+      },
+      {
+        "id": "sgx-panel",
+        "title": "Public reader returns unsupported-browser shell, not a verified current final market panel. Undated page uses actual check time as publication-field placeholder.",
+        "publisher": "SGX",
+        "url": "https://www.sgx.com/?lang=en",
+        "type": "primary",
+        "published_at": "2026-12-07T10:06:09Z",
+        "accessed_at": "2026-12-07T10:06:09Z"
+      },
+      {
+        "id": "sgx-announcements",
+        "title": "Official announcements index: discovery metadata is not the attached issuer body or market price. Undated page uses actual check time as publication-field placeholder.",
+        "publisher": "SGX",
+        "url": "https://www.sgx.com/securities/company-announcements",
+        "type": "primary",
+        "published_at": "2026-12-07T10:06:09Z",
+        "accessed_at": "2026-12-07T10:06:09Z"
+      },
+      {
+        "id": "sgx-etf",
+        "title": "Original SGX 7 December release, announced 09:15 SGT, publicly distributed through SGXNet/ShareInvestor. The original PDF was read; two-source chain is still one coordinated listing event.",
+        "publisher": "Singapore Exchange Limited via SGXNet / ShareInvestor",
+        "url": "https://repository.shareinvestor.com/rpt_view.pl/id/515674244.1/type/sgxnet/original_filename/1",
+        "type": "primary",
+        "published_at": "2026-12-07T01:15:00Z",
+        "accessed_at": "2026-12-07T10:06:09Z"
+      },
+      {
+        "id": "ifast-etf",
+        "title": "Original 7 December issuer PDF; named share classes, tickers and master-feeder structure checked. Platform processing-fee promotion is not certified here.",
+        "publisher": "iFAST Corporation Ltd.",
+        "url": "https://www.ifastcorp.com/ifastcorp/mediahubcontent/1547/en/iFAST%20ChinaAMC%20ETFs%20Listing.pdf",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T10:06:09Z"
+      },
+      {
+        "id": "qm-page",
+        "title": "Original announcement SG261207OTHRPJ49, broadcast 07:50 SGT; attachment retrieved separately.",
+        "publisher": "Q & M Dental Group (Singapore) Limited",
+        "url": "https://qandm-dental.listedcompany.com/news.html/id/2637752",
+        "type": "primary",
+        "published_at": "2026-12-06T23:50:00Z",
+        "accessed_at": "2026-12-07T10:06:09Z"
+      },
+      {
+        "id": "qm-update",
+        "title": "Original December corporate update, pages 5–6 visually checked; historical periods are distinct from newly released accounts.",
+        "publisher": "Q & M Dental Group (Singapore) Limited",
+        "url": "https://qandm-dental.listedcompany.com/newsroom/20261207_075045_QC7_Z2QJ3U3GT5B6171E.1.pdf",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T10:06:09Z"
+      },
+      {
+        "id": "bailey",
+        "title": "Original speech now readable; the earlier London placeholder remains valid at its own cutoff.",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T10:06:09Z"
+      },
+      {
+        "id": "fx",
+        "title": "Fresh HTTP 200 XML remains 4 December per-euro reference rates; not executable Singapore close quotes.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-07T10:06:14Z"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "Original December policy and statistical release calendar; no future outcome adopted. Undated page uses actual check time as publication-field placeholder.",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "type": "primary",
+        "published_at": "2026-12-07T10:06:14Z",
+        "accessed_at": "2026-12-07T10:06:14Z"
+      },
+      {
+        "id": "bls-calendar",
+        "title": "Original December release calendar, last modified 9 November; times are Eastern.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-07T10:06:14Z"
+      },
+      {
+        "id": "nvda-index",
+        "title": "Fresh recent-filings index still lists 4 December NT 10-Q; no new quarterly accounts inferred.",
+        "publisher": "NVIDIA via SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-07T10:06:15Z"
+      },
+      {
+        "id": "sembcorp",
+        "title": "Direct request returned HTTP 403; no retry or alternate access after that response. Earlier web-readable statement is not represented as a new original check.",
+        "publisher": "Sembcorp Industries",
+        "url": "https://www.sembcorp.com/sg/news-and-insights/news/2026/sembcorp-strengthens-singapore-s-gas-supply-resilience-through-collaboration-with-petronas/",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-07T10:06:09Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Desk-local session date is Monday 7 December. The official SGX normal clock distinguishes the 17:00 continuous-session end, closing routine through 17:06, and Trade at Close through 17:16 SGT. The guarded post-close target is 18:16 SGT, with expiry 19:16 SGT. No gazetted public holiday is listed today. The clock verifies the normal session, not every security’s auction, halt or unscheduled exception. London is GMT and New York independently EST.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-hours",
+          "mom"
+        ]
+      },
+      {
+        "text": "SGX’s 09:15 SGT announcement welcomes the listing of the iFAST ChinaAMC CNI Semiconductor Chips Index ETF (SMC) and iFAST ChinaAMC CSI Robot Index ETF (RBZ). The first uses the SZSE-SGX link and the second the SSE-SGX link; both are master-feeder funds investing in China-listed master ETFs. These issuer/exchange originals establish the listing event, not measured net inflows, a successful trading strategy or a robotics revenue boom. Their coordinated releases are one underlying event, not independent evidence of investment demand.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-etf",
+          "ifast-etf"
+        ]
+      },
+      {
+        "text": "Q&M’s December presentation reports that the roughly 51% Deezy acquisition completed on 12 November for THB 994.5 million: THB 700 million cash, funded by borrowings/internal resources, and THB 294.5 million in shares. Australia remains subject to completion; the EM2AI disposal MOU was terminated. These are historical transactions, not new quarterly accounts. A profit guarantee is not assured collected cash.",
+        "kind": "fact",
+        "source_ids": [
+          "qm-page",
+          "qm-update"
+        ]
+      },
+      {
+        "text": "Bailey’s text is now readable after the earlier London placeholder. It supports tokenisation adoption subject to settlement safety and legal certainty, targeting RTGS synchronisation in 2028 and a permanent regime by mid-2028. These future aims establish neither Singapore rules nor local earnings or a measured SGX price effect. The earlier cutoff stays unchanged.",
+        "kind": "fact",
+        "source_ids": [
+          "bailey"
+        ]
+      },
+      {
+        "text": "A certified final 7 December STI, market-wide breadth, turnover and all-eleven-sector return panel was not obtained. The official public reader returns an unsupported-browser shell. Search and vendor pages mix pre-close timestamps, conflicting current-day rows and prior-session commentary; an inaccessible historical reader adds no confirmation. No such value is promoted into an official final close. Risk appetite and current sector leadership remain DATA INCOMPLETE rather than inferred from listing publicity or one issuer.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-panel",
+          "sgx-announcements"
+        ]
+      },
+      {
+        "text": "Fresh ECB XML still carries 4 December references per euro: USD 1.0801, GBP 0.83413, SGD 1.4002 and JPY 173.95. These are dated fixings, not Singapore closing trades, executable funding rates or proprietary flows. NVIDIA’s current SEC index still lists the 4 December NT 10-Q. Previously checked notice/body periods and clocks remain unchanged; no new filed quarterly numbers, restatement or price-causal claim is inferred. The memory/packaging/racks/network/power/cooling/generation chain still needs actual delivery and cash evidence.",
+        "kind": "fact",
+        "source_ids": [
+          "fx",
+          "nvda-index"
+        ]
+      },
+      {
+        "text": "A direct Sembcorp statement request returned HTTP 403 and was not retried or bypassed. The older LNG framework is not treated as today’s shipped volumes, guaranteed earnings or proof of a price move. Broker commentary with unconfirmed redistribution permission is excluded. Missing access and inconsistent timestamps remain gaps. All five independent US, Singapore, global ex-US/ex-Singapore, direct REIT/property-trust and funds/ETF lanes remain DATA INCOMPLETE. No verified current private holdings/risk inputs support actions, target ranges, core-screen passes, conviction scores or trades. Market image unavailable: no guarded attachment route is established.",
+        "kind": "fact",
+        "source_ids": [
+          "sembcorp",
+          "sgx-panel",
+          "ifast-etf"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: added market access creates a research opportunity, while demand and economics need separate evidence.",
+        "transmission": "Verify creations/redemptions, trading quality, tracking difference and eventual platform receipts before inferring operating benefit.",
+        "confidence": "inference",
+        "alternatives": "Existing exposure may move between vehicles; concentration, valuation, costs and currency effects can dominate. A listing ceremony alone measures none of these.",
+        "source_ids": [
+          "sgx-etf",
+          "ifast-etf"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: acquisition completion changes integration and financing questions.",
+        "transmission": "Check consolidated margins, debt service and cash collection.",
+        "confidence": "inference",
+        "alternatives": "Integration costs, dilution, working capital or unenforceable protections may offset scale.",
+        "source_ids": [
+          "qm-update"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: infrastructure adoption needs operating evidence.",
+        "transmission": "Check applicable conditions, usage and issuer economics.",
+        "confidence": "inference",
+        "alternatives": "Legal, cyber, liquidity or demand constraints can prevent benefits.",
+        "source_ids": [
+          "bailey"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Evidence converts to operating outcomes",
+        "outcome": "A narrower issuer or fund assessment becomes supportable.",
+        "trigger": "Original cash, integration or trading-quality evidence corroborates the claimed benefit.",
+        "invalidation": "Only ceremony, an old presentation or an unfulfilled forecast supports the thesis.",
+        "horizon": "Next original issuer/fund disclosures after the 7 December session",
+        "source_ids": [
+          "ifast-etf"
+        ]
+      },
+      {
+        "name": "Aggregate signal remains incomplete",
+        "outcome": "Broad market conclusions remain unavailable.",
+        "trigger": "Only inconsistent or pre-close vendor readings are present.",
+        "invalidation": "Comparable final benchmark, breadth, turnover and sector evidence becomes available.",
+        "horizon": "Next existing market review with correct session dates",
+        "source_ids": [
+          "sgx-panel",
+          "fx"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "7 December 18:16 SGT Singapore post-close guard: verify exact live report and acceptance; expiry 19:16 SGT.",
+        "due_at": "2026-12-07T10:16:00Z",
+        "confirms": "Exact report marker, correct key and accepted message ID/time are present.",
+        "contradicts": "A successful deployment or pending reservation is treated as acceptance.",
+        "source_ids": [
+          "sgx-hours"
+        ]
+      },
+      {
+        "signal": "8 December 08:30 EST /21:30 SGT Q3 US productivity and costs revision.",
+        "due_at": "2026-12-08T13:30:00Z",
+        "confirms": "Actual revisions and comparable labour-cost definitions are checked.",
+        "contradicts": "A calendar or consensus becomes a released result.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "9 December 14:00 EST /10 December 03:00 SGT FOMC decision; press conference follows at 14:30 EST /03:30 SGT.",
+        "due_at": "2026-12-09T19:00:00Z",
+        "confirms": "Original policy wording, projections and remarks support the interpretation.",
+        "contradicts": "Lagged employment or foreign policy news is treated as a decided Fed outcome.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "signal": "10 December 08:30 EST /21:30 SGT November CPI and real earnings.",
+        "due_at": "2026-12-10T13:30:00Z",
+        "confirms": "Original components, revisions and nominal-versus-real definitions are read.",
+        "contradicts": "Unreleased numbers or one aggregate is treated as a Singapore earnings result.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "11 December Aoxin shareholder meeting on proposed Mainboard transfer; 18:00 SGT is an editorial review time, not a verified meeting hour.",
+        "due_at": "2026-12-11T10:00:00Z",
+        "confirms": "Original resolutions confirm whether conditions and approval were met.",
+        "contradicts": "Approval in principle or a scheduled meeting is treated as completed transfer.",
+        "source_ids": [
+          "qm-update"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-07T10:09:00Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-12-07",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX normal cash anchor through end of Trade at Close; individual auctions, halts and unscheduled exceptions not comprehensively verified",
+          "status": "verified-session",
+          "source_ids": [
+            "sgx-hours",
+            "mom"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Singapore aggregate closing risk appetite DATA INCOMPLETE.",
+        "indicators": "Reviewed listing and corporate originals, a newly available policy speech and dated reference FX; no certified final index, breadth, turnover, volatility or eleven-sector return panel.",
+        "source_ids": [
+          "sgx-panel",
+          "sgx-etf",
+          "qm-update",
+          "bailey",
+          "fx"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "New semiconductor/robotics access is confirmed; local issuer orders, cash and sector returns remain incomplete.",
+          "implication": "An ETF’s theme does not certify underlying AI returns.",
+          "watchpoint": "Check actual customer spending, delivery, funding and collected cash.",
+          "source_ids": [
+            "sgx-etf",
+            "nvda-index"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No verified complete Singapore telecom/media subscriber, advertising, capex and cash panel.",
+          "implication": "Infrastructure innovation is not established telecom earnings.",
+          "watchpoint": "Require original customer, pricing, capital spending and cash metrics.",
+          "source_ids": [
+            "sgx-panel",
+            "bailey"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Current comparable units, cancellations, financing, margins and sector returns are incomplete.",
+          "implication": "A new product listing does not measure household spending.",
+          "watchpoint": "Verify customer demand, mix, costs and cash.",
+          "source_ids": [
+            "sgx-panel"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No synchronized local volume, price/mix, input-cost and cash panel.",
+          "implication": "A defensive label does not establish pricing power.",
+          "watchpoint": "Check original volumes, inventory, costs and collections.",
+          "source_ids": [
+            "sgx-panel",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "The older LNG framework’s direct source is inaccessible in this check; current volumes and realized margins remain gaps.",
+          "implication": "A framework does not establish cargo commitments or today’s operating cash.",
+          "watchpoint": "Require accessible originals, actual quantities, pricing and receipts.",
+          "source_ids": [
+            "sembcorp"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "The speech is available; local funding and credit coverage remains incomplete.",
+          "implication": "Foreign aims are not local earnings.",
+          "watchpoint": "Verify actual adoption and economics.",
+          "source_ids": [
+            "bailey",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "A corporate update is available; full new quarterly results remain absent from that document.",
+          "implication": "Historical transactions are distinct from current operating performance.",
+          "watchpoint": "Check integration, financing and actual collections.",
+          "source_ids": [
+            "qm-update"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Current Singapore factory orders, backlog conversion, margins and final returns remain incomplete.",
+          "implication": "Robotics fund access is not a manufacturer’s contracted receipts.",
+          "watchpoint": "Verify named customer orders, delivery, acceptance and payment.",
+          "source_ids": [
+            "sgx-etf",
+            "sgx-panel"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No complete local quantities, inventory, realized prices and cash panel.",
+          "implication": "An AI or industrial theme does not identify a supplier contract.",
+          "watchpoint": "Require actual exposure, volumes, costs and collections.",
+          "source_ids": [
+            "nvda-index",
+            "sgx-panel"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct REIT/trust rents, occupancy, refinancing and distribution coverage remain incomplete.",
+          "implication": "New equity ETFs are not property cash flows.",
+          "watchpoint": "Verify leases, maturities, hedges and coverage.",
+          "source_ids": [
+            "fx",
+            "sgx-panel"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "Current grid commissioning, tariffs, cost recovery and operating cash remain incomplete.",
+          "implication": "A gas collaboration or AI demand narrative is not energized capacity.",
+          "watchpoint": "Verify funded capex, connections, regulation and recovered cash.",
+          "source_ids": [
+            "sembcorp",
+            "nvda-index"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "us",
+          "scenario": "New Asian market access and foreign infrastructure policy are context before the US cash session.",
+          "trigger": "Named US issuer customers, contracts, capital spending and cash show material exposure.",
+          "invalidation": "Different customers, geography, funding or timing breaks the proposed link.",
+          "source_ids": [
+            "sgx-etf",
+            "bailey",
+            "fed-calendar"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Readable UK text advances the earlier placeholder.",
+          "trigger": "Actual local use and economics establish transmission.",
+          "invalidation": "Only future aims support the inference.",
+          "source_ids": [
+            "bailey"
+          ]
+        },
+        {
+          "market": "asia",
+          "scenario": "Singapore-listed funds provide specific regional exposure questions; the India-anchored regional close is separately due.",
+          "trigger": "Verified underlying exposures, integration outcomes, liquidity and collected cash confirm a channel.",
+          "invalidation": "Unrelated holdings, valuation, currency or timing offsets the thematic link.",
+          "source_ids": [
+            "ifast-etf",
+            "fx"
+          ]
+        }
+      ]
+    }
   }
 ]
