@@ -92551,5 +92551,567 @@
       "strategic_only": false,
       "reviewed_at": "2026-12-07T11:15:37Z"
     }
+  },
+  {
+    "id": "2026-12-07-us-open",
+    "title": "US pre-open: Tesla’s terminated talks, NVIDIA’s filing gap and the policy week",
+    "summary": "7 December US pre-open: Tesla’s original 8-K confirms terminated business-combination discussions, not a completed deal or new operating result. NVIDIA’s fresh index still shows the 4 December NT 10-Q; no newer quarterly filing is established. AP reports mixed premarket futures, with no exact quote observation minute. Extended hours do not change the regular 22:30 SGT cash open. Broadcom results, productivity revisions, FOMC and CPI remain prospective. All eleven sectors and five independent research lanes retain explicit data gaps. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "us"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-07T13:08:01Z",
+    "updated_at": "2026-12-07T13:08:01Z",
+    "cutoff_at": "2026-12-07T13:08:01Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nyse",
+        "title": "Original calendar and 09:30–16:00 Eastern core session; no 7 December holiday or half-day. Undated page uses actual check time as publication placeholder.",
+        "publisher": "New York Stock Exchange",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-12-07T13:04:04Z",
+        "accessed_at": "2026-12-07T13:04:04Z"
+      },
+      {
+        "id": "tesla-index",
+        "title": "Exact Tesla Inc. CIK 0001318605, 8-K accession 0001628280-26-077532 accepted 7 December 11:45:20 UTC; index is not independent verification of management assertions.",
+        "publisher": "Tesla Inc. via SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+        "type": "primary",
+        "published_at": "2026-12-07T11:45:20Z",
+        "accessed_at": "2026-12-07T13:04:04Z"
+      },
+      {
+        "id": "tesla-pdf",
+        "title": "Original issuer-hosted 7 December Form 8-K, Item 8.01, read via direct public HTTP 200; same filing chain as SEC index.",
+        "publisher": "Tesla Inc.",
+        "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026077532/tsla-20261207-gen.pdf",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T13:04:04Z"
+      },
+      {
+        "id": "nvda-index",
+        "title": "Exact NVIDIA CIK 0001045810 recent-index check: NT 10-Q 0001045810-26-000095 still latest reviewed quarterly/current report; not an exhaustive archive audit.",
+        "publisher": "NVIDIA via SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+        "type": "primary",
+        "published_at": "2026-12-04T21:45:13Z",
+        "accessed_at": "2026-12-07T13:04:04Z"
+      },
+      {
+        "id": "nvda-notice",
+        "title": "Original Form 12b-25/NT 10-Q, fiscal period ended 25 October; fresh body recheck, issuer assertions remain attributed.",
+        "publisher": "NVIDIA via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "type": "primary",
+        "published_at": "2026-12-04T21:45:13Z",
+        "accessed_at": "2026-12-07T13:04:04Z"
+      },
+      {
+        "id": "ap-pre",
+        "title": "Original AP 7 December pre-open dispatch, direct public HTTP 200 after reader failure. Published 05:02:19Z, updated before this check; metadata update clocks differ slightly. Exact quote observation minutes unavailable; not a synchronized live panel.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+        "type": "secondary",
+        "published_at": "2026-12-07T05:02:19Z",
+        "accessed_at": "2026-12-07T13:04:09Z"
+      },
+      {
+        "id": "nasdaq-alert",
+        "title": "30 October operational notice: expanded-hours effective date and file availability; not a record of individual executions.",
+        "publisher": "Nasdaq",
+        "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-64",
+        "type": "primary",
+        "published_at": "2026-10-30",
+        "accessed_at": "2026-12-07T13:04:04Z"
+      },
+      {
+        "id": "nasdaq-faq",
+        "title": "December 2026 issuer FAQ; month shown, publication day unavailable: actual check time is publication-field placeholder. Regular opening and closing crosses unchanged.",
+        "publisher": "Nasdaq",
+        "url": "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers",
+        "type": "primary",
+        "published_at": "2026-12-07T13:04:04Z",
+        "accessed_at": "2026-12-07T13:04:04Z"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "Original December official calendar; schedules are not policy decisions or released results. Undated field uses actual check time placeholder.",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "type": "primary",
+        "published_at": "2026-12-07T13:04:04Z",
+        "accessed_at": "2026-12-07T13:04:04Z"
+      },
+      {
+        "id": "bls-calendar",
+        "title": "Original December schedule, last modified 9 November; times Eastern and revisions distinct.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-07T13:04:04Z"
+      },
+      {
+        "id": "fx",
+        "title": "Fresh XML still carries 4 December per-euro reference fixing; not executable current FX.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-07T13:04:09Z"
+      },
+      {
+        "id": "broadcom",
+        "title": "Original 9 November one-page announcement read in public web reader before direct HTTP 403 at 13:04:04Z. accessed_at is review completion; exact reader retrieval second not exposed. No request or alternate access after denial.",
+        "publisher": "Broadcom Inc.",
+        "url": "https://investors.broadcom.com/node/64841/pdf",
+        "type": "primary",
+        "published_at": "2026-11-09",
+        "accessed_at": "2026-12-07T13:08:01Z"
+      },
+      {
+        "id": "prior-ap",
+        "title": "Original final 4 December cash-index table read via direct public HTTP 200 after page-reader failure; body publication minute not displayed. Only dated closing facts adopted. Original 4 December evidence clock retained, not re-fetched in this pre-open.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+        "type": "secondary",
+        "published_at": "2026-12-04",
+        "accessed_at": "2026-12-04T21:58:27Z"
+      },
+      {
+        "id": "prior-bls",
+        "title": "Original November Employment Situation rechecked; released 4 December 08:30 EST. Household and establishment measures and revisions remain distinct. Original 4 December evidence clock retained, not re-fetched in this pre-open.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+        "type": "primary",
+        "published_at": "2026-12-04T13:30:00Z",
+        "accessed_at": "2026-12-04T21:58:58Z"
+      },
+      {
+        "id": "evening-live",
+        "title": "Existing accepted 2026-12-07-evening-global-watch; reused without resend, underlying original clocks remain in report.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-evening-global-watch/",
+        "type": "primary",
+        "published_at": "2026-12-07T11:15:37Z",
+        "accessed_at": "2026-12-07T13:04:09Z"
+      },
+      {
+        "id": "asia-live",
+        "title": "Existing accepted 2026-12-07-asia-close; reused without resend, underlying original clocks remain in report.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-asia-close/",
+        "type": "primary",
+        "published_at": "2026-12-07T11:15:37Z",
+        "accessed_at": "2026-12-07T13:04:09Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Desk-local session date is Monday 7 December. The official NYSE calendar supports regular 09:30–16:00 EST cash hours, with no listed holiday or early close. Target 08:30 EST /21:30 SGT; alert expires at 09:30 EST /22:30 SGT cash open. London GMT and New York EST are independently checked. Extended-hours trading, earlier order entry, individual halts and auction results are separate from the cash anchor.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "text": "Tesla’s 7 December 8-K says the companies terminated business-combination discussions after their special committees could not agree on terms, including valuation. Tesla dissolved its special committee and terminated its advisers’ engagements. SEC’s exact CIK index records accession 0001628280-26-077532 accepted 11:45:20 UTC /06:45:20 EST /19:45:20 SGT. The issuer-hosted original and index are the same filing chain. The document supplies no completed combination or merger valuation; no termination charge or standalone operating result is inferred.",
+        "kind": "fact",
+        "source_ids": [
+          "tesla-pdf",
+          "tesla-index"
+        ]
+      },
+      {
+        "text": "AP’s updated 7 December pre-open report describes S&P/Nasdaq futures lower and Dow futures higher. Quote observation minutes are not supplied. This is attributed mixed premarket context, not current cash prices, an eleven-sector panel, measured investor flows or proof of a unique cause.",
+        "kind": "fact",
+        "source_ids": [
+          "ap-pre"
+        ]
+      },
+      {
+        "text": "NVIDIA’s freshly rechecked index still lists NT 10-Q 0001045810-26-000095 accepted 4 December 21:45:13 UTC, after that cash close. The original covers the quarter ended 25 October. It identifies reporting/control weaknesses and withdrawal of specified controls-effectiveness conclusions; management separately says previously issued historical statements were not misstated. Investigation, controlled-product shipment review, intended filing within the elected extension and completed remediation remain distinct. No newer quarterly filing is established by this recent-index check, and SEC acceptance does not validate management assertions.",
+        "kind": "fact",
+        "source_ids": [
+          "nvda-index",
+          "nvda-notice"
+        ]
+      },
+      {
+        "text": "Nasdaq’s official notice/issuer FAQ describe expanded 23/5 hours effective 6 December 21:00 EST, a daily 20:00–21:00 EST pause, and unchanged 09:30 opening/16:00 closing crosses. AP reports the expanded sessions have begun; that reporting adds operational context to the earlier announced timetable. Broker-wide availability, comparable liquidity, spreads, all eligible symbols and individual execution quality remain unverified; continuous access is not continuous liquidity. NYSE core cash remains the briefing anchor.",
+        "kind": "fact",
+        "source_ids": [
+          "nasdaq-alert",
+          "nasdaq-faq",
+          "ap-pre",
+          "nyse"
+        ]
+      },
+      {
+        "text": "Broadcom’s original 9 November announcement schedules Q4/full-year FY2026 results and outlook after the 9 December US close, followed by its 17:00 EST /10 December 06:00 SGT call. Those results and completed Q&A are still future here. The public reader exposed the original before the later direct HTTP 403; no later access was attempted. The Fed calendar schedules 7 December 15:00 EST /8 December 04:00 SGT consumer credit, the 8–9 December meeting and 9 December 14:00 EST decision. BLS lists 8 December productivity/cost revisions and 10 December CPI/real earnings at 08:30 EST /21:30 SGT. No forecast is a released outcome.",
+        "kind": "fact",
+        "source_ids": [
+          "broadcom",
+          "fed-calendar",
+          "bls-calendar"
+        ]
+      },
+      {
+        "text": "The last completed New York cash session is Friday 4 December; no weekend or Monday pre-open observation is relabelled as a later cash close. The earlier sourced final benchmark and released November labour evidence retain their original dates/check clocks. Current full breadth, turnover, volatility, Treasury/credit and sector-return coverage is incomplete. Fresh ECB XML still carries 4 December reference rates per euro: USD 1.0801, GBP 0.83413, SGD 1.4002 and JPY 173.95; these are dated fixings rather than dealing prices.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-ap",
+          "prior-bls",
+          "fx"
+        ]
+      },
+      {
+        "text": "US, Singapore, global ex-US/ex-Singapore, direct listed REIT/property trusts and funds/ETF are five separate DATA INCOMPLETE lanes. No complete current universe/valuation/cash/funding comparison, core-screen pass or conviction score is established. Verified current private holdings/risk inputs are unavailable; no portfolio action label, target range or trade follows. Market image unavailable: no safe guarded attachment route is established. Accepted evening 188, Asia close 189, Singapore close 187, London open 186 and daily 185 are reused.",
+        "kind": "fact",
+        "source_ids": [
+          "evening-live",
+          "asia-live",
+          "nyse"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: termination removes a contemplated combination from the current base case.",
+        "transmission": "Evaluate the standalone operating, funding and capital-allocation cases before assigning a valuation effect.",
+        "confidence": "inference",
+        "alternatives": "Unchanged operations, other commercial arrangements, customer demand and financing conditions may dominate. The filing does not quantify gains, losses or a price-causal contribution.",
+        "source_ids": [
+          "tesla-pdf",
+          "tesla-index"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: a reporting delay changes evidence confidence separately from product demand.",
+        "transmission": "Check the actual quarterly filing, remediation evidence and customer cash/delivery chain rather than treating intended filing as completion.",
+        "confidence": "inference",
+        "alternatives": "Demand, valuation, export restrictions, customer concentration, financing or market positioning may independently explain moves. A control weakness does not itself establish historical financial misstatement.",
+        "source_ids": [
+          "nvda-notice",
+          "nvda-index"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: longer trading hours can alter access and execution conditions.",
+        "transmission": "Compare eligible venue/broker hours, actual spreads/depth and regular-session price formation before assuming improved execution.",
+        "confidence": "inference",
+        "alternatives": "Fragmentation, thin participation, maintenance or risk controls can offset access benefits; operational schedules do not prove liquidity or investor identity.",
+        "source_ids": [
+          "nasdaq-alert",
+          "nasdaq-faq",
+          "nyse"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: prospective macro releases can change demand and discount-rate assumptions.",
+        "transmission": "Compare actual revisions, policy text and issuer exposure after release.",
+        "confidence": "inference",
+        "alternatives": "Already-priced expectations, fiscal/currency effects, mix and company execution can offset any aggregate change. No meeting decision is predetermined by a report or calendar.",
+        "source_ids": [
+          "fed-calendar",
+          "bls-calendar"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Standalone evidence supports the operating case",
+        "outcome": "A narrower issuer research conclusion becomes supportable.",
+        "trigger": "Original operating results and financing/cash disclosures substantiate the case without the proposed combination.",
+        "invalidation": "Customer demand, margins, governance, funding or cash disappoints the stated assumptions.",
+        "horizon": "Next material issuer disclosure and subsequent reported period",
+        "source_ids": [
+          "tesla-pdf",
+          "nvda-notice"
+        ]
+      },
+      {
+        "name": "Broader evidence corroborates or rejects premarket divergence",
+        "outcome": "A cross-sector market assessment improves only after comparable observations exist.",
+        "trigger": "Dated cash prices, breadth, turnover and issuer fundamentals align after the regular open.",
+        "invalidation": "Only unsynchronized futures or isolated ticker narratives support the interpretation.",
+        "horizon": "7 December US cash session and existing post-close checkpoint",
+        "source_ids": [
+          "nyse",
+          "ap-pre"
+        ]
+      },
+      {
+        "name": "Scheduled results alter expectations",
+        "outcome": "Reassess rates, demand and semiconductor cash assumptions against actual outcomes.",
+        "trigger": "Original policy/earnings releases and reconciled cash support a change.",
+        "invalidation": "Schedules, forecasts or unreconciled adjusted metrics are substituted for completed results.",
+        "horizon": "8–10 December releases and calls",
+        "source_ids": [
+          "bls-calendar",
+          "fed-calendar",
+          "broadcom"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "7 December 09:30 EST /22:30 SGT regular US cash open; this pre-open alert expires then.",
+        "due_at": "2026-12-07T14:30:00Z",
+        "confirms": "Dated cash, breadth and volume evidence becomes observable.",
+        "contradicts": "Overnight/futures or order entry is called a regular cash print.",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "signal": "7 December 15:00 EST /8 December 04:00 SGT consumer credit release.",
+        "due_at": "2026-12-07T20:00:00Z",
+        "confirms": "Original periods, revisions and definitions support a credit-demand interpretation.",
+        "contradicts": "A schedule or nominal stock change is called current household cash flow.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "signal": "8 December 08:30 EST /21:30 SGT Q3 productivity and costs revision.",
+        "due_at": "2026-12-08T13:30:00Z",
+        "confirms": "Original output/hours and unit-labour-cost revisions are compared consistently.",
+        "contradicts": "A prior estimate or forecast is called the new release.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "9 December 14:00 EST /10 December 03:00 SGT FOMC decision; press conference follows at03:30SGT.",
+        "due_at": "2026-12-09T19:00:00Z",
+        "confirms": "Original decision wording, projections and remarks establish the policy outcome.",
+        "contradicts": "Market expectations are treated as a decided rate path.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "signal": "9 December after US close: Broadcom results; call 17:00 EST /10 December06:00SGT.",
+        "due_at": "2026-12-09T22:00:00Z",
+        "confirms": "Actual revenue/mix, GAAP adjustments, funded orders and cash corroborate the outlook.",
+        "contradicts": "An announced calendar or prepared outlook is called completed call/Q&A evidence.",
+        "source_ids": [
+          "broadcom"
+        ]
+      },
+      {
+        "signal": "10 December 08:30 EST /21:30 SGT CPI and real earnings.",
+        "due_at": "2026-12-10T13:30:00Z",
+        "confirms": "Original components, revisions and nominal/real definitions support the interpretation.",
+        "contradicts": "A single aggregate or unreleased number becomes a predetermined policy or issuer result.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-07T13:08:01Z"
+    },
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-12-07",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE regular core cash session; no listed 7 December holiday/early close; individual halts and actual auction executions not comprehensively verified.",
+          "status": "verified-session",
+          "source_ids": [
+            "nyse"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Attributed mixed premarket futures; full comparable US risk-appetite panel DATA INCOMPLETE.",
+        "indicators": "Updated AP dispatch, original Tesla/NVIDIA filings and last completed Friday cash baseline. Exact premarket quote observation minutes and synchronized breadth/volume/volatility/credit inputs unavailable.",
+        "source_ids": [
+          "ap-pre",
+          "prior-ap",
+          "tesla-index",
+          "nvda-index"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "The latest reviewed NVIDIA report remains the after-close 4 December delay notice; Broadcom results remain future. No full sector return/volume panel or completed customer cash comparison.",
+          "implication": "Reporting confidence and product demand require separate tests.",
+          "watchpoint": "Verify HBM/memory, foundry/packaging, racks/network, power/grid/cooling and generation through funded orders, delivery, acceptance and collected cash.",
+          "source_ids": [
+            "nvda-index",
+            "nvda-notice",
+            "broadcom"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No synchronized advertising, subscriber, pricing, capex or cash panel; no inference from another issuer’s delay.",
+          "implication": "Infrastructure headlines do not certify platform or telecom earnings.",
+          "watchpoint": "Check actual customer demand, pricing, capital spending and collected cash.",
+          "source_ids": [
+            "nvda-notice",
+            "nasdaq-faq"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Tesla’s filing ends the contemplated business combination; standalone demand, margins and cash still require review.",
+          "implication": "Abandoned optionality is distinct from an operating result.",
+          "watchpoint": "Check customer demand, financing and operating evidence before revising the standalone case.",
+          "source_ids": [
+            "tesla-pdf"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No complete current unit-volume, price/mix, inventory, input-cost or cash panel.",
+          "implication": "Lagged aggregate demand and a defensive label do not establish margins.",
+          "watchpoint": "Require original comparable periods, volumes, costs and collections.",
+          "source_ids": [
+            "fed-calendar",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No synchronized current spot/futures quantities, realized prices, inventories and issuer cash panel verified.",
+          "implication": "Geopolitical or AI narratives alone do not quantify operating cash.",
+          "watchpoint": "Check actual flows, contracts, realized margins, funding and receipts.",
+          "source_ids": [
+            "fx",
+            "fed-calendar"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Extended-hours operating rules are available; bank credit/funding, exchange economics and execution quality remain incomplete.",
+          "implication": "More access does not measure fees, depth or improved execution.",
+          "watchpoint": "Compare actual participation, spreads, costs, credit quality and funding.",
+          "source_ids": [
+            "nasdaq-alert",
+            "nasdaq-faq",
+            "fed-calendar"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No complete current approvals, trial outcomes, reimbursement, utilization, margins and cash panel.",
+          "implication": "A broad risk narrative cannot establish an issuer event or sector leadership.",
+          "watchpoint": "Require original issuer/regulator outcomes and comparable cash/funding evidence.",
+          "source_ids": [
+            "nyse",
+            "fed-calendar"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "No complete orders, funded backlog, delivery, acceptance and cash-conversion panel.",
+          "implication": "A business-combination headline does not establish manufacturing receipts.",
+          "watchpoint": "Verify named customer orders, capacity, costs, funding and collections.",
+          "source_ids": [
+            "tesla-pdf",
+            "fed-calendar"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No synchronized realized commodity prices, quantities, inventory, input costs and cash panel.",
+          "implication": "AI or transport demand does not identify a supplier contract or realized margin.",
+          "watchpoint": "Require actual issuer exposure, delivery volumes and collected cash.",
+          "source_ids": [
+            "nvda-notice",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct REIT/property-trust rents, occupancy, maturities, hedges and distribution coverage remain incomplete.",
+          "implication": "Current property cash cannot be inferred from a future Fed decision.",
+          "watchpoint": "Check leases, refinancing conditions, hedges and distribution cash coverage.",
+          "source_ids": [
+            "fed-calendar",
+            "fx"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No complete project commissioning, tariffs, funded capex, grid connection and cost-recovery panel.",
+          "implication": "Compute demand is not proof of energized capacity or regulated returns.",
+          "watchpoint": "Verify contracted load, connection, capital recovery and actual operating cash.",
+          "source_ids": [
+            "nvda-notice",
+            "broadcom",
+            "fed-calendar"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "US reporting quality, chip demand and extended access are conditional regional supplier/market context.",
+          "trigger": "Dated original issuer exposure, demand, funding, delivery and cash establish a material channel.",
+          "invalidation": "Different customers, geography, currency, costs or timing breaks the inference.",
+          "source_ids": [
+            "nvda-notice",
+            "nasdaq-faq",
+            "broadcom"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "US demand, reporting and forthcoming policy can transmit through identified issuer or funding exposure.",
+          "trigger": "Dated original issuer exposure, demand, funding, delivery and cash establish a material channel.",
+          "invalidation": "Different customers, geography, currency, costs or timing breaks the inference.",
+          "source_ids": [
+            "fed-calendar",
+            "tesla-pdf",
+            "fx"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Chip, financing and exchange-access narratives require named Singapore exposure and actual receipts; accepted local/evening reports remain current at their own cutoffs.",
+          "trigger": "Dated original issuer exposure, demand, funding, delivery and cash establish a material channel.",
+          "invalidation": "Different customers, geography, currency, costs or timing breaks the inference.",
+          "source_ids": [
+            "nvda-notice",
+            "nasdaq-faq",
+            "evening-live"
+          ]
+        }
+      ]
+    }
   }
 ]

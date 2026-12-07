@@ -1,0 +1,225 @@
+{
+  "checkpoint": "2026-12-07 US pre-open",
+  "cutoff_at": "2026-12-07T13:08:01Z",
+  "expected_main_sha": "050fe4da67ecdc2c6a804f8ca020e28cf0892c54",
+  "report": "2026-12-07-us-open",
+  "delivery_key": "us/2026-12-07/open",
+  "target_at": "2026-12-07T13:30:00Z",
+  "cash_open_expiry": "2026-12-07T14:30:00Z",
+  "status": "reviewed draft; accepted commit/Pages/Telegram not yet confirmed",
+  "calendar": {
+    "source": {
+      "id": "nyse",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "checked_at": "2026-12-07T13:04:04Z",
+      "status": 200,
+      "final_url": "https://www.nyse.com/trade/hours-calendars"
+    },
+    "session_date": "2026-12-07",
+    "cash_open": "09:30 EST /22:30 SGT",
+    "new_york": "EST UTC-5",
+    "london": "GMT UTC+0",
+    "limits": "Normal anchor; individual halts and executions not comprehensively verified"
+  },
+  "source_health": [
+    {
+      "id": "nyse",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "checked_at": "2026-12-07T13:04:04Z",
+      "status": 200,
+      "final_url": "https://www.nyse.com/trade/hours-calendars"
+    },
+    {
+      "id": "nvda-index",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "checked_at": "2026-12-07T13:04:04Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001045810.json"
+    },
+    {
+      "id": "nvda-notice",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "checked_at": "2026-12-07T13:04:04Z",
+      "status": 200,
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    },
+    {
+      "id": "tesla-index",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "checked_at": "2026-12-07T13:04:04Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    {
+      "id": "tesla-pdf",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026077532/tsla-20261207-gen.pdf",
+      "checked_at": "2026-12-07T13:04:04Z",
+      "status": 200,
+      "final_url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026077532/tsla-20261207-gen.pdf"
+    },
+    {
+      "id": "broadcom",
+      "url": "https://investors.broadcom.com/node/64841/pdf",
+      "checked_at": "2026-12-07T13:04:04Z",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "nasdaq-alert",
+      "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-64",
+      "checked_at": "2026-12-07T13:04:04Z",
+      "status": 200,
+      "final_url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-64"
+    },
+    {
+      "id": "nasdaq-faq",
+      "url": "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers",
+      "checked_at": "2026-12-07T13:04:04Z",
+      "status": 200,
+      "final_url": "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers"
+    },
+    {
+      "id": "fed-calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "checked_at": "2026-12-07T13:04:04Z",
+      "status": 200,
+      "final_url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+    },
+    {
+      "id": "bls-calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "checked_at": "2026-12-07T13:04:04Z",
+      "status": 200,
+      "final_url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+    },
+    {
+      "id": "fx",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "checked_at": "2026-12-07T13:04:09Z",
+      "status": 200,
+      "final_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+    },
+    {
+      "id": "ap-pre",
+      "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4",
+      "checked_at": "2026-12-07T13:04:09Z",
+      "status": 200,
+      "final_url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4"
+    },
+    {
+      "id": "reuters-pre",
+      "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
+      "checked_at": "2026-12-07T13:04:09Z",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "finra",
+      "url": "https://www.finra.org/filing-reporting/otc-transparency/ats-transparency",
+      "checked_at": "2026-12-07T13:04:09Z",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "evening-live",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-evening-global-watch/",
+      "checked_at": "2026-12-07T13:04:09Z",
+      "status": 200,
+      "final_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-evening-global-watch/"
+    },
+    {
+      "id": "asia-live",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-asia-close/",
+      "checked_at": "2026-12-07T13:04:09Z",
+      "status": 200,
+      "final_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-asia-close/"
+    }
+  ],
+  "prior_receipts": [
+    {
+      "key": "evening/2026-12-07/brief",
+      "report": "2026-12-07-evening-global-watch",
+      "main": "050fe4da67ecdc2c6a804f8ca020e28cf0892c54",
+      "cutoff": "2026-12-07T11:15:37Z",
+      "message_id": 188,
+      "accepted_at": "2026-12-07T11:18:44.2793604Z",
+      "durable_at": "2026-12-07T11:18:45.6150414Z",
+      "receipt": "6ef3124845986b2fe2d763acd5280bd2eb268f73",
+      "live_sha256": "ec4996e65c31a62196193abbd2f258e7ea2a610b55d2f5957874fd6338432920"
+    },
+    {
+      "key": "asia/2026-12-07/close",
+      "report": "2026-12-07-asia-close",
+      "main": "050fe4da67ecdc2c6a804f8ca020e28cf0892c54",
+      "cutoff": "2026-12-07T11:15:37Z",
+      "message_id": 189,
+      "accepted_at": "2026-12-07T11:18:47.6670417Z",
+      "durable_at": "2026-12-07T11:18:49.0322084Z",
+      "receipt": "ba9944d007f3abe26a7e97e17fe8c2104eb047d4",
+      "live_sha256": "e2e5b152d5425f8f758b5844721f1c63aff12a4e2247dfae3d170e367a1eabc8"
+    }
+  ],
+  "prior_workflow": {
+    "run": 47808724891,
+    "status": "completed/success",
+    "deploy_job": 146593301719,
+    "session_job": 146593509947
+  },
+  "canonical": {
+    "issue": 83,
+    "path": "issues/2026/12/07/",
+    "key": "83:2026-12-07:2026-12-07-v1",
+    "message_id": 185
+  },
+  "intervening_audit": "All current Asia/SG/London opens, SG/Asia closes and evening exist; actual prior evening/Asia acceptance logs and live hashes freshly reconciled. USopen is the only new key. Empty old metadata selector does not override the existing enclosing21:00preparation and guarded21:30target. No historical observations reconstructed.",
+  "expired_unresolved_keys": [
+    "asia/2026-11-27/open",
+    "asia/2026-11-27/close",
+    "singapore/2026-11-27/open",
+    "singapore/2026-11-27/close",
+    "europe/2026-11-27/open"
+  ],
+  "heatmap": {
+    "record": "2026-12-07/pre",
+    "status": "DATA UNAVAILABLE",
+    "untestable_records": 14,
+    "completed_us_dates_checked": 7,
+    "reproducible_observations": 0,
+    "completion_count": "7December not completed; do not increment at pre-open",
+    "paragraph": "Omitted; no independent message, new key or delivery revision"
+  },
+  "broadcom_access": {
+    "public_reader": "Original one-page PDF read before direct403",
+    "reader_retrieval_at": null,
+    "review_completed_at": "2026-12-07T13:08:01Z",
+    "direct_checked_at": "2026-12-07T13:04:04Z",
+    "direct_status": "403; no later access"
+  },
+  "gaps": [
+    "Reuters direct401 was not retried or routed around; no quotes adopted from search result",
+    "AP body and metadata update times are distinct from exact market observation minutes; no synchronized panel",
+    "Full11sector returns/fiveindependentlanes DATAINCOMPLETE",
+    "Image safe attachment route unavailable",
+    "No verified current privateholdings/riskinputs; no actionlabels/targets/trades",
+    "Current sources do not establish legal allegations, shared cyber attacker, quantified loss, unique market causation or completed forecast outcomes"
+  ],
+  "owner_duties": "Morning/19:00desk outcomes retained; Military next9December, Parliament next8December; conflict week0/5; private weeklyUBER and completed-weekUSAspending qualification gaps unchanged; no optional rescan or public private debate.",
+  "next_action": "Validate exact coherent batch against expected main, re-read/deduplicate, publish atomic connector tree/commit/nonforced ref. Verify Pages and exact live marker, wait existing guard until21:30SGT, then record actual acceptance key+ID+time without retry. Subsequent existing Londonclose target8December01:30SGT and USclose06:00SGT; no new scheduler.",
+  "validation": {
+    "tests": "53/53 pass",
+    "build": "83 preserved canonical editions, 267 reviewed reports",
+    "internal_links": "386 pages pass, only allowed public artifact files",
+    "history": "Published history preserved against pinned main",
+    "daily_dry_run": "Issue083 and its revision unchanged",
+    "context": "No overdue current weekday targets; five historical expired keys carried forward",
+    "editorial": "All eleven sectors, independent five-lane gaps, alternatives/scenarios/watchpoints/spillovers and image gap retained",
+    "diff": "git diff --check pass",
+    "selector": "Only us/2026-12-07/open; no prior accepted key selected"
+  },
+  "factual_privacy_review": {
+    "reviewed_at": "2026-12-07T13:09:02Z",
+    "facts": "Tesla Item8.01 checked against exact CIK/accession/acceptance clock; issuer/index one chain. NVIDIA fiscal period and after-close acceptance remain distinct from new filing/remediation. AP updated body is not retroactive first-publication knowledge or exact quote time. Broadcom web original predates direct403; no later request. ECB4December date and prospective Fed/BLS/event-clock conversions checked. NYSE09:30EST cash and independent LondonGMT/NewYorkEST verified. Prior Friday observation clocks retained; no current full sector or causal claim fabricated.",
+    "privacy": "Public issuer evidence and generic research limits only; no private holdings/methods/positions/debate, personal allegations, credentials, tactical detail, heatmap asset/raw feed or exploit instructions. No trade.",
+    "heatmap": "14untestable records, seven completed dates, zero reproducible observations;7Decemberpre adds no completed date or outcome prediction; paragraph omitted."
+  },
+  "live_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-07-us-open/",
+  "marker": "<meta name=\"dedl-session-report\" content=\"1d311bd654d27c12a1ac0e9c8eae31279b1ba337df90ddb832aff273abdd0962\">",
+  "validated_live_sha256": "b7c55599bf2850188a785f64db76d97488b99788697fe52a3ee8b4ffdf4fc741"
+}

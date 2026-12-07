@@ -21,7 +21,7 @@
     "useful": 0,
     "misleading": 0,
     "redundant": 0,
-    "untestable": 13
+    "untestable": 14
   },
   "records": [
     {
@@ -420,6 +420,37 @@
       "outcome": "untestable",
       "telegram_context_published": false,
       "baseline_comparison": "DATA UNAVAILABLE; no independent change versus the verified price/news baseline. No invented ratio, snapshot, identity, direction, causation, historical outcome or predictive performance."
+    },
+    {
+      "checked_at": "2026-12-07T13:08:01Z",
+      "market_session_date": "2026-12-07",
+      "period": "pre",
+      "source_url": "https://darkpoolheatmap.com/heatmap",
+      "source_health": "unavailable",
+      "data_status": "DATA UNAVAILABLE",
+      "access_observations": [
+        "Current permitted public reader exposes title/search/date/sort controls only; no dated ticker or sector values, displayed observation timestamps, reproducible prior-session/overnight rows or baseline. checked_at is actual review completion; reader retrieval second is not exposed. The reader labels its crawl two days old; this is not a fresh session observation.",
+        "No direct retry of earlier 403 denials, browser workaround, undocumented endpoint, protected heatmap, raw feed or historical reconstruction.",
+        "FINRA overview URL returned 404 this run; search-only historical documentation is not adopted as a current numerical dataset or live-session print source."
+      ],
+      "displayed_observation_timestamps": [],
+      "release_lag": {
+        "provider_described_minutes": 15,
+        "independently_verified": false,
+        "scope": "Provider-described 15-minute delay remains unverified; publicly readable controls do not establish session coverage, observation as-of or release lag."
+      },
+      "data_coverage_rights": "Dynamic programmatic access, historical baselines, source licensing and redistribution permission unconfirmed; no licensed/reproducible session inputs available. No raw feed or heatmap redistributed.",
+      "sector_or_ticker": null,
+      "normalized_activity_ratio": null,
+      "price_volume_context": "Last completed US session is4December, with its original AP final-index and BLS labour baseline retained. Current pre-open baseline uses original Tesla7December8-K accepted11:45:20UTC, rechecked NVIDIA4DecemberNT10Q and attributed updated AP premarket reporting; exact quote observation minutes/current ticker-volume baselines remain unavailable. No prior-close flow is relabelled as current pre-open activity.",
+      "print_condition_review": "Late,average-price,closing-cross,FormT and corrected prints cannot be identified without observable session/as-of timestamped data; no inference of institutional identity, direction, accumulation, distribution, support or resistance.",
+      "alternative_explanation": "Any later observable concentration could reflect ATS/non-ATS mix, mechanical crosses, reporting delay or corrections; identity and buyer/seller direction are not inferred.",
+      "subsequent_test_horizon": "Existing7DecemberUSpost-close window and later comparable original issuer/market observations. No performance comparison can be computed without reproducible inputs.",
+      "independent_checks_beyond_heatmap": [],
+      "independently_changed_conclusion": false,
+      "outcome": "untestable",
+      "telegram_context_published": false,
+      "baseline_comparison": "DATA UNAVAILABLE; no incremental conclusion versus price/news baseline. No ratio, snapshot, buyer/seller direction, institutional identity, causation, predictive result or instrument signal computed."
     }
   ],
   "method_limits": [
