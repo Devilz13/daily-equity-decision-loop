@@ -1,0 +1,581 @@
+{
+  "checkpoint": "8December2026 08:00SGT full daily",
+  "cutoff_at": "2026-12-08T00:09:59Z",
+  "expected_main": "829a22cc02dce41383b10f73bd1464dad877ec52",
+  "canonical_issue": "issues/2026/12/08/",
+  "daily_delivery_key": "84:2026-12-08:2026-12-08-v1",
+  "new_reports": [
+    "2026-12-08-japan-household-and-gdp-release",
+    "2026-12-08-cyber-operating-and-listing-risk",
+    "2026-12-08-vietnam-singapore-parliamentary-follow-through",
+    "2026-12-08-hormuz-shipping-report",
+    "2026-12-08-singapore-open"
+  ],
+  "session_selected_keys": [],
+  "prior_receipts": {
+    "asia": {
+      "key": "asia/2026-12-08/open",
+      "message_id": 192,
+      "accepted_at": "2026-12-07T23:10:40.2506908Z",
+      "durable_at": "2026-12-07T23:10:41.5165796Z",
+      "main_sha": "829a22cc02dce41383b10f73bd1464dad877ec52",
+      "cutoff_at": "2026-12-07T23:08:28Z",
+      "run": 47941625286,
+      "deployment_job": 147056351568,
+      "session_job": 147056590674,
+      "tag": "2f3cbafba27786dae4f5e391075929ebd5a1c959",
+      "live_sha256": "5f62577fc67fe187e5b445fb89c2c91d8aafdae8a7dee5fac9324331ffad0434",
+      "live_checked_at": "2026-12-08T00:00:21Z"
+    },
+    "reused": "US191,London190,daily185,SG187,evening188,Asia189,earlierIssue064/restoration; never resend",
+    "us_open": {
+      "key": "us/2026-12-07/open",
+      "status": "UNKNOWN unchanged",
+      "pending": "a588c940f1471b419fe664c82232007005de7aff",
+      "message_id": null,
+      "accepted_at": null,
+      "action": "Retain; no retry/rerun/keychange/pendingremoval/manualpost/deniedchannelread"
+    }
+  },
+  "redl": [
+    {
+      "cik": "1541617",
+      "manager": "Brad Gerstner / Altimeter",
+      "legal_name": "Altimeter Capital Management, LP",
+      "form": "13F-HR",
+      "filing_date": "2026-11-16",
+      "period": "2026-09-30",
+      "accession": "0001541617-26-000010",
+      "checked_at": "2026-12-08T00:00:25Z",
+      "study": "growth-business and capital-allocation exposures, with cycle and survivorship limits",
+      "outcome": "No newer13F-HR/A in bounded recent-index comparison. Holdings-line change comparison and archive/library work remain incomplete; no filing is not no trading.",
+      "source_ids": [
+        "sec1541617"
+      ]
+    },
+    {
+      "cik": "1709323",
+      "manager": "Li Lu / Himalaya",
+      "legal_name": "Himalaya Capital Management LLC",
+      "form": "13F-HR",
+      "filing_date": "2026-11-16",
+      "period": "2026-09-30",
+      "accession": "0002043585-26-000030",
+      "checked_at": "2026-12-08T00:00:25Z",
+      "study": "long-duration economics and capital allocation; inferred motives are not manager statements",
+      "outcome": "No newer13F-HR/A in bounded recent-index comparison. Holdings-line change comparison and archive/library work remain incomplete; no filing is not no trading.",
+      "source_ids": [
+        "sec1709323"
+      ]
+    },
+    {
+      "cik": "1647251",
+      "manager": "Chris Hohn / TCI",
+      "legal_name": "TCI Fund Management Ltd",
+      "form": "13F-HR",
+      "filing_date": "2026-11-16",
+      "period": "2026-09-30",
+      "accession": "0001647251-26-000011",
+      "checked_at": "2026-12-08T00:00:25Z",
+      "study": "cash generation and capital discipline, with selection and disclosure-lag limits",
+      "outcome": "No newer13F-HR/A in bounded recent-index comparison. Holdings-line change comparison and archive/library work remain incomplete; no filing is not no trading.",
+      "source_ids": [
+        "sec1647251"
+      ]
+    },
+    {
+      "cik": "1697868",
+      "manager": "Dev Kantesaria / Valley Forge",
+      "legal_name": "Valley Forge Capital Management, LP",
+      "form": "13F-HR",
+      "filing_date": "2026-11-16",
+      "period": "2026-09-30",
+      "accession": "0001697868-26-000007",
+      "checked_at": "2026-12-08T00:00:25Z",
+      "study": "concentrated business durability, retaining failure, exit and survivorship counterevidence",
+      "outcome": "No newer13F-HR/A in bounded recent-index comparison. Holdings-line change comparison and archive/library work remain incomplete; no filing is not no trading.",
+      "source_ids": [
+        "sec1697868"
+      ]
+    }
+  ],
+  "source_health": [
+    {
+      "id": "gdp-archive",
+      "url": "https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/toukei_2026.html",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:24Z",
+      "sha256": "86ffbb70547eaed4d9257f70fcba0ab9240d6c349f635a145938336393fdadff"
+    },
+    {
+      "id": "gdp-current",
+      "url": "https://www.esri.cao.go.jp/en/sna/data/data_list/sokuhou/files/2026/qe263/gdemenuje.html",
+      "status": 404,
+      "checked_at": "2026-12-08T00:00:24Z",
+      "sha256": "c387b32b396bd685b9ae426b074c9d53912984acba739d5c8d40ebaac9862fc6"
+    },
+    {
+      "id": "household",
+      "url": "https://www.stat.go.jp/english/data/kakei/156.html",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:21Z",
+      "sha256": "0897eef98fbb1b92bb23b43b992bea6817f5d64d2c5c8fb0f421aa1ec373fe6a"
+    },
+    {
+      "id": "wages",
+      "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610p/2610p.html",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:19Z",
+      "sha256": "8c01309abe2487a6fc02b3c66555c084a1b907a71bcc3c36bae5d31f3eed7e83"
+    },
+    {
+      "id": "whi",
+      "url": "https://www.whi-holdings.co.jp/ja/news/news-20261207/main/0/link/20261207.pdf",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:22Z",
+      "sha256": "24030ee5a733eef14f379489cad2442df30ededc5f882aafcdb575a298723e84"
+    },
+    {
+      "id": "sc",
+      "url": "https://www.sc.com/en/press-release/retail-online-mobile-banking-service-update/",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:19Z",
+      "sha256": "e4b0a4b58dbd6b9a8841734a5b68d2007b27ef7f5f343fd45fdddd906ecbc45c"
+    },
+    {
+      "id": "parl-vgp",
+      "url": "https://en.baochinhphu.vn/top-vietnamese-singaporean-legislators-hold-talks-in-ha-noi-111261207145409357.htm",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:21Z",
+      "sha256": "8af05605db387a0f1265739d1bdd0685f368327a0e8a059f3b83fac37f51b64a"
+    },
+    {
+      "id": "fx",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:20Z",
+      "sha256": "6cba715feac664d3e006bf95dd89fc18724492f6517ac3e055204c120770219a"
+    },
+    {
+      "id": "sgx",
+      "url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:21Z",
+      "sha256": "6dce311d0e973617c629e816dd89ad8e75bf9e48a3ed8f39144b8e49ecb1db0a"
+    },
+    {
+      "id": "mom",
+      "url": "https://www.mom.gov.sg/newsroom/press-releases/2025/0616-public-holidays-for-2026",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:20Z",
+      "sha256": "62e1f5d9090cd38a143879526d16c49d1dcc4ec84491a0f982908ad20d3a2d4c"
+    },
+    {
+      "id": "asia-live",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-08-asia-open/",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:21Z",
+      "sha256": "5f62577fc67fe187e5b445fb89c2c91d8aafdae8a7dee5fac9324331ffad0434"
+    },
+    {
+      "id": "csa",
+      "url": "https://www.csa.gov.sg/alerts-and-advisories/",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:21Z",
+      "sha256": "49079f76b3db1ffd62dec424c4b711bea8b6c1cb9f8ebfbd7dac28ef833ddb7c"
+    },
+    {
+      "id": "mindef",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:24Z",
+      "sha256": "7e3448ac4ba81a0a17653e8f1e81e4d710ca2aeb16132d4e5fe40449af368d98"
+    },
+    {
+      "id": "sec1541617",
+      "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:25Z",
+      "sha256": "9520c890dd5a8626ab2212975ad97fa48d4a88e9a29693e11cca0a63cce20025"
+    },
+    {
+      "id": "sec1709323",
+      "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:25Z",
+      "sha256": "c84099090d84245d7d644746ee9c2e7ef1eca9fa13676cf7df61418facd9a590"
+    },
+    {
+      "id": "sec1647251",
+      "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:25Z",
+      "sha256": "a229765616207e26fe6173899b4d615dafdfe8f849730648b4010f19439541f0"
+    },
+    {
+      "id": "sec1697868",
+      "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:25Z",
+      "sha256": "4b0693aaaeb606a265eafee131ddc4fe2cba40b5133e17798bb327347d95b01f"
+    },
+    {
+      "id": "sec1045810",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:25Z",
+      "sha256": "5a7ea7bb187e1a28210e4195e836a5e27c5b2ff775aa00f650ba15b0b43fe11b"
+    },
+    {
+      "id": "sec1543151",
+      "url": "https://data.sec.gov/submissions/CIK0001543151.json",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:25Z",
+      "sha256": "d8eb2e1f46f09e7bec22b4a3f9b1430e3dff972438b207afc8a3e80ef6d872cf"
+    },
+    {
+      "id": "gdp-summary",
+      "url": "https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/qe263_2/pdf/gaiyou2632_e.pdf",
+      "status": 200,
+      "file": "/tmp/dedl-daily-gdp-summary.pdf",
+      "checked_at": "2026-12-08T00:01:47Z"
+    },
+    {
+      "id": "gdp-menu",
+      "url": "https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/qe263_2/gdemenuea.html",
+      "status": 200,
+      "file": "/tmp/dedl-daily-gdp-menu.txt",
+      "checked_at": "2026-12-08T00:01:47Z"
+    },
+    {
+      "id": "wage-summary",
+      "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610p/dl/pdf2610p.pdf",
+      "status": 200,
+      "file": "/tmp/dedl-daily-wage-summary.pdf",
+      "checked_at": "2026-12-08T00:01:42Z"
+    },
+    {
+      "id": "wage-release",
+      "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610p/dl/houdou2610p.pdf",
+      "status": 200,
+      "file": "/tmp/dedl-daily-wage-release.pdf",
+      "checked_at": "2026-12-08T00:01:41Z"
+    },
+    {
+      "id": "card0",
+      "url": "https://www.dbs.com.sg/personal/cards/promotion/cards-dbs-yuu-promo",
+      "status": 403,
+      "checked_at": "2026-12-08T00:00:50Z",
+      "file": "/tmp/dedl-daily-card0.txt"
+    },
+    {
+      "id": "card1",
+      "url": "https://www.ocbc.com/personal-banking/cards/365-cashback-credit-card",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:57Z",
+      "file": "/tmp/dedl-daily-card1.txt"
+    },
+    {
+      "id": "card2",
+      "url": "https://www.ocbc.com/iwov-resources/sg/ocbc/personal/pdf/cards/tncs-ocbc-cc-welcome-gift-promotion-oct-2026.pdf",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:56Z",
+      "file": "/tmp/dedl-daily-card2.pdf"
+    },
+    {
+      "id": "card3",
+      "url": "https://www.ocbc.com/personal-banking/cards/infinity-unlimited-cashback-card",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:57Z",
+      "file": "/tmp/dedl-daily-card3.txt"
+    },
+    {
+      "id": "card4",
+      "url": "https://www.citibank.com.sg/credit-cards/cashback/cash-back-plus-card",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:51Z",
+      "file": "/tmp/dedl-daily-card4.txt"
+    },
+    {
+      "id": "card5",
+      "url": "https://www.citibank.com.sg/credit-cards/cashback/cashback-plus-card/pdf/cash-back-welcome-offer.pdf",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:51Z",
+      "file": "/tmp/dedl-daily-card5.pdf"
+    },
+    {
+      "id": "card6",
+      "url": "https://www.uob.com.sg/personal/cards/cashback/evol-card/index.page",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:54Z",
+      "file": "/tmp/dedl-daily-card6.txt"
+    },
+    {
+      "id": "card7",
+      "url": "https://www.uob.com.sg/assets/web-resources/personal/pdf/cards/cashback/evol-card/governing-uob-evol-card-tnc-cmpg202601.pdf",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:52Z",
+      "file": "/tmp/dedl-daily-card7.pdf"
+    },
+    {
+      "id": "card8",
+      "url": "https://www.dbs.com.sg/personal/cards/credit-cards/dbs-yuu-cards",
+      "status": 403,
+      "checked_at": "2026-12-08T00:00:50Z",
+      "file": "/tmp/dedl-daily-card8.txt"
+    },
+    {
+      "id": "card9",
+      "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/promotions/dbs-yuu-cards/dbs-yuu-card-promotion-tncs.pdf",
+      "status": 403,
+      "checked_at": "2026-12-08T00:00:50Z",
+      "file": "/tmp/dedl-daily-card9.txt"
+    },
+    {
+      "id": "card10",
+      "url": "https://www.uob.com.sg/assets/pdfs/uob-evol-terms-and-conditions.pdf",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:52Z",
+      "file": "/tmp/dedl-daily-card10.pdf"
+    },
+    {
+      "id": "card11",
+      "url": "https://www.ocbc.com/iwov-resources/sg/ocbc/personal/pdf/cards/tncs-governing-365-cc-cashback-programme.pdf",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:56Z",
+      "file": "/tmp/dedl-daily-card11.pdf"
+    },
+    {
+      "id": "card12",
+      "url": "https://www.ocbc.com/iwov-resources/sg/ocbc/personal/pdf/cards/tncs-governing-ocbc-infinity-cashback-card-programme.pdf",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:56Z",
+      "file": "/tmp/dedl-daily-card12.pdf"
+    },
+    {
+      "id": "card13",
+      "url": "https://www.ocbc.com/iwov-resources/sg/ocbc/personal/pdf/cards/ocbc-cards-rewards-transaction-exclusion-list.pdf",
+      "status": 200,
+      "checked_at": "2026-12-08T00:00:57Z",
+      "file": "/tmp/dedl-daily-card13.pdf"
+    },
+    {
+      "id": "ukmto",
+      "url": "https://www.ukmto.org/",
+      "status": 403,
+      "file": "/tmp/dedl-daily-ukmto.txt",
+      "checked_at": "2026-12-08T00:03:57Z"
+    },
+    {
+      "id": "ukmto236",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/20261207-ukmto_warning_236_26.pdf?rev=f370d8a7622743068723932ec1a9bda1",
+      "status": 403,
+      "file": "/tmp/dedl-daily-ukmto236.txt",
+      "checked_at": "2026-12-08T00:03:57Z"
+    },
+    {
+      "id": "manama",
+      "url": "https://www.primeminister.gr/wp-content/uploads/2026/12/Manama-Joint-Declaration.pdf",
+      "status": 403,
+      "file": "/tmp/dedl-daily-manama.txt",
+      "checked_at": "2026-12-08T00:03:54Z"
+    }
+  ],
+  "reader_checks": {
+    "intrusion": "Loading controls only",
+    "st": "Discovery only; primary operator statements adopted",
+    "parliament": "Robot verification; no bypass",
+    "ukmto": "Original236reader body precedes direct403; no retry",
+    "manama": "Search-only declaration not adopted after original reader error/direct403",
+    "gdp": "Fresh archive linked second release; stale public-reader first-estimate index not adopted as current",
+    "private_context": "Unavailable; no retry, current holdings/risk inputs unverified"
+  },
+  "promotions": [
+    {
+      "id": "dbs-posb-cash288-nov2026",
+      "outcome": "dependent-gap-or-historical-freshness-retained",
+      "verified_at": "2026-11-19T00:12:50Z",
+      "source_url": "https://www.dbs.com.sg/personal/cards/promotion/cards-dbs-yuu-promo",
+      "terms_url": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/promotions/acquisition/dbs-cc-acqui-promo-tnc.pdf"
+    },
+    {
+      "id": "dbs-posb-cash288-oct2026",
+      "outcome": "dependent-gap-or-historical-freshness-retained",
+      "verified_at": "2026-11-03T00:18:03Z",
+      "source_url": "https://www.dbs.com.sg/personal/cards/promotion/cards-dbs-yuu-promo",
+      "terms_url": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/promotions/acquisition/dbs-cc-acqui-promo-tnc.pdf"
+    },
+    {
+      "id": "ocbc-365-nxt-cash300-q42026",
+      "outcome": "qualified-current-review",
+      "verified_at": "2026-12-08T00:09:59Z",
+      "source_url": "https://www.ocbc.com/personal-banking/cards/365-cashback-credit-card",
+      "terms_url": "https://www.ocbc.com/iwov-resources/sg/ocbc/personal/pdf/cards/tncs-ocbc-cc-welcome-gift-promotion-oct-2026.pdf"
+    },
+    {
+      "id": "ocbc-infinity-welcome-q42026",
+      "outcome": "qualified-current-review",
+      "verified_at": "2026-12-08T00:09:59Z",
+      "source_url": "https://www.ocbc.com/personal-banking/cards/infinity-unlimited-cashback-card",
+      "terms_url": "https://www.ocbc.com/iwov-resources/sg/ocbc/personal/pdf/cards/tncs-ocbc-cc-welcome-gift-promotion-oct-2026.pdf"
+    },
+    {
+      "id": "citi-cashback-plus-welcome-mar2027",
+      "outcome": "qualified-current-review",
+      "verified_at": "2026-12-08T00:09:59Z",
+      "source_url": "https://www.citibank.com.sg/credit-cards/cashback/cash-back-plus-card",
+      "terms_url": "https://www.citibank.com.sg/credit-cards/cashback/cashback-plus-card/pdf/cash-back-welcome-offer.pdf"
+    },
+    {
+      "id": "uob-evol-fx-cashback-2026",
+      "outcome": "dependent-gap-or-historical-freshness-retained",
+      "verified_at": "2026-11-24T00:08:35Z",
+      "source_url": "https://www.uob.com.sg/personal/cards/cashback/evol-card/index.page",
+      "terms_url": "https://www.uob.com.sg/assets/web-resources/personal/pdf/cards/cashback/evol-card/governing-uob-evol-card-tnc-cmpg202601.pdf"
+    },
+    {
+      "id": "dbs-yuu",
+      "outcome": "dependent-gap-or-historical-freshness-retained",
+      "verified_at": "2026-11-03T00:18:03Z",
+      "source_url": "https://www.dbs.com.sg/personal/cards/credit-cards/dbs-yuu-cards",
+      "terms_url": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/promotions/dbs-yuu-cards/dbs-yuu-card-promotion-tncs.pdf"
+    },
+    {
+      "id": "uob-evol",
+      "outcome": "qualified-current-review",
+      "verified_at": "2026-12-08T00:09:59Z",
+      "source_url": "https://www.uob.com.sg/personal/cards/cashback/evol-card/index.page",
+      "terms_url": "https://www.uob.com.sg/assets/pdfs/uob-evol-terms-and-conditions.pdf"
+    },
+    {
+      "id": "ocbc-365",
+      "outcome": "dependent-gap-or-historical-freshness-retained",
+      "verified_at": "2026-12-04T00:21:08Z",
+      "source_url": "https://www.ocbc.com/personal-banking/cards/365-cashback-credit-card",
+      "terms_url": "https://www.ocbc.com/iwov-resources/sg/ocbc/personal/pdf/cards/tncs-governing-365-cc-cashback-programme.pdf"
+    },
+    {
+      "id": "ocbc-infinity",
+      "outcome": "dependent-gap-or-historical-freshness-retained",
+      "verified_at": "2026-12-04T00:21:08Z",
+      "source_url": "https://www.ocbc.com/personal-banking/cards/infinity-unlimited-cashback-card",
+      "terms_url": "https://www.ocbc.com/iwov-resources/sg/ocbc/personal/pdf/cards/tncs-governing-ocbc-infinity-cashback-card-programme.pdf"
+    },
+    {
+      "id": "citi-cashback-plus",
+      "outcome": "dependent-gap-or-historical-freshness-retained",
+      "verified_at": "2026-11-03T00:18:03Z",
+      "source_url": "https://www.citibank.com.sg/credit-cards/cashback/cash-back-plus-card",
+      "terms_url": "https://www.citibank.com.sg/pdf/1124/citi_cash_back_plus_cardmembers-agreement.pdf"
+    }
+  ],
+  "desk_outcomes": [
+    [
+      "World Watch / Markets",
+      "New Japan release report and Singapore opening web report published in this batch. All eleven sectors/five independent lanes retain explicit gaps.",
+      "Original corrections, customer exposure, cash and named local operating effects."
+    ],
+    [
+      "Military",
+      "Tuesday routine review not due; latest MINDEF list remains6December. The material maritime item is reviewed strategically in Conflict, without a duplicate military event.",
+      "Wednesday9December routine review or earlier material original change; exercises/meetings are not combat."
+    ],
+    [
+      "Parliament",
+      "Tuesday review completed with a new attributed host-government talks report. Singapore newsroom body remains blocked by robot verification.",
+      "Next original enacted/legal/budget/oversight record; no bypass or invented agenda."
+    ],
+    [
+      "Cybersecurity",
+      "Daily global discovery plus original company/regulator review completed; new operations/listing report.",
+      "Actual recovery/scope/cash evidence, not a universal restoration claim."
+    ],
+    [
+      "Conflict",
+      "One new strategic-only report for7–13December: warning236-26. Weekly count1/5. Reported incident and realised commercial disruption remain distinct.",
+      "Permitted original follow-up; actual flows, insurance, delivery and issuer effects."
+    ],
+    [
+      "Promotions & Cards",
+      "Four qualified product/terms reviews completed. Other dependency/access gaps retain original freshness; expired October offer remains historical.",
+      "Full current product/governing terms and exclusions; overdue is not expired."
+    ],
+    [
+      "REDL",
+      "Four exact recent indexes checked; holdings-line and archive/library work incomplete.",
+      "A new/corrected original disclosure with its actual reporting and filing dates."
+    ]
+  ],
+  "conflict": {
+    "week": "2026-12-07/2026-12-13",
+    "count": 1,
+    "new_report": "2026-12-08-hormuz-shipping-report",
+    "limits": "Strategic-only; UKMTOrelayedCSOreport not independentforensics/closure/attribution"
+  },
+  "bounded_historical_gaps": [
+    "asia/2026-11-27/open",
+    "asia/2026-11-27/close",
+    "singapore/2026-11-27/open",
+    "singapore/2026-11-27/close",
+    "europe/2026-11-27/open"
+  ],
+  "unfinished_keys": [
+    "US-AWARDS-WEEK-END-2026-12-04:qualification-inputs"
+  ],
+  "heatmap": "OutsideUSwindow;unchanged15untestable/eightcompleteddates/zeroobservations,no newrow/paragraph/key/message",
+  "owner_note_scope": "Research/watch only: new relative to7Decemberdaily Tesla8-K endingtalks and NVIDIAaftercloseForm144 index; no verifiedcurrentholdings/riskinputs/actionlabels,privatepositions orprivate debate. No fullseed scan; UBERindex unchanged,weeklybranch not replayed.",
+  "release_status": "Prepared; validation/acceptedcommit/Pages/exactlivekey/actualTelegramacceptance require verification",
+  "recurrence": "Sole existing master enabled and schedule unchanged; no mutation",
+  "independent_dst": {
+    "Europe/London": "GMT UTC+0",
+    "America/New_York": "EST UTC-5"
+  },
+  "privacy": "Publicsafe evidence only; no credentials/chatIDs/privateholdings/methods/scores/unpublisheddebate/personalallegations/tacticaldetails/trades",
+  "next_action": "Complete all checks and separate factual/privacyreview, re-read/dedup main, publish exact checked connector tree/commit/nonforcedexpectedref, verify Pages/exactliveissue+allnewreports and dailyacceptance ID/time; sessionselector must stayempty. Next Londonpreopen15SGT, SGclose18:16 and evening19 under existing guards.",
+  "validated_live_hashes": [
+    {
+      "path": "issues/2026/12/08/index.html",
+      "sha256": "3faaf0814cddf4ddf83b7e479205cd4c965fc53de2bdfaec6f27b58707ed88fd"
+    },
+    {
+      "path": "reports/2026-12-08-japan-household-and-gdp-release/index.html",
+      "sha256": "8513e723dc51d5d858f8dd6670959e133f37930064fa24290a5c4095062de40d"
+    },
+    {
+      "path": "reports/2026-12-08-cyber-operating-and-listing-risk/index.html",
+      "sha256": "dabaa3d331af29f28d63373dd2881e31d051b5c8558fc1ef75f399b462a179cb"
+    },
+    {
+      "path": "reports/2026-12-08-vietnam-singapore-parliamentary-follow-through/index.html",
+      "sha256": "a196dcffc43f621b71ec3c00005965c6ce7f894dce8cf909e62d99c7fc9737cc"
+    },
+    {
+      "path": "reports/2026-12-08-hormuz-shipping-report/index.html",
+      "sha256": "7a3f84741e097ca8544046877b9094d5c1e9315a0fc1b2fa10fd486640287651"
+    },
+    {
+      "path": "reports/2026-12-08-singapore-open/index.html",
+      "sha256": "e2afc081cc9307d8b8214565f9e566c18e1c88b75c8d7199ae8097e353b34951"
+    }
+  ],
+  "daily_marker": [
+    "<meta name=\"dedl-delivery-key\" content=\"84:2026-12-08:2026-12-08-v1\">"
+  ],
+  "validation": {
+    "tests": "53/53pass",
+    "build": "84canonicaleditions,275reviewedreports",
+    "links": "395pages;all internal links/anchors andpublicartifact checks pass",
+    "history": "Published history preserved against expected main",
+    "daily_dry_run": "Exact existing headings/escaping/limits pass; only84:2026-12-08:2026-12-08-v1 new",
+    "session_selector": [],
+    "immutable": "270priorreportobjects,83priorcanonicaleditionrecords/rawfiles,heatmapevaluation unchanged; only4append-onlypromotionreview clocks/history,financialfields unchanged",
+    "context_editorial": "Dateddue desk outcomes retained;conflict1/5,Militarynext9Dec,Parliamentreview completed",
+    "diff": "git diff --check pass",
+    "snapshot": "Fresh162connectorblobs/exactbasetree/originalcommit verified"
+  },
+  "factual_privacy_review": {
+    "at": "2026-12-08T00:13:06Z",
+    "facts": "Original8Dec household population/realnominal/YoY definitions; labourprovisional5+establishments,0.9versus1.1deflators/samplebreak; GDPQ3secondestimate−0.2qoq/−0.8annualized,first−0.0/−0.1,investment+1.8 andnetexportcontribution−0.7 checked against directoriginalPDFtables andvisualfirstpages. Currentarchiveupdates versus stale reader/404 path distinct. WHIshare-sale/listingpostponement notissuerprimaryfundraising orloss; SCgroupprogressiverestoration notlocaluniversalrecovery/attribution. VGP7Dectalks/16:22GMT+7hostaccount notenactedSG law. UKMTO236relayedCSOincident7Dec,crew/noimpactreports limitedtothatnotice; originalreaderbodybefore403,no attribution/laneclosure/tactical detail; search-only237/Greekdeclaration notadopted. SGXnormalhours/MOMholiday; freshECB7Decfixdenominator andderivedcrossesnotquotes. FourCIKs/legalfilers/13Fperiod/accession andholdingscomparisongap verified; NVForm144notsale; UBERindexunchanged. FutureUSclocks independentEST/GMT. Fourqualifiedcardsoriginalproduct+governingterms/fullfeesexclusions,otherdependenciesgaps notfreshened. Accepted192actualtag/runlogs/livehash; prioruncertainUSpendingnotretried.",
+    "privacy": "Onlypublicsafe issuer/statistical/calendar/regulatory facts anddeliverymetadata. No credentials/chatIDs/currentprivateholdings/methods/scores/unpublishedownerdebate/personalallegations/tacticaldata/trades/copiedassets/rawfeeds; ownercontextunavailable notinferred."
+  }
+}
