@@ -1,0 +1,374 @@
+{
+  "checkpoint": "10 December evening global watch / Asia close",
+  "cutoff_at": "2026-12-10T11:05:47Z",
+  "expected_main": "8783aa6a09d01675ddf0651f918fed74e35059b2",
+  "expected_tree": "3fcb2c28045d3782b52be3735c36c3d970d63df5",
+  "products": [
+    {
+      "report": "2026-12-10-evening-global-watch",
+      "key": "evening/2026-12-10/brief",
+      "target": "2026-12-10T19:00:00+08:00",
+      "expires": "2026-12-10T20:00:00+08:00",
+      "status": "prepared; validation, accepted commit, Pages and actual Telegram acceptance still required"
+    },
+    {
+      "report": "2026-12-10-asia-close",
+      "key": "asia/2026-12-10/close",
+      "cash_at": "2026-12-10T18:15:00+08:00",
+      "target": "2026-12-10T19:15:00+08:00",
+      "expires": "2026-12-10T20:15:00+08:00",
+      "calendar": "partial regional scope with verified NSE CAS completion exception",
+      "status": "prepared; validation, accepted commit, Pages and actual Telegram acceptance still required"
+    }
+  ],
+  "source_health": [
+    {
+      "id": "bls",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "checked_at": "2026-12-10T11:02:14Z",
+      "status": 200,
+      "final_url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "sha256": "adeef7d2df1bbace0594ce139871e612537bee691d78a5eee83768cb41267bfd"
+    },
+    {
+      "id": "1697868",
+      "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+      "checked_at": "2026-12-10T11:02:21Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001697868.json",
+      "sha256": "4b0693aaaeb606a265eafee131ddc4fe2cba40b5133e17798bb327347d95b01f",
+      "name": "Valley Forge Capital Management, LP",
+      "cik": "0001697868",
+      "latest": [
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0001697868-26-000007",
+          "acceptanceDateTime": "2026-11-16T21:00:50.000Z"
+        },
+        {
+          "form": "N-PX",
+          "filingDate": "2026-08-27",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0001697868-26-000006",
+          "acceptanceDateTime": "2026-08-27T18:14:08.000Z"
+        }
+      ],
+      "latest13f": [
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0001697868-26-000007"
+        }
+      ]
+    },
+    {
+      "id": "1541617",
+      "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+      "checked_at": "2026-12-10T11:02:14Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001541617.json",
+      "sha256": "9520c890dd5a8626ab2212975ad97fa48d4a88e9a29693e11cca0a63cce20025",
+      "name": "Altimeter Capital Management, LP",
+      "cik": "0001541617",
+      "latest": [
+        {
+          "form": "SCHEDULE 13G/A",
+          "filingDate": "2026-11-16",
+          "reportDate": "",
+          "accessionNumber": "0001541617-26-000011",
+          "acceptanceDateTime": "2026-11-16T21:32:50.000Z"
+        },
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0001541617-26-000010",
+          "acceptanceDateTime": "2026-11-16T21:00:46.000Z"
+        }
+      ],
+      "latest13f": [
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0001541617-26-000010"
+        }
+      ]
+    },
+    {
+      "id": "1709323",
+      "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+      "checked_at": "2026-12-10T11:02:14Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001709323.json",
+      "sha256": "c84099090d84245d7d644746ee9c2e7ef1eca9fa13676cf7df61418facd9a590",
+      "name": "Himalaya Capital Management LLC",
+      "cik": "0001709323",
+      "latest": [
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0002043585-26-000030",
+          "acceptanceDateTime": "2026-11-16T21:14:27.000Z"
+        },
+        {
+          "form": "N-PX",
+          "filingDate": "2026-08-31",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0001709323-26-000001",
+          "acceptanceDateTime": "2026-08-31T14:43:09.000Z"
+        }
+      ],
+      "latest13f": [
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0002043585-26-000030"
+        }
+      ]
+    },
+    {
+      "id": "1647251",
+      "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+      "checked_at": "2026-12-10T11:02:21Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001647251.json",
+      "sha256": "a229765616207e26fe6173899b4d615dafdfe8f849730648b4010f19439541f0",
+      "name": "TCI Fund Management Ltd",
+      "cik": "0001647251",
+      "latest": [
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0001647251-26-000011",
+          "acceptanceDateTime": "2026-11-16T14:41:35.000Z"
+        },
+        {
+          "form": "N-PX",
+          "filingDate": "2026-08-27",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0001647251-26-000009",
+          "acceptanceDateTime": "2026-08-27T16:34:35.000Z"
+        }
+      ],
+      "latest13f": [
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0001647251-26-000011"
+        }
+      ]
+    },
+    {
+      "id": "india-close",
+      "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/",
+      "checked_at": "2026-12-10T11:02:14Z",
+      "status": 200,
+      "final_url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/",
+      "sha256": "8267b4582659db76f4ab12849290dfb3313e82a0c508bfdd1345839668ab828d"
+    },
+    {
+      "id": "nse-times",
+      "url": "https://www.nseindia.in/static/market-data/market-timings",
+      "checked_at": "2026-12-10T11:02:14Z",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "id": "sg-close",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-10-singapore-close/",
+      "checked_at": "2026-12-10T11:02:14Z",
+      "status": 200,
+      "final_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-10-singapore-close/",
+      "sha256": "9f4a98950611477c97e952bc612836175e3f06819117ed2803d04385e6ede8f0"
+    },
+    {
+      "id": "ecb",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "checked_at": "2026-12-10T11:02:14Z",
+      "status": 200,
+      "final_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "sha256": "d9de4f90c1a4bc962980da743cfc0b2f33c8d8ea8dbf27ac46603b8ee87717d8"
+    },
+    {
+      "id": "sg-daily",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/10/",
+      "checked_at": "2026-12-10T11:02:14Z",
+      "status": 200,
+      "final_url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/10/",
+      "sha256": "655d487710dc2093a6d6cb2043a9eef87c563e5b19407bf2197f0df31d2c19c1"
+    },
+    {
+      "id": "india-conflict",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-fed-rates-stock-market-updates-4406044/",
+      "checked_at": "2026-12-10T11:02:14Z",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "nse-live",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR77754.pdf",
+      "checked_at": "2026-12-10T11:02:14Z",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "id": "nse-cas",
+      "url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-11/FAQs_for_CM_and_FO_FOR_CAS_2.0_20261109152618.pdf",
+      "checked_at": "2026-12-10T11:02:14Z",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "id": "nse-holiday",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR71775.pdf",
+      "checked_at": "2026-12-10T11:02:14Z",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ],
+  "calendar_resolution": "NSE selected holiday rows were unavailable earlier; original public-reader holiday circular and live CAS documents now reviewed. Direct NSE HTTP503 is not a new authorization finding. Static cash/derivatives clocks and mock schedule are distinct; original production table sets this scoped auction anchor. No whole-region synchronized session or exhaustive intraday halt claim.",
+  "price_conflict": "Attributed Upstox closing report differs from earlier Financial Express snapshot. Exact definitive closing levels and cross-Asia final return panel not certified; no inferred current institutional flow.",
+  "receipts_reused": [
+    {
+      "key": "singapore/2026-12-10/close",
+      "report": "2026-12-10-singapore-close",
+      "message_id": 194,
+      "accepted_at": "2026-12-10T10:19:35.1724908Z",
+      "durable_at": "2026-12-10T10:19:36.7909450Z",
+      "tag": "cba3524492943f2daeb4659d4b0a4323e447a513",
+      "commit": "987e52682bc7bc3878ad26f2b757a2fbf8509036",
+      "workflow": 48523667567,
+      "job": 149073000075
+    }
+  ],
+  "daily_unchanged": {
+    "number": 85,
+    "path": "issues/2026/12/10/",
+    "key": "85:2026-12-10:2026-12-10-v1",
+    "live_sha256": "655d487710dc2093a6d6cb2043a9eef87c563e5b19407bf2197f0df31d2c19c1",
+    "telegram": "UNKNOWN retained from original job149072662566 at2026-12-10T10:19:17.3862355Z; no ID/time acceptance inferred; no resend/revision/rerun/denied channel read"
+  },
+  "old_unknown": {
+    "key": "us/2026-12-07/open",
+    "pending": "a588c940f1471b419fe664c82232007005de7aff",
+    "status": "UNKNOWN; reservation retained; no retry or denied channel access"
+  },
+  "intervening_audit": {
+    "prior_bounded_gaps": "Retained without invented observations or back-send; see DEDL_RECOVERY_2026-12-10.json",
+    "since_last_checkpoint": "No new intervening window besides these distinct evening and Asia products. Singapore close accepted194. London opening remains expired/missing; current edition is already indexed."
+  },
+  "redl": [
+    {
+      "cik": "1541617",
+      "outcome": "Altimeter Capital Management, LP; exact CIK 0001541617. Latest indexed 13F-HR filed 2026-11-16, holdings 2026-09-30, accession 0001541617-26-000010. Recent index unchanged from the earlier 10 December check. No newer indexed 13F-HR/A established; no holdings-line or archive/library work claimed. Filing lag is not current ownership; no new filing does not prove no trading. Disclosed growth-business and capital-allocation examples; cycle and survivorship limits apply.",
+      "source_ids": [
+        "sec1541617"
+      ]
+    },
+    {
+      "cik": "1709323",
+      "outcome": "Himalaya Capital Management LLC; exact CIK 0001709323. Latest indexed 13F-HR filed 2026-11-16, holdings 2026-09-30, accession 0002043585-26-000030. Recent index unchanged from the earlier 10 December check. No newer indexed 13F-HR/A established; no holdings-line or archive/library work claimed. Filing lag is not current ownership; no new filing does not prove no trading. Long-duration business economics; inferred motives are not the manager’s statements.",
+      "source_ids": [
+        "sec1709323"
+      ]
+    },
+    {
+      "cik": "1647251",
+      "outcome": "TCI Fund Management Ltd; exact CIK 0001647251. Latest indexed 13F-HR filed 2026-11-16, holdings 2026-09-30, accession 0001647251-26-000011. Recent index unchanged from the earlier 10 December check. No newer indexed 13F-HR/A established; no holdings-line or archive/library work claimed. Filing lag is not current ownership; no new filing does not prove no trading. Cash generation and capital discipline; filing lag and selection limits apply.",
+      "source_ids": [
+        "sec1647251"
+      ]
+    },
+    {
+      "cik": "1697868",
+      "outcome": "Valley Forge Capital Management, LP; exact CIK 0001697868. Latest indexed 13F-HR filed 2026-11-16, holdings 2026-09-30, accession 0001697868-26-000007. Recent index unchanged from the earlier 10 December check. No newer indexed 13F-HR/A established; no holdings-line or archive/library work claimed. Filing lag is not current ownership; no new filing does not prove no trading. Concentrated business durability; failures/exits and survivorship matter.",
+      "source_ids": [
+        "sec1697868"
+      ]
+    }
+  ],
+  "desk_outcomes": {
+    "World Watch": "Evening synthesis and dated future catalysts; earlier original issuer/policy clocks retained",
+    "Markets": "Due distinct evening/Asia reports; all11 sectors, five lanes and three Asia spillovers",
+    "Cybersecurity": "Earlier daily authority report reused without new source check or copied incident material",
+    "Military": "Earlier strategic policy report reused; missed9December review not reconstructed; next routine Friday",
+    "Parliament": "Thursday substantive report already published; no duplicate quota item",
+    "Conflict": "No new independently qualified escalation adopted; current week remains1/5; denied routes not retried",
+    "Promotions & Cards": "Four current daily dual reviews reused unchanged; no new scan or freshness change",
+    "Owner-only": "No newly verified private holdings/risk inputs; no action labels or unpublished debate in public files"
+  },
+  "heatmap": {
+    "status": "Outside US research window; no fetch, observation row or Telegram paragraph",
+    "prior_untestable_checks": 15,
+    "completed_us_dates": 8,
+    "reproducible_observations": 0,
+    "missed_windows": "8/9December US gaps not backfilled or counted"
+  },
+  "weekly_awards": "Completed-week4December qualification-input gap retained; no unchanged90day replay before due releases",
+  "unfinished_exact_keys": [
+    "us/2026-12-10/open",
+    "europe/2026-12-10/close",
+    "us/2026-12-10/close"
+  ],
+  "guardrails": "Existing recurrence enabled/unchanged; no schedule, permission, credential, workflow, request file, other repository, PR2, private data or trade change",
+  "validation": {
+    "tests": "53/53 PASS",
+    "build": "85 editions,281 reports",
+    "links": "402 pages PASS; public-artifact allowlist PASS",
+    "history": "279 prior articles/85 editions/index/cards/heatmap/request/workflows unchanged",
+    "dry_run": "existing unchanged daily digest PASS; no daily send",
+    "context": "PASS",
+    "editorial": "PASS with recorded gaps",
+    "git_diff": "PASS",
+    "session_selector": [
+      "evening/2026-12-10/brief",
+      "asia/2026-12-10/close"
+    ],
+    "completed_at": "2026-12-10T11:07:53.144Z"
+  },
+  "next_action": "Complete validation and separate fact/privacy review; reread and deduplicate main; checked atomic connector tree/commit/nonforce expected-head update; verify exact Pages hashes/markers and both native receipt keys/IDs/times. Preserve UNKNOWN and accepted keys; no manual Telegram or expired send.",
+  "factual_privacy_review": {
+    "reviewed_at": "2026-12-10T11:07:27Z",
+    "status": "PASS with explicit evidence/access/price gaps",
+    "checks": [
+      "NSE production go-live distinct from mock schedule and derivatives/static clock; partial regional scope and correct CAS completion exception.",
+      "Primary holiday circular no 10 December closure; no exhaustive intraday-halt claim.",
+      "Upstox figures internally consistent; 1306+2297+106=3709. Earlier FE exact prints differ and remain unresolved, not blended.",
+      "No institutional flow, full Asia sector return, current futures or definitive official closing print inferred.",
+      "All four exact CIK indexes unchanged; current index comparison distinct from holdings-line/archive work.",
+      "Upcoming CPI/earnings/PPI/import-export releases remain future with independently checked EST/GMT clocks.",
+      "Original issuer/cyber/policy clocks retained; five separate research lanes/all11 sectors remain incomplete.",
+      "No private holdings, owner debate/methods, credentials, chat destination, protected assets/feeds or tactical material.",
+      "Prior SG194 reused and daily085 UNKNOWN not retried. No issue/revision/request/scheduler/permission change.",
+      "No heatmap evaluation increment or invented prior-session observations."
+    ]
+  },
+  "live_expectations": [
+    {
+      "path": "reports/2026-12-10-evening-global-watch/",
+      "key": "evening/2026-12-10/brief",
+      "marker": "<meta name=\"dedl-session-report\" content=\"060c9adeccf7455d950b1174fb780c13824843be5176f50804c47d9ec0301b9c\">",
+      "sha256": "60704cbd83903d2d2bfc48097c1c1de3d2e6977c16ba36a9a7d0ba2cab13842a",
+      "clock": {
+        "target": 1796900400000,
+        "earliestEvidence": 1796896800000,
+        "deadline": 1796904000000
+      }
+    },
+    {
+      "path": "reports/2026-12-10-asia-close/",
+      "key": "asia/2026-12-10/close",
+      "marker": "<meta name=\"dedl-session-report\" content=\"40f888109caab1c9d50b0336f9afc8b833b9ed35090b911c542e4f4dc01ff17c\">",
+      "sha256": "56b10c54eb04797c9c45722e8b0edad5a73bee891d8ac87719455adb8ce9149a",
+      "clock": {
+        "cash": 1796897700000,
+        "target": 1796901300000,
+        "earliestEvidence": 1796897700000,
+        "deadline": 1796904900000
+      }
+    }
+  ]
+}

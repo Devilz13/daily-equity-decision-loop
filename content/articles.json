@@ -96390,5 +96390,1140 @@
         }
       ]
     }
+  },
+  {
+    "channel": "markets",
+    "regions": [
+      "global",
+      "singapore",
+      "asia",
+      "us",
+      "europe"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "published_at": "2026-12-10T11:07:27Z",
+    "updated_at": "2026-12-10T11:07:27Z",
+    "cutoff_at": "2026-12-10T11:05:47Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "fed",
+        "title": "Retained earlier original review; access clock unchanged. 9 December FOMC statement; released 14:00 EST",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2",
+        "type": "primary",
+        "published_at": "2026-12-09T19:00:00Z",
+        "accessed_at": "2026-12-10T10:08:54Z"
+      },
+      {
+        "id": "broadcom",
+        "title": "Retained earlier original review; access clock unchanged. Fiscal Q4 2026 results and fiscal Q1 2027 outlook; issuer exhibit, not independent forecast",
+        "publisher": "Broadcom via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-10T10:08:54Z"
+      },
+      {
+        "id": "nvda-q",
+        "title": "Retained earlier original review; access clock unchanged. Filed 9 December: quarterly period ended 25 October; controls and Note 10 reviewed",
+        "publisher": "NVIDIA via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "type": "primary",
+        "published_at": "2026-12-09T21:41:29Z",
+        "accessed_at": "2026-12-10T10:10:00Z"
+      },
+      {
+        "id": "ncsc",
+        "title": "Retained earlier original review; access clock unchanged. 9 December warning: active exploitation affecting ASP.NET; distinct from CSA alert",
+        "publisher": "UK National Cyber Security Centre",
+        "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "eu-mobility",
+        "title": "Retained earlier original review; access clock unchanged. 10 December provisional political agreement; displayed 04:20 without a timezone in the reviewed body",
+        "publisher": "Council of the European Union",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/",
+        "type": "primary",
+        "published_at": "2026-12-10",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "jpx",
+        "title": "Retained 18:10 SGT official calendar review; publication field is an undated-page check placeholder, not a new release",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
+        "type": "primary",
+        "published_at": "2026-12-10T10:10:41Z",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "lse",
+        "title": "Retained 18:10 SGT official calendar review; publication field is an undated-page check placeholder, not a new release",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-12-10T10:10:41Z",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "nyse",
+        "title": "Retained 18:10 SGT official calendar review; publication field is an undated-page check placeholder, not a new release",
+        "publisher": "NYSE",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-12-10T10:10:41Z",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "nse-cas",
+        "title": "CAS 2.0 production FAQ v1, pages 4–5; Public reader original reviewed; direct HTTP 503 at 11:02:14 UTC. accessed_at is this review completion; exact reader retrieval second unavailable. No direct HTTP retry.",
+        "publisher": "NSE",
+        "url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-11/FAQs_for_CM_and_FO_FOR_CAS_2.0_20261109152618.pdf",
+        "type": "primary",
+        "published_at": "2026-11-06",
+        "accessed_at": "2026-12-10T11:05:47Z"
+      },
+      {
+        "id": "nse-live",
+        "title": "3 December CMTR77754 go-live statement; Saturday mock schedule is distinct. Public reader original reviewed; direct HTTP 503 at 11:02:14 UTC. accessed_at is this review completion; exact reader retrieval second unavailable. No direct HTTP retry.",
+        "publisher": "NSE",
+        "url": "https://nsearchives.nseindia.com/content/circulars/CMTR77754.pdf",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-10T11:05:47Z"
+      },
+      {
+        "id": "nse-holiday",
+        "title": "2026 cash holiday circular; no 10 December closure. Public reader original reviewed; direct HTTP 503 at 11:02:14 UTC. accessed_at is this review completion; exact reader retrieval second unavailable. No direct HTTP retry.",
+        "publisher": "NSE",
+        "url": "https://nsearchives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "type": "primary",
+        "published_at": "2025-12-12",
+        "accessed_at": "2026-12-10T11:05:47Z"
+      },
+      {
+        "id": "nse-times",
+        "title": "Static timing page includes 15:30 cash close and distinct 15:45 derivatives; specific live CAS FAQ controls this scoped auction anchor. Public reader original reviewed; direct HTTP 503 at 11:02:14 UTC. accessed_at is this review completion; exact reader retrieval second unavailable. No direct HTTP retry.",
+        "publisher": "NSE",
+        "url": "https://www.nseindia.in/static/market-data/market-timings",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-10T11:05:47Z"
+      },
+      {
+        "id": "india-close",
+        "title": "10 December closing report, updated 16:04 IST; attributed figures, not original execution files",
+        "publisher": "Upstox",
+        "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/",
+        "type": "secondary",
+        "published_at": "2026-12-10T10:34:00Z",
+        "accessed_at": "2026-12-10T11:02:14Z"
+      },
+      {
+        "id": "india-conflict",
+        "title": "Earlier 15:38 IST closing snapshot in page updated 15:46 differs; original public-reader body preceded direct HTTP403 at11:02:14UTC; no retry or bypass",
+        "publisher": "The Financial Express",
+        "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-fed-rates-stock-market-updates-4406044/",
+        "type": "secondary",
+        "published_at": "2026-12-10T10:16:00Z",
+        "accessed_at": "2026-12-10T11:05:47Z"
+      },
+      {
+        "id": "ecb",
+        "title": "Fresh XML still carries 9 December reference fix; not executable 10 December FX",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-10T11:02:14Z"
+      },
+      {
+        "id": "bls",
+        "title": "Official December release calendar, modified 7 December; Eastern times",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-10T11:02:14Z"
+      },
+      {
+        "id": "sg-daily",
+        "title": "Canonical Issue 085 exact content/key unchanged; Telegram acceptance UNKNOWN and not retried",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/10/",
+        "type": "primary",
+        "published_at": "2026-12-10T10:15:45Z",
+        "accessed_at": "2026-12-10T11:02:14Z"
+      },
+      {
+        "id": "sg-close",
+        "title": "Singapore close exact content and receipt194 reused; no final local price panel supplied",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-10-singapore-close/",
+        "type": "primary",
+        "published_at": "2026-12-10T10:17:39Z",
+        "accessed_at": "2026-12-10T11:02:14Z"
+      },
+      {
+        "id": "sec1541617",
+        "title": "Exact legal CIK 0001541617 recent-index comparison; no holdings-line or full archive review",
+        "publisher": "SEC EDGAR / Altimeter Capital Management, LP",
+        "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-10T11:02:14Z"
+      },
+      {
+        "id": "sec1709323",
+        "title": "Exact legal CIK 0001709323 recent-index comparison; no holdings-line or full archive review",
+        "publisher": "SEC EDGAR / Himalaya Capital Management LLC",
+        "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-10T11:02:14Z"
+      },
+      {
+        "id": "sec1647251",
+        "title": "Exact legal CIK 0001647251 recent-index comparison; no holdings-line or full archive review",
+        "publisher": "SEC EDGAR / TCI Fund Management Ltd",
+        "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-10T11:02:21Z"
+      },
+      {
+        "id": "sec1697868",
+        "title": "Exact legal CIK 0001697868 recent-index comparison; no holdings-line or full archive review",
+        "publisher": "SEC EDGAR / Valley Forge Capital Management, LP",
+        "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-10T11:02:21Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "US, Singapore, global ex-US/ex-Singapore, direct REIT/property trusts and funds/ETFs independently remain DATA INCOMPLETE. Limited closing reports, legal filings and policy statements are not completed core screens. No current verified holdings/risk inputs support portfolio-action labels or target ranges. Market image unavailable: a safe guarded attachment route and synchronized data panel are not established.",
+        "kind": "fact",
+        "source_ids": [
+          "sg-daily",
+          "sg-close"
+        ]
+      },
+      {
+        "text": "Today’s newly available AI, cyber and strategic Parliament reports remain linked from the unchanged canonical edition. Their original source clocks are retained here, not advanced. No new substantive update to those issuer or authority records is claimed merely because an evening report is due.",
+        "kind": "fact",
+        "source_ids": [
+          "sg-daily",
+          "nvda-q",
+          "broadcom",
+          "ncsc",
+          "eu-mobility"
+        ]
+      },
+      {
+        "text": "The freshly retrieved ECB XML is still dated 9 December: EUR/USD 1.0880 and EUR/SGD 1.4064. These references predate the US afternoon policy decision and are not current executable 10 December prices or proprietary flows.",
+        "kind": "fact",
+        "source_ids": [
+          "ecb"
+        ]
+      },
+      {
+        "text": "Tonight’s November US CPI and real earnings are scheduled for 10 December 08:30 EST /21:30 SGT. This cutoff is earlier. November PPI on 15 December and import/export prices on 17 December are future dated catalysts, not released outcomes.",
+        "kind": "fact",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "text": "SG close 194 is accepted and reused. Canonical Issue 085 is live with its unchanged delivery key, while its Telegram acceptance remains UNKNOWN; no retry, delivery revision or workflow rerun is requested. The prior 7 December US-open pending reservation also remains unresolved.",
+        "kind": "fact",
+        "source_ids": [
+          "sg-close",
+          "sg-daily"
+        ]
+      },
+      {
+        "text": "NSE’s live CAS documentation supports an auction-completion anchor at 15:45 IST /18:15 SGT. The separate Asia-close target is 19:15, while this evening editorial watch remains 19:00. The existing wake covers both; no schedule is changed.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-cas",
+          "nse-live",
+          "nse-holiday"
+        ]
+      },
+      {
+        "text": "India’s attributed closing reports point down, but their exact final levels disagree. No single definitive benchmark print or whole-region closing return is certified here.",
+        "kind": "fact",
+        "source_ids": [
+          "india-close",
+          "india-conflict"
+        ]
+      },
+      {
+        "text": "Altimeter Capital Management, LP; exact CIK 0001541617. Latest indexed 13F-HR filed 2026-11-16, holdings 2026-09-30, accession 0001541617-26-000010. Recent index unchanged from the earlier 10 December check. No newer indexed 13F-HR/A established; no holdings-line or archive/library work claimed. Filing lag is not current ownership; no new filing does not prove no trading. Disclosed growth-business and capital-allocation examples; cycle and survivorship limits apply.",
+        "kind": "fact",
+        "source_ids": [
+          "sec1541617"
+        ]
+      },
+      {
+        "text": "Himalaya Capital Management LLC; exact CIK 0001709323. Latest indexed 13F-HR filed 2026-11-16, holdings 2026-09-30, accession 0002043585-26-000030. Recent index unchanged from the earlier 10 December check. No newer indexed 13F-HR/A established; no holdings-line or archive/library work claimed. Filing lag is not current ownership; no new filing does not prove no trading. Long-duration business economics; inferred motives are not the manager’s statements.",
+        "kind": "fact",
+        "source_ids": [
+          "sec1709323"
+        ]
+      },
+      {
+        "text": "TCI Fund Management Ltd; exact CIK 0001647251. Latest indexed 13F-HR filed 2026-11-16, holdings 2026-09-30, accession 0001647251-26-000011. Recent index unchanged from the earlier 10 December check. No newer indexed 13F-HR/A established; no holdings-line or archive/library work claimed. Filing lag is not current ownership; no new filing does not prove no trading. Cash generation and capital discipline; filing lag and selection limits apply.",
+        "kind": "fact",
+        "source_ids": [
+          "sec1647251"
+        ]
+      },
+      {
+        "text": "Valley Forge Capital Management, LP; exact CIK 0001697868. Latest indexed 13F-HR filed 2026-11-16, holdings 2026-09-30, accession 0001697868-26-000007. Recent index unchanged from the earlier 10 December check. No newer indexed 13F-HR/A established; no holdings-line or archive/library work claimed. Filing lag is not current ownership; no new filing does not prove no trading. Concentrated business durability; failures/exits and survivorship matter.",
+        "kind": "fact",
+        "source_ids": [
+          "sec1697868"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Reported Indian selling coincides with global policy and issuer news; it does not identify a unique cause.",
+        "transmission": "USD funding, expectations, customer demand and issuer cash can affect markets through different channels.",
+        "confidence": "inference",
+        "alternatives": "Already-priced policy, profit taking, index weights, liquidity and company-specific developments can dominate. No buyer identity or current institutional flow is inferred.",
+        "source_ids": [
+          "india-close",
+          "fed",
+          "broadcom"
+        ]
+      },
+      {
+        "explanation": "Clock and closing-price definitions can explain some differences between snapshots.",
+        "transmission": "A late article update can still contain earlier cash observations; an auction, post-close and derivatives quote are not interchangeable.",
+        "confidence": "inference",
+        "alternatives": "Data errors or later corrections remain possible; no mechanism is asserted as the proven explanation for the conflicting exact prints.",
+        "source_ids": [
+          "nse-cas",
+          "india-conflict",
+          "india-close"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Demand withstands funding pressure",
+        "outcome": "Comparable orders and cash support operations despite higher financing costs.",
+        "trigger": "Released data, paid customer orders and funded projects agree.",
+        "invalidation": "Weak collections, customer funding delays or valuation unsupported by cash.",
+        "horizon": "Tonight’s US releases and next completed regional sessions",
+        "source_ids": [
+          "fed",
+          "bls",
+          "broadcom"
+        ]
+      },
+      {
+        "name": "Funding or execution friction",
+        "outcome": "Operating expectations weaken when funding and collections diverge.",
+        "trigger": "Original financing disclosures, delayed acceptance or realized credit costs.",
+        "invalidation": "Independent funding and better verified cash conversion.",
+        "horizon": "Next issuer disclosures and refinancing updates",
+        "source_ids": [
+          "nvda-q",
+          "fed"
+        ]
+      },
+      {
+        "name": "Evidence remains mixed",
+        "outcome": "No common direction or completed screen is justified.",
+        "trigger": "Conflicting prices or incomplete breadth persists.",
+        "invalidation": "A synchronized original-price and cash panel resolves the gaps.",
+        "horizon": "Next verified closing review",
+        "source_ids": [
+          "india-close",
+          "india-conflict"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "10 December November US CPI and real earnings, scheduled 08:30 EST /21:30 SGT; values remain unreleased.",
+        "due_at": "2026-12-10T13:30:00Z",
+        "confirms": "Original released values, revisions and comparable market breadth.",
+        "contradicts": "Stale quotes or headline-only attribution.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "11 December Asia/Singapore daily review: verify actual issuer collections, operating recovery and closing-price reconciliation.",
+        "due_at": "2026-12-11T00:00:00Z",
+        "confirms": "Dated primary evidence and comparable cash measures.",
+        "contradicts": "Only plans, valuation assertions or unverified recovery claims.",
+        "source_ids": [
+          "nvda-q",
+          "ncsc",
+          "sg-close"
+        ]
+      },
+      {
+        "signal": "15 December November US PPI, scheduled 08:30 EST /21:30 SGT; forward weekly catalyst.",
+        "due_at": "2026-12-15T13:30:00Z",
+        "confirms": "Original producer-price release and revisions.",
+        "contradicts": "Unverified schedule or projection relabelled as outcome.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "17 December US import/export prices, 08:30 EST /21:30 SGT; next seven-day watchpoint.",
+        "due_at": "2026-12-17T13:30:00Z",
+        "confirms": "Original release with correct reference month.",
+        "contradicts": "Forecast or mismatched period presented as fact.",
+        "source_ids": [
+          "bls"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-10T11:07:27Z"
+    },
+    "material_reason": null,
+    "id": "2026-12-10-evening-global-watch",
+    "title": "Evening global watch: closing-clock discipline, India’s reported decline and tonight’s inflation test",
+    "summary": "Distinct Thursday evening watch: India’s reported decline comes with conflicting exact closing snapshots; complete global sector data are unavailable. All eleven sectors and four exact REDL filers are reviewed below. Five independent research lanes remain DATA INCOMPLETE. Today’s AI, cyber and policy evidence keeps its original clocks. US CPI/real earnings are still ahead at 21:30 SGT. Singapore194 is reused; the daily digest is not resent. Market image unavailable.",
+    "format": "evening-brief",
+    "evening_brief": {
+      "date": "2026-12-10",
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Attributed Indian IT weakness is not an eleven-country technology return. New US issuer filings are reviewed in today’s linked AI report; no fresh component-delivery panel. Different customer mix and funding can offset common rate exposure. Next: Verify acceptance, collections, HBM/packaging/rack capacity and current valuations.",
+          "source_ids": [
+            "india-close",
+            "nvda-q",
+            "broadcom"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No synchronized telecom, platform, advertising or subscriber panel; cyber exposure remains configuration-specific. Operating dependency can affect cash before any measured sector-price effect. Next: Original demand, service continuity and cost disclosures.",
+          "source_ids": [
+            "ncsc"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No fresh comparable consumer-volume, margin and financing panel across the region. Customer demand, borrowing costs and mix may move differently. Next: Comparable units, credit costs and collected sales.",
+          "source_ids": [
+            "fed",
+            "bls"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No fresh staples issuer or sector closing panel was established in this bounded window. A defensive label does not verify pricing power or resilience. Next: Original costs, volumes, margins and cash conversion.",
+          "source_ids": [
+            "bls"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No verified current physical oil/gas flow, freight or complete energy closing panel. Policy, security and company mix are competing transmission channels. Next: Dated operator disruption and realized input/output prices.",
+          "source_ids": [
+            "fed"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "An earlier local bank-price article does not certify final cash prices. The new India benchmark reports are attributed and not bank-credit evidence. Higher rates can support income and impair credit simultaneously. Next: Funding costs, borrower quality, refinancing and cash earnings.",
+          "source_ids": [
+            "sg-close",
+            "fed"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No material new independently verified health-care issuer or sector-price panel in this window. Contracts and reported awards need funded obligations and parent mapping. Next: Actual new funded revenue/backlog and operating cash.",
+          "source_ids": [
+            "bls"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "European transport-policy report remains provisional; no new Singapore industrial award or delivery established. Commercial impact depends on adoption, funding and execution. Next: Enacted text, funded contracts, delivery and cash receipts.",
+          "source_ids": [
+            "eu-mobility"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "Indian metals weakness is reported, but no complete regional materials price/volume panel. Currency, inventory and company events can outweigh broad policy exposure. Next: Original volumes, costs, inventories and comparable realized prices.",
+          "source_ids": [
+            "india-close",
+            "ecb"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct trust rent, occupancy, hedges, refinancing and distribution cash remain incomplete. Debt maturities and tenant quality matter more than a sector label. Next: Lease receipts, credit spreads, rollover terms and distribution coverage.",
+          "source_ids": [
+            "fed",
+            "sg-close"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No new verified grid-energization or utility cash-return panel. AI capacity plans need funded connections and commissioned power. Next: Permits, actual energized capacity, tariffs and collected returns.",
+          "source_ids": [
+            "nvda-q"
+          ]
+        }
+      ],
+      "redl": [
+        {
+          "cik": "1541617",
+          "outcome": "Altimeter Capital Management, LP; exact CIK 0001541617. Latest indexed 13F-HR filed 2026-11-16, holdings 2026-09-30, accession 0001541617-26-000010. Recent index unchanged from the earlier 10 December check. No newer indexed 13F-HR/A established; no holdings-line or archive/library work claimed. Filing lag is not current ownership; no new filing does not prove no trading. Disclosed growth-business and capital-allocation examples; cycle and survivorship limits apply.",
+          "source_ids": [
+            "sec1541617"
+          ]
+        },
+        {
+          "cik": "1709323",
+          "outcome": "Himalaya Capital Management LLC; exact CIK 0001709323. Latest indexed 13F-HR filed 2026-11-16, holdings 2026-09-30, accession 0002043585-26-000030. Recent index unchanged from the earlier 10 December check. No newer indexed 13F-HR/A established; no holdings-line or archive/library work claimed. Filing lag is not current ownership; no new filing does not prove no trading. Long-duration business economics; inferred motives are not the manager’s statements.",
+          "source_ids": [
+            "sec1709323"
+          ]
+        },
+        {
+          "cik": "1647251",
+          "outcome": "TCI Fund Management Ltd; exact CIK 0001647251. Latest indexed 13F-HR filed 2026-11-16, holdings 2026-09-30, accession 0001647251-26-000011. Recent index unchanged from the earlier 10 December check. No newer indexed 13F-HR/A established; no holdings-line or archive/library work claimed. Filing lag is not current ownership; no new filing does not prove no trading. Cash generation and capital discipline; filing lag and selection limits apply.",
+          "source_ids": [
+            "sec1647251"
+          ]
+        },
+        {
+          "cik": "1697868",
+          "outcome": "Valley Forge Capital Management, LP; exact CIK 0001697868. Latest indexed 13F-HR filed 2026-11-16, holdings 2026-09-30, accession 0001697868-26-000007. Recent index unchanged from the earlier 10 December check. No newer indexed 13F-HR/A established; no holdings-line or archive/library work claimed. Filing lag is not current ownership; no new filing does not prove no trading. Concentrated business durability; failures/exits and survivorship matter.",
+          "source_ids": [
+            "sec1697868"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "channel": "markets",
+    "regions": [
+      "asia",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "published_at": "2026-12-10T11:07:27Z",
+    "updated_at": "2026-12-10T11:07:27Z",
+    "cutoff_at": "2026-12-10T11:05:47Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "fed",
+        "title": "Retained earlier original review; access clock unchanged. 9 December FOMC statement; released 14:00 EST",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2",
+        "type": "primary",
+        "published_at": "2026-12-09T19:00:00Z",
+        "accessed_at": "2026-12-10T10:08:54Z"
+      },
+      {
+        "id": "broadcom",
+        "title": "Retained earlier original review; access clock unchanged. Fiscal Q4 2026 results and fiscal Q1 2027 outlook; issuer exhibit, not independent forecast",
+        "publisher": "Broadcom via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-10T10:08:54Z"
+      },
+      {
+        "id": "nvda-q",
+        "title": "Retained earlier original review; access clock unchanged. Filed 9 December: quarterly period ended 25 October; controls and Note 10 reviewed",
+        "publisher": "NVIDIA via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "type": "primary",
+        "published_at": "2026-12-09T21:41:29Z",
+        "accessed_at": "2026-12-10T10:10:00Z"
+      },
+      {
+        "id": "ncsc",
+        "title": "Retained earlier original review; access clock unchanged. 9 December warning: active exploitation affecting ASP.NET; distinct from CSA alert",
+        "publisher": "UK National Cyber Security Centre",
+        "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "eu-mobility",
+        "title": "Retained earlier original review; access clock unchanged. 10 December provisional political agreement; displayed 04:20 without a timezone in the reviewed body",
+        "publisher": "Council of the European Union",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/",
+        "type": "primary",
+        "published_at": "2026-12-10",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "jpx",
+        "title": "Retained 18:10 SGT official calendar review; publication field is an undated-page check placeholder, not a new release",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
+        "type": "primary",
+        "published_at": "2026-12-10T10:10:41Z",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "lse",
+        "title": "Retained 18:10 SGT official calendar review; publication field is an undated-page check placeholder, not a new release",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-12-10T10:10:41Z",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "nyse",
+        "title": "Retained 18:10 SGT official calendar review; publication field is an undated-page check placeholder, not a new release",
+        "publisher": "NYSE",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-12-10T10:10:41Z",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "nse-cas",
+        "title": "CAS 2.0 production FAQ v1, pages 4–5; Public reader original reviewed; direct HTTP 503 at 11:02:14 UTC. accessed_at is this review completion; exact reader retrieval second unavailable. No direct HTTP retry.",
+        "publisher": "NSE",
+        "url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-11/FAQs_for_CM_and_FO_FOR_CAS_2.0_20261109152618.pdf",
+        "type": "primary",
+        "published_at": "2026-11-06",
+        "accessed_at": "2026-12-10T11:05:47Z"
+      },
+      {
+        "id": "nse-live",
+        "title": "3 December CMTR77754 go-live statement; Saturday mock schedule is distinct. Public reader original reviewed; direct HTTP 503 at 11:02:14 UTC. accessed_at is this review completion; exact reader retrieval second unavailable. No direct HTTP retry.",
+        "publisher": "NSE",
+        "url": "https://nsearchives.nseindia.com/content/circulars/CMTR77754.pdf",
+        "type": "primary",
+        "published_at": "2026-12-03",
+        "accessed_at": "2026-12-10T11:05:47Z"
+      },
+      {
+        "id": "nse-holiday",
+        "title": "2026 cash holiday circular; no 10 December closure. Public reader original reviewed; direct HTTP 503 at 11:02:14 UTC. accessed_at is this review completion; exact reader retrieval second unavailable. No direct HTTP retry.",
+        "publisher": "NSE",
+        "url": "https://nsearchives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "type": "primary",
+        "published_at": "2025-12-12",
+        "accessed_at": "2026-12-10T11:05:47Z"
+      },
+      {
+        "id": "nse-times",
+        "title": "Static timing page includes 15:30 cash close and distinct 15:45 derivatives; specific live CAS FAQ controls this scoped auction anchor. Public reader original reviewed; direct HTTP 503 at 11:02:14 UTC. accessed_at is this review completion; exact reader retrieval second unavailable. No direct HTTP retry.",
+        "publisher": "NSE",
+        "url": "https://www.nseindia.in/static/market-data/market-timings",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-10T11:05:47Z"
+      },
+      {
+        "id": "india-close",
+        "title": "10 December closing report, updated 16:04 IST; attributed figures, not original execution files",
+        "publisher": "Upstox",
+        "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/",
+        "type": "secondary",
+        "published_at": "2026-12-10T10:34:00Z",
+        "accessed_at": "2026-12-10T11:02:14Z"
+      },
+      {
+        "id": "india-conflict",
+        "title": "Earlier 15:38 IST closing snapshot in page updated 15:46 differs; original public-reader body preceded direct HTTP403 at11:02:14UTC; no retry or bypass",
+        "publisher": "The Financial Express",
+        "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-fed-rates-stock-market-updates-4406044/",
+        "type": "secondary",
+        "published_at": "2026-12-10T10:16:00Z",
+        "accessed_at": "2026-12-10T11:05:47Z"
+      },
+      {
+        "id": "ecb",
+        "title": "Fresh XML still carries 9 December reference fix; not executable 10 December FX",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-10T11:02:14Z"
+      },
+      {
+        "id": "bls",
+        "title": "Official December release calendar, modified 7 December; Eastern times",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-10T11:02:14Z"
+      },
+      {
+        "id": "sg-daily",
+        "title": "Canonical Issue 085 exact content/key unchanged; Telegram acceptance UNKNOWN and not retried",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/10/",
+        "type": "primary",
+        "published_at": "2026-12-10T10:15:45Z",
+        "accessed_at": "2026-12-10T11:02:14Z"
+      },
+      {
+        "id": "sg-close",
+        "title": "Singapore close exact content and receipt194 reused; no final local price panel supplied",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-10-singapore-close/",
+        "type": "primary",
+        "published_at": "2026-12-10T10:17:39Z",
+        "accessed_at": "2026-12-10T11:02:14Z"
+      },
+      {
+        "id": "sec1541617",
+        "title": "Exact legal CIK 0001541617 recent-index comparison; no holdings-line or full archive review",
+        "publisher": "SEC EDGAR / Altimeter Capital Management, LP",
+        "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-10T11:02:14Z"
+      },
+      {
+        "id": "sec1709323",
+        "title": "Exact legal CIK 0001709323 recent-index comparison; no holdings-line or full archive review",
+        "publisher": "SEC EDGAR / Himalaya Capital Management LLC",
+        "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-10T11:02:14Z"
+      },
+      {
+        "id": "sec1647251",
+        "title": "Exact legal CIK 0001647251 recent-index comparison; no holdings-line or full archive review",
+        "publisher": "SEC EDGAR / TCI Fund Management Ltd",
+        "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-10T11:02:21Z"
+      },
+      {
+        "id": "sec1697868",
+        "title": "Exact legal CIK 0001697868 recent-index comparison; no holdings-line or full archive review",
+        "publisher": "SEC EDGAR / Valley Forge Capital Management, LP",
+        "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-10T11:02:21Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "US, Singapore, global ex-US/ex-Singapore, direct REIT/property trusts and funds/ETFs independently remain DATA INCOMPLETE. Limited closing reports, legal filings and policy statements are not completed core screens. No current verified holdings/risk inputs support portfolio-action labels or target ranges. Market image unavailable: a safe guarded attachment route and synchronized data panel are not established.",
+        "kind": "fact",
+        "source_ids": [
+          "sg-daily",
+          "sg-close"
+        ]
+      },
+      {
+        "text": "Today’s newly available AI, cyber and strategic Parliament reports remain linked from the unchanged canonical edition. Their original source clocks are retained here, not advanced. No new substantive update to those issuer or authority records is claimed merely because an evening report is due.",
+        "kind": "fact",
+        "source_ids": [
+          "sg-daily",
+          "nvda-q",
+          "broadcom",
+          "ncsc",
+          "eu-mobility"
+        ]
+      },
+      {
+        "text": "The freshly retrieved ECB XML is still dated 9 December: EUR/USD 1.0880 and EUR/SGD 1.4064. These references predate the US afternoon policy decision and are not current executable 10 December prices or proprietary flows.",
+        "kind": "fact",
+        "source_ids": [
+          "ecb"
+        ]
+      },
+      {
+        "text": "Tonight’s November US CPI and real earnings are scheduled for 10 December 08:30 EST /21:30 SGT. This cutoff is earlier. November PPI on 15 December and import/export prices on 17 December are future dated catalysts, not released outcomes.",
+        "kind": "fact",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "text": "SG close 194 is accepted and reused. Canonical Issue 085 is live with its unchanged delivery key, while its Telegram acceptance remains UNKNOWN; no retry, delivery revision or workflow rerun is requested. The prior 7 December US-open pending reservation also remains unresolved.",
+        "kind": "fact",
+        "source_ids": [
+          "sg-close",
+          "sg-daily"
+        ]
+      },
+      {
+        "text": "NSE’s 3 December circular states the changes are live from 7 December; its Saturday mock times are not production evidence. The production FAQ distinguishes cash continuous trading ending 15:30 IST, auction entry through 15:40, matching/confirmation through 15:45 and post-close 15:50–16:00. This scoped regional anchor uses completed auction matching, not the separate derivatives close or every security’s execution. The holiday circular lists no 10 December closure; exhaustive halts and subsequent amendments were not verified.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-cas",
+          "nse-live",
+          "nse-holiday",
+          "nse-times"
+        ]
+      },
+      {
+        "text": "Upstox’s 10 December 16:04 IST report gives Nifty 50 at 25,719.45, down 243.90 points, and Sensex 83,839.77, down 672.68. Its reported NSE breadth is 1,306 advancers, 2,297 decliners and 106 unchanged. These are attributed secondary observations, not independently obtained exchange execution records or current investor flows.",
+        "kind": "fact",
+        "source_ids": [
+          "india-close"
+        ]
+      },
+      {
+        "text": "The Financial Express page updated 15:46 IST carries a 15:38 closing snapshot of Nifty 25,722 and Sensex 83,818.25. The exact difference is unresolved; auction timing, revisions or data error are alternatives, not proven explanations. Its body was read before direct HTTP 403, which was not retried or bypassed. Cross-Asia exact returns and ambiguous sector signs are withheld.",
+        "kind": "fact",
+        "source_ids": [
+          "india-conflict",
+          "india-close"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Reported Indian selling coincides with global policy and issuer news; it does not identify a unique cause.",
+        "transmission": "USD funding, expectations, customer demand and issuer cash can affect markets through different channels.",
+        "confidence": "inference",
+        "alternatives": "Already-priced policy, profit taking, index weights, liquidity and company-specific developments can dominate. No buyer identity or current institutional flow is inferred.",
+        "source_ids": [
+          "india-close",
+          "fed",
+          "broadcom"
+        ]
+      },
+      {
+        "explanation": "Clock and closing-price definitions can explain some differences between snapshots.",
+        "transmission": "A late article update can still contain earlier cash observations; an auction, post-close and derivatives quote are not interchangeable.",
+        "confidence": "inference",
+        "alternatives": "Data errors or later corrections remain possible; no mechanism is asserted as the proven explanation for the conflicting exact prints.",
+        "source_ids": [
+          "nse-cas",
+          "india-conflict",
+          "india-close"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Demand withstands funding pressure",
+        "outcome": "Comparable orders and cash support operations despite higher financing costs.",
+        "trigger": "Released data, paid customer orders and funded projects agree.",
+        "invalidation": "Weak collections, customer funding delays or valuation unsupported by cash.",
+        "horizon": "Tonight’s US releases and next completed regional sessions",
+        "source_ids": [
+          "fed",
+          "bls",
+          "broadcom"
+        ]
+      },
+      {
+        "name": "Funding or execution friction",
+        "outcome": "Operating expectations weaken when funding and collections diverge.",
+        "trigger": "Original financing disclosures, delayed acceptance or realized credit costs.",
+        "invalidation": "Independent funding and better verified cash conversion.",
+        "horizon": "Next issuer disclosures and refinancing updates",
+        "source_ids": [
+          "nvda-q",
+          "fed"
+        ]
+      },
+      {
+        "name": "Evidence remains mixed",
+        "outcome": "No common direction or completed screen is justified.",
+        "trigger": "Conflicting prices or incomplete breadth persists.",
+        "invalidation": "A synchronized original-price and cash panel resolves the gaps.",
+        "horizon": "Next verified closing review",
+        "source_ids": [
+          "india-close",
+          "india-conflict"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "10 December November US CPI and real earnings, scheduled 08:30 EST /21:30 SGT; values remain unreleased.",
+        "due_at": "2026-12-10T13:30:00Z",
+        "confirms": "Original released values, revisions and comparable market breadth.",
+        "contradicts": "Stale quotes or headline-only attribution.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "11 December Asia/Singapore daily review: verify actual issuer collections, operating recovery and closing-price reconciliation.",
+        "due_at": "2026-12-11T00:00:00Z",
+        "confirms": "Dated primary evidence and comparable cash measures.",
+        "contradicts": "Only plans, valuation assertions or unverified recovery claims.",
+        "source_ids": [
+          "nvda-q",
+          "ncsc",
+          "sg-close"
+        ]
+      },
+      {
+        "signal": "15 December November US PPI, scheduled 08:30 EST /21:30 SGT; forward weekly catalyst.",
+        "due_at": "2026-12-15T13:30:00Z",
+        "confirms": "Original producer-price release and revisions.",
+        "contradicts": "Unverified schedule or projection relabelled as outcome.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "17 December US import/export prices, 08:30 EST /21:30 SGT; next seven-day watchpoint.",
+        "due_at": "2026-12-17T13:30:00Z",
+        "confirms": "Original release with correct reference month.",
+        "contradicts": "Forecast or mismatched period presented as fact.",
+        "source_ids": [
+          "bls"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-10T11:07:27Z"
+    },
+    "material_reason": null,
+    "id": "2026-12-10-asia-close",
+    "title": "Asia post-close: India’s auction clock and conflicting cash snapshots",
+    "summary": "Regional coverage is partial. NSE’s live CAS matching/confirmation ends 15:45 IST /18:15 SGT; this report targets 19:15 and expires 20:15. Upstox reports weaker Indian benchmarks and breadth, but an earlier closing snapshot differs, so exact prints are attributed rather than certified. No synchronized Japan/Korea/China/ASEAN eleven-sector panel. All five research lanes remain DATA INCOMPLETE. Singapore194 is reused. No current US pre-open flow or heatmap signal is claimed. Market image unavailable.",
+    "format": "market-close",
+    "market_read": {
+      "market": "asia",
+      "session_date": "2026-12-10",
+      "calendar_status": "partial",
+      "telegram_clock": {
+        "cash_at": "2026-12-10T10:15:00Z",
+        "source_id": "nse-cas"
+      },
+      "exchanges": [
+        {
+          "name": "NSE cash/CAS anchor; non-CAS securities retain a distinct close",
+          "status": "verified-session",
+          "source_ids": [
+            "nse-cas",
+            "nse-live",
+            "nse-holiday"
+          ]
+        },
+        {
+          "name": "JPX calendar context; individual halts and full regional basket not exhaustively checked",
+          "status": "verified-session",
+          "source_ids": [
+            "jpx"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Reported Indian risk appetite weaker; whole-Asia sentiment remains incomplete.",
+        "indicators": "Attributed declining benchmarks and negative NSE breadth; conflicting exact close levels remain unresolved. No common regional return or institutional flow is inferred.",
+        "source_ids": [
+          "india-close",
+          "india-conflict"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Attributed Indian IT weakness is not an eleven-country technology return. New US issuer filings are reviewed in today’s linked AI report; no fresh component-delivery panel.",
+          "implication": "Different customer mix and funding can offset common rate exposure.",
+          "watchpoint": "Verify acceptance, collections, HBM/packaging/rack capacity and current valuations.",
+          "source_ids": [
+            "india-close",
+            "nvda-q",
+            "broadcom"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No synchronized telecom, platform, advertising or subscriber panel; cyber exposure remains configuration-specific.",
+          "implication": "Operating dependency can affect cash before any measured sector-price effect.",
+          "watchpoint": "Original demand, service continuity and cost disclosures.",
+          "source_ids": [
+            "ncsc"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No fresh comparable consumer-volume, margin and financing panel across the region.",
+          "implication": "Customer demand, borrowing costs and mix may move differently.",
+          "watchpoint": "Comparable units, credit costs and collected sales.",
+          "source_ids": [
+            "fed",
+            "bls"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No fresh staples issuer or sector closing panel was established in this bounded window.",
+          "implication": "A defensive label does not verify pricing power or resilience.",
+          "watchpoint": "Original costs, volumes, margins and cash conversion.",
+          "source_ids": [
+            "bls"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No verified current physical oil/gas flow, freight or complete energy closing panel.",
+          "implication": "Policy, security and company mix are competing transmission channels.",
+          "watchpoint": "Dated operator disruption and realized input/output prices.",
+          "source_ids": [
+            "fed"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "An earlier local bank-price article does not certify final cash prices. The new India benchmark reports are attributed and not bank-credit evidence.",
+          "implication": "Higher rates can support income and impair credit simultaneously.",
+          "watchpoint": "Funding costs, borrower quality, refinancing and cash earnings.",
+          "source_ids": [
+            "sg-close",
+            "fed"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No material new independently verified health-care issuer or sector-price panel in this window.",
+          "implication": "Contracts and reported awards need funded obligations and parent mapping.",
+          "watchpoint": "Actual new funded revenue/backlog and operating cash.",
+          "source_ids": [
+            "bls"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "European transport-policy report remains provisional; no new Singapore industrial award or delivery established.",
+          "implication": "Commercial impact depends on adoption, funding and execution.",
+          "watchpoint": "Enacted text, funded contracts, delivery and cash receipts.",
+          "source_ids": [
+            "eu-mobility"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "Indian metals weakness is reported, but no complete regional materials price/volume panel.",
+          "implication": "Currency, inventory and company events can outweigh broad policy exposure.",
+          "watchpoint": "Original volumes, costs, inventories and comparable realized prices.",
+          "source_ids": [
+            "india-close",
+            "ecb"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct trust rent, occupancy, hedges, refinancing and distribution cash remain incomplete.",
+          "implication": "Debt maturities and tenant quality matter more than a sector label.",
+          "watchpoint": "Lease receipts, credit spreads, rollover terms and distribution coverage.",
+          "source_ids": [
+            "fed",
+            "sg-close"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No new verified grid-energization or utility cash-return panel.",
+          "implication": "AI capacity plans need funded connections and commissioned power.",
+          "watchpoint": "Permits, actual energized capacity, tariffs and collected returns.",
+          "source_ids": [
+            "nvda-q"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "singapore",
+          "scenario": "Regional supplier and borrower exposure can affect cash and refinancing.",
+          "trigger": "Identifiable customer orders, collections and credit disclosures.",
+          "invalidation": "Themes without actual exposure or well-hedged independent cash flows.",
+          "source_ids": [
+            "sg-close",
+            "fed"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Funding costs and eventual transport-policy execution may affect expectations.",
+          "trigger": "Enacted rules, funding and original operating evidence.",
+          "invalidation": "Provisional proposals or unrelated issuer outcomes.",
+          "source_ids": [
+            "eu-mobility",
+            "fed"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Tonight’s inflation data and company evidence may alter expectations.",
+          "trigger": "Original release, revisions and actual breadth.",
+          "invalidation": "Already-priced results or offsetting cash evidence.",
+          "source_ids": [
+            "bls",
+            "broadcom"
+          ]
+        }
+      ]
+    }
   }
 ]
