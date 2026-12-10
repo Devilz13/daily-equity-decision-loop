@@ -22,7 +22,7 @@
     "useful": 0,
     "misleading": 0,
     "redundant": 0,
-    "untestable": 15
+    "untestable": 16
   },
   "records": [
     {
@@ -482,6 +482,36 @@
       "outcome": "untestable",
       "telegram_context_published": false,
       "baseline_comparison": "DATA UNAVAILABLE; no independently changed conclusion versus price/news baseline, no ratio, snapshot, institutional identity, direction, causation or predictive result. No Telegram paragraph."
+    },
+    {
+      "checked_at": "2026-12-10T13:09:09Z",
+      "market_session_date": "2026-12-10",
+      "period": "pre",
+      "source_url": "https://darkpoolheatmap.com/heatmap",
+      "source_health": "unavailable",
+      "data_status": "DATA UNAVAILABLE",
+      "access_observations": [
+        "Permitted public reader shows only title/search/date/sort controls, without dated sector/ticker observations, displayed as-of time, print conditions or reproducible baseline. It labels crawl two days ago; that is not a market-session observation. checked_at is actual review completion; exact reader retrieval second unavailable.",
+        "Prior direct403 restrictions were not retried; no browser workaround, undocumented endpoint, heatmap copy or raw feed. Public licensing, programmatic access and redistribution remain unconfirmed. No new FINRA numerical input adopted."
+      ],
+      "displayed_observation_timestamps": [],
+      "release_lag": {
+        "provider_described_minutes": 15,
+        "independently_verified": false,
+        "scope": "Provider description only; actual lag and coverage cannot be verified from controls."
+      },
+      "data_coverage_rights": "No licensed/reproducible session inputs, historical baseline or redistribution permission established. No raw heatmap/feed is published.",
+      "sector_or_ticker": null,
+      "normalized_activity_ratio": null,
+      "price_volume_context": "Price/news baseline uses fresh original9December issuer filings/results, explicitly06:48EST futures reporting and original NYSE/BLS calendars. Prior-session/overnight off-exchange observations and matching ticker-volume baselines are unavailable; none are relabelled as current pre-open flows.",
+      "print_condition_review": "Late,average-price,closing-cross,FormT and corrected prints cannot be assessed without observable dated data. No identity, direction, accumulation, distribution, support or resistance inferred.",
+      "alternative_explanation": "If later observable, off-exchange concentration may reflect ATS/non-ATS mix, mechanical crosses, reporting lag or correction; independent evidence would be required.",
+      "subsequent_test_horizon": "Existing10December US post-close review and later comparable original issuer observations; no performance comparison without reproducible input.",
+      "independent_checks_beyond_heatmap": [],
+      "independently_changed_conclusion": false,
+      "outcome": "untestable",
+      "telegram_context_published": false,
+      "baseline_comparison": "DATA UNAVAILABLE; no incremental conclusion versus the price/news baseline. No ratio, snapshot, causation, predictive performance or instrument signal computed."
     }
   ],
   "method_limits": [
@@ -490,5 +520,5 @@
     "Retain useful,misleading,redundant anduntestable comparisons; assess precision/usefulness,noise,false positives,lag andaccess stability after20completed sessions, without treating missing inputs as zeros.",
     "No separate Telegram delivery key, scheduler, message, revision or rerun for this evaluation."
   ],
-  "unobserved_windows_note": "25 November pre/post remain unobserved; 26 November NYSE holiday excluded. Eight unique completed dates checked: 24,27,30 November and 1,2,3,4,7 December. Fifteen pre/post checks are untestable, with zero reproducible observations. Completed-date checks are not observed signals or performance samples; no missing history backfilled."
+  "unobserved_windows_note": "25 November pre/post remain unobserved; 26 November NYSE holiday excluded. Eight unique completed dates checked: 24,27,30 November and 1,2,3,4,7 December. Fifteen pre/post checks are untestable, with zero reproducible observations. Completed-date checks are not observed signals or performance samples; no missing history backfilled. 8/9December pre/post windows remain unobserved and are not backfilled. The10December pre-open attempt is untestable; its cash session has not completed, so the completed-date count stays eight pending a later completed-session check."
 }

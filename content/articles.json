@@ -97525,5 +97525,508 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-10-us-open",
+    "title": "US pre-open: inflation-release clock, issuer results and AI financing tests",
+    "summary": "NYSE cash opens at 22:30 SGT. November CPI and real earnings are due at 21:30 and were unreleased at the 21:09 evidence cutoff. NVIDIA discloses conditional export-compliance exposure; Nscale’s reported construction pause depends on financing. Adobe and Broadcom report earnings with distinct forward targets; Adobe’s outlook includes an extra fiscal week. Earlier futures quotes are dated 06:48 EST, not current cash prices. All eleven sectors and five research lanes retain explicit data gaps. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "us",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-10T13:12:35Z",
+    "updated_at": "2026-12-10T13:12:35Z",
+    "cutoff_at": "2026-12-10T13:09:09Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nyse",
+        "title": "Official cash hours and 2026 holidays; no 10 December closure/half-day listed. Undated page: publication field uses actual check time.",
+        "publisher": "NYSE",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-12-10T13:05:26Z",
+        "accessed_at": "2026-12-10T13:05:26Z"
+      },
+      {
+        "id": "bls",
+        "title": "Original public-reader December schedule, modified 7 December; direct 13:05:26 UTC fetch timed out. accessed_at is review completion, exact reader second unavailable.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-10T13:09:09Z"
+      },
+      {
+        "id": "nvda-q",
+        "title": "9 December 10-Q, period ended 25 October: export-compliance contingent risks and financing disclosures; issuer assertions, not regulatory findings",
+        "publisher": "NVIDIA via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "type": "primary",
+        "published_at": "2026-12-09T21:41:29Z",
+        "accessed_at": "2026-12-10T13:05:26Z"
+      },
+      {
+        "id": "adobe",
+        "title": "9 December furnished earnings exhibit; Q4/FY2026 ended 27 November and distinct FY2027 targets",
+        "publisher": "Adobe via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+        "type": "primary",
+        "published_at": "2026-12-09T21:05:50Z",
+        "accessed_at": "2026-12-10T13:05:26Z"
+      },
+      {
+        "id": "broadcom",
+        "title": "9 December earnings exhibit; FYQ4 ended 1 November, distinct FYQ1 outlook and GAAP/non-GAAP measures",
+        "publisher": "Broadcom via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+        "type": "primary",
+        "published_at": "2026-12-09T21:17:56Z",
+        "accessed_at": "2026-12-10T13:05:26Z"
+      },
+      {
+        "id": "fed",
+        "title": "Original 9 December FOMC statement, released 14:00 EST; not a forecast",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2",
+        "type": "primary",
+        "published_at": "2026-12-09T19:00:00Z",
+        "accessed_at": "2026-12-10T13:05:26Z"
+      },
+      {
+        "id": "reuters-pre",
+        "title": "Original 10 December public-reader premarket report; quoted futures observation explicitly 06:48 EST, not a current synchronized tick. accessed_at is actual review completion, exact retrieval second unavailable.",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/",
+        "type": "secondary",
+        "published_at": "2026-12-10",
+        "accessed_at": "2026-12-10T13:09:09Z"
+      },
+      {
+        "id": "afp-nscale",
+        "title": "10 December original public-reader report of 9 December developer statement; direct HTTP 403 at 13:05:26 UTC not retried. No primary company-post body obtained; accessed_at is review completion.",
+        "publisher": "AFP",
+        "url": "https://www.afp.com/en/nscale-funding-squeeze-halts-work-giant-us-data-center",
+        "type": "secondary",
+        "published_at": "2026-12-10",
+        "accessed_at": "2026-12-10T13:09:09Z"
+      },
+      {
+        "id": "dcd-nscale",
+        "title": "10 December original report quotes 9 December operator statement; linked Facebook body unavailable; direct fetch timed out. One operator-statement chain, not multiple independent project audits; accessed_at is review completion.",
+        "publisher": "Data Center Dynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/",
+        "type": "secondary",
+        "published_at": "2026-12-10",
+        "accessed_at": "2026-12-10T13:09:09Z"
+      },
+      {
+        "id": "evening-live",
+        "title": "Evening 195 original live hash unchanged; original source clocks remain in report",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-10-evening-global-watch/",
+        "type": "primary",
+        "published_at": "2026-12-10T11:07:27Z",
+        "accessed_at": "2026-12-10T13:05:26Z"
+      },
+      {
+        "id": "asia-live",
+        "title": "Asia 196 original live hash unchanged; partial coverage and unresolved exact-price discrepancy retained",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-10-asia-close/",
+        "type": "primary",
+        "published_at": "2026-12-10T11:07:27Z",
+        "accessed_at": "2026-12-10T13:05:26Z"
+      },
+      {
+        "id": "sec1045810",
+        "title": "Exact CIK 0001045810 recent-index check; no full archive or executed insider transaction inferred",
+        "publisher": "SEC EDGAR / NVIDIA CORP",
+        "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-10T13:05:26Z"
+      },
+      {
+        "id": "sec796343",
+        "title": "Exact CIK 0000796343 recent-index check; no full archive or executed insider transaction inferred",
+        "publisher": "SEC EDGAR / ADOBE INC.",
+        "url": "https://data.sec.gov/submissions/CIK0000796343.json",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-10T13:05:35Z"
+      },
+      {
+        "id": "sec1730168",
+        "title": "Exact CIK 0001730168 recent-index check; no full archive or executed insider transaction inferred",
+        "publisher": "SEC EDGAR / Broadcom Inc.",
+        "url": "https://data.sec.gov/submissions/CIK0001730168.json",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-10T13:05:35Z"
+      },
+      {
+        "id": "ap-prior-7dec",
+        "title": "Historical 7 December close retained for lineage only; not 9 December or current pre-open. Retained previous original review; access clock not advanced. Original dated final 7 December cash-index table; direct public HTTP 200 after page-reader internal error. Page metadata has no explicit timezone; date-only publication avoids inventing one.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b",
+        "type": "secondary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-07T22:07:28Z"
+      },
+      {
+        "id": "ecb",
+        "title": "Retained earlier original ECB 9 December reference-fix check, not re-fetched or executable pre-open FX. 9 December EUR reference fixes; not current dealing rates",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-10T10:08:54Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "NYSE regular cash opens 09:30 EST /22:30 SGT on 10 December. The normal pre-open alert target is 08:30 EST /21:30 SGT, and it expires at cash open. Overnight/early trading is distinct from that cash anchor. The reviewed official calendar lists no holiday or early close today; individual halts were not exhaustively checked.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "text": "At this report cutoff, November US CPI and real earnings remain unreleased; the BLS calendar schedules both for 10 December 08:30 EST /21:30 SGT. They are due at the alert target. No forecast or earlier-month value is presented as the released result. The released 9 December FOMC statement raises the policy target by 25 basis points to 4.00–4.25%.",
+        "kind": "fact",
+        "source_ids": [
+          "bls",
+          "fed"
+        ]
+      },
+      {
+        "text": "Reuters reports an explicitly 06:48 EST snapshot: Dow E-mini futures −0.87%, S&P 500 futures −0.63%, Nasdaq 100 futures −0.90%. This is earlier premarket evidence, not current cash prices, a synchronized sector panel, order flow or a verified reaction to unreleased CPI.",
+        "kind": "fact",
+        "source_ids": [
+          "reuters-pre"
+        ]
+      },
+      {
+        "text": "NVIDIA’s 9 December 10-Q says its review of certain Taiwan deliveries could lead to material export-control penalties if violations occurred, with no estimable loss range. That is a conditional issuer disclosure, not a finding of guilt or an accrued fine. New filing availability does not establish completed control remediation or remove demand/financing risk.",
+        "kind": "fact",
+        "source_ids": [
+          "nvda-q",
+          "sec1045810"
+        ]
+      },
+      {
+        "text": "AFP and DCD report Nscale’s 9 December statement that Monarch construction is winding down in stages while project financing is secured, with restart expected after financing in Q1 2027. The expectation is conditional, not completed financing, a permanent cancellation or proof of industry-wide demand collapse. DCD also quotes a planned holiday shutdown and continuing safety/compliance work. The primary social-post body was unavailable; these reports share an operator-statement chain.",
+        "kind": "fact",
+        "source_ids": [
+          "afp-nscale",
+          "dcd-nscale"
+        ]
+      },
+      {
+        "text": "Adobe’s furnished 9 December release reports Q4 revenue US$6.866bn and diluted EPS US$4.80 GAAP / US$6.38 non-GAAP. Fiscal 2027 revenue target is US$27.90–28.10bn. The 53-week year includes an extra Q1 week expected to add about US$520m; this is not like-for-like organic growth. Guidance and non-GAAP earnings are not achieved GAAP results or cash.",
+        "kind": "fact",
+        "source_ids": [
+          "adobe",
+          "sec796343"
+        ]
+      },
+      {
+        "text": "Broadcom’s 9 December exhibit reports fiscal Q4 revenue US$35.442bn and diluted EPS US$3.22 GAAP / US$3.91 non-GAAP; fiscal Q1 revenue guidance is approximately US$38.7bn. These are distinct periods and measures, not a complete valuation or evidence that every AI infrastructure project is funded.",
+        "kind": "fact",
+        "source_ids": [
+          "broadcom",
+          "sec1730168"
+        ]
+      },
+      {
+        "text": "US, Singapore, global ex-US/ex-Singapore, direct REIT/property trusts and funds/ETFs independently remain DATA INCOMPLETE. Partial futures/issuer evidence is not a completed core screen. Verified current holdings and risk constraints are unavailable, so no portfolio-action label, target range or trade is supplied. Market image unavailable: no safe guarded attachment route with synchronized data is established.",
+        "kind": "fact",
+        "source_ids": [
+          "evening-live",
+          "asia-live"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Financing delays and conditional regulatory exposures may alter expected cash flows and risk premiums.",
+        "transmission": "Orders, project timing, supplier collections and funding costs can transmit into valuations and operations.",
+        "confidence": "inference",
+        "alternatives": "A planned holiday break, temporary project-specific financing delay, customer mix, already-priced policy and unrelated issuer news can explain parts of the picture. No unique cause of any quoted share-price move is certified.",
+        "source_ids": [
+          "nvda-q",
+          "afp-nscale",
+          "dcd-nscale",
+          "fed"
+        ]
+      },
+      {
+        "explanation": "Historical earnings and a forward target answer different questions.",
+        "transmission": "Margin, fiscal-calendar length, share count and collections determine whether growth creates sustainable cash.",
+        "confidence": "inference",
+        "alternatives": "Stronger reported growth may reflect mix or period length, while market expectations can change independently. No unsupported consensus-beat/miss label is adopted.",
+        "source_ids": [
+          "adobe",
+          "broadcom"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Orderly absorption",
+        "outcome": "Operating cash supports expectations despite financing pressure.",
+        "trigger": "Released inflation data, financed projects and paid customer orders align.",
+        "invalidation": "Collection delays, unfunded commitments or deteriorating credit.",
+        "horizon": "Today’s released data, cash session and subsequent original issuer updates",
+        "source_ids": [
+          "bls",
+          "nvda-q",
+          "broadcom"
+        ]
+      },
+      {
+        "name": "Funding or compliance friction",
+        "outcome": "Project and financial expectations weaken when execution or contingent costs deteriorate.",
+        "trigger": "Confirmed financing delays, additional original compliance disclosures or realized cash costs.",
+        "invalidation": "Independent financing, verified restart and successful collections reduce uncertainty.",
+        "horizon": "Next financing and regulatory disclosures",
+        "source_ids": [
+          "nvda-q",
+          "afp-nscale",
+          "dcd-nscale"
+        ]
+      },
+      {
+        "name": "Mixed evidence",
+        "outcome": "No broad directional call or completed screen is justified.",
+        "trigger": "Prices, breadth and issuer cash remain incomplete or contradictory.",
+        "invalidation": "Comparable synchronized data and original cash evidence resolve the gaps.",
+        "horizon": "Today’s completed cash session and next existing close review",
+        "source_ids": [
+          "reuters-pre",
+          "nyse"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "November CPI and real earnings at 08:30 EST /21:30 SGT; not available at this cutoff. Read released values and revisions before interpreting a reaction.",
+        "due_at": "2026-12-10T13:30:00Z",
+        "confirms": "Original released report with comparable period, rates and breadth.",
+        "contradicts": "A projection, stale value or isolated price movement presented as confirmation.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "NYSE 09:30 EST /22:30 SGT cash open: compare actual breadth and issuer-volume evidence with the earlier futures snapshot.",
+        "due_at": "2026-12-10T14:30:00Z",
+        "confirms": "Comparable cash observations and independently material issuer news.",
+        "contradicts": "Premarket futures or unrelated late prints relabelled as cash evidence.",
+        "source_ids": [
+          "nyse",
+          "reuters-pre"
+        ]
+      },
+      {
+        "signal": "Next existing US post-close review after 16:00 EST /05:00 SGT; normal delivery target 06:00 SGT on 11 December.",
+        "due_at": "2026-12-10T22:00:00Z",
+        "confirms": "Completed session/as-of evidence and original follow-through.",
+        "contradicts": "Unverified late data or a missing reproducible baseline.",
+        "source_ids": [
+          "nyse"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-10T13:12:35Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-12-10",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE regular cash-session anchor; extended/overnight trading distinct",
+          "status": "verified-session",
+          "source_ids": [
+            "nyse"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Earlier premarket risk appetite softer; no current sentiment score or cash-direction conclusion.",
+        "indicators": "Explicit 06:48 EST Reuters futures snapshot; current synchronized futures, ticker-volume and sector breadth unavailable. CPI is not yet released at cutoff.",
+        "source_ids": [
+          "reuters-pre",
+          "bls"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "New issuer disclosures distinguish reported revenue, guidance, financing and contingent risk; no complete current technology price/volume panel.",
+          "implication": "A company result cannot certify end-demand or every supplier’s cash.",
+          "watchpoint": "Check acceptance, collections, funding and like-period valuation.",
+          "source_ids": [
+            "nvda-q",
+            "adobe",
+            "broadcom"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No synchronized platform, advertising, subscriber or telecom issuer panel.",
+          "implication": "Software/AI changes can alter mix and investment costs without proving sector returns.",
+          "watchpoint": "Original demand, service continuity, margin and cash evidence.",
+          "source_ids": [
+            "adobe"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No current comparable consumer-sector volume, margin or credit panel.",
+          "implication": "Financing costs and household purchasing power may move differently.",
+          "watchpoint": "Released real earnings plus issuer volumes and collected cash.",
+          "source_ids": [
+            "bls",
+            "fed"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No qualifying new staples issuer update or synchronized sector-price panel.",
+          "implication": "Defensive descriptions do not establish pricing power.",
+          "watchpoint": "Comparable units, input costs, margins and cash conversion.",
+          "source_ids": [
+            "bls"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No verified current physical oil/gas flows, freight or full energy price panel.",
+          "implication": "Project and fuel-cost risks need separate operating evidence.",
+          "watchpoint": "Dated operator supply, cost pass-through and realized receipts.",
+          "source_ids": [
+            "fed",
+            "afp-nscale"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "No complete bank, insurer, broker or credit-price comparison.",
+          "implication": "Policy rates affect funding, income and borrower stress differently.",
+          "watchpoint": "Deposit costs, credit losses and refinancing disclosures.",
+          "source_ids": [
+            "fed"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No new verified health-care issuer cash or sector-volume panel in this window.",
+          "implication": "Government award ceilings and themes are not booked revenue.",
+          "watchpoint": "Funded obligations, listed-parent mapping and cash-backed backlog.",
+          "source_ids": [
+            "bls"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Reported construction pause is project-specific; no new independent industrial orders/delivery panel.",
+          "implication": "Backlog benefit requires financing, acceptance and payment.",
+          "watchpoint": "Actual financing close, restart evidence and funded orders.",
+          "source_ids": [
+            "dcd-nscale"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No synchronized commodity volumes, inventories, realized costs and margins.",
+          "implication": "Infrastructure plans do not establish material purchases.",
+          "watchpoint": "Original orders, physical volumes and inventory-adjusted cash.",
+          "source_ids": [
+            "afp-nscale"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Direct trust rent, occupancy, tenant credit, maturities and distributions remain incomplete.",
+          "implication": "Funding sensitivity depends on hedges and debt timing.",
+          "watchpoint": "Refinancing terms, lease receipts and distribution coverage.",
+          "source_ids": [
+            "fed",
+            "evening-live"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No new verified energized grid capacity or regulated cash-return panel.",
+          "implication": "AI plans require completed power connections and funded execution.",
+          "watchpoint": "Permits, commissioning, contracted load and cost recovery.",
+          "source_ids": [
+            "nvda-q",
+            "dcd-nscale"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "singapore",
+          "scenario": "Customer financing, demand and USD funding may affect local suppliers and borrowers.",
+          "trigger": "Identifiable exposure, collections, refinancing and service evidence.",
+          "invalidation": "Plans without contracts or independently resilient hedged cash flows.",
+          "source_ids": [
+            "nvda-q",
+            "fed"
+          ]
+        },
+        {
+          "market": "asia",
+          "scenario": "AI supply-chain expectations may change with actual customer funding and acceptance.",
+          "trigger": "Original financed orders, deliveries and paid invoices.",
+          "invalidation": "Headline growth without supplier receipts or different customer mix.",
+          "source_ids": [
+            "broadcom",
+            "afp-nscale"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Funding and software demand may alter company expectations through different channels.",
+          "trigger": "Comparable original customer demand, credit and margin evidence.",
+          "invalidation": "An already-priced policy move or unrelated company outcome.",
+          "source_ids": [
+            "adobe",
+            "fed"
+          ]
+        }
+      ]
+    }
   }
 ]

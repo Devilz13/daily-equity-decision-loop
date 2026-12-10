@@ -1,0 +1,296 @@
+{
+  "checkpoint": "10 December US pre-open",
+  "cutoff_at": "2026-12-10T13:09:09Z",
+  "expected_main": "146283b6fefcb40cdfeed72120108375c8ce2b08",
+  "expected_tree": "ca48c5f8a18baccc3a2ae741c23d1543bc99f7cc",
+  "report": "2026-12-10-us-open",
+  "delivery_key": "us/2026-12-10/open",
+  "cash_at": "2026-12-10T22:30:00+08:00",
+  "target_at": "2026-12-10T21:30:00+08:00",
+  "expires_at": "2026-12-10T22:30:00+08:00",
+  "status": "validated public draft; atomic acceptance, Pages and guarded Telegram verification pending",
+  "source_health": [
+    {
+      "id": "ap-close",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-462bbf048c25bf89daa57e629a7ef3ca",
+      "checked_at": "2026-12-10T13:05:26Z",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "id": "dcd-nscale",
+      "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/",
+      "checked_at": "2026-12-10T13:05:26Z",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "id": "bls",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "checked_at": "2026-12-10T13:05:26Z",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "id": "fed",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2",
+      "checked_at": "2026-12-10T13:05:26Z",
+      "status": 200,
+      "final_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2",
+      "sha256": "2f7b9188f87315c342adb6b72894d92910d4a4ca5651cb1a2c1bbbc49542781c"
+    },
+    {
+      "id": "evening-live",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-10-evening-global-watch/",
+      "checked_at": "2026-12-10T13:05:26Z",
+      "status": 200,
+      "final_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-10-evening-global-watch/",
+      "sha256": "60704cbd83903d2d2bfc48097c1c1de3d2e6977c16ba36a9a7d0ba2cab13842a"
+    },
+    {
+      "id": "asia-live",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-10-asia-close/",
+      "checked_at": "2026-12-10T13:05:26Z",
+      "status": 200,
+      "final_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-10-asia-close/",
+      "sha256": "56b10c54eb04797c9c45722e8b0edad5a73bee891d8ac87719455adb8ce9149a"
+    },
+    {
+      "id": "afp-nscale",
+      "url": "https://www.afp.com/en/nscale-funding-squeeze-halts-work-giant-us-data-center",
+      "checked_at": "2026-12-10T13:05:26Z",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1045810",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "checked_at": "2026-12-10T13:05:26Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "sha256": "468857a5d1c723ac3f7df86348105a870c6183e6547234c5a255e97ab6c925ae",
+      "name": "NVIDIA CORP",
+      "cik": "0001045810",
+      "latest": [
+        {
+          "form": "4",
+          "filingDate": "2026-12-09",
+          "reportDate": "2026-12-07",
+          "accessionNumber": "0001818224-26-000008",
+          "primaryDocument": "xslF345X06/wk-form4_1796852890.xml",
+          "acceptanceDateTime": "2026-12-09T21:48:12.000Z"
+        },
+        {
+          "form": "10-Q",
+          "filingDate": "2026-12-09",
+          "reportDate": "2026-10-25",
+          "accessionNumber": "0001045810-26-000101",
+          "primaryDocument": "nvda-20261025.htm",
+          "acceptanceDateTime": "2026-12-09T21:41:29.000Z"
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-12-09",
+          "reportDate": "2026-12-07",
+          "accessionNumber": "0001045810-26-000100",
+          "primaryDocument": "nvda-20261207.htm",
+          "acceptanceDateTime": "2026-12-09T21:39:34.000Z"
+        },
+        {
+          "form": "144",
+          "filingDate": "2026-12-07",
+          "reportDate": "",
+          "accessionNumber": "0001921094-26-001293",
+          "primaryDocument": "xsl144X01/primary_doc.xml",
+          "acceptanceDateTime": "2026-12-07T21:43:21.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1730168",
+      "url": "https://data.sec.gov/submissions/CIK0001730168.json",
+      "checked_at": "2026-12-10T13:05:35Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001730168.json",
+      "sha256": "d5524aea93d0cfb2691ee8453eabcfeaba8f72cee4f0ef9628a9822b69d93ef5",
+      "name": "Broadcom Inc.",
+      "cik": "0001730168",
+      "latest": [
+        {
+          "form": "8-K",
+          "filingDate": "2026-12-09",
+          "reportDate": "2026-12-09",
+          "accessionNumber": "0001730168-26-000089",
+          "primaryDocument": "avgo-20261209.htm",
+          "acceptanceDateTime": "2026-12-09T21:17:56.000Z"
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-10-27",
+          "reportDate": "2026-10-26",
+          "accessionNumber": "0001193125-26-434271",
+          "primaryDocument": "d148323d8k.htm",
+          "acceptanceDateTime": "2026-10-27T20:23:36.000Z"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-09-25",
+          "reportDate": "2026-09-23",
+          "accessionNumber": "0001104659-26-110983",
+          "primaryDocument": "xslF345X06/tm2626134-1_4seq1.xml",
+          "acceptanceDateTime": "2026-09-25T20:15:18.000Z"
+        },
+        {
+          "form": "144",
+          "filingDate": "2026-09-23",
+          "reportDate": "",
+          "accessionNumber": "0001973727-26-000059",
+          "primaryDocument": "xsl144X01/primary_doc.xml",
+          "acceptanceDateTime": "2026-09-24T00:11:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "796343",
+      "url": "https://data.sec.gov/submissions/CIK0000796343.json",
+      "checked_at": "2026-12-10T13:05:35Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0000796343.json",
+      "sha256": "27765499df27a595be086682325c900cde543f367a17551569e9f28c47cfe667",
+      "name": "ADOBE INC.",
+      "cik": "0000796343",
+      "latest": [
+        {
+          "form": "8-K",
+          "filingDate": "2026-12-09",
+          "reportDate": "2026-12-09",
+          "accessionNumber": "0000796343-26-000177",
+          "primaryDocument": "adbe-20261209.htm",
+          "acceptanceDateTime": "2026-12-09T21:05:50.000Z"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-12-01",
+          "reportDate": "2026-11-27",
+          "accessionNumber": "0001584805-26-000003",
+          "primaryDocument": "xslF345X06/wk-form4_1796162824.xml",
+          "acceptanceDateTime": "2026-12-01T22:07:07.000Z"
+        },
+        {
+          "form": "8-K/A",
+          "filingDate": "2026-12-01",
+          "reportDate": "2026-09-02",
+          "accessionNumber": "0000796343-26-000175",
+          "primaryDocument": "adbe-20260902.htm",
+          "acceptanceDateTime": "2026-12-01T22:03:25.000Z"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-17",
+          "reportDate": "2026-11-15",
+          "accessionNumber": "0000796343-26-000172",
+          "primaryDocument": "xslF345X06/wk-form4_1794952686.xml",
+          "acceptanceDateTime": "2026-11-17T21:58:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "nyse",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "checked_at": "2026-12-10T13:05:26Z",
+      "status": 200,
+      "final_url": "https://www.nyse.com/trade/hours-calendars",
+      "sha256": "9d5c11b9aed6bb5d5110d5f43b092f0c464701838e87227c59bca2e4fd7a2258"
+    },
+    {
+      "id": "nvda-q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "checked_at": "2026-12-10T13:05:26Z",
+      "status": 200,
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "sha256": "f9c0e5eec2a145d18fb8a8ed49c6ce97b51101c8a56f61be200b88a203264132"
+    },
+    {
+      "id": "adobe",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+      "checked_at": "2026-12-10T13:05:26Z",
+      "status": 200,
+      "final_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+      "sha256": "f35118e4a5427cb5857e06d2566942b52007b45676180cd9103cbddc2394113f"
+    },
+    {
+      "id": "broadcom",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "checked_at": "2026-12-10T13:05:26Z",
+      "status": 200,
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "sha256": "9062b0183097f53977a5f57c6c8440a9a1995d40a774959f5f1375ee630334c0"
+    }
+  ],
+  "unreleased_data": "CPI/real earnings due at alert target; no released values at cutoff. The message preserves actual evidence time. A subsequent release is not silently inserted or backdated.",
+  "retained_source_limits": "AP current-close reader unavailable/directtimeout, so no fresh9December closing table is adopted; old7December lineage stays explicitly historical. AFP reader body preceded direct403; no retry. DCD/BLS timeout and unavailable operator Facebook body recorded without claiming primary company-post access.",
+  "receipt_reuse": [
+    {
+      "key": "evening/2026-12-10/brief",
+      "message_id": 195,
+      "accepted_at": "2026-12-10T11:09:25.5507789Z",
+      "durable_at": "2026-12-10T11:09:26.8259383Z",
+      "tag": "1f6b1bbe36f4b6da5328806b9824762125938e55"
+    },
+    {
+      "key": "asia/2026-12-10/close",
+      "message_id": 196,
+      "accepted_at": "2026-12-10T11:15:02.2794834Z",
+      "durable_at": "2026-12-10T11:15:03.9404141Z",
+      "tag": "0101416eb93bb34a7eabb436fdfe4b7288c9a956"
+    }
+  ],
+  "prior_release": {
+    "main": "146283b6fefcb40cdfeed72120108375c8ce2b08",
+    "workflow": 48532336203,
+    "session_job": 149103091965,
+    "status": "completed/success; both exact live hashes reread unchanged and original acceptance logs checked"
+  },
+  "unknown_unchanged": [
+    "85:2026-12-10:2026-12-10-v1",
+    "us/2026-12-07/open"
+  ],
+  "daily": "Canonical085 unchanged; no resend/revision/rerun/denied channel read",
+  "intervening_audit": "No newly due intervening window since accepted evening/Asia outputs. Prior8–10December expired/missing gaps retained in existing recovery handoff; no earlier observations or alerts invented.",
+  "heatmap": {
+    "record": {
+      "checked_at": "2026-12-10T13:09:09Z",
+      "date": "2026-12-10",
+      "period": "pre",
+      "status": "DATA UNAVAILABLE"
+    },
+    "untestable_checks": 16,
+    "completed_dates": 8,
+    "reproducible_observations": 0,
+    "current_date_not_counted_before_cash_completion": true,
+    "telegram_paragraph": false
+  },
+  "other_desks": "Daily/Thursday reviews and four REDL19:02 index checks reused at original clocks; no optional universe/cards/military/archive/owner scan before due release. Private holdings/risk constraints unconfirmed; no actions or private debate published.",
+  "unfinished_exact_keys": [
+    "europe/2026-12-10/close",
+    "us/2026-12-10/close"
+  ],
+  "guardrails": "Sole recurrence and schedule unchanged; no permissions, credentials, workflow, request file, other repo, PR2 or trades changed",
+  "validation": {
+    "checked_at": "2026-12-10T13:13:04Z",
+    "tests": "53/53 pass",
+    "build": "85 preserved editions, 282 reviewed reports, 403 pages",
+    "links": "all internal links/anchors and allowed artifact files pass",
+    "history": "all published history preserved against expected main",
+    "diff": "pass",
+    "dry_run": "pass; unchanged daily key/revision skips Telegram",
+    "selector": [
+      "us/2026-12-10/open"
+    ],
+    "factual_privacy_review": "separate review complete; original issuer figures/periods and calendar verified; conditional company assertions attributed; no fabricated current CPI/flows or private content",
+    "heatmap": "one append; prior 15 records unchanged; 16 untestable checks; eight completed dates unchanged; no Telegram context"
+  },
+  "next_action": "Re-read main and exact key, create exact checked tree/commit via authorized connector and nonforced expected-head update. Verify Pages and exact live marker, then the existing native US-open acceptance key/message ID/time after 21:30 SGT and before 22:30 cash open. Preserve any uncertain reservation; no retry.",
+  "live_expectation": {
+    "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-10-us-open/",
+    "sha256": "2dd0d352e1fb066c620600b7a3d084db34470a4aaf514c057515f19b04eb9d24",
+    "marker": "ff27def5d5c3ac0fbb93e10e9af0c6b51da64ce303774bbecea35e1d04e0154b",
+    "canonical_sha256": "655d487710dc2093a6d6cb2043a9eef87c563e5b19407bf2197f0df31d2c19c1"
+  }
+}
