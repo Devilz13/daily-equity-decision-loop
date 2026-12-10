@@ -8,7 +8,7 @@
   "cash_at": "2026-12-10T22:30:00+08:00",
   "target_at": "2026-12-10T21:30:00+08:00",
   "expires_at": "2026-12-10T22:30:00+08:00",
-  "status": "validated public draft; atomic acceptance, Pages and guarded Telegram verification pending",
+  "status": "Web published and exact live marker verified; Telegram acceptance UNKNOWN; native pending reservation retained; no retry",
   "source_health": [
     {
       "id": "ap-close",
@@ -286,11 +286,41 @@
     "factual_privacy_review": "separate review complete; original issuer figures/periods and calendar verified; conditional company assertions attributed; no fabricated current CPI/flows or private content",
     "heatmap": "one append; prior 15 records unchanged; 16 untestable checks; eight completed dates unchanged; no Telegram context"
   },
-  "next_action": "Re-read main and exact key, create exact checked tree/commit via authorized connector and nonforced expected-head update. Verify Pages and exact live marker, then the existing native US-open acceptance key/message ID/time after 21:30 SGT and before 22:30 cash open. Preserve any uncertain reservation; no retry.",
+  "next_action": "Keep pending reservation and reviewed public report intact. On the next existing wake reconcile original evidence without retrying or routing around uncertainty. Report this changed US-open blocker once; suppress unchanged repeats. Continue next due London/US closes using desk-local 10 December dates and normal guards. This documentation-only outcome must select no report and send nothing.",
   "live_expectation": {
     "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-10-us-open/",
     "sha256": "2dd0d352e1fb066c620600b7a3d084db34470a4aaf514c057515f19b04eb9d24",
     "marker": "ff27def5d5c3ac0fbb93e10e9af0c6b51da64ce303774bbecea35e1d04e0154b",
     "canonical_sha256": "655d487710dc2093a6d6cb2043a9eef87c563e5b19407bf2197f0df31d2c19c1"
+  },
+  "outcome": {
+    "recorded_at": "2026-12-10T13:31:54Z",
+    "release_commit": "150afee0d889d5e0320aa20da1f03b674a644d37",
+    "release_tree": "fb1dc67116a8af16401605422837639b29fc0df5",
+    "workflow": 48553961992,
+    "deployment_job": 149178058730,
+    "deployment_status": "completed/success",
+    "pages_completed_at": "2026-12-10T13:14:20.2981105Z",
+    "daily_route": "Issue and delivery revision unchanged; no Telegram message sent.",
+    "session_job": 149178375764,
+    "session_status": "completed/failure",
+    "delivery_key": "us/2026-12-10/open",
+    "unknown_at": "2026-12-10T13:30:01.5347344Z",
+    "telegram_message_id": null,
+    "telegram_accepted_at": null,
+    "native_result": "Telegram acceptance UNKNOWN; reservation retained.",
+    "pending_ref": "refs/tags/dedl-session-telegram/v1/us/2026-12-10/open/pending",
+    "pending_commit": "150afee0d889d5e0320aa20da1f03b674a644d37",
+    "accepted_ref_present": false,
+    "independent_live_check": {
+      "checked_at": "2026-12-10T13:15:38.070768Z",
+      "http_status": 200,
+      "sha256": "2dd0d352e1fb066c620600b7a3d084db34470a4aaf514c057515f19b04eb9d24",
+      "marker": "ff27def5d5c3ac0fbb93e10e9af0c6b51da64ce303774bbecea35e1d04e0154b",
+      "matches_checked_tree": true,
+      "first_check": "timed out; second permitted read succeeded"
+    },
+    "schedule": "Existing sole Asia/Singapore recurrence read back enabled/active; unchanged",
+    "retry": "None; no rerun, delivery revision, request-file change, pending deletion, denied channel read, alternate route or manual Telegram."
   }
 }
