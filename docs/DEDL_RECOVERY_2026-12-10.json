@@ -1,0 +1,850 @@
+{
+  "checkpoint": "2026-12-10 18:00 Asia/Singapore",
+  "cutoff_at": "2026-12-10T10:15:45Z",
+  "expected_main": "a28025054e7b080d76d90ca1dac6ee1070a6557e",
+  "canonical": {
+    "number": 85,
+    "path": "issues/2026/12/10/",
+    "delivery_key": "85:2026-12-10:2026-12-10-v1",
+    "status": "prepared; validation and accepted commit/Pages/Telegram still required"
+  },
+  "session": {
+    "report": "2026-12-10-singapore-close",
+    "key": "singapore/2026-12-10/close",
+    "cash_at": "2026-12-10T17:16:00+08:00",
+    "target_at": "2026-12-10T18:16:00+08:00",
+    "expires_at": "2026-12-10T19:16:00+08:00",
+    "calendar": "regular",
+    "status": "prepared; validation and exact live marker/acceptance still required"
+  },
+  "source_health": [
+    {
+      "id": "card0",
+      "url": "https://www.ocbc.com/personal-banking/cards/365-cashback-credit-card",
+      "checked_at": "2026-12-10T10:10:23Z",
+      "status": 200,
+      "sha256": "2e69218aa268212220e3ea0655cbec8244c4c35388d5b2949e050850de4d7ac0"
+    },
+    {
+      "id": "card2",
+      "url": "https://www.ocbc.com/personal-banking/cards/infinity-unlimited-cashback-card",
+      "checked_at": "2026-12-10T10:10:23Z",
+      "status": 200,
+      "sha256": "5e703bb06297a068ca062b665eb79e27dda007c66ba431278af4e524649de691"
+    },
+    {
+      "id": "card5",
+      "url": "https://www.uob.com.sg/personal/cards/cashback/evol-card/index.page",
+      "checked_at": "2026-12-10T10:10:23Z",
+      "status": 200,
+      "sha256": "c5c8c82f4d1f2c48c88f7eb67165f7f4bf075c1f0f24bc8ee248e9aca074a813"
+    },
+    {
+      "id": "card1",
+      "url": "https://www.ocbc.com/iwov-resources/sg/ocbc/personal/pdf/cards/tncs-ocbc-cc-welcome-gift-promotion-oct-2026.pdf",
+      "checked_at": "2026-12-10T10:10:23Z",
+      "status": 200,
+      "sha256": "b9b2bd5bade88b00a4a0ebdfbb44ecffb886ecf658a2a3965138ba3b3e53e069"
+    },
+    {
+      "id": "card6",
+      "url": "https://www.uob.com.sg/assets/pdfs/uob-evol-terms-and-conditions.pdf",
+      "checked_at": "2026-12-10T10:10:23Z",
+      "status": 200,
+      "sha256": "8c8b4db1d31d747745e5375db9f57516116dcf97b7e6da624e189fa105f8b346"
+    },
+    {
+      "id": "sgx-rule",
+      "url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+      "checked_at": "2026-12-10T10:10:23Z",
+      "status": 200,
+      "sha256": "d14bee5e9954ac3fcb96145cf4803fb4c9cdfcfea601a5193e09d361e0ac1bca"
+    },
+    {
+      "id": "card4",
+      "url": "https://www.citibank.com.sg/credit-cards/cashback/cashback-plus-card/pdf/cash-back-welcome-offer.pdf",
+      "checked_at": "2026-12-10T10:10:23Z",
+      "status": 200,
+      "sha256": "03659c908e7db782ba695edde189b43e6fdc7dcb64c964ae8a506b3c677617ff"
+    },
+    {
+      "id": "card3",
+      "url": "https://www.citibank.com.sg/credit-cards/cashback/cash-back-plus-card",
+      "checked_at": "2026-12-10T10:10:23Z",
+      "status": 200,
+      "sha256": "ca0ee835a46b1eddafc2f35d8421d85f2bd60b6a6d61adfedcc373119b95a001"
+    },
+    {
+      "id": "ecb",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "checked_at": "2026-12-10T10:08:54Z",
+      "status": 200,
+      "final_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "sha256": "d9de4f90c1a4bc962980da743cfc0b2f33c8d8ea8dbf27ac46603b8ee87717d8"
+    },
+    {
+      "id": "broadcom",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "checked_at": "2026-12-10T10:08:54Z",
+      "status": 200,
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "sha256": "9062b0183097f53977a5f57c6c8440a9a1995d40a774959f5f1375ee630334c0"
+    },
+    {
+      "id": "1697868",
+      "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+      "checked_at": "2026-12-10T10:08:54Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001697868.json",
+      "sha256": "4b0693aaaeb606a265eafee131ddc4fe2cba40b5133e17798bb327347d95b01f",
+      "name": "Valley Forge Capital Management, LP",
+      "cik": "0001697868",
+      "latest": [
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0001697868-26-000007",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml",
+          "acceptanceDateTime": "2026-11-16T21:00:50.000Z"
+        },
+        {
+          "form": "N-PX",
+          "filingDate": "2026-08-27",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0001697868-26-000006",
+          "primaryDocument": "xslN-PX_X01/primary_doc.xml",
+          "acceptanceDateTime": "2026-08-27T18:14:08.000Z"
+        },
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-08-14",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0001697868-26-000005",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml",
+          "acceptanceDateTime": "2026-08-14T20:00:17.000Z"
+        },
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-05-15",
+          "reportDate": "2026-03-31",
+          "accessionNumber": "0001697868-26-000003",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml",
+          "acceptanceDateTime": "2026-05-15T20:02:46.000Z"
+        },
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-02-17",
+          "reportDate": "2025-12-31",
+          "accessionNumber": "0001697868-26-000001",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml",
+          "acceptanceDateTime": "2026-02-17T21:04:57.000Z"
+        }
+      ],
+      "latest13f": [
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0001697868-26-000007",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml"
+        },
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-08-14",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0001697868-26-000005",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "id": "1709323",
+      "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+      "checked_at": "2026-12-10T10:08:54Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001709323.json",
+      "sha256": "c84099090d84245d7d644746ee9c2e7ef1eca9fa13676cf7df61418facd9a590",
+      "name": "Himalaya Capital Management LLC",
+      "cik": "0001709323",
+      "latest": [
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0002043585-26-000030",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml",
+          "acceptanceDateTime": "2026-11-16T21:14:27.000Z"
+        },
+        {
+          "form": "N-PX",
+          "filingDate": "2026-08-31",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0001709323-26-000001",
+          "primaryDocument": "xslN-PX_X01/primary_doc.xml",
+          "acceptanceDateTime": "2026-08-31T14:43:09.000Z"
+        },
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-08-14",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0002043585-26-000022",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml",
+          "acceptanceDateTime": "2026-08-14T19:28:42.000Z"
+        },
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-05-15",
+          "reportDate": "2026-03-31",
+          "accessionNumber": "0002043585-26-000013",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml",
+          "acceptanceDateTime": "2026-05-15T20:33:54.000Z"
+        },
+        {
+          "form": "13F-HR/A",
+          "filingDate": "2026-02-19",
+          "reportDate": "2025-12-31",
+          "accessionNumber": "0002043585-26-000012",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml",
+          "acceptanceDateTime": "2026-02-19T01:20:40.000Z"
+        }
+      ],
+      "latest13f": [
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0002043585-26-000030",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml"
+        },
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-08-14",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0002043585-26-000022",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "id": "1045810",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "checked_at": "2026-12-10T10:08:54Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "sha256": "468857a5d1c723ac3f7df86348105a870c6183e6547234c5a255e97ab6c925ae",
+      "name": "NVIDIA CORP",
+      "cik": "0001045810",
+      "latest": [
+        {
+          "form": "4",
+          "filingDate": "2026-12-09",
+          "reportDate": "2026-12-07",
+          "accessionNumber": "0001818224-26-000008",
+          "primaryDocument": "xslF345X06/wk-form4_1796852890.xml",
+          "acceptanceDateTime": "2026-12-09T21:48:12.000Z"
+        },
+        {
+          "form": "10-Q",
+          "filingDate": "2026-12-09",
+          "reportDate": "2026-10-25",
+          "accessionNumber": "0001045810-26-000101",
+          "primaryDocument": "nvda-20261025.htm",
+          "acceptanceDateTime": "2026-12-09T21:41:29.000Z"
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-12-09",
+          "reportDate": "2026-12-07",
+          "accessionNumber": "0001045810-26-000100",
+          "primaryDocument": "nvda-20261207.htm",
+          "acceptanceDateTime": "2026-12-09T21:39:34.000Z"
+        },
+        {
+          "form": "144",
+          "filingDate": "2026-12-07",
+          "reportDate": "",
+          "accessionNumber": "0001921094-26-001293",
+          "primaryDocument": "xsl144X01/primary_doc.xml",
+          "acceptanceDateTime": "2026-12-07T21:43:21.000Z"
+        },
+        {
+          "form": "NT 10-Q",
+          "filingDate": "2026-12-04",
+          "reportDate": "2026-12-04",
+          "accessionNumber": "0001045810-26-000095",
+          "primaryDocument": "q3fy27nt10-q.htm",
+          "acceptanceDateTime": "2026-12-04T21:45:13.000Z"
+        }
+      ],
+      "latest13f": [
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0001045810-26-000084",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml"
+        },
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-08-14",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0001045810-26-000065",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "id": "1543151",
+      "url": "https://data.sec.gov/submissions/CIK0001543151.json",
+      "checked_at": "2026-12-10T10:08:59Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001543151.json",
+      "sha256": "d8eb2e1f46f09e7bec22b4a3f9b1430e3dff972438b207afc8a3e80ef6d872cf",
+      "name": "Uber Technologies, Inc",
+      "cik": "0001543151",
+      "latest": [
+        {
+          "form": "4",
+          "filingDate": "2026-11-18",
+          "reportDate": "2026-11-16",
+          "accessionNumber": "0002111867-26-000015",
+          "primaryDocument": "xslF345X06/primarydocument.xml",
+          "acceptanceDateTime": "2026-11-19T00:27:48.000Z"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-18",
+          "reportDate": "2026-11-16",
+          "accessionNumber": "0002071761-26-000014",
+          "primaryDocument": "xslF345X06/primarydocument.xml",
+          "acceptanceDateTime": "2026-11-19T00:27:31.000Z"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-18",
+          "reportDate": "2026-11-16",
+          "accessionNumber": "0001626201-26-000025",
+          "primaryDocument": "xslF345X06/primarydocument.xml",
+          "acceptanceDateTime": "2026-11-19T00:26:12.000Z"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-18",
+          "reportDate": "2026-11-16",
+          "accessionNumber": "0001775297-26-000015",
+          "primaryDocument": "xslF345X06/primarydocument.xml",
+          "acceptanceDateTime": "2026-11-19T00:25:35.000Z"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-18",
+          "reportDate": "2026-11-16",
+          "accessionNumber": "0001525321-26-000012",
+          "primaryDocument": "xslF345X06/primarydocument.xml",
+          "acceptanceDateTime": "2026-11-19T00:25:17.000Z"
+        }
+      ],
+      "latest13f": [
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0001552781-26-000560",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml"
+        },
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-08-07",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0001552781-26-000415",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "id": "1541617",
+      "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+      "checked_at": "2026-12-10T10:08:54Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001541617.json",
+      "sha256": "9520c890dd5a8626ab2212975ad97fa48d4a88e9a29693e11cca0a63cce20025",
+      "name": "Altimeter Capital Management, LP",
+      "cik": "0001541617",
+      "latest": [
+        {
+          "form": "SCHEDULE 13G/A",
+          "filingDate": "2026-11-16",
+          "reportDate": "",
+          "accessionNumber": "0001541617-26-000011",
+          "primaryDocument": "xslSCHEDULE_13G_X02/primary_doc.xml",
+          "acceptanceDateTime": "2026-11-16T21:32:50.000Z"
+        },
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0001541617-26-000010",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml",
+          "acceptanceDateTime": "2026-11-16T21:00:46.000Z"
+        },
+        {
+          "form": "N-PX",
+          "filingDate": "2026-08-31",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0002073679-26-000153",
+          "primaryDocument": "xslN-PX_X01/primary_doc.xml",
+          "acceptanceDateTime": "2026-08-31T20:09:01.000Z"
+        },
+        {
+          "form": "SCHEDULE 13G",
+          "filingDate": "2026-08-14",
+          "reportDate": "",
+          "accessionNumber": "0001541617-26-000009",
+          "primaryDocument": "xslSCHEDULE_13G_X02/primary_doc.xml",
+          "acceptanceDateTime": "2026-08-14T23:19:12.000Z"
+        },
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-08-14",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0001541617-26-000008",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml",
+          "acceptanceDateTime": "2026-08-14T20:19:32.000Z"
+        }
+      ],
+      "latest13f": [
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0001541617-26-000010",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml"
+        },
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-08-14",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0001541617-26-000008",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "id": "1647251",
+      "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+      "checked_at": "2026-12-10T10:08:54Z",
+      "status": 200,
+      "final_url": "https://data.sec.gov/submissions/CIK0001647251.json",
+      "sha256": "a229765616207e26fe6173899b4d615dafdfe8f849730648b4010f19439541f0",
+      "name": "TCI Fund Management Ltd",
+      "cik": "0001647251",
+      "latest": [
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0001647251-26-000011",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml",
+          "acceptanceDateTime": "2026-11-16T14:41:35.000Z"
+        },
+        {
+          "form": "N-PX",
+          "filingDate": "2026-08-27",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0001647251-26-000009",
+          "primaryDocument": "xslN-PX_X01/primary_doc.xml",
+          "acceptanceDateTime": "2026-08-27T16:34:35.000Z"
+        },
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-08-14",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0001647251-26-000007",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml",
+          "acceptanceDateTime": "2026-08-14T13:13:07.000Z"
+        },
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-05-15",
+          "reportDate": "2026-03-31",
+          "accessionNumber": "0001647251-26-000004",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml",
+          "acceptanceDateTime": "2026-05-15T12:52:34.000Z"
+        },
+        {
+          "form": "SCHEDULE 13G/A",
+          "filingDate": "2026-05-15",
+          "reportDate": "",
+          "accessionNumber": "0000902664-26-002468",
+          "primaryDocument": "xslSCHEDULE_13G_X02/primary_doc.xml",
+          "acceptanceDateTime": "2026-05-15T12:30:14.000Z"
+        }
+      ],
+      "latest13f": [
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0001647251-26-000011",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml"
+        },
+        {
+          "form": "13F-HR",
+          "filingDate": "2026-08-14",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0001647251-26-000007",
+          "primaryDocument": "xslForm13F_X02/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "id": "csa",
+      "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-178/",
+      "checked_at": "2026-12-10T10:08:54Z",
+      "status": 200,
+      "final_url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-178/",
+      "sha256": "da4bd49cde7d166f9637e2e40bf9b905865bd4b9b35a372210c34a87c2e143c3"
+    },
+    {
+      "id": "sgx",
+      "url": "https://www.sgx.com/securities/trading",
+      "checked_at": "2026-12-10T10:08:54Z",
+      "status": 200,
+      "final_url": "https://www.sgx.com/securities/trading",
+      "sha256": "26a00877e72dad8690a796bda7ab871c4ec4b8a5ee5337e569288cbb46927b7f"
+    },
+    {
+      "id": "fed",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2",
+      "checked_at": "2026-12-10T10:08:54Z",
+      "status": 200,
+      "final_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2",
+      "sha256": "c1a1fcbfbeee675f7ec25527b75805865b7271cde3dd9094c7c53837533f4897"
+    }
+  ],
+  "live_reconciliation": [
+    {
+      "path": "issues/2026/12/08/",
+      "status": 200,
+      "checked_at": "2026-12-10T10:11:16Z",
+      "sha256": "3faaf0814cddf4ddf83b7e479205cd4c965fc53de2bdfaec6f27b58707ed88fd",
+      "markers": [
+        "<meta name=\"dedl-delivery-key\" content=\"84:2026-12-08:2026-12-08-v1\">"
+      ]
+    },
+    {
+      "path": "issues/2026/11/16/",
+      "status": 200,
+      "checked_at": "2026-12-10T10:11:16Z",
+      "sha256": "4fafb27f2346b3b4eca2294ee123130d2e244c8bf3222bea95c58773ba131136",
+      "markers": [
+        "<meta name=\"dedl-delivery-key\" content=\"64:2026-11-16:2026-11-16-v1\">"
+      ]
+    },
+    {
+      "path": "reports/2026-11-16-europe-open/",
+      "status": 200,
+      "checked_at": "2026-12-10T10:11:16Z",
+      "sha256": "bb9ac105c83644030fa28f62fa9e952a06e8f8c0639aebef73677486e0c46212",
+      "markers": [
+        "<meta name=\"dedl-session-report\" content=\"330a1e8468c0aeff42f39ca53ad8f57fe037fa05727457b032c7ed0ebc25b2f4\">"
+      ]
+    },
+    {
+      "path": "reports/2026-12-07-us-open/",
+      "status": 200,
+      "checked_at": "2026-12-10T10:11:16Z",
+      "sha256": "b7c55599bf2850188a785f64db76d97488b99788697fe52a3ee8b4ffdf4fc741",
+      "markers": [
+        "<meta name=\"dedl-session-report\" content=\"1d311bd654d27c12a1ac0e9c8eae31279b1ba337df90ddb832aff273abdd0962\">"
+      ]
+    }
+  ],
+  "accepted_reuse": [
+    {
+      "key": "84:2026-12-08:2026-12-08-v1",
+      "workflow": 47951938681,
+      "job": 147092006493,
+      "message_id": 193,
+      "accepted_at": "2026-12-08T00:15:03.4066281Z"
+    },
+    {
+      "key": "64:2026-11-16:2026-11-16-v1",
+      "workflow": 43793894162,
+      "job": 133058234304,
+      "message_id": 69,
+      "accepted_at": "2026-11-16T02:43:59.0694552Z"
+    },
+    {
+      "key": "europe/2026-11-16/open",
+      "workflow": 43816397480,
+      "message_id": 70,
+      "accepted_tag": "reused original annotated receipt; no resend"
+    }
+  ],
+  "unknown_retained": {
+    "key": "us/2026-12-07/open",
+    "pending": "a588c940f1471b419fe664c82232007005de7aff",
+    "status": "UNKNOWN; reservation retained; no retry or denied channel access"
+  },
+  "intervening_audit": [
+    {
+      "key": "europe/2026-12-08/open",
+      "target_at": "2026-12-08T07:00:00Z",
+      "report": null,
+      "status": "missing; expired alert suppressed",
+      "calendar": "Official holiday/calendar review; no listed closure; no retrospective intraday halt observation",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "singapore/2026-12-08/close",
+      "target_at": "2026-12-08T10:16:00Z",
+      "report": null,
+      "status": "missing; expired alert suppressed",
+      "calendar": "Official holiday/calendar review; no listed closure; no retrospective intraday halt observation",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "asia/2026-12-08/close",
+      "target_at": "2026-12-08T11:00:00Z",
+      "report": null,
+      "status": "missing; expired alert suppressed",
+      "calendar": "NSE selected holiday rows unavailable",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "evening/2026-12-08/brief",
+      "target_at": "2026-12-08T11:00:00Z",
+      "status": "missing; no back-send",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "us/2026-12-08/open",
+      "target_at": "2026-12-08T13:30:00Z",
+      "report": null,
+      "status": "missing; expired alert suppressed",
+      "calendar": "Official holiday/calendar review; no listed closure; no retrospective intraday halt observation",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "europe/2026-12-08/close",
+      "target_at": "2026-12-08T17:30:00Z",
+      "report": null,
+      "status": "missing; expired alert suppressed",
+      "calendar": "Official holiday/calendar review; no listed closure; no retrospective intraday halt observation",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "us/2026-12-08/close",
+      "target_at": "2026-12-08T22:00:00Z",
+      "report": null,
+      "status": "missing; expired alert suppressed",
+      "calendar": "Official holiday/calendar review; no listed closure; no retrospective intraday halt observation",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "asia/2026-12-09/open",
+      "target_at": "2026-12-08T23:00:00Z",
+      "report": null,
+      "status": "missing; expired alert suppressed",
+      "calendar": "Official holiday/calendar review; no listed closure; no retrospective intraday halt observation",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "singapore/2026-12-09/open",
+      "target_at": "2026-12-09T00:00:00Z",
+      "report": null,
+      "status": "missing; expired alert suppressed",
+      "calendar": "Official holiday/calendar review; no listed closure; no retrospective intraday halt observation",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "canonical/issues/2026/12/09/",
+      "target_at": "2026-12-09T00:00:00Z",
+      "status": "missing; no back-send",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "europe/2026-12-09/open",
+      "target_at": "2026-12-09T07:00:00Z",
+      "report": null,
+      "status": "missing; expired alert suppressed",
+      "calendar": "Official holiday/calendar review; no listed closure; no retrospective intraday halt observation",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "singapore/2026-12-09/close",
+      "target_at": "2026-12-09T10:16:00Z",
+      "report": null,
+      "status": "missing; expired alert suppressed",
+      "calendar": "Official holiday/calendar review; no listed closure; no retrospective intraday halt observation",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "asia/2026-12-09/close",
+      "target_at": "2026-12-09T11:00:00Z",
+      "report": null,
+      "status": "missing; expired alert suppressed",
+      "calendar": "NSE selected holiday rows unavailable",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "evening/2026-12-09/brief",
+      "target_at": "2026-12-09T11:00:00Z",
+      "status": "missing; no back-send",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "us/2026-12-09/open",
+      "target_at": "2026-12-09T13:30:00Z",
+      "report": null,
+      "status": "missing; expired alert suppressed",
+      "calendar": "Official holiday/calendar review; no listed closure; no retrospective intraday halt observation",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "europe/2026-12-09/close",
+      "target_at": "2026-12-09T17:30:00Z",
+      "report": null,
+      "status": "missing; expired alert suppressed",
+      "calendar": "Official holiday/calendar review; no listed closure; no retrospective intraday halt observation",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "us/2026-12-09/close",
+      "target_at": "2026-12-09T22:00:00Z",
+      "report": null,
+      "status": "missing; expired alert suppressed",
+      "calendar": "Official holiday/calendar review; no listed closure; no retrospective intraday halt observation",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "asia/2026-12-10/open",
+      "target_at": "2026-12-09T23:00:00Z",
+      "report": null,
+      "status": "missing; expired alert suppressed",
+      "calendar": "Official holiday/calendar review; no listed closure; no retrospective intraday halt observation",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "singapore/2026-12-10/open",
+      "target_at": "2026-12-10T00:00:00Z",
+      "report": null,
+      "status": "missing; expired alert suppressed",
+      "calendar": "Official holiday/calendar review; no listed closure; no retrospective intraday halt observation",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "canonical/issues/2026/12/10/",
+      "target_at": "2026-12-10T00:00:00Z",
+      "status": "current delayed canonical release",
+      "observations": "No earlier observation invented"
+    },
+    {
+      "key": "europe/2026-12-10/open",
+      "target_at": "2026-12-10T07:00:00Z",
+      "report": null,
+      "status": "missing; expired alert suppressed",
+      "calendar": "Official holiday/calendar review; no listed closure; no retrospective intraday halt observation",
+      "observations": "No earlier observation invented"
+    }
+  ],
+  "unfinished_exact_keys": [
+    "singapore/2026-12-10/open: expired; web opening observation missing",
+    "evening/2026-12-10/brief",
+    "asia/2026-12-10/close",
+    "us/2026-12-10/open",
+    "europe/2026-12-10/close",
+    "us/2026-12-10/close"
+  ],
+  "military_missed": "2026-12-09 scheduled review not observed; current strategic report not backdated",
+  "promotions_qualified": [
+    "ocbc-365-nxt-cash300-q42026",
+    "ocbc-infinity-welcome-q42026",
+    "citi-cashback-plus-welcome-mar2027",
+    "uob-evol"
+  ],
+  "promotions_other_records": "Seven keep prior freshness/dependencies; denied routes not retried",
+  "heatmap": {
+    "status": "Not due in Singapore window; audit unchanged",
+    "prior_checks": 15,
+    "completed_session_dates": 8,
+    "reproducible_observations": 0,
+    "unobserved": [
+      "us/2026-12-08/open",
+      "us/2026-12-08/close",
+      "us/2026-12-09/open",
+      "us/2026-12-09/close"
+    ],
+    "evaluation_progress": "Do not count missing windows as completed observations"
+  },
+  "weekly_awards": {
+    "key": "US-AWARDS-WEEK-END-2026-12-04:qualification-inputs",
+    "status": "gap retained; no unchanged award replay or invented lead"
+  },
+  "private_owner": "Current holdings/risk constraints unavailable; no private portfolio/actions or debate in public files",
+  "recurrence": {
+    "is_enabled": true,
+    "schedule_unchanged": true,
+    "sole_master": true
+  },
+  "validation": {
+    "tests": "53/53 PASS",
+    "build": "85 editions,279 reports",
+    "links": "400 pages PASS",
+    "history": "275 prior articles and 84 prior editions preserved; four promotion histories only",
+    "dry_run": "existing heading and 4096 character guard PASS",
+    "context": "PASS",
+    "editorial": "PASS; disclosed gaps retained",
+    "git_diff": "PASS",
+    "session_selector": [
+      "singapore/2026-12-10/close"
+    ],
+    "completed_at": "2026-12-10T10:17:57.414Z"
+  },
+  "next_action": "Validate exact batch; reread/deduplicate main; checked atomic connector tree/commit/expected-head update; verify native Pages, live markers and actual Telegram acceptance for current daily and SG close. Future 19:00 products remain distinct, not pre-published. No expired sends.",
+  "factual_privacy_review": {
+    "reviewed_at": "2026-12-10T10:17:39Z",
+    "outcome": "PASS with explicitly retained data/access/coverage gaps",
+    "checks": [
+      "Original issuer period, USD scale and GAAP/non-GAAP distinction; no guidance as realized revenue.",
+      "NVIDIA control conclusions distinguished from financial statement reliance; commitments/contingent guarantees not added or called realized losses.",
+      "Fed issued decision versus future CPI/real earnings, independent GMT/EST clocks.",
+      "No final Singapore cash prices inferred from earlier intraday articles or conflicting snippets.",
+      "Authority cyber products distinct; no named victim, exploit instructions or quantified loss inferred.",
+      "Provisional political agreement distinguished from law, funding and contract revenue; strategic public scope only.",
+      "Exact four REDL legal CIK indexes; 13F lag and archive comparison limits.",
+      "Four product/terms reviews only; financial fields unchanged and denied routes untouched.",
+      "No private holdings, personal eligibility, unpublished debate, credentials, chat destination or tactical information.",
+      "Missing windows are unobserved, expired alerts suppressed, UNKNOWN pending retained; no invented heatmap observations."
+    ]
+  },
+  "live_expectations": [
+    {
+      "path": "issues/2026/12/10/",
+      "sha256": "655d487710dc2093a6d6cb2043a9eef87c563e5b19407bf2197f0df31d2c19c1",
+      "marker": "<meta name=\"dedl-delivery-key\" content=\"85:2026-12-10:2026-12-10-v1\">"
+    },
+    {
+      "path": "reports/2026-12-10-ai-results-and-financing-review/",
+      "sha256": "c02f5ed2eb17434618d229df1fc62c29bccde08e6f5196c8435ef8415a91368d",
+      "marker": "<meta name=\"dedl-session-report\" content=\"6bf65d3c2ec68876a0ff624710e60e988342de1d3f2dd8247d347a877469c31e\">"
+    },
+    {
+      "path": "reports/2026-12-10-cyber-remediation-and-operating-risk/",
+      "sha256": "21ab21b273dddce546cda58c93755e7c0198afd76a34006d48eb079914553fca",
+      "marker": "<meta name=\"dedl-session-report\" content=\"3525aee94ae75def56d750402963da0c4bb22b98c1808d83b249ceda15fdb55e\">"
+    },
+    {
+      "path": "reports/2026-12-10-european-mobility-provisional-agreement/",
+      "sha256": "5c29f3bacada627b7865a2a95bfdcc01ad997f4423a5cafad4d8d19c9cccdb55",
+      "marker": "<meta name=\"dedl-session-report\" content=\"52fc6b2b336547e8c8af52f784627230d1675cfdf6f7d99fb92d5375e0733a82\">"
+    },
+    {
+      "path": "reports/2026-12-10-singapore-close/",
+      "sha256": "9f4a98950611477c97e952bc612836175e3f06819117ed2803d04385e6ede8f0",
+      "marker": "<meta name=\"dedl-session-report\" content=\"3a10ef09e53c3698da4b5a671311b766effbc7a9b017f752e2679f0aeefc8376\">"
+    }
+  ]
+}

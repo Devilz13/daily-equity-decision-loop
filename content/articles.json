@@ -95610,5 +95610,785 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-10-ai-results-and-financing-review",
+    "title": "AI: reported growth, financing exposure and reporting controls",
+    "summary": "New issuer evidence changes the research record. Demand, financing exposure and reporting reliability require separate tests; no core-screen pass or price attribution follows. Read the dated claims and falsifiers below.",
+    "channel": "markets",
+    "regions": [
+      "global",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "material-update",
+    "published_at": "2026-12-10T10:17:39Z",
+    "updated_at": "2026-12-10T10:17:39Z",
+    "cutoff_at": "2026-12-10T10:15:45Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "broadcom",
+        "title": "Fiscal Q4 2026 results and fiscal Q1 2027 outlook; issuer exhibit, not independent forecast",
+        "publisher": "Broadcom via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-10T10:08:54Z"
+      },
+      {
+        "id": "nvda-q",
+        "title": "Filed 9 December: quarterly period ended 25 October; controls and Note 10 reviewed",
+        "publisher": "NVIDIA via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "type": "primary",
+        "published_at": "2026-12-09T21:41:29Z",
+        "accessed_at": "2026-12-10T10:10:00Z"
+      },
+      {
+        "id": "nvda-k",
+        "title": "Filed 9 December, compensation decisions dated 7 December; no criminal finding inferred",
+        "publisher": "NVIDIA via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+        "type": "primary",
+        "published_at": "2026-12-09T21:39:34Z",
+        "accessed_at": "2026-12-10T10:10:00Z"
+      },
+      {
+        "id": "sec1045810",
+        "title": "Exact CIK 0001045810 recent-index comparison; no full archive or holdings-line review",
+        "publisher": "SEC EDGAR / NVIDIA CORP",
+        "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-10T10:08:54Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Broadcom’s 9 December release reports fiscal Q4 revenue US$35.442bn, GAAP diluted EPS US$3.22 and non-GAAP US$3.91. Management guides fiscal Q1 revenue approximately US$38.7bn; guidance is not achieved revenue.",
+        "kind": "fact",
+        "source_ids": [
+          "broadcom"
+        ]
+      },
+      {
+        "text": "NVIDIA’s 9 December 10-Q, period ended 25 October, reports material control weaknesses; management says no resulting financial-statement misstatement and remediation remains uncompleted. Note 10 separately discloses US$390bn supply/capacity commitments, US$32bn contingent neocloud service agreements and US$118bn maximum gross guarantees; these are different categories, not additive current cash losses or customer revenue. Prior control-effectiveness conclusions should no longer be relied upon; this is not a withdrawal of the historical financial statements.",
+        "kind": "fact",
+        "source_ids": [
+          "nvda-q"
+        ]
+      },
+      {
+        "text": "The separate 8-K concerns 7 December compensation decisions after CEO reinstatement; it is not a regulatory clearance.",
+        "kind": "fact",
+        "source_ids": [
+          "nvda-k"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Reported growth can coexist with financing and reliability risk.",
+        "transmission": "Singapore/Asia suppliers need customer acceptance and collection evidence before extrapolating orders.",
+        "confidence": "inference",
+        "alternatives": "Alternative explanations include product mix, timing and pre-funded capacity; a filing alone proves neither sustainable end demand nor fraud.",
+        "source_ids": [
+          "broadcom",
+          "nvda-q"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Cash-backed execution",
+        "outcome": "Completed customer projects support repeat demand.",
+        "trigger": "Independent acceptance, paid invoices and adequate financing.",
+        "invalidation": "Delayed projects, unpaid receivables or unsupported valuation.",
+        "horizon": "Next issuer disclosure and completed trading sessions",
+        "source_ids": [
+          "broadcom",
+          "nvda-q"
+        ]
+      },
+      {
+        "name": "Financing friction",
+        "outcome": "Operating and funding demands absorb more capital.",
+        "trigger": "Documented customer funding delays or guarantee calls.",
+        "invalidation": "Independent financing and utilization reduce contingent exposure.",
+        "horizon": "Next issuer disclosure and completed trading sessions",
+        "source_ids": [
+          "nvda-q"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Check subsequent issuer amendments, remediation testing and cash conversion.",
+        "due_at": "2026-12-11T22:00:00Z",
+        "confirms": "Auditable collection and tested controls.",
+        "contradicts": "Further corrections, funding delays or untested remediation.",
+        "source_ids": [
+          "nvda-q",
+          "broadcom"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-10T10:17:39Z"
+    },
+    "material_reason": null
+  },
+  {
+    "id": "2026-12-10-cyber-remediation-and-operating-risk",
+    "title": "Cybersecurity: distinct Microsoft exposures, remediation and business continuity",
+    "summary": "Singapore and UK authorities describe different exploited Microsoft vulnerabilities. The business question is verified exposure and safe restoration; neither alert establishes a breach or quantified loss at a particular Singapore issuer.",
+    "channel": "cybersecurity",
+    "regions": [
+      "global",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "cybersecurity"
+    ],
+    "format": "material-update",
+    "published_at": "2026-12-10T10:17:39Z",
+    "updated_at": "2026-12-10T10:17:39Z",
+    "cutoff_at": "2026-12-10T10:15:45Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "csa",
+        "title": "9 December Azure API Management and Exchange alert; product-specific mitigations",
+        "publisher": "Cyber Security Agency of Singapore",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-178/",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-10T10:08:54Z"
+      },
+      {
+        "id": "ncsc",
+        "title": "9 December warning: active exploitation affecting ASP.NET; distinct from CSA alert",
+        "publisher": "UK National Cyber Security Centre",
+        "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "intrusion",
+        "title": "Discovery checked; loading/navigation rather than usable incident records",
+        "publisher": "Cybersecurity Ventures",
+        "url": "https://cybersecurityventures.com/intrusion-daily-cyber-threat-alert/",
+        "type": "primary",
+        "published_at": "2026-12-10",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "st-cyber",
+        "title": "Headlines only used for discovery; protected article text not adopted",
+        "publisher": "The Straits Times",
+        "url": "https://www.straitstimes.com/tags/cyber-security",
+        "type": "secondary",
+        "published_at": "2026-12-10",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "CSA’s 9 December notice covers Azure API Management and Exchange: platform remediation is reported for the former; mitigation for the latter precedes a permanent update.",
+        "kind": "fact",
+        "source_ids": [
+          "csa"
+        ]
+      },
+      {
+        "text": "The UK NCSC’s 9 December warning separately confirms exploitation affecting .NET Framework ASP.NET and urges prompt defensive action. It is not the same vulnerability set as the CSA notice.",
+        "kind": "fact",
+        "source_ids": [
+          "ncsc"
+        ]
+      },
+      {
+        "text": "The daily discovery pages were checked. Intrusion Daily exposed no usable dated incident feed; headline discovery does not independently confirm a victim, attack method or loss.",
+        "kind": "fact",
+        "source_ids": [
+          "intrusion",
+          "st-cyber"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Dependency exposure can create interruption and remediation costs.",
+        "transmission": "Cloud APIs and business web applications connect suppliers, customers and payment processes.",
+        "confidence": "inference",
+        "alternatives": "Presence of affected software does not establish compromise; unaffected configurations or successful mitigation can contain impact.",
+        "source_ids": [
+          "csa",
+          "ncsc"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Contained exposure",
+        "outcome": "Operations continue with verified restoration.",
+        "trigger": "Affected estate reviewed and remediation independently tested.",
+        "invalidation": "New unauthorized activity or customer-impact evidence.",
+        "horizon": "Next 24–72 hours",
+        "source_ids": [
+          "csa",
+          "ncsc"
+        ]
+      },
+      {
+        "name": "Business interruption",
+        "outcome": "Recovery consumes operating resources.",
+        "trigger": "An identified operator confirms outage or incident costs.",
+        "invalidation": "No affected deployment or timely clean recovery.",
+        "horizon": "Next 24–72 hours",
+        "source_ids": [
+          "csa",
+          "ncsc"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Check vendor updates and operator restoration statements, without collecting sensitive incident data.",
+        "due_at": "2026-12-11T00:00:00Z",
+        "confirms": "Version-specific remediation and functioning services.",
+        "contradicts": "Continuing service loss or unverified recovery claims.",
+        "source_ids": [
+          "csa",
+          "ncsc"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-10T10:17:39Z"
+    },
+    "material_reason": null
+  },
+  {
+    "id": "2026-12-10-european-mobility-provisional-agreement",
+    "title": "Parliament and military policy: European mobility deal awaits adoption",
+    "summary": "A newly published Council account concerns provisional transport rules. This is strategic policy coverage, with no operational movements, route detail, Singapore award or completed legislative effect inferred.",
+    "channel": "parliament",
+    "regions": [
+      "global",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "parliament",
+      "regional-military"
+    ],
+    "format": "material-update",
+    "published_at": "2026-12-10T10:17:39Z",
+    "updated_at": "2026-12-10T10:17:39Z",
+    "cutoff_at": "2026-12-10T10:15:45Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "eu-mobility",
+        "title": "10 December provisional political agreement; displayed 04:20 without a timezone in the reviewed body",
+        "publisher": "Council of the European Union",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/",
+        "type": "primary",
+        "published_at": "2026-12-10",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "gov-parl",
+        "title": "Government parliamentary roundup last updated 5 November; not a current Order Paper",
+        "publisher": "Singapore Government",
+        "url": "https://www.gov.sg/parliament/",
+        "type": "primary",
+        "published_at": "2026-11-05",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "mindef",
+        "title": "Latest public list reviewed: latest entry remains 6 December; not proof of no unlisted event",
+        "publisher": "Singapore Ministry of Defence",
+        "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/",
+        "type": "primary",
+        "published_at": "2026-12-06",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "The Council’s 10 December release describes a provisional Council–Parliament agreement simplifying military transport procedures and dual-use infrastructure coordination. Endorsement and formal adoption remain required.",
+        "kind": "fact",
+        "source_ids": [
+          "eu-mobility"
+        ]
+      },
+      {
+        "text": "The Singapore government roundup remains dated 5 November in the reviewed page. It does not establish today’s proceedings; the previously inaccessible Parliament body remains a coverage gap.",
+        "kind": "fact",
+        "source_ids": [
+          "gov-parl"
+        ]
+      },
+      {
+        "text": "The MINDEF public release list still leads with a 6 December item. Today’s check cannot reconstruct the missed 9 December scheduled military review.",
+        "kind": "fact",
+        "source_ids": [
+          "mindef"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Harmonized procedures could reduce future administrative friction.",
+        "transmission": "Singapore logistics or industrial exposure is conditional on enacted rules, eligibility, funded contracts and actual execution.",
+        "confidence": "inference",
+        "alternatives": "National implementation, funding constraints and infrastructure delays can limit commercial effects; this is not evidence of a new conflict escalation.",
+        "source_ids": [
+          "eu-mobility"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Implemented reform",
+        "outcome": "Rules become usable after formal adoption.",
+        "trigger": "Published legal text, implementation dates and funding.",
+        "invalidation": "Adoption delay, narrowed scope or unfunded infrastructure.",
+        "horizon": "Next legislative and implementation updates",
+        "source_ids": [
+          "eu-mobility"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Verify adoption, legal scope and funding before any issuer conclusion.",
+        "due_at": "2026-12-14T08:00:00Z",
+        "confirms": "Enacted text and explicit implementation evidence.",
+        "contradicts": "Only political language or unsupported commercial extrapolation.",
+        "source_ids": [
+          "eu-mobility"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-10T10:17:39Z"
+    },
+    "material_reason": null
+  },
+  {
+    "id": "2026-12-10-singapore-close",
+    "title": "Singapore post-close: policy reset with closing-price gaps",
+    "summary": "SGX normal Trade at Close ended 17:16 SGT; target 18:16, expiry 19:16. This review uses current policy/issuer evidence but has no verified final STI, breadth or full sector-price panel. Earlier intraday news is not relabelled as the close. All eleven sectors and five independent research lanes remain DATA INCOMPLETE. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-10T10:17:39Z",
+    "updated_at": "2026-12-10T10:17:39Z",
+    "cutoff_at": "2026-12-10T10:15:45Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgx-rule",
+        "title": "Normal SGX cash phases and Trade at Close; exception schedules separate",
+        "publisher": "Singapore Exchange",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+        "type": "primary",
+        "published_at": "2019-06-03",
+        "accessed_at": "2026-12-10T10:10:23Z"
+      },
+      {
+        "id": "sgx-calendar",
+        "title": "Official indexed half-day dates: 16 February, 24 and 31 December 2026; live HTML is a compatibility shell",
+        "publisher": "Singapore Exchange",
+        "url": "https://www.sgx.com/securities/trading",
+        "type": "primary",
+        "published_at": "2026-12-10",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "mom",
+        "title": "Gazetted 2026 Singapore holidays; 10 December not listed",
+        "publisher": "Singapore Ministry of Manpower",
+        "url": "https://www.mom.gov.sg/newsroom/press-releases/2025/0616-public-holidays-for-2026",
+        "type": "primary",
+        "published_at": "2025-06-16",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "fed",
+        "title": "9 December FOMC statement; released 14:00 EST",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2",
+        "type": "primary",
+        "published_at": "2026-12-09T19:00:00Z",
+        "accessed_at": "2026-12-10T10:08:54Z"
+      },
+      {
+        "id": "bls",
+        "title": "December release calendar, updated 7 December; all clocks Eastern",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "sg-news",
+        "title": "10 December article updated 17:18 SGT; its quoted Singapore prices are opening or pre-13:00 observations",
+        "publisher": "The Business Times",
+        "url": "https://www.businesstimes.com.sg/companies-markets/analysts-favour-short-term-bonds-high-growth-markets-after-feds-quarter-point-hike",
+        "type": "secondary",
+        "published_at": "2026-12-10T09:18:00Z",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "ecb",
+        "title": "9 December EUR reference fixes; not current dealing rates",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-10T10:08:54Z"
+      },
+      {
+        "id": "broadcom",
+        "title": "Fiscal Q4 2026 results and fiscal Q1 2027 outlook; issuer exhibit, not independent forecast",
+        "publisher": "Broadcom via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-10T10:08:54Z"
+      },
+      {
+        "id": "nvda-q",
+        "title": "Filed 9 December: quarterly period ended 25 October; controls and Note 10 reviewed",
+        "publisher": "NVIDIA via SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "type": "primary",
+        "published_at": "2026-12-09T21:41:29Z",
+        "accessed_at": "2026-12-10T10:10:00Z"
+      },
+      {
+        "id": "ncsc",
+        "title": "9 December warning: active exploitation affecting ASP.NET; distinct from CSA alert",
+        "publisher": "UK National Cyber Security Centre",
+        "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      },
+      {
+        "id": "eu-mobility",
+        "title": "10 December provisional political agreement; displayed 04:20 without a timezone in the reviewed body",
+        "publisher": "Council of the European Union",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/",
+        "type": "primary",
+        "published_at": "2026-12-10",
+        "accessed_at": "2026-12-10T10:10:41Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "SGX’s normal phases end Trade at Close at 17:16 SGT. The official indexed half-day list names 16 February, 24 and 31 December, not 10 December; MOM lists no holiday today. The live SGX landing page is a compatibility shell.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-rule",
+          "sgx-calendar",
+          "mom"
+        ]
+      },
+      {
+        "text": "The 9 December FOMC statement raises the target range 25 basis points to 4.00–4.25%. November US CPI and real earnings remain scheduled for 10 December 08:30 EST, or 21:30 SGT, after this cutoff.",
+        "kind": "fact",
+        "source_ids": [
+          "fed",
+          "bls"
+        ]
+      },
+      {
+        "text": "The local news article updated 17:18 SGT still describes opening and pre-13:00 prices. Those observations and conflicting search snippets cannot certify a final STI or a special closing clock.",
+        "kind": "fact",
+        "source_ids": [
+          "sg-news"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Policy and issuer news create competing valuation and operating channels.",
+        "transmission": "Funding costs, customer demand and actual supplier collections matter independently for Singapore.",
+        "confidence": "inference",
+        "alternatives": "Rate expectations may already be priced; index weights, company news and position adjustment can dominate. No unique cause of today’s local close is established.",
+        "source_ids": [
+          "fed",
+          "broadcom",
+          "sg-news"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Orderly repricing",
+        "outcome": "Comparable issuer cash supports valuations despite funding costs.",
+        "trigger": "Released data and verified orders match expectations.",
+        "invalidation": "Demand disappointment or refinancing stress.",
+        "horizon": "Tonight’s CPI release and next SGX cash session",
+        "source_ids": [
+          "fed",
+          "bls",
+          "broadcom"
+        ]
+      },
+      {
+        "name": "Evidence remains mixed",
+        "outcome": "Sector conclusions remain incomplete.",
+        "trigger": "Prices, turnover and issuer fundamentals disagree or are missing.",
+        "invalidation": "A synchronized complete panel with independent confirmation.",
+        "horizon": "Next verified closing review",
+        "source_ids": [
+          "sg-news",
+          "bls"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "November US CPI and real earnings; check released values, revisions and actual rates response.",
+        "due_at": "2026-12-10T13:30:00Z",
+        "confirms": "Comparable original data and broad confirmation.",
+        "contradicts": "Headline surprise without breadth or issuer-cash corroboration.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "Verify the next SGX session’s breadth, turnover and issuer-specific funding outcomes.",
+        "due_at": "2026-12-11T01:00:00Z",
+        "confirms": "Consistent final cash prices and comparable reporting.",
+        "contradicts": "Stale quotes, contradictory timestamps or unsupported attribution.",
+        "source_ids": [
+          "sgx-rule",
+          "fed"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-10T10:17:39Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-12-10",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX cash equities; Trade at Close anchor",
+          "status": "verified-session",
+          "source_ids": [
+            "sgx-rule",
+            "sgx-calendar",
+            "mom"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Mixed evidence; no verified final sentiment score.",
+        "indicators": "Earlier local intraday reporting is explicitly stale for the close. Final STI, breadth and turnover are unavailable in the checked permitted sources.",
+        "source_ids": [
+          "sg-news",
+          "sgx-rule"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "New issuer filings and results are reviewed in the linked AI report; no complete local closing panel.",
+          "implication": "Test supplier cash conversion and customer financing separately.",
+          "watchpoint": "Original deliveries, receipts and comparable valuation.",
+          "source_ids": [
+            "nvda-q",
+            "broadcom"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No verified current telecom or platform sector breadth, turnover or issuer update.",
+          "implication": "Cloud dependence creates a conditional operating channel.",
+          "watchpoint": "Confirmed operator impact and remediation evidence.",
+          "source_ids": [
+            "ncsc"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No synchronized consumer-sector closing or current spending panel.",
+          "implication": "Borrowing costs and demand may pull in different directions.",
+          "watchpoint": "Actual unit volumes, margins and customer credit.",
+          "source_ids": [
+            "fed"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No current staples price, volume or input-cost comparison.",
+          "implication": "Defensive labels do not establish pricing power.",
+          "watchpoint": "Comparable reported demand and cost pass-through.",
+          "source_ids": [
+            "bls"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No verified current oil, freight or Singapore energy closing basket.",
+          "implication": "Security and financing risks require distinct evidence.",
+          "watchpoint": "Dated operator disruption and realized costs.",
+          "source_ids": [
+            "fed"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Local reporting contains earlier intraday bank observations, not a verified final bank basket.",
+          "implication": "Higher rates can support income while stressing borrowers.",
+          "watchpoint": "Net interest income, funding mix and credit costs.",
+          "source_ids": [
+            "sg-news",
+            "fed"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No material new verified health-care issuer or sector-price panel.",
+          "implication": "Government award ceilings cannot be treated as revenue.",
+          "watchpoint": "Issuer-funded obligations and cash-backed backlog.",
+          "source_ids": [
+            "bls"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Provisional European transport-policy development is linked separately; no Singapore contract verified.",
+          "implication": "Commercial benefit depends on adoption, funding and award terms.",
+          "watchpoint": "Enacted text and identifiable funded orders.",
+          "source_ids": [
+            "eu-mobility"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No current materials price, volume, order or inventory panel.",
+          "implication": "Infrastructure plans are not commodity purchases.",
+          "watchpoint": "Original orders and inventory-adjusted cash margins.",
+          "source_ids": [
+            "broadcom"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "No complete trust-level closing, occupancy, tenant or refinancing review.",
+          "implication": "Funding sensitivity varies with debt maturity and hedges.",
+          "watchpoint": "Refinancing terms, rental receipts and distribution cover.",
+          "source_ids": [
+            "fed"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No verified new grid commissioning or utility return panel.",
+          "implication": "AI demand needs delivered power and funded connections.",
+          "watchpoint": "Permits, contracted capacity, timing and collected cash.",
+          "source_ids": [
+            "nvda-q"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Supplier orders and funding conditions may affect regional exporters.",
+          "trigger": "Verified customer acceptance and financed projects.",
+          "invalidation": "Plans without orders or poor collections.",
+          "source_ids": [
+            "broadcom",
+            "nvda-q"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Transport reform and funding costs may affect industrial expectations.",
+          "trigger": "Enacted rules, funded demand and comparable credit costs.",
+          "invalidation": "Provisional proposals without implementation.",
+          "source_ids": [
+            "eu-mobility",
+            "fed"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Tonight’s data may change policy expectations and equity discounting.",
+          "trigger": "Original CPI and real earnings plus actual market breadth.",
+          "invalidation": "Already-priced data or offsetting issuer news.",
+          "source_ids": [
+            "bls",
+            "fed"
+          ]
+        }
+      ]
+    }
   }
 ]
