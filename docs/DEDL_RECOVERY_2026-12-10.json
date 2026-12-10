@@ -6,7 +6,11 @@
     "number": 85,
     "path": "issues/2026/12/10/",
     "delivery_key": "85:2026-12-10:2026-12-10-v1",
-    "status": "prepared; validation and accepted commit/Pages/Telegram still required"
+    "status": "Exact Pages content/key verified; Telegram acceptance UNKNOWN",
+    "attempt_logged_at": "2026-12-10T10:19:17.3862355Z",
+    "message_id": null,
+    "accepted_at": null,
+    "recovery": "Do not resend or change delivery revision solely for recovery; do not rerun workflow. Preserve key and original attempt. Previously denied channel read is not retried or bypassed."
   },
   "session": {
     "report": "2026-12-10-singapore-close",
@@ -15,7 +19,12 @@
     "target_at": "2026-12-10T18:16:00+08:00",
     "expires_at": "2026-12-10T19:16:00+08:00",
     "calendar": "regular",
-    "status": "prepared; validation and exact live marker/acceptance still required"
+    "status": "Exact Pages content/marker verified; Telegram accepted with durable receipt",
+    "message_id": 194,
+    "accepted_at": "2026-12-10T10:19:35.1724908Z",
+    "durable_receipt_logged_at": "2026-12-10T10:19:36.7909450Z",
+    "accepted_tag_sha": "cba3524492943f2daeb4659d4b0a4323e447a513",
+    "receipt_target_sha": "987e52682bc7bc3878ad26f2b757a2fbf8509036"
   },
   "source_health": [
     {
@@ -580,7 +589,9 @@
       "key": "europe/2026-11-16/open",
       "workflow": 43816397480,
       "message_id": 70,
-      "accepted_tag": "reused original annotated receipt; no resend"
+      "accepted_tag": "reused original annotated receipt; no resend",
+      "job": 133129470051,
+      "accepted_at": "2026-11-16T07:00:01.8594701Z"
     }
   ],
   "unknown_retained": {
@@ -803,7 +814,7 @@
     ],
     "completed_at": "2026-12-10T10:17:57.414Z"
   },
-  "next_action": "Validate exact batch; reread/deduplicate main; checked atomic connector tree/commit/expected-head update; verify native Pages, live markers and actual Telegram acceptance for current daily and SG close. Future 19:00 products remain distinct, not pre-published. No expired sends.",
+  "next_action": "Keep sole master enabled and schedule unchanged. At the next existing wake, process 19:00 evening and Asia close using actual current sources and calendar guards; preserve all expired gaps. Reuse SG194. Do not resend Issue085, rerun its workflow, alter its key, clear any pending reservation, or retry denied channel access. Carry daily acceptance UNKNOWN until positive existing receipt evidence changes it. This documentation-only record leaves issue, reports, revision and request file unchanged and must select no Telegram sends.",
   "factual_privacy_review": {
     "reviewed_at": "2026-12-10T10:17:39Z",
     "outcome": "PASS with explicitly retained data/access/coverage gaps",
@@ -829,22 +840,94 @@
     {
       "path": "reports/2026-12-10-ai-results-and-financing-review/",
       "sha256": "c02f5ed2eb17434618d229df1fc62c29bccde08e6f5196c8435ef8415a91368d",
-      "marker": "<meta name=\"dedl-session-report\" content=\"6bf65d3c2ec68876a0ff624710e60e988342de1d3f2dd8247d347a877469c31e\">"
+      "marker": null,
+      "marker_note": "Not a delivery-eligible session report; only its complete content hash is applicable. Earlier generic marker expectation was an audit-only error."
     },
     {
       "path": "reports/2026-12-10-cyber-remediation-and-operating-risk/",
       "sha256": "21ab21b273dddce546cda58c93755e7c0198afd76a34006d48eb079914553fca",
-      "marker": "<meta name=\"dedl-session-report\" content=\"3525aee94ae75def56d750402963da0c4bb22b98c1808d83b249ceda15fdb55e\">"
+      "marker": null,
+      "marker_note": "Not a delivery-eligible session report; only its complete content hash is applicable. Earlier generic marker expectation was an audit-only error."
     },
     {
       "path": "reports/2026-12-10-european-mobility-provisional-agreement/",
       "sha256": "5c29f3bacada627b7865a2a95bfdcc01ad997f4423a5cafad4d8d19c9cccdb55",
-      "marker": "<meta name=\"dedl-session-report\" content=\"52fc6b2b336547e8c8af52f784627230d1675cfdf6f7d99fb92d5375e0733a82\">"
+      "marker": null,
+      "marker_note": "Not a delivery-eligible session report; only its complete content hash is applicable. Earlier generic marker expectation was an audit-only error."
     },
     {
       "path": "reports/2026-12-10-singapore-close/",
       "sha256": "9f4a98950611477c97e952bc612836175e3f06819117ed2803d04385e6ede8f0",
       "marker": "<meta name=\"dedl-session-report\" content=\"3a10ef09e53c3698da4b5a671311b766effbc7a9b017f752e2679f0aeefc8376\">"
     }
-  ]
+  ],
+  "release_sha": "987e52682bc7bc3878ad26f2b757a2fbf8509036",
+  "release_tree": "ac09e2414d085cb381b3cb734c9989d5ff57abfb",
+  "release_workflow": {
+    "run_id": 48523667567,
+    "overall": "failure at daily Telegram response parsing/transport; not a Pages deployment failure",
+    "deploy_job": 149072662566,
+    "pages_deploy_step": "success; completed 2026-12-10T10:19:16Z",
+    "daily_step": "failure; acceptance UNKNOWN",
+    "session_job": 149073000075,
+    "session_step": "success"
+  },
+  "live_verified": [
+    {
+      "path": "issues/2026/12/10/",
+      "checked_at": "2026-12-10T10:20:12Z",
+      "status": 200,
+      "sha256": "655d487710dc2093a6d6cb2043a9eef87c563e5b19407bf2197f0df31d2c19c1",
+      "hash_match": true,
+      "marker_match": true
+    },
+    {
+      "path": "reports/2026-12-10-ai-results-and-financing-review/",
+      "checked_at": "2026-12-10T10:20:12Z",
+      "status": 200,
+      "sha256": "c02f5ed2eb17434618d229df1fc62c29bccde08e6f5196c8435ef8415a91368d",
+      "hash_match": true,
+      "marker_match": null,
+      "marker_status": "not applicable: material update, no delivery key"
+    },
+    {
+      "path": "reports/2026-12-10-cyber-remediation-and-operating-risk/",
+      "checked_at": "2026-12-10T10:20:12Z",
+      "status": 200,
+      "sha256": "21ab21b273dddce546cda58c93755e7c0198afd76a34006d48eb079914553fca",
+      "hash_match": true,
+      "marker_match": null,
+      "marker_status": "not applicable: material update, no delivery key"
+    },
+    {
+      "path": "reports/2026-12-10-european-mobility-provisional-agreement/",
+      "checked_at": "2026-12-10T10:20:12Z",
+      "status": 200,
+      "sha256": "5c29f3bacada627b7865a2a95bfdcc01ad997f4423a5cafad4d8d19c9cccdb55",
+      "hash_match": true,
+      "marker_match": null,
+      "marker_status": "not applicable: material update, no delivery key"
+    },
+    {
+      "path": "reports/2026-12-10-singapore-close/",
+      "checked_at": "2026-12-10T10:20:12Z",
+      "status": 200,
+      "sha256": "9f4a98950611477c97e952bc612836175e3f06819117ed2803d04385e6ede8f0",
+      "hash_match": true,
+      "marker_match": true
+    }
+  ],
+  "first_two_outputs_after_repair": [
+    {
+      "product": "current canonical daily",
+      "web": "verified",
+      "telegram": "UNKNOWN; no message ID or acceptance time known"
+    },
+    {
+      "product": "Singapore close",
+      "web": "verified",
+      "telegram": "accepted 194"
+    }
+  ],
+  "outcome_recorded_at": "2026-12-10T10:21:31Z"
 }
