@@ -15,7 +15,8 @@
     "observed_at": "2026-12-10T17:09:31Z",
     "result": "UNKNOWN/no reason",
     "changed_at_this_checkpoint": false,
-    "action": "no retry; retain validated draft"
+    "action": "resolved for main publication; preserve all no-retry guards for uncertain Telegram acceptance",
+    "resolved": "Owner explicitly requested immediate repair; one same-connector expected-head non-force recovery succeeded 2026-12-13 around 01:10 UTC. No permissions, credentials, schedule or alternate route changed."
   },
   "prior_unreleased": {
     "2026-12-12_daily": "orphan draft only; no live issue or accepted Telegram receipt",
@@ -66,12 +67,26 @@
     "usaspending": "completed-week qualification still incomplete; no negative screen"
   },
   "publication": {
-    "commit": null,
-    "pages": null,
-    "live_marker": null,
+    "commit": "b7d6884b59f8a51f12cd2a014ae522a2061d767e",
+    "tree": "40ae0f98502caf80b43f35bebf674f13e314dc67",
+    "workflow_run": 49049659175,
+    "deploy_job": 150875393318,
+    "pages": "successful deployment; independent HTTP 200 exact built hash and key verified",
+    "live_sha256": "e4125624dad852a52c6748a10f5f713415066352f6dedcd0342daa38e84d7275",
+    "daily_delivery_key": "86:2026-12-13:2026-12-13-v1",
+    "telegram_status": "UNKNOWN",
+    "telegram_error_at": "2026-12-13T01:11:10.0503450Z",
     "telegram_acceptance_id": null,
-    "telegram_accepted_at": null
+    "telegram_accepted_at": null,
+    "session_job": 150875583248,
+    "session_result": "No eligible new market session reports; no Telegram message sent."
   },
   "privacy": "No holdings, private owner debate/ranking, credentials, tactical detail, protected heatmap/feed or copied assets in public issue.",
-  "next_action": "After validation, retain checked draft; at next existing wake re-read main and deduplicate. Release only if existing expected-head authorization blocker changes; then Pages and exact Telegram receipt reconciliation. No expired backsend."
+  "next_action": "Reuse accepted Sunday web publication and exact issue key. Do not retry uncertain daily Telegram, revise delivery key or rerun workflow. Reconcile original response/channel only through permitted access. Existing master remains enabled/active and schedule unchanged. Continue next normally due product.",
+  "recurrence": {
+    "enabled": true,
+    "status": "active",
+    "next_run": "2026-12-13T14:00:00+08:00",
+    "modified": false
+  }
 }
