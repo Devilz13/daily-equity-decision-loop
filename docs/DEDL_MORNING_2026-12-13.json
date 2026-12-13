@@ -1,0 +1,77 @@
+{
+  "checkpoint": "2026-12-13 08:00 SGT full Sunday daily and seven-day outlook",
+  "cutoff_at": "2026-12-13T00:01:25Z",
+  "expected_main": "d7c5c1d138c3b73568f51ae94721ab9bc8b999cb",
+  "canonical_issue": "issues/2026/12/13/",
+  "daily_delivery_key": "86:2026-12-13:2026-12-13-v1",
+  "issue_status": "delayed full Sunday edition, draft pending release",
+  "indexed_precheck": {
+    "latest": "2026-12-10",
+    "issue_count": 85,
+    "sunday_missing": true
+  },
+  "release_guard": {
+    "step": "non-force expected-head update_ref(main)",
+    "observed_at": "2026-12-10T17:09:31Z",
+    "result": "UNKNOWN/no reason",
+    "changed_at_this_checkpoint": false,
+    "action": "no retry; retain validated draft"
+  },
+  "prior_unreleased": {
+    "2026-12-12_daily": "orphan draft only; no live issue or accepted Telegram receipt",
+    "2026-12-12_evening": "expired key evening/2026-12-12/brief; no backsend",
+    "2026-12-10_us_open": "Telegram acceptance UNKNOWN; no retry"
+  },
+  "new_reports": [],
+  "sunday_calendar": {
+    "window": "2026-12-13 through 2026-12-19",
+    "sources": [
+      "https://www.sgx.com/securities/trading",
+      "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html",
+      "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+      "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+      "https://www.nyse.com/trade/hours-calendars"
+    ],
+    "result": "13 and 19 Dec weekend cash closures; 14–18 Dec regular weekday cash at five anchor venues; no scheduled holiday/half-day found; unscheduled halt possible",
+    "independent_dst": "London GMT; New York EST"
+  },
+  "changed_evidence": [
+    {
+      "source": "https://www.straitstimes.com/tech/singapore-cyber-defenders-cancel-year-end-leave-work-longer-as-ai-fueled-attacks-surge",
+      "published": "2026-12-13 05:00 SGT",
+      "updated": "2026-12-13 06:32 SGT",
+      "accessed": "2026-12-13 08:01:25 SGT",
+      "finding": "Company-attributed responder workload and inquiries; not audited incident counts or proof of AI causality"
+    },
+    {
+      "source": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/statement-on-recent-cybersecurity-incident-in-aviation-sector/",
+      "published": "2026-12-10",
+      "finding": "Dated assurance: critical systems unaffected and flights normal at statement time; no affected-person count adopted"
+    },
+    {
+      "source": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html?date=2026-11-16",
+      "as_of": "2026-12-11",
+      "finding": "EUR/SGD 1.4024 reference only; no Sunday dealing quote"
+    }
+  ],
+  "coverage": {
+    "five_market_lanes": "DATA INCOMPLETE",
+    "global_sectors": 11,
+    "redl": "four exact CIK baseline filings dated 2026-11-16/period 2026-09-30; no current complete index comparison or holdings archive work",
+    "promotions": "paired checks due after cutoff or overdue; no freshness advanced",
+    "military_conflict": "no newly verified material item at cutoff",
+    "parliament": "no Sunday scheduled review",
+    "nvidia": "no new primary bottleneck evidence",
+    "portfolio": "no confirmed current private holdings; no trade labels",
+    "usaspending": "completed-week qualification still incomplete; no negative screen"
+  },
+  "publication": {
+    "commit": null,
+    "pages": null,
+    "live_marker": null,
+    "telegram_acceptance_id": null,
+    "telegram_accepted_at": null
+  },
+  "privacy": "No holdings, private owner debate/ranking, credentials, tactical detail, protected heatmap/feed or copied assets in public issue.",
+  "next_action": "After validation, retain checked draft; at next existing wake re-read main and deduplicate. Release only if existing expected-head authorization blocker changes; then Pages and exact Telegram receipt reconciliation. No expired backsend."
+}
