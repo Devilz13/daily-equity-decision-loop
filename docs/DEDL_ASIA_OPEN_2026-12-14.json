@@ -26,12 +26,28 @@
     "gap": null
   },
   "publication": {
-    "commit": null,
-    "pages": null,
-    "telegram_acceptance": null,
-    "report_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-asia-open/"
+    "commit": "cec923efb1afa72bd5b824a0f37bea87564b74f7",
+    "tree": "d1ff5806b033890661d45cbb82a64bdf7510ea30",
+    "workflow_run": 49176440308,
+    "deploy_job": 151278941115,
+    "pages_status": "success",
+    "pages_completed_at": "2026-12-13T23:05:42Z",
+    "report_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-asia-open/",
+    "live_checked_at": "2026-12-13T23:05:59.910977Z",
+    "live_http": 200,
+    "live_sha256": "fe0a7b25652070bef0d273b52e71a17d7ae2ec1889fdcc511e83be8a4c9b6fa6",
+    "exact_marker_verified": true,
+    "session_job": 151279250831,
+    "telegram_acceptance": {
+      "key": "asia/2026-12-14/open",
+      "message_id": 199,
+      "accepted_at": "2026-12-13T23:05:56.1364628Z",
+      "durable_at": "2026-12-13T23:05:57.3534702Z",
+      "tag": "19852d191b155ad612e04131619e57092711e348"
+    },
+    "daily_route": "Issue and delivery revision unchanged; no Telegram message sent."
   },
-  "next_action": "Verify officialTokyo calendar and clock, compile sourced dueAsiaopen; validate coherent batch, rereadmain/deduplicate and guardedconnectorrelease beforecash. Verify exactPageshash/marker and originalsessionreceipt. Keeprecurrenceunchanged.",
+  "next_action": "Reuse acceptedAsia199/evening198; no resend or revision. At08:00SGT prepare full14Dec canonical daily with fresh actualTankan data after07:50 and full due desk checks, reusing this source packet without advancing unchanged access clocks. Preserve priorUNKNOWN receipts, no routine sign-off or new scheduler. Recurrence/schedule unchanged.",
   "calendar": {
     "anchor": "Tokyo Stock Exchange / JPX",
     "session_date": "2026-12-14",
@@ -84,5 +100,11 @@
     "message_chars": 582
   },
   "expected_session_marker": "00c19466369bc55e4e374adc31e71dae91c0decbc3ef58e2f8fe16c4e75ac05f",
-  "expected_live_sha256": "fe0a7b25652070bef0d273b52e71a17d7ae2ec1889fdcc511e83be8a4c9b6fa6"
+  "expected_live_sha256": "fe0a7b25652070bef0d273b52e71a17d7ae2ec1889fdcc511e83be8a4c9b6fa6",
+  "recovery_followup": {
+    "status": "two_due_outputs_verified",
+    "first": "13Dec evening live+accepted198",
+    "second": "14Dec Asiaopen live+accepted199",
+    "scope": "Restored branch publication and separate guarded session delivery verified; does not resolve prior daily/US UNKNOWN receipts."
+  }
 }
