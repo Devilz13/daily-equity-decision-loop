@@ -29,16 +29,34 @@
   "intervening_audit": "No due open cash windows since morning repair through this Sunday cutoff. Prior 10/11 Dec gaps and 12 Dec orphan drafts remain incomplete; no backsend or invented observations.",
   "prior_receipts": "Issue064 69, London70 and subsequent accepted keys reused; daily086 and earlier UNKNOWN states retained, no retries.",
   "publication": {
-    "commit": null,
-    "pages": null,
-    "telegram_acceptance": null
+    "commit": "972afe22977c53ed27fb63f7ff79590f694861ba",
+    "tree": "7d5fd30442860a3cd71530a4af4866543db920f9",
+    "workflow_run": 49102744543,
+    "deploy_job": 151044359743,
+    "pages_status": "success",
+    "pages_completed_at": "2026-12-13T11:16:02Z",
+    "live_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-13-evening-global-watch/",
+    "live_checked_at": "2026-12-13T11:16:28.615654Z",
+    "live_http": 200,
+    "live_sha256": "388bbfc63c579dfa00e3be22ec18dc58c45272e4f2fb5821c7e2901d5c0b80d1",
+    "exact_marker_verified": true,
+    "session_job": 151044471341,
+    "telegram_acceptance": {
+      "key": "evening/2026-12-13/brief",
+      "message_id": 198,
+      "accepted_at": "2026-12-13T11:16:16.3880765Z",
+      "durable_at": "2026-12-13T11:16:17.5564134Z",
+      "tag": "616bfaccefaa6642af777603ffb0d39b4e91250f",
+      "tagger_at": "2026-12-13T11:16:16Z"
+    },
+    "daily_route": "Issue and delivery revision unchanged; no Telegram message sent."
   },
   "routing": {
     "research": "gpt-6-luna",
     "compilation": "gpt-6.1-sol",
     "gap": null
   },
-  "next_action": "Finish due reviewed evening, validate against exact base, reread main and atomic connector publication; verify Pages/live marker and original Telegram acceptance or accurate failure.",
+  "next_action": "Reuse accepted evening198 and exact live report. Morning086 TelegramUNKNOWN remains untouched. No resend/rerun/revision/request change. At next normal wake perform due calendar/receipt check; next eligible weekday session14DecJPXpre-open and subsequent full daily require actual live/receipt follow-up. Sole recurrence unchanged.",
   "research_audit": {
     "news_review_completed_at": "2026-12-13T11:04:10Z",
     "calendar_redl_review_completed_at": "2026-12-13T11:04:30Z",
@@ -69,7 +87,7 @@
   },
   "owner_only": "Morning evidence not replayed; confirmed current holdings absent; no action labels, private rankings, debate or transaction data in public batch. Completed-week USAspending qualification remains incomplete for next daily branch.",
   "heatmap": "Not due: no US pre/post research window on Sunday; no observation, ratio, retrospective row or extra message invented.",
-  "recovery_verification": "This evening is first due live product after restored branch publication. Verify this output/receipt now; next qualifying open-session/daily product at existing wake remains second follow-up. Configuration alone not proof.",
+  "recovery_verification": "First due output after restored branch publication is verified live and Telegram accepted198. Second future due output must still be verified at its original window.",
   "validation_base": {
     "expected_remote_sha": "385fc85c64f75e5367ce20a6160e9a399fbecaca",
     "exact_remote_tree": "87e600dc38f03dea024d684cbeaafb2f08d15281",
