@@ -1,0 +1,104 @@
+{
+  "checkpoint": "2026-12-13 19:00 SGT evening global watch",
+  "expected_main": "385fc85c64f75e5367ce20a6160e9a399fbecaca",
+  "base_tree": "87e600dc38f03dea024d684cbeaafb2f08d15281",
+  "report_id": "2026-12-13-evening-global-watch",
+  "delivery_key": "evening/2026-12-13/brief",
+  "target_at": "2026-12-13T11:00:00Z",
+  "deadline_at": "2026-12-13T12:00:00Z",
+  "precheck": {
+    "existing_exact_report": false,
+    "existing_key_refs": []
+  },
+  "canonical": {
+    "commit": "b7d6884b59f8a51f12cd2a014ae522a2061d767e",
+    "tree": "40ae0f98502caf80b43f35bebf674f13e314dc67",
+    "workflow_run": 49049659175,
+    "deploy_job": 150875393318,
+    "pages": "successful deployment; independent HTTP 200 exact built hash and key verified",
+    "live_sha256": "e4125624dad852a52c6748a10f5f713415066352f6dedcd0342daa38e84d7275",
+    "daily_delivery_key": "86:2026-12-13:2026-12-13-v1",
+    "telegram_status": "UNKNOWN",
+    "telegram_error_at": "2026-12-13T01:11:10.0503450Z",
+    "telegram_acceptance_id": null,
+    "telegram_accepted_at": null,
+    "session_job": 150875583248,
+    "session_result": "No eligible new market session reports; no Telegram message sent."
+  },
+  "calendar": "Reuse morning official Sunday closure review; no cash session alerts on 13 Dec. Evening editorial remains due. London GMT/New York EST independent.",
+  "intervening_audit": "No due open cash windows since morning repair through this Sunday cutoff. Prior 10/11 Dec gaps and 12 Dec orphan drafts remain incomplete; no backsend or invented observations.",
+  "prior_receipts": "Issue064 69, London70 and subsequent accepted keys reused; daily086 and earlier UNKNOWN states retained, no retries.",
+  "publication": {
+    "commit": null,
+    "pages": null,
+    "telegram_acceptance": null
+  },
+  "routing": {
+    "research": "gpt-6-luna",
+    "compilation": "gpt-6.1-sol",
+    "gap": null
+  },
+  "next_action": "Finish due reviewed evening, validate against exact base, reread main and atomic connector publication; verify Pages/live marker and original Telegram acceptance or accurate failure.",
+  "research_audit": {
+    "news_review_completed_at": "2026-12-13T11:04:10Z",
+    "calendar_redl_review_completed_at": "2026-12-13T11:04:30Z",
+    "targeted_corrections": [
+      "AP G20 dinner story and later Trump-Xi/NVIDIA article publication clocks were initially merged; require exact URL/title mapping before release.",
+      "Serbia Reuters13Dec toll update refers to12Dec incident. Earlier official1772 sought hospital care is not an identical verified injury total. Cause and broader supply effects remain unknown.",
+      "Himalaya displayed16:14:27 is SEC EST acceptance, equivalent21:14:27UTC16Nov; TCI directory09:41:35 unzoned metadata is not acceptance. Prior acceptance baseline not overwritten.",
+      "Later13DecAP article did not independently confirm a new policy outcome; earlier dinners schedule predates morning. Unverified legal/intelligence allegations omitted without a fresh primary document."
+    ],
+    "redl_scope": "Exact4 CIK baselines; Himalaya filing-detail and TCI accession-directory checks limited, Altimeter/Valley current comparison access gaps. No denied endpoint retry, full archive review or no-trading inference.",
+    "calendar_delta": "Add14DecNovCentralBankSurvey;15DecMASforecaster vs homepageNLT16Dec discrepancy retained;18Dec2025services-trade estimates confirmed.",
+    "source_rights": "Permitted public pages only; no paywall/account bypass, undocumented endpoint, protected asset or raw feed redistribution.",
+    "sector_scope": "Sunday cash closed; no invented new sector returns, breadth, volume or instrument signal.",
+    "primary_crosschecks": [
+      {
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe/",
+        "event_date": "2026-12-14",
+        "published_date": "2026-12-12",
+        "finding": "Official Doral summit context only; no exact dinner/deal outcome certified."
+      },
+      {
+        "url": "https://www.srbija.gov.rs/vest/en/291774/11-people-killed-in-explosion-in-baric.php",
+        "event_date": "2026-12-12",
+        "published_date": "2026-12-12",
+        "finding": "Earlier official11dead1772soughtmedicalassistance, distinct from laterReuters13dead and injurycharacterization."
+      }
+    ]
+  },
+  "owner_only": "Morning evidence not replayed; confirmed current holdings absent; no action labels, private rankings, debate or transaction data in public batch. Completed-week USAspending qualification remains incomplete for next daily branch.",
+  "heatmap": "Not due: no US pre/post research window on Sunday; no observation, ratio, retrospective row or extra message invented.",
+  "recovery_verification": "This evening is first due live product after restored branch publication. Verify this output/receipt now; next qualifying open-session/daily product at existing wake remains second follow-up. Configuration alone not proof.",
+  "validation_base": {
+    "expected_remote_sha": "385fc85c64f75e5367ce20a6160e9a399fbecaca",
+    "exact_remote_tree": "87e600dc38f03dea024d684cbeaafb2f08d15281",
+    "fresh_local_snapshot": "1ad0e6db7c45016b3c968e422be78c3206706a00",
+    "local_snapshot_tree_matches_remote": true
+  },
+  "cutoff_at": "2026-12-13T11:12:47Z",
+  "reviewed_at": "2026-12-13T11:14:04Z",
+  "article_prepared_at": "2026-12-13T11:14:04Z",
+  "factual_privacy_review": {
+    "completed": true,
+    "at": "2026-12-13T11:14:04Z",
+    "findings": "Source assertions kept distinct from independent confirmation and DEDL inferences; event/publication clocks corrected; denied-source successful access clocks retained at explicit minute precision; no private holdings, credentials, owner debate, tactical detail, protected heatmap/raw feed, invented Sunday prints or trade instructions. No fresh primary legal/intelligence claims adopted."
+  },
+  "validation": {
+    "tests": "53/53 pass",
+    "daily_sender_dry_run": "pass; edition/key unchanged",
+    "context": "completed; old bounded gaps retained",
+    "build": "86 editions,283 reports",
+    "links_artifact": "405 pages pass",
+    "editorial": "completed; data/source gaps remain explicit",
+    "history": "pass against immutable local snapshot matching expected remote tree",
+    "diff_check": "pass",
+    "eligible_keys": [
+      "evening/2026-12-13/brief"
+    ],
+    "prior_records_preserved": 282,
+    "session_message_chars": 1373
+  },
+  "expected_live_sha256": "388bbfc63c579dfa00e3be22ec18dc58c45272e4f2fb5821c7e2901d5c0b80d1",
+  "expected_session_marker": "8e816cbb81dd287a4de460f734f4541b62b2814ef5c064f426da25db84001473"
+}
