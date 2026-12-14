@@ -29,11 +29,58 @@
   "owner_boundary": "No currentconfirmedprivateholdings/riskrecordaccessible; personal-contextlookupunavailable,no retry. Historicalinterestisnotownership; no actionlabels/ranges/publicpositions. Prior completedUBERweek11Decreviewnotreplayed; awardsqualificationcatch-upboundedseparately.",
   "heatmap": "Not due: precedingNewYorklocal13DecSundaycashclosed; noUSpre/postobservationsinvented orscheduledoutsideexistingwindow.",
   "publication": {
-    "commit": null,
-    "pages": null,
-    "telegram_acceptance": null
+    "commit": "d2734987452b82de7189bdfaaff8992627e151ff",
+    "tree": "f59217c4a170586a8a3cbb7a7741a5d24ad8db61",
+    "expected_parent": "7b034f81a7d93fdce117355bca0677a60dc94e6a",
+    "main_update": "accepted non-forced expected-head update; observed 2026-12-14T00:31:09Z",
+    "workflow": {
+      "id": 49185541807,
+      "conclusion": "success",
+      "deploy_job": 151308201612,
+      "session_job": 151308361216,
+      "pages_step_completed_at": "2026-12-14T00:31:35Z"
+    },
+    "pages": [
+      {
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/14/",
+        "status": 200,
+        "sha256": "88ce83a8ea635fb36dd8faff0f6cd42e10e63f2376b69d89fd29cd2b60371944",
+        "checked_at": "2026-12-14T00:32:10Z",
+        "marker": "<meta name=\"dedl-delivery-key\" content=\"87:2026-12-14:2026-12-14-v1\">"
+      },
+      {
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-singapore-open/",
+        "status": 200,
+        "sha256": "56c1c438dec7c3ebbb38bdbe5d74a799b9bfd394adcc7373401015eef1d1426d",
+        "checked_at": "2026-12-14T00:32:14Z",
+        "marker": "<meta name=\"dedl-session-report\""
+      },
+      {
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-cyber-continuing-exposure-review/",
+        "status": 200,
+        "sha256": "695bc31cd4bf49b0a2e088dd31dc0fa1248388c2d67f307fb81364c665bdf311",
+        "checked_at": "2026-12-14T00:32:19Z",
+        "marker": "generic cyber report: no session marker by design"
+      }
+    ],
+    "telegram_acceptance": {
+      "issue": 87,
+      "key": "87:2026-12-14:2026-12-14-v1",
+      "message_id": 200,
+      "status": "accepted",
+      "logged_at": "2026-12-14T00:31:36.3165786Z",
+      "local_time": "14 December 08:31:36 SGT",
+      "evidence": "original native deploy job log151308201612; not inferred from Pages/run success"
+    },
+    "session_delivery": {
+      "status": "suppressed-as-intended",
+      "logged_at": "2026-12-14T00:31:49.2098920Z",
+      "result": "No eligible new market session reports; no Telegram message sent.",
+      "reason": "Normal SG opening is carried solely by daily digest; prior accepted Asia199 reused."
+    },
+    "SG_web_marker": "fa722359315c2dde35d68d1eb2e8f5067db55ddcc13005a34ff12f4864bc19c0"
   },
-  "next_action": "Re-read live main and deduplicate; publish this exact checked tree through connector with expected main SHA, no force; verify native Pages, exact live hashes/markers and original daily Telegram receipt. Prior uncertain keys remain untouched.",
+  "next_action": "Current morning release reconciled. Continue existing due checkpoints with changed evidence only; preserve prior accepted keys and daily/US UNKNOWN states without retry. At 19:00, recheck missing correct Tankan originals/current market panels/REDL comparisons and genuinely changed military/cyber facts. USAspending week11Dec remains checked-incomplete; do not replay unchanged window. Record source gaps, not invented negative results.",
   "redl": {
     "review_completed_at": "2026-12-14T00:01:56Z",
     "baseline": "Allfour13F-HR16Nov2026holdings30Sep2026;exactCIKs/accessionsretained.",
