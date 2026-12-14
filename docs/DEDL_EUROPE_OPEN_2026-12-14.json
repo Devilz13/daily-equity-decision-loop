@@ -102,11 +102,43 @@
     "scope": "Official normal LSE anchor; continental/instrument exceptions not implied. Date-only unknown publication and UK-event timezone gaps explicit. All11sector/5lane gaps, no dubiousnumericquote or sector-from-stock inference. Reuters expectations attributed; Council agenda not adoption, BOJ source-view gap not result/delay, Hormuz disputed not confirmed disruption. No private holdings/method/debate/credential, tactical information, trade, copied asset or restricted raw feed."
   },
   "publication": {
-    "commit": null,
-    "pages": null,
-    "telegram_acceptance": null
+    "commit": "e00ff52ac89e95a44bcab25282af6057326bf991",
+    "tree": "fe03e4f9073ff820ec2b57b4fe8d521913afcfde",
+    "expected_parent": "3e461618cd2bc8455838a17e52e80308c0ac4400",
+    "main_update": "accepted non-forced expected-head update; observed2026-12-14T07:12:47Z",
+    "workflow_run": 49233304371,
+    "deploy_job": 151462102076,
+    "session_job": 151462292314,
+    "jobs": "both completed success",
+    "pages_step_completed_at": "2026-12-14T07:13:13Z",
+    "pages": {
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-europe-open/",
+      "HTTP": 200,
+      "sha256": "366808577145e839b8e9ef75f8e80af731261da1c48b582d0410ba5bd7ceb4be",
+      "session_marker": "30a0e0d2685bf5f8c4013ee4ebe387d569cae0755742bbd49520d6718f94fb0c",
+      "checked_at": "2026-12-14T07:14:18Z"
+    },
+    "daily_delivery": {
+      "status": "skipped-unchanged",
+      "logged_at": "2026-12-14T07:13:13.2122630Z",
+      "result": "Issue and delivery revision unchanged; no Telegram message sent."
+    },
+    "telegram_acceptance": {
+      "key": "europe/2026-12-14/open",
+      "report": "2026-12-14-europe-open",
+      "message_id": 201,
+      "status": "accepted",
+      "logged_at": "2026-12-14T07:13:26.3167640Z",
+      "local_time": "14December15:13:26SGT",
+      "evidence": "original native session job log, not inferred from workflow/Pages"
+    },
+    "durable_receipt_recorded_at": "2026-12-14T07:13:27.7613455Z",
+    "accepted_tag": "1b3aa937cc8a582ea7ffc6b80cddc7b8b313d73a",
+    "accepted_tag_commit": "e00ff52ac89e95a44bcab25282af6057326bf991",
+    "accepted_tag_message_verified": true,
+    "before_cash_deadline": true
   },
-  "next_action": "Re-read live main and deduplicate; publish exact checked tree through authorized connector with expected-main lease, no force. Verify native Pages/exact live marker/hash and original session acceptance key+messageID before08GMT cash; daily Issue087 must skip. If blocked or uncertain, retain exact stage and never blindretry/routearound.",
+  "next_action": "Current London14open release fully reconciled; reuse accepted201, no retry/revision. Keep morning200/Asia199/evening198 and all earlier UNKNOWN states unchanged. Continue existing next due SGclose18:16, Asia close/evening19 and USpreopen21:30 under freshness/calendar guards. At due windows recheck only changed evidence, retain unresolved market-data/UK-timezone/BOJ/Hormuz/rights gaps; no historical burst, heartbeat or extra message.",
   "cutoff_at": "2026-12-14T07:09:31Z",
   "publication_timestamp_scope": "Article published_at/reviewed_at marks reviewed release preparation, not measured first-live time; accepted-main, Pages and independent first observed-live clocks are recorded separately.",
   "expected_live": {
