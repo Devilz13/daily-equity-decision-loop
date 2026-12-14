@@ -1,0 +1,144 @@
+{
+  "checkpoint": "14 December 2026 US post-close; 15 December Singapore",
+  "expected_main": "b3a52350512ad0aeab8da5ba7d5ac3f51d2a3a01",
+  "base_tree": "d8f3b862258c906b5c3075cce77ceffcf7195b23",
+  "local_exact_tree_snapshot": "00ffc66e584d7c84557c2a67428358c06639e71f",
+  "started_at": "2026-12-14T22:00:03Z",
+  "product": {
+    "id": "2026-12-14-us-close",
+    "key": "us/2026-12-14/close",
+    "session_date": "2026-12-14",
+    "cash_close": "2026-12-14T21:00:00Z",
+    "target": "2026-12-14T22:00:00Z",
+    "deadline": "2026-12-14T23:00:00Z"
+  },
+  "deduplication": {
+    "articles_before": 293,
+    "current_US_close_absent": true,
+    "accepted_and_pending_refs": "initial matching-refs empty",
+    "canonical": "issues/2026/12/14/",
+    "daily_key": "87:2026-12-14:2026-12-14-v1",
+    "next_daily": "15 December08SGT not yet due",
+    "reused_receipts": {
+      "US_open": 205,
+      "London_close": 206,
+      "morning": 200,
+      "London_open": 201,
+      "SG_close": 202,
+      "Asia_close": 203,
+      "evening": 204
+    },
+    "latest_deployment": {
+      "run": 49348723624,
+      "deploy_job": 151863722713,
+      "session_job": 151864228483,
+      "status": "both success, previous outcome maintenance sent nothing"
+    },
+    "restoration": "Issue064receipt69/London70 retained; no resend",
+    "unknown_prior_states": "Unchanged; no retry"
+  },
+  "intervening_audit": {
+    "lookback_days": 8,
+    "windows": 44,
+    "retained_old_gap_keys": [
+      "europe/2026-12-08/open",
+      "singapore/2026-12-08/close",
+      "asia/2026-12-08/close",
+      "us/2026-12-08/open",
+      "europe/2026-12-08/close",
+      "us/2026-12-08/close",
+      "asia/2026-12-09/open",
+      "singapore/2026-12-09/open",
+      "europe/2026-12-09/open",
+      "singapore/2026-12-09/close",
+      "asia/2026-12-09/close",
+      "us/2026-12-09/open",
+      "europe/2026-12-09/close",
+      "us/2026-12-09/close",
+      "asia/2026-12-10/open",
+      "singapore/2026-12-10/open",
+      "europe/2026-12-10/open",
+      "europe/2026-12-10/close",
+      "us/2026-12-10/close",
+      "asia/2026-12-11/open",
+      "singapore/2026-12-11/open",
+      "europe/2026-12-11/open",
+      "singapore/2026-12-11/close",
+      "asia/2026-12-11/close",
+      "us/2026-12-11/open",
+      "europe/2026-12-11/close",
+      "us/2026-12-11/close"
+    ],
+    "current_due": "us/2026-12-14/close only",
+    "legacy_helper": "16:20EST helper is metadata; current dispatcher17EST target governs. No historical observation invented or back-alert."
+  },
+  "routing": {
+    "research": "gpt-6-luna",
+    "compile": "gpt-6.1-sol",
+    "crosscheck": "Unanswered facts returned to Luna and sourced answers required before Sol finalization",
+    "gap": null
+  },
+  "source_packets": [
+    {
+      "research": "gpt-6-luna",
+      "review_completed_at": "2026-12-14T22:02:10Z",
+      "scope": "APMondaycashbody vsFridaystaleheadlinedrecap; OracleIRandSECquarter/units/FCF/capex/RPO; CST/ESTsameinstant correction",
+      "parent_review": "cached original bodies and targetedfind independentlyverified by22:04:17Z; directURLs initially readerInternalError, no authdenial/retry bypass",
+      "rights": "AP100word total; OracleIR200/SEC200sameissuerlineage, combinedconservative190word reportbudget; no images/rawfeed/fulltextcopied"
+    },
+    {
+      "research": "gpt-6-luna",
+      "review_completed_at": "2026-12-14T22:02:16Z",
+      "scope": "permitted heatmap source-health reader and renderedpage review; no dated/session/zone/reproducible/licensedinputs; analyticalDATAUNAVAILABLE",
+      "parent_review": "cached controls-only body opened; browserUIlabel suppliedbyLuna, no independentparentdynamicreading",
+      "result": "auditonly;18records/9completedchecked/zeroobservations; no paragraph"
+    },
+    {
+      "research": "gpt-6-luna",
+      "review_completed_at": "2026-12-14T22:04:46Z",
+      "targeted_resolution": "Nasdaq14DecemberheadlinedbodyreportsFridaynotMonday; staleexcluded notsame-session contradiction. APbodyMonday/dateonlypub,21:22searchmetadataonly. Oraclepublicationhourunknown/noverifiedtranscript; call4CST=5EST=22UTC."
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "tests": 53,
+    "failures": 0,
+    "daily_dry_run": "passed; unchangedIssue087 noteligible fornewsend",
+    "context": "passed",
+    "build": "87preservedissues,294reports",
+    "links": "417pagespass",
+    "editorial": "passed; forthcoming08SGTdeskduesnotcurrentclosecompletion",
+    "history": "passed against00ffc66e584d7c84557c2a67428358c06639e71f;293priorarticlesunchanged",
+    "diff": "passed",
+    "selector": [
+      "us/2026-12-14/close"
+    ],
+    "session_dry_run_chars": 519,
+    "source_budgets": {
+      "AP_words_conservative": 75,
+      "AP_limit": 100,
+      "Oracle_IR_SEC_combined_words": 122,
+      "Oracle_conservative_limit": 190
+    },
+    "unchanged": "canonical/issuesindex/promotions/request/workflows/priorarticles; noheatmapparagraph"
+  },
+  "publication": {
+    "status": "draft; not yet released",
+    "commit": null,
+    "Telegram_message_id": null
+  },
+  "next_action": "Finish reviewed sourced USclose batch, exact-head atomic connector publication, Pages/exactlive/native receipt verification; nextAsia15open07SGT and full15Decdaily08SGT. No repeat old sends or heatmap-only delivery.",
+  "compilation_cutoff_at": "2026-12-14T22:05:10Z",
+  "factual_privacy_review": {
+    "status": "passed",
+    "reviewed_at": "2026-12-14T22:07:27Z",
+    "reviewer": "orchestrator",
+    "limits": "APMondaycachedbodyfinals; staleFridayrecapexcluded. OracleIR/SECsameissuerchain; quartervsTTM/nonGAAP/guidance/year-over-year/sourceclockschecked, exactreleasehour/pricecause/transcriptunknown. No privatepositions/methods,credentials,protectedassets,rawfeed,tacticaldetails ortrades. Heatmapauditonly."
+  },
+  "publication_timestamp_scope": "Articlepublished/updated/reviewtimestamps are release preparation, not acceptedmain, Pages, livecheck orTelegramacceptance. Each actualstage recorded separately.",
+  "expected_live": {
+    "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-us-close/",
+    "sha256": "c375e96b372dea062b229e338302c48f1c5c2a30f4a5583f55149a9114856eca",
+    "session_marker": "e27b38dc7e4540da51f56b40b130249b0f7ce86e3444f5a92c5bdedc23cdce4c"
+  }
+}

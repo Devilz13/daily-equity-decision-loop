@@ -103203,5 +103203,452 @@
       "strategic_only": true,
       "reviewed_at": "2026-12-14T17:12:28Z"
     }
+  },
+  {
+    "id": "2026-12-14-us-close",
+    "title": "US close: cash losses, a separate earnings update and unresolved breadth",
+    "summary": "AP reports Monday cash losses. Closing breadth and sector leadership remain unverified. A separate post-cash issuer update sharpens the distinction between contracted demand, investment and collected cash; five independent coverage boundaries remain incomplete.",
+    "channel": "markets",
+    "regions": [
+      "us",
+      "asia",
+      "europe",
+      "singapore",
+      "global"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-14T22:07:27Z",
+    "updated_at": "2026-12-14T22:07:27Z",
+    "cutoff_at": "2026-12-14T22:05:10Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "ap",
+        "title": "Monday final cash recap. Date-only publication; search metadata is not body publication time. Supplied review completion 22:02:10 UTC, not exact retrieval; targeted clarification 22:04:46 UTC. Parent cached-body verification followed. Brief synthesis only.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e3bcc15def76e6735c90f45b11f08d9e",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T22:02:10Z",
+        "type": "secondary"
+      },
+      {
+        "id": "oracle-results",
+        "title": "Quarterly results. Date-only publication; release hour unknown. Supplied review completion, not exact retrieval. Targeted clarification completed 22:04:46 UTC; quarter-end date omitted.",
+        "publisher": "Oracle Investor Relations",
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T22:02:10Z",
+        "type": "primary"
+      },
+      {
+        "id": "oracle-sec",
+        "title": "Same issuer disclosure chain; units corroborated, not independent confirmation. Supplied review-completion clock.",
+        "publisher": "Oracle / SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T22:02:10Z",
+        "type": "primary"
+      },
+      {
+        "id": "nyse",
+        "title": "Official hours and calendar. Undated reference: publication field is review-date placeholder. Parent review completed22:04:17UTC; exact retrieval second unknown. General calendar does not certify every individual-security halt.",
+        "publisher": "NYSE",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T22:04:17Z",
+        "type": "primary"
+      },
+      {
+        "id": "nvda",
+        "title": "9 December filing detail and linked 10-Q; supplied review completion, retrieval seconds unknown. Public filing summarized; no tables reproduced. Retained original access clock; not freshly retrieved for this close.",
+        "publisher": "NVIDIA / SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-14T13:04:12Z"
+      },
+      {
+        "id": "nvda-index",
+        "title": "Unpopulated browse panel. Undated; publication date is review-date placeholder. Access is supplied review completion. Retained original access clock; not freshly retrieved for this close.",
+        "publisher": "SEC EDGAR",
+        "url": "https://www.sec.gov/edgar/browse/?cik=1045810",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T13:04:12Z"
+      },
+      {
+        "id": "bls-december",
+        "title": "Official December list calendar, modified 7 December. Eastern release times. Supplied body review completed 13:04:12 UTC; retrieval seconds unknown. Parent revalidation through 13:05:34. Public government schedule summarized; calendars are not released results. Retained original access clock; not freshly retrieved for this close.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-14T13:04:12Z"
+      },
+      {
+        "id": "prior-us",
+        "title": "Retained approved pre-open report; recorded review clock, not a new underlying-source check or live-page verification.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-us-open/",
+        "published_at": "2026-12-14T13:12:57Z",
+        "accessed_at": "2026-12-14T13:12:57Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "NYSE lists no holiday or half-day for 14 December. Regular cash is 09:30–16:00 EST; close 21:00 UTC /15 December 05:00 SGT. The post-close target is 22:00 UTC /06:00 SGT and expiry 23:00 UTC /07:00 SGT. Compilation cutoff is 22:05:10 UTC, after target; publication and delivery times are recorded separately. Scheduled hours do not certify every individual halt.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "text": "AP: Monday S&P 500 6,984.58 (−1.2%), Dow 48,499.55 (−1.0%), Nasdaq 23,308.75 (−1.2%).",
+        "kind": "fact",
+        "source_ids": [
+          "ap"
+        ]
+      },
+      {
+        "text": "Oracle reports fiscal Q2 2027 revenue $22.1 billion, quarterly GAAP operating cash flow $6.407 billion and non-GAAP free cash flow −$24.418 billion; these cash figures are not trailing-twelve-month totals. Fiscal 2027 capex guidance is $90–95 billion, not realized spending. RPO is $638 billion, up $115 billion year over year, not sequentially; contracted obligations are not recognized revenue or cash. IR and SEC reproduce one issuer chain. This separate post-cash update does not establish the cause of earlier cash moves; exact release hour, transcript outcome and price impact are unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "oracle-results",
+          "oracle-sec"
+        ]
+      },
+      {
+        "text": "NVIDIA retained context: the 9 December 10-Q covers the quarter ended 25 October. Original review completion remains 13:04:12 UTC. The unpopulated browse panel leaves newer-filing comparison unresolved, not a no-change finding. No fresh complete supplier review is claimed.",
+        "kind": "fact",
+        "source_ids": [
+          "nvda",
+          "nvda-index"
+        ]
+      },
+      {
+        "text": "REDL carry-forward: the prior US report retains four-filer baselines and access/comparison gaps for Altimeter, Himalaya, TCI and Valley Forge. This close performs no fresh full replay or holdings reconciliation. Delayed disclosures cannot establish daily buying or no trading; selection and survivorship constrain interpretation.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-us"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: final index observations do not supply closing breadth, volume, eleven-sector returns, rates, FX, commodities, comparable issuer fundamentals or valuation. No verified market image is available.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: comparable local issuer fundamentals and final breadth/turnover remain unavailable. Retained policy context cannot substitute for current observations.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-us"
+        ]
+      },
+      {
+        "text": "Global ex-US/ex-Singapore — DATA INCOMPLETE: synchronized regional closing panels, currencies and comparable issuer cash evidence remain unavailable. Earlier regional context is dated and cannot establish current regional direction.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-us"
+        ]
+      },
+      {
+        "text": "Direct listed REITs/property trusts — DATA INCOMPLETE: trust-level occupancy, tenant receipts, debt maturities, hedges, refinancing and distributions remain unverified; sector or fund proxies cannot resolve these gaps.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-us"
+        ]
+      },
+      {
+        "text": "Funds/ETFs — DATA INCOMPLETE: current holdings, NAV, spreads, flows, tracking, fees and liquidity remain unverified. These five independent boundaries establish no completed screen.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-us"
+        ]
+      },
+      {
+        "text": "Retained BLS schedule: November PPI on 15 December at 08:30 EST /21:30 SGT; September Employer Costs for Employee Compensation on 16 December at 10:00 EST /23:00 SGT; November import/export prices on 17 December at 08:30 EST /21:30 SGT. Wednesday is ECEC, not ECI. These are scheduled releases, not outcomes; access remains 13:04:12 UTC.",
+        "kind": "fact",
+        "source_ids": [
+          "bls-december"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Closing index direction alone cannot identify the cause or distribution of losses.",
+        "transmission": "A broad risk repricing would require corroboration across constituents, financing conditions and actual business exposures before drawing sector conclusions.",
+        "confidence": "uncertain",
+        "alternatives": "Concentration, company-specific news and unrelated portfolio adjustment could produce similar aggregate moves. Missing breadth and cross-asset observations prevent discrimination.",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: contracted infrastructure demand must convert into accepted services and collections before supporting durable cash generation.",
+        "transmission": "Compare investment timing with utilization, customer payment, supplier obligations and financing maturities; commitments alone cannot establish returns.",
+        "confidence": "inference",
+        "alternatives": "Productivity gains, prepaid demand and timely delivery may support conversion; delays, overbuild or weaker utilization can interrupt it. No market-price attribution follows.",
+        "source_ids": [
+          "nvda"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: macro price and compensation releases matter through matched issuer exposures.",
+        "transmission": "Input costs, wages and currencies may affect margins and refinancing where contract periods, pass-through and funding actually align.",
+        "confidence": "inference",
+        "alternatives": "Hedges, fixed debt, resilient volumes and product mix can offset pressure; calendar entries establish neither surprises nor policy responses.",
+        "source_ids": [
+          "bls-december"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Cash conversion improves",
+        "outcome": "Reassess infrastructure economics when operating delivery and receipts support investment.",
+        "trigger": "Original issuer and supplier records show accepted output, usable capacity and collections.",
+        "invalidation": "Delays, idle capacity, payment slippage or financing strain break conversion.",
+        "horizon": "15 December morning review and subsequent issuer disclosures.",
+        "source_ids": [
+          "nvda"
+        ]
+      },
+      {
+        "name": "Funding and cost pressure persists",
+        "outcome": "Assess exposed businesses and trusts separately through their obligations and cash.",
+        "trigger": "Released cost components and issuer records show weak pass-through or difficult refinancing.",
+        "invalidation": "Fixed funding, hedges, resilient collections or improved productivity absorb pressure.",
+        "horizon": "15–17 December releases and subsequent comparable disclosures.",
+        "source_ids": [
+          "bls-december",
+          "prior-us"
+        ]
+      },
+      {
+        "name": "Evidence remains narrow",
+        "outcome": "Retain incomplete sector and coverage statuses without extrapolating aggregate direction.",
+        "trigger": "Comparable closing panels and issuer evidence remain unavailable.",
+        "invalidation": "Verified, permitted final-session data resolve the specific gaps.",
+        "horizon": "15 December existing morning review.",
+        "source_ids": [
+          "nyse"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "15 December 08:00 SGT existing morning review: distinguish new originals from retained context; this is an editorial clock.",
+        "due_at": "2026-12-15T00:00:00Z",
+        "confirms": "Dated final panels, supplier delivery and cash evidence resolve named gaps.",
+        "contradicts": "Earlier quotes, plans or filing baselines substituted for new observations.",
+        "source_ids": [
+          "nvda",
+          "prior-us"
+        ]
+      },
+      {
+        "signal": "15 December November PPI, 08:30 EST /21:30 SGT.",
+        "due_at": "2026-12-15T13:30:00Z",
+        "confirms": "Released components and revisions matched to actual input exposure.",
+        "contradicts": "Forecasts or unmatched periods treated as realized margins.",
+        "source_ids": [
+          "bls-december"
+        ]
+      },
+      {
+        "signal": "16 December September ECEC, 10:00 EST /23:00 SGT.",
+        "due_at": "2026-12-16T15:00:00Z",
+        "confirms": "Wage and benefit components matched to issuer labour exposure.",
+        "contradicts": "ECEC confused with ECI or December payroll growth.",
+        "source_ids": [
+          "bls-december"
+        ]
+      },
+      {
+        "signal": "17 December November import/export prices, 08:30 EST /21:30 SGT.",
+        "due_at": "2026-12-17T13:30:00Z",
+        "confirms": "Original price components matched to currencies, volumes and contracts.",
+        "contradicts": "Nominal price moves alone treated as realized profitability.",
+        "source_ids": [
+          "bls-december"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-14T22:07:27Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-12-14",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE regular cash anchor; individual-security halts not exhaustively verified.",
+          "status": "verified-session",
+          "source_ids": [
+            "nyse"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "The reported index declines indicate weaker aggregate cash risk appetite within a narrow observable scope.",
+        "indicators": "Closing breadth, volume, volatility, sector leadership and cross-asset corroboration are unavailable. This interpretation establishes neither uniform constituent losses nor a verified cause.",
+        "source_ids": [
+          "ap",
+          "nyse"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Closing sector returns and a fresh full supplier comparison are unavailable.",
+          "implication": "DEDL inference: Demand/capital allocation → HBM/memory → foundry/packaging → servers/racks → networking → power/grid → cooling → generation. Conditional conversion requires delivery, acceptance, utilization and cash; financing, overbuild and execution can break the chain.",
+          "watchpoint": "15 December morning review: original supplier shipments, acceptance and collections.",
+          "source_ids": [
+            "nvda",
+            "nvda-index"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "Closing platform, advertising, subscriber and telecom comparisons are unavailable.",
+          "implication": "DEDL inference: Capital intensity may pressure cash; efficient investment and resilient customer receipts are countercases.",
+          "watchpoint": "15 December morning review: disclosed demand, operating margins and investment efficiency.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Closing retail, vehicle, travel and household-credit comparisons are unavailable.",
+          "implication": "DEDL inference: Labour and financing costs may affect demand; mix, resilient volumes and fixed funding may offset them.",
+          "watchpoint": "16 December ECEC: match labour exposure and subsequent issuer volumes.",
+          "source_ids": [
+            "bls-december"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "Closing units, pricing/mix and procurement comparisons are unavailable.",
+          "implication": "DEDL inference: Input pressure depends on pass-through; hedges and steady volumes may preserve cash.",
+          "watchpoint": "15 December PPI: compare components with actual procurement and pricing periods.",
+          "source_ids": [
+            "bls-december"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "Closing sector returns, physical flows, inventories and commodity marks are unavailable.",
+          "implication": "DEDL inference: Disruption requires operator evidence; inventories, substitution and weaker demand can offset pressure.",
+          "watchpoint": "15 December morning review: operator-confirmed flows and dated inventory evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Closing bank/insurance, deposit, credit-loss and funding comparisons are unavailable.",
+          "implication": "DEDL inference: Asset income and funding costs transmit differently; fixed liabilities and resilient credit may offset pressure.",
+          "watchpoint": "15 December morning review: issuer deposit pricing, funding maturities and credit disclosures.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "Closing regulatory, reimbursement, utilization and provider-cost comparisons are unavailable.",
+          "implication": "DEDL inference: Demand need not translate into margins; reimbursement, competition and treatment costs may offset it.",
+          "watchpoint": "15 December morning review: original regulator decisions and provider cash evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Closing order, backlog, delivery and collection comparisons are unavailable.",
+          "implication": "DEDL inference: Announcements need funded obligations and accepted delivery; options, delay and working-capital needs may limit cash.",
+          "watchpoint": "15 December morning review: original awards, funded scope and payment milestones.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "Closing output, inventories, realized-price and margin comparisons are unavailable.",
+          "implication": "DEDL inference: Infrastructure demand needs physical purchasing; substitution and inventory can weaken transmission.",
+          "watchpoint": "17 December traded-goods prices: match producer volumes and realized prices.",
+          "source_ids": [
+            "bls-december"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Closing sector and trust-level rents, occupancy, debt and distributions are unavailable.",
+          "implication": "DEDL inference: Sensitivity depends on maturities, hedges and tenant receipts; fixed debt and funded refinancing may cushion costs.",
+          "watchpoint": "15 December morning review: original trust maturities, hedges and rent collections.",
+          "source_ids": [
+            "prior-us"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "Closing connections, energized capacity, tariffs and recovery of capital are unavailable.",
+          "implication": "DEDL inference: Demand plans require funded connections and commissioning; regulated recovery may offset bottlenecks or stranded investment.",
+          "watchpoint": "15 December morning review: operator/regulator commissioning and funded recovery evidence.",
+          "source_ids": [
+            "nvda"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "DEDL inference: Infrastructure demand may reach Asian suppliers through identifiable orders and physical delivery.",
+          "trigger": "Funded orders, accepted shipments, usable capacity and collections corroborate customer plans.",
+          "invalidation": "Inventory, financing or project delay prevents conversion; no regional price direction is established.",
+          "source_ids": [
+            "nvda",
+            "prior-us"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "DEDL inference: Customer demand and investment may reach European equipment, industrial and funding exposures unevenly.",
+          "trigger": "Named contracts, delivery obligations and cash receipts establish a direct link.",
+          "invalidation": "Limited exposure, substitution, hedges or deferred delivery limits transmission; no European closing effect is certified.",
+          "source_ids": [
+            "nvda",
+            "prior-us"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "DEDL inference: Supplier demand, currencies and financing may affect local businesses and trusts through actual exposures.",
+          "trigger": "Named issuer contracts, tenant receipts, debt maturities and hedges demonstrate transmission.",
+          "invalidation": "No material exposure, resilient collections or fixed funding limits the effect; no Singapore price impact is verified.",
+          "source_ids": [
+            "nvda",
+            "prior-us"
+          ]
+        }
+      ]
+    }
   }
 ]
