@@ -100,9 +100,55 @@
     "session_message_characters": 490
   },
   "publication": {
-    "status": "validated draft; atomic commit/Pages/live/Telegram not yet claimed"
+    "status": "fully verified: accepted commit, Pages, exact both live pages and single native US Telegram acceptance",
+    "commit": "84f86966e46a73b2b30405a7eb1703cad71043a9",
+    "tree": "7c71ad90b48e605d5a7add00e42bcd48654a3516",
+    "expected_parent": "56bb62d4ba4dad5f69f7b50afab4a54d5d63463f",
+    "main_update": "accepted nonforced expected-head connector update observed2026-12-14T13:16:17Z",
+    "workflow_run": 49295023781,
+    "deploy_job": 151671999197,
+    "session_job": 151672447621,
+    "pages_step_completed_at": "2026-12-14T13:16:57Z",
+    "pages": [
+      {
+        "id": "2026-12-14-eu-cyber-sanctions-iran",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-eu-cyber-sanctions-iran/",
+        "HTTP": 200,
+        "sha256": "f08b2c29fe3d60ad79953ae43eb769fa7333e3615c75293cde540b65d5e25dc6",
+        "session_marker": null,
+        "checked_at": "2026-12-14T13:17:02Z"
+      },
+      {
+        "id": "2026-12-14-us-open",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-us-open/",
+        "HTTP": 200,
+        "sha256": "b99c394ab2d97cc8f7abc92fd7654afbf430620f5dd04278229605a8ba98b3d1",
+        "session_marker": "874513b8a8d33fdf214651311d290cd08dc08c80c7ee58ad242e94b742216573",
+        "checked_at": "2026-12-14T13:17:07Z"
+      }
+    ],
+    "daily_delivery": {
+      "status": "skipped-unchanged",
+      "logged_at": "2026-12-14T13:16:57.9629374Z",
+      "result": "Issue and delivery revision unchanged; no Telegram message sent."
+    },
+    "US_delivery": {
+      "key": "us/2026-12-14/open",
+      "report": "2026-12-14-us-open",
+      "status": "accepted",
+      "message_id": 205,
+      "logged_at": "2026-12-14T13:30:02.1467363Z",
+      "durable_at": "2026-12-14T13:30:03.7229345Z",
+      "accepted_tag": "07e043b1f4b23a9c867f775700712781b25854d2",
+      "tag_commit": "84f86966e46a73b2b30405a7eb1703cad71043a9",
+      "tag_message_verified": true,
+      "timing": "after21:30target/before22:30cashdeadline; nativejob waited for target; no earlysend ormanualrecovery"
+    },
+    "companion_cyber": "web-only; no delivery key or extra message",
+    "jobs": "deploy andsession-notify bothcompleted success",
+    "receipt_evidence": "Original native session log plusannotatedacceptedtag; not inferredfromjob/Pages success. Companioncyberhasno sessionkey; dailyIssue087explicitlyskipped unchanged."
   },
-  "next_action": "Re-readmain/deduplicate; publish exactcheckedtreewithnonforcedexpectedheadconnector; verifyPages/exactbothlive and singleUSkey acceptance after21:30/before22:30SGT. Companioncyberwebonly. Reuse203/204andolderreceipts, preserveoldUNKNOWNstates withoutretry. Aftercurrentdelivery,nextLondonclose01:30SGT15Dec andUSclose06SGT15Dec; no extraheatmaprun.",
+  "next_action": "CurrentUSopenfullyreconciled; reuse205andprior204/203/202/201/200/199/198, preserveoldUNKNOWNstates withoutretry. ExistingLondon14Decclose target15Dec01:30SGT, thenUS14Decclose15Dec06SGT with heatmaponlyinthatUSpostwindow. ReuseverifiedOracle/BLS/cyber/BOJ/SG/REDLsourcepacketswithoriginalclocks; checkchangedfactsnotrepeatcompletedresearch. No extraautomation/schedule/permission/credential/revision/send/trades.",
   "compilation_cutoff_at": "2026-12-14T13:08:08Z",
   "factual_privacy_review": {
     "reviewed_at": "2026-12-14T13:15:33Z",
