@@ -100762,12 +100762,12 @@
       },
       {
         "id": "council-framework",
-        "title": "Official 14 December release; displayed 11:24 timezone unlabelled. Opened-body review 11:04:52 UTC. Canonical URL corrected and cached body confirmed; no UTC publication-hour assertion.",
+        "title": "Official 14 December release; displayed 11:24 timezone unlabelled. Initial indexed discovery at 11:04:52 UTC was not an opened-body review. Orchestrator verified the cached original body at 11:08:14 UTC. Canonical URL retained; date-only publication and no UTC publication-hour assertion.",
         "publisher": "Council of the European Union",
         "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/",
         "type": "primary",
         "published_at": "2026-12-14",
-        "accessed_at": "2026-12-14T11:04:52Z"
+        "accessed_at": "2026-12-14T11:08:14Z"
       },
       {
         "id": "reuters-india",
@@ -101038,13 +101038,22 @@
         ]
       }
     ],
-    "corrections": [],
+    "corrections": [
+      {
+        "at": "2026-12-14T11:22:39Z",
+        "reason": "Source-access-stage precision: the initial Council discovery was indexed evidence, not an opened-body review.",
+        "change": "Disclosure metadata only: Council source access now records orchestrator verification of the cached original body at 14 December 11:08:14 UTC, distinct from indexed discovery at 11:04:52 UTC. Observations and conclusions are unchanged; publication time, cutoff and delivery key are preserved. No new delivery key or resend.",
+        "source_ids": [
+          "council-framework"
+        ]
+      }
+    ],
     "review": {
       "evidence_checked": true,
       "privacy_checked": true,
       "public_safe": true,
       "strategic_only": true,
-      "reviewed_at": "2026-12-14T11:13:38Z"
+      "reviewed_at": "2026-12-14T11:22:39Z"
     },
     "material_reason": null,
     "id": "2026-12-14-asia-close",
@@ -101222,7 +101231,7 @@
     },
     "cutoff_at": "2026-12-14T11:13:09Z",
     "published_at": "2026-12-14T11:13:38Z",
-    "updated_at": "2026-12-14T11:13:38Z"
+    "updated_at": "2026-12-14T11:22:39Z"
   },
   {
     "channel": "markets",
@@ -101352,12 +101361,12 @@
       },
       {
         "id": "council-framework",
-        "title": "Official 14 December release; displayed 11:24 timezone unlabelled. Opened-body review 11:04:52 UTC. Canonical URL corrected and cached body confirmed; no UTC publication-hour assertion.",
+        "title": "Official 14 December release; displayed 11:24 timezone unlabelled. Initial indexed discovery at 11:04:52 UTC was not an opened-body review. Orchestrator verified the cached original body at 11:08:14 UTC. Canonical URL retained; date-only publication and no UTC publication-hour assertion.",
         "publisher": "Council of the European Union",
         "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/",
         "type": "primary",
         "published_at": "2026-12-14",
-        "accessed_at": "2026-12-14T11:04:52Z"
+        "accessed_at": "2026-12-14T11:08:14Z"
       },
       {
         "id": "sec-1541617",
@@ -101713,13 +101722,22 @@
         ]
       }
     ],
-    "corrections": [],
+    "corrections": [
+      {
+        "at": "2026-12-14T11:22:39Z",
+        "reason": "Source-access-stage precision: the initial Council discovery was indexed evidence, not an opened-body review.",
+        "change": "Disclosure metadata only: Council source access now records orchestrator verification of the cached original body at 14 December 11:08:14 UTC, distinct from indexed discovery at 11:04:52 UTC. Observations and conclusions are unchanged; publication time, cutoff and delivery key are preserved. No new delivery key or resend.",
+        "source_ids": [
+          "council-framework"
+        ]
+      }
+    ],
     "review": {
       "evidence_checked": true,
       "privacy_checked": true,
       "public_safe": true,
       "strategic_only": true,
-      "reviewed_at": "2026-12-14T11:15:57Z"
+      "reviewed_at": "2026-12-14T11:22:39Z"
     },
     "material_reason": null,
     "id": "2026-12-14-evening-global-watch",
@@ -101851,6 +101869,6 @@
     },
     "cutoff_at": "2026-12-14T11:13:09Z",
     "published_at": "2026-12-14T11:15:57Z",
-    "updated_at": "2026-12-14T11:15:57Z"
+    "updated_at": "2026-12-14T11:22:39Z"
   }
 ]
