@@ -1,0 +1,133 @@
+{
+  "checkpoint": "14 December 2026 US pre-open",
+  "expected_main": "56bb62d4ba4dad5f69f7b50afab4a54d5d63463f",
+  "base_tree": "5476d45ca4060e1f583664e5efa0ccd20b267eca",
+  "local_exact_tree_snapshot": "34516e2686b037a198d60a7d9acccb97a3c18598",
+  "started_at": "2026-12-14T12:59:58Z",
+  "product": {
+    "id": "2026-12-14-us-open",
+    "key": "us/2026-12-14/open",
+    "session_date": "2026-12-14",
+    "earliest_evidence": "2026-12-14T12:30:00Z",
+    "target": "2026-12-14T13:30:00Z",
+    "cash_open_deadline": "2026-12-14T14:30:00Z"
+  },
+  "deduplication": {
+    "articles_before": 290,
+    "current_US_open_absent": true,
+    "accepted_and_pending_refs": "both initial404 absent",
+    "canonical": "issues/2026/12/14/",
+    "daily_key": "87:2026-12-14:2026-12-14-v1",
+    "reused_receipts": {
+      "morning": 200,
+      "London_open": 201,
+      "SG_close": 202,
+      "Asia_close": 203,
+      "evening": 204
+    },
+    "latest_deployment": {
+      "run": 49275934915,
+      "deploy_job": 151606014017,
+      "session_job": 151606304858,
+      "status": "both success; prior maintenance sent nothing"
+    },
+    "restoration": "Issue064 receipt69/London70 retained; no resend",
+    "unknown_prior_states": "Unchanged; no blind retry"
+  },
+  "intervening_audit": {
+    "lookback_days": 7,
+    "windows": 37,
+    "old_gap_candidates": 27,
+    "old_scope": "8–11 December metadata candidates retain calendar/access/publication/receipt distinctions; no invented observations or back-sends",
+    "since_last_completed": "No new elapsed market target between19:29SGT and21:00SGT; USpre-open preparation now due in enclosing hour",
+    "legacy_selector": "quiet because legacy editorial09:15EST; user/current dispatcher08:30EST governs without changing scheduler"
+  },
+  "routing": {
+    "research": "gpt-6-luna",
+    "compiler": "gpt-6.1-sol",
+    "gap": null,
+    "handoff": "Bounded US evidence, changed global/issuer evidence and heatmap health; targeted contradictions returned to Luna before Sol finalization."
+  },
+  "source_packets": {
+    "US": {
+      "review_completed_at": "2026-12-14T13:04:12Z",
+      "exact_retrieval_seconds": "not separately logged; source access during bounded review",
+      "calendar": "Opened NYSE original no14December holiday/halfday listed;09:30–16ET core; no exhaustive individual halt check",
+      "prior_close": "Opened Reuters original11December close only; parentcached original afterdirectreaderInternalError, threeindex finals independentlyreviewed13:05:34UTC; publicationdateonly/unlabelledhour",
+      "Oracle": "7December originalIR notice14Decemberafter-closeFY27Q2release;16Centralcall scheduled; not results or measuredreleasehour",
+      "BLS": "Original list modified7December,15PPI08:30ET,16ECEC10ET,17importexport08:30ET; schedulesnotresults/notallagencymacrocalendar",
+      "excluded": "Current futures levels conflicted; vendorETFsectorreuseunverified; currentWTI/DXY/yield/gold,financeETFsessionbasis,all-agencyMondaynegative,auctions/retailsalesnotverified=>omitted"
+    },
+    "global": {
+      "review_completed_at": "2026-12-14T13:04:12Z",
+      "NVDA": "Original9December10Qindex/bodyverifyquarter25October; currentbrowsepanelunpopulated=>comparisonGAPnotlatest/new8Knegative; acceptancehourtimezoneomitted",
+      "other": "Bounded policy search did not establish other qualifying new primary changes; targeted cyber-sanctions lead resolved separately. Not an all-clear."
+    },
+    "heatmap": {
+      "review_completed_at": "2026-12-14T13:03:11Z",
+      "result": "DATAUNAVAILABLE. Canonicalopenedbody23linescontrols; separateindexedAPI404notHTTP/bodyerror.17untestableattempts/8completedcheckeddates/0reproducibleobservations;14Decembernotcompleted.",
+      "audit": "docs/US_DARK_POOL_EVALUATION.json",
+      "public_context": "omitparagraph; noextraalert/revision/rerun"
+    },
+    "cyber_sanctions": {
+      "parent_body_review_completed_at": "2026-12-14T13:07:20Z",
+      "Council": "Opened cachedoriginalbody after directURL InternalError.14Decemberadoption of listingsunderexisting2019cyberregime; body3people+1entity. Title4individuals+entity conflictswithbody; bodycorroboratedbyReuters.",
+      "Council_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/",
+      "time_scope": "Council14December12:21displaytimezoneunlabelled=>dateonly. Reuters11:27:10UTCfrompublicationmetadata, notbodyclock; post-prior-cutoffreporting doesnotestablishadoptionhour. Adoptiondate14Decemberknown; effectivehourunknown.",
+      "Reuters_url": "https://www.reuters.com/world/middle-east/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack-2026-12-14/",
+      "event_vs_report": "ReutersbodydatesunderlyingattackOctoberandFrenchaccusationsNovember;14Decembernewsanctionsnotnewattacktoday. Councilattributionassertionnotindependentforensicfinding.",
+      "legal_access": "CouncillinksDecision(CFSP)2026/2747andImplementingRegulation(EU)2026/2748; originallegalactbodiesrobotcheckunavailable,no retry/alternate route; no detailedlegalentries/effectivehourcertified.",
+      "transmission": "Conditionalexposure/compliance/servicecontinuity foraffectedoperatorsandcounterparties; no verifiedSingaporecompromise, broadUSpriceeffect orcurrentfreight/energyimpact.",
+      "rights": "Council<=200derivedwordsandReuterscyber<=100acrosstwonewarticles; noprotectedasset/rawfeed/tacticaldetails",
+      "outputs": "Oneweb-onlycyberstructuredreportlinkedfromUSpreopen;onlysingleus/2026-12-14/openTelegramkey",
+      "Luna_targeted_review_completed_at": "2026-12-14T13:07:13Z"
+    }
+  },
+  "validation": {
+    "completed_at": "2026-12-14T13:15:33Z",
+    "tests": "53passed",
+    "daily_dry_run": "passed; canonical087/index/revisionunchanged mustskip",
+    "context": "completed; bounded7dayaudit retains27oldgaps, currentUSdue via dispatcherclock",
+    "build": "87editions/292reports/6offers/5cards",
+    "links": "415pagespassed",
+    "editorial": "passed; elevensectors/fiveindependentlanes,datedclocks,gaps,countercases,scenarios/spillovers",
+    "history": "passed vsimmutableexacttreebase34516e2686b037a198d60a7d9acccb97a3c18598",
+    "diff_check": "passed",
+    "preservation": "All290priorarticles/canonical/index/promotions/request/workflows unchanged;16priorheatmaprecords/8completeddatekeys preserved",
+    "selected_keys": [
+      "us/2026-12-14/open"
+    ],
+    "session_message_characters": 490
+  },
+  "publication": {
+    "status": "validated draft; atomic commit/Pages/live/Telegram not yet claimed"
+  },
+  "next_action": "Re-readmain/deduplicate; publish exactcheckedtreewithnonforcedexpectedheadconnector; verifyPages/exactbothlive and singleUSkey acceptance after21:30/before22:30SGT. Companioncyberwebonly. Reuse203/204andolderreceipts, preserveoldUNKNOWNstates withoutretry. Aftercurrentdelivery,nextLondonclose01:30SGT15Dec andUSclose06SGT15Dec; no extraheatmaprun.",
+  "compilation_cutoff_at": "2026-12-14T13:08:08Z",
+  "factual_privacy_review": {
+    "reviewed_at": "2026-12-14T13:15:33Z",
+    "result": "passed after targeted Luna crosschecks fed to Sol compiler and separate orchestrator original-body review",
+    "facts": "Prior11DecReuterscashfinals historicalonly; currentconflictingfutures/vendorETFrights/financequotes omitted. NYSEcash09:30EST/22:30SGT calendarverified notallhalts. Oracleafterclose notice notresults;call16Central/17EST/15Dec06SGT. BLS15PPI08:30ET/16SepECEC10ET/17importexport08:30ET schedules notoutcomes; Wedgapresolvedonlynow. NVDA9Decquarter25Octbaselineverified, browsepanelunpopulated notnonewfiling. RetainedBOJ/SG/4REDLclocks unchanged. Councilnewcyberlistings3people+1entity(body/Reuters) notheadline4people, earlierorganizedcrimeframeworkdistinct; authorityattributionnotindependentforensics. AttackOctober,accusationsNovember,14Decsanctionaction; Councilhourunlabelleddateonly/Reutersmetadatahournotadoptiontime/legalbodiesblockednotretried. No directSGcompromise/USpricecauseverified. Heatmapcontrolsnoobservations/indexerrornotHTTP; no paragraph,ratio/performance/backfill.",
+    "privacy": "No privateholdings/methods/scores/positions/credentials/chatIDs/ownerdebate/tacticaldetails/trades/copiedassets/rawfeeds. Publicstrategicpolicy/cybercontext only.",
+    "source_budgets": "Sol conservative estimates: Reuterscash57/100,Oracle107/150,NVDA165/200,Councilcyber188/200,Reuterscyber75/100; no fullarticle/table/imagecopy."
+  },
+  "expected_live": [
+    {
+      "id": "2026-12-14-eu-cyber-sanctions-iran",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-eu-cyber-sanctions-iran/",
+      "sha256": "f08b2c29fe3d60ad79953ae43eb769fa7333e3615c75293cde540b65d5e25dc6",
+      "session_marker": null,
+      "published_at": "2026-12-14T13:12:57Z",
+      "cutoff_at": "2026-12-14T13:08:08Z"
+    },
+    {
+      "id": "2026-12-14-us-open",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-us-open/",
+      "sha256": "b99c394ab2d97cc8f7abc92fd7654afbf430620f5dd04278229605a8ba98b3d1",
+      "session_marker": "874513b8a8d33fdf214651311d290cd08dc08c80c7ee58ad242e94b742216573",
+      "published_at": "2026-12-14T13:12:57Z",
+      "cutoff_at": "2026-12-14T13:08:08Z"
+    }
+  ],
+  "publication_timestamp_scope": "JSON publication/review fields identify reviewed release preparation; actual acceptedcommit/Pages/firstobservedlive/Telegramclocks recordedseparately. Evidencecutoff21:08:08SGT notadvancedwithuncheckedfacts."
+}

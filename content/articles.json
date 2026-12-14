@@ -101870,5 +101870,737 @@
     "cutoff_at": "2026-12-14T11:13:09Z",
     "published_at": "2026-12-14T11:15:57Z",
     "updated_at": "2026-12-14T11:22:39Z"
+  },
+  {
+    "id": "2026-12-14-eu-cyber-sanctions-iran",
+    "title": "EU cyber sanctions: adoption and attribution limits",
+    "summary": "New legal measures concern an earlier attack; current disruption remains unverified.",
+    "channel": "cybersecurity",
+    "regions": [
+      "global",
+      "europe",
+      "singapore",
+      "us"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "cybersecurity"
+    ],
+    "format": "material-update",
+    "published_at": "2026-12-14T13:12:57Z",
+    "updated_at": "2026-12-14T13:12:57Z",
+    "cutoff_at": "2026-12-14T13:08:08Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "council-cyber",
+        "title": "Body resolves URL discrepancy: three people, one entity. Displayed 12:21 timezone unlabelled; date-only publication. Access: review completion, retrieval unknown. Public summary; no republication licence assumed.",
+        "publisher": "Council of the European Union",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T13:07:13Z"
+      },
+      {
+        "id": "reuters-cyber",
+        "title": "Cached original body; date-only publication. Access is review completion, retrieval unknown. Brief attributed synthesis only; no republication licence assumed.",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack-2026-12-14/",
+        "type": "secondary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T13:07:13Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "On 14 December the Council adopted measures against three individuals and Shahid Kaveh under the existing 2019 cyber regime: asset freezes, prohibited EU funds/resources and natural-person travel bans. The Council asserts IRGC-linked responsibility; this is not independent forensic confirmation.",
+        "kind": "fact",
+        "source_ids": [
+          "council-cyber"
+        ]
+      },
+      {
+        "text": "Reuters confirms three people and one entity, relaying authority attribution. Its body dates the attack to October and French accusations to November: adoption is not today's attack.",
+        "kind": "fact",
+        "source_ids": [
+          "reuters-cyber"
+        ]
+      },
+      {
+        "text": "Linked Decision 2026/2747 and Implementing Regulation 2026/2748 bodies were robot-check blocked, not retried. Effective hour remains unverified; the earlier organized-crime framework is separate.",
+        "kind": "fact",
+        "source_ids": [
+          "council-cyber"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: compliance costs require applicable counterparty exposure.",
+        "transmission": "Match obligations to contracts and payments.",
+        "confidence": "inference",
+        "alternatives": "Narrow scope and existing controls may contain costs.",
+        "source_ids": [
+          "council-cyber"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Conditional spillover",
+        "outcome": "No Singapore compromise or US price causation is established.",
+        "trigger": "Original operators document attributable disruption and costs.",
+        "invalidation": "Unaffected services and absent exposure break transmission.",
+        "horizon": "Next original disclosures.",
+        "source_ids": [
+          "reuters-cyber"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "15 December 08:00 SGT existing review; no new announcement promised.",
+        "due_at": "2026-12-15T00:00:00Z",
+        "confirms": "Original legal scope and exposed contracts.",
+        "contradicts": "Authority claims presented as independent attribution.",
+        "source_ids": [
+          "council-cyber"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-14T13:12:57Z"
+    },
+    "material_reason": "New adoption; operating effects remain conditional."
+  },
+  {
+    "id": "2026-12-14-us-open",
+    "title": "US pre-open: dated cash context, Oracle's after-close test and explicit evidence gaps",
+    "summary": "The 21:30 SGT pre-open target precedes NYSE cash at 22:30. Current direction remains unverified. Oracle's scheduled after-close results, this week's BLS releases and a separate EU cyber-sanctions report provide dated tests. All eleven sectors and five market boundaries retain explicit gaps.",
+    "channel": "markets",
+    "regions": [
+      "us",
+      "singapore",
+      "asia",
+      "europe",
+      "global"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-14T13:12:57Z",
+    "updated_at": "2026-12-14T13:12:57Z",
+    "cutoff_at": "2026-12-14T13:08:08Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "boj-tankan-2026",
+        "title": "Tankan Summary, December 2026, 211th survey. Official PDF discovered through search and opened; initial review 11:04:48 UTC, targeted verification 11:09:29 UTC. Date-only publication; embargo is not measured first publication. Retained context; original access clock unchanged. Public-source short synthesis only; no broader redistribution licence assumed.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T11:04:48Z"
+      },
+      {
+        "id": "council-framework",
+        "title": "Official 14 December release; displayed 11:24 timezone unlabelled. Initial indexed discovery at 11:04:52 UTC was not an opened-body review. Orchestrator verified the cached original body at 11:08:14 UTC. Canonical URL retained; date-only publication and no UTC publication-hour assertion. Retained context; original access clock unchanged. Public-source short synthesis only; no broader redistribution licence assumed.",
+        "publisher": "Council of the European Union",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T11:08:14Z"
+      },
+      {
+        "id": "mas-insurance",
+        "title": "14 December basic-protection advisory framework, immediately effective. Initial body review 10:06:56 UTC; cached-body verification 10:11:22 UTC despite later direct-URL errors. Publication hour unknown; original clock retained. Retained context; original access clock unchanged. Public-source short synthesis only; no broader redistribution licence assumed.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-introduces-simplified-advisory-framework-to-facilitate-purchase-of-basic-insurance-protection",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T10:06:56Z"
+      },
+      {
+        "id": "cna-singpost",
+        "title": "SingPost upgrade plan; secondary original-body review 10:06:56 UTC, cached-body verification 10:11:22 UTC. Displayed 14 December 12:56 PM lacks timezone; date only. No company original verified. Retained context; original access clock unchanged. Public-source short synthesis only; no broader redistribution licence assumed.",
+        "publisher": "CNA",
+        "url": "https://www.channelnewsasia.com/singapore/singpost-street-posting-box-upgrade-shoebox-sized-parcels-6714201",
+        "type": "secondary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T10:06:56Z"
+      },
+      {
+        "id": "ons-calendar",
+        "title": "Official upcoming calendar: confirmed UK Labour Market December 2026, 15 December 7am. Timezone not labelled; UK-local convention is inferred. Undated calendar: published_at is a review-date placeholder, not a known publication date. Supplied original-page review completed 07:05:07 UTC. Retained context; original access clock unchanged. Public-source short synthesis only; no broader redistribution licence assumed.",
+        "publisher": "Office for National Statistics",
+        "url": "https://www.ons.gov.uk/releasecalendar?release-type=type-upcoming",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T07:05:07Z"
+      },
+      {
+        "id": "boe-events",
+        "title": "Official upcoming-events page last updated 11 December: 17 December 12pm MPC summary and minutes. Page time has no explicit timezone; UK-local interpretation is an inference. Supplied original-page review completed 07:05:07 UTC; individual retrieval second unavailable. Retained context; original access clock unchanged. Public-source short synthesis only; no broader redistribution licence assumed.",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/events/upcoming-events?trk=public_post_comment-text",
+        "type": "primary",
+        "published_at": "2026-12-11",
+        "accessed_at": "2026-12-14T07:05:07Z"
+      },
+      {
+        "id": "sec-1541617",
+        "title": "Altimeter Capital Management, LP; retained 16 November filing baseline. Last successful index comparison approximately 12 December 00:09 UTC, minute precision only; seconds are not known. Current index access gap, no denied endpoint retry, no new successful source access and no holdings-line/full archive review. The 13 December bounded review completion is recorded in the handoff separately. Retained context; original access clock unchanged. Public-source short synthesis only; no broader redistribution licence assumed.",
+        "publisher": "SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-12T00:09:00Z"
+      },
+      {
+        "id": "sec-1709323",
+        "title": "Opened 14 December bounded review completed 11:04:45 UTC: baseline filing-detail body only; not a full current-filings or holdings archive comparison. Filing date 16 November, period 30 September. Acceptance/directory hours omitted: timezone unlabelled. Retained context; original access clock unchanged. Public-source short synthesis only; no broader redistribution licence assumed.",
+        "publisher": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/0002043585-26-000030-index.html",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-14T11:04:45Z"
+      },
+      {
+        "id": "sec-1647251",
+        "title": "Opened 14 December bounded review completed 11:04:45 UTC: baseline filing-detail body and limited directory; not a full current-filings or holdings archive comparison. Filing date 16 November, period 30 September. Acceptance/directory hours omitted: timezone unlabelled. Retained context; original access clock unchanged. Public-source short synthesis only; no broader redistribution licence assumed.",
+        "publisher": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1647251/000164725126000011/0001647251-26-000011-index.htm",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-14T11:04:45Z"
+      },
+      {
+        "id": "sec-1697868",
+        "title": "Valley Forge Capital Management, LP; retained 16 November filing baseline. Last successful index comparison approximately 12 December 00:09 UTC, minute precision only; seconds are not known. Current index access gap, no denied endpoint retry, no new successful source access and no holdings-line/full archive review. The 13 December bounded review completion is recorded in the handoff separately. Retained context; original access clock unchanged. Public-source short synthesis only; no broader redistribution licence assumed.",
+        "publisher": "SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-12T00:09:00Z"
+      },
+      {
+        "id": "nyse",
+        "title": "Official body: core hours and 2026 holiday calendar. Supplied review completed 13:04:12 UTC; individual retrieval seconds unknown. Parent independent review 13:04:58. Undated reference: publication date below is review-date placeholder. Public reference summarized; no full-text redistribution.",
+        "publisher": "NYSE",
+        "url": "https://www.nyse.com/markets/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T13:04:12Z"
+      },
+      {
+        "id": "reuters-friday",
+        "title": "Friday final cash recap; original cached body verified after direct-reader error. Publication hour unlabelled; access is supplied review completion, not retrieval. Brief attribution only; no republication licence assumed.",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "type": "secondary",
+        "published_at": "2026-12-11",
+        "accessed_at": "2026-12-14T13:04:12Z"
+      },
+      {
+        "id": "oracle-notice",
+        "title": "7 December original announcement body; supplied review completion, exact retrieval unknown. Parent review 13:04:58 UTC. Short factual synthesis; no transcript or image reuse.",
+        "publisher": "Oracle Investor Relations",
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-14T13:04:12Z"
+      },
+      {
+        "id": "bls-december",
+        "title": "Official December list calendar, modified 7 December. Eastern release times. Supplied body review completed 13:04:12 UTC; retrieval seconds unknown. Parent revalidation through 13:05:34. Public government schedule summarized; calendars are not released results.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-14T13:04:12Z"
+      },
+      {
+        "id": "nvda",
+        "title": "9 December filing detail and linked 10-Q; supplied review completion, retrieval seconds unknown. Public filing summarized; no tables reproduced.",
+        "publisher": "NVIDIA / SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-14T13:04:12Z"
+      },
+      {
+        "id": "nvda-index",
+        "title": "Unpopulated browse panel. Undated; publication date is review-date placeholder. Access is supplied review completion.",
+        "publisher": "SEC EDGAR",
+        "url": "https://www.sec.gov/edgar/browse/?cik=1045810",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T13:04:12Z"
+      },
+      {
+        "id": "cyber-companion",
+        "title": "Companion structured report compiled from Council and Reuters original-body reviews completed 13:07:13 UTC, parent cross-review 13:07:20. This compilation reference is not a live-page check. Original source clocks and attribution limits appear there; original DEDL synthesis.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-eu-cyber-sanctions-iran/",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T13:08:08Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "NYSE's official calendar lists no 14 December holiday; core cash hours are 09:30–16:00 EST, or 22:30 SGT to 05:00 SGT on 15 December. The dispatcher pre-open target is 08:30 EST /21:30 SGT, one hour before cash opens. The evidence window begins 20:30 SGT. Overnight, futures and extended-hours trading remain distinct. This calendar check does not certify every individual-security halt.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "text": "Friday 11 December final cash: Dow 48,993.88 (−0.31%); S&P 500 7,066.17 (+0.28%); Nasdaq 23,587.96 (+1.09%), according to Reuters. These are historical closes, not Monday futures or cash observations.",
+        "kind": "fact",
+        "source_ids": [
+          "reuters-friday"
+        ]
+      },
+      {
+        "text": "Oracle's 7 December notice schedules fiscal Q2 2027 results for 14 December after market close, without a results-release hour. Its call is 16:00 Central /17:00 EST /06:00 SGT on 15 December. Results and consensus comparisons are not yet established here.",
+        "kind": "fact",
+        "source_ids": [
+          "oracle-notice"
+        ]
+      },
+      {
+        "text": "The BLS calendar schedules November PPI on 15 December at 08:30 EST /21:30 SGT; September 2026 Employer Costs for Employee Compensation on 16 December at 10:00 EST /23:00 SGT; and November import/export prices on 17 December at 08:30 EST /21:30 SGT. The verified Wednesday entry resolves this report's calendar gap without rewriting the earlier evening report. These are schedules, not results or forecasts; September compensation is not current December payroll growth.",
+        "kind": "fact",
+        "source_ids": [
+          "bls-december"
+        ]
+      },
+      {
+        "text": "NVIDIA: the 9 December 10-Q for the quarter ended 25 October is verified. An unpopulated current browse panel leaves newer-filing comparison unresolved; this is not a no-change finding.",
+        "kind": "fact",
+        "source_ids": [
+          "nvda",
+          "nvda-index"
+        ]
+      },
+      {
+        "text": "Retained BOJ Tankan, dated 14 December: survey responses covered 10 November–11 December; large-manufacturer business-conditions DI rose from September's 24 to December's 27, a three-point increase. DI measures favorable minus unfavorable responses in percentage points. It is survey evidence, not realized orders, profits, a verified market surprise or a complete regional sector panel. Original initial review 11:04:48 UTC and targeted verification 11:09:29 UTC are retained.",
+        "kind": "fact",
+        "source_ids": [
+          "boj-tankan-2026"
+        ]
+      },
+      {
+        "text": "Retained Singapore context: MAS's 14 December basic-protection advisory framework is immediately effective; CNA separately reports a phased SingPost street-box upgrade plan, with no issuer original verified. Policy permission and planned investment do not establish adoption, completed installation, revenues or cash. Original review clocks remain 10:06:56 UTC, with cached-body verification 10:11:22 UTC; these are not fresh US-window checks.",
+        "kind": "fact",
+        "source_ids": [
+          "mas-insurance",
+          "cna-singpost"
+        ]
+      },
+      {
+        "text": "The earlier Council organized-crime sanctions framework had no listed individuals or entities at that release. That is a distinct instrument from the new cyber action documented in the companion report. The original framework's cached-body verification remains 11:08:14 UTC; no timezone is assigned to its displayed 11:24.",
+        "kind": "fact",
+        "source_ids": [
+          "council-framework"
+        ]
+      },
+      {
+        "text": "See the companion cybersecurity report for the new EU action, earlier-attack chronology, attribution limits and unverified legal timing. It supplies no verified US price causation or Singapore compromise.",
+        "kind": "fact",
+        "source_ids": [
+          "cyber-companion"
+        ]
+      },
+      {
+        "text": "REDL carry-forward only: Altimeter (CIK 0001541617), Himalaya (0001709323), TCI (0001647251) and Valley Forge (0001697868) retain holdings-as-of 30 September 2026, filed 16 November baselines. Altimeter/Valley Forge current-comparison access gaps retain approximately 12 December 00:09 UTC checks, minute precision only; denied endpoints were not retried. Himalaya filing detail and TCI filing detail/limited directory were reviewed at 14 December 11:04:45 UTC, verifying baselines rather than a complete current-filings comparison. No holdings-line reconciliation or current transaction inference is supplied. Delayed snapshots cannot establish daily buying; incomplete comparison cannot establish no trading. Concentration, selection and survivorship limit generalization.",
+        "kind": "fact",
+        "source_ids": [
+          "sec-1541617",
+          "sec-1709323",
+          "sec-1647251",
+          "sec-1697868"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: matched current cash/futures, breadth, volume, volatility, issuer fundamentals, valuation and technical histories are unavailable. Disputed current futures levels and direction, unverified sector-ETF vendor returns and quotes without verified extended-session basis, and current oil, dollar-index, yield and gold figures are excluded. Missing verified Monday releases or auctions is an evidence gap, not a finding that none are scheduled. A bounded policy search established no qualifying additional change; it was not an exhaustive all-clear. Market image unavailable: no current licensed data panel and safe usable guarded attachment are established; the text report remains available.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse",
+          "bls-december"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: final STI, breadth, turnover, issuer comparisons and numerical MAS assets/liabilities and Central Bank Survey results remain unverified. Retained policy context cannot fill these gaps.",
+        "kind": "fact",
+        "source_ids": [
+          "mas-insurance"
+        ]
+      },
+      {
+        "text": "Global ex-US/ex-Singapore — DATA INCOMPLETE: the BOJ survey and selected policy records do not supply synchronized Europe/Asia prices, sector returns, currency exposures, issuer margins or cash. Regional exchanges are not one calendar or session.",
+        "kind": "fact",
+        "source_ids": [
+          "boj-tankan-2026",
+          "council-framework"
+        ]
+      },
+      {
+        "text": "Direct listed REITs/property trusts — DATA INCOMPLETE: occupancy, tenant receipts, maturities, hedges, refinancing costs and distributions remain unavailable at trust level; sector and fund proxies cannot replace them.",
+        "kind": "fact",
+        "source_ids": [
+          "boe-events"
+        ]
+      },
+      {
+        "text": "Funds/ETFs — DATA INCOMPLETE: comparable holdings, NAV, dealing spreads, flows, tracking, fees and liquidity are unverified. Unverified quote provenance, session basis and vendor reuse rights prevent adoption of the available ETF material. All five boundaries remain independent and establish no completed screen.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: macro cost releases affect firms only through identifiable contracts and exposures.",
+        "transmission": "Producer prices, employer benefit/wage costs and traded-goods prices can affect margins, household demand and discount rates through different channels. September compensation and November prices cover different periods.",
+        "confidence": "inference",
+        "alternatives": "Product mix, pricing, fixed contracts, hedges and resilient volumes may offset input pressure; historical cost growth alone cannot establish a current margin squeeze or a policy decision.",
+        "source_ids": [
+          "bls-december"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: business confidence and policy permission need operating confirmation.",
+        "transmission": "Test whether survey strength and permitted distribution changes become funded orders, actual adoption, implementation, customer use and paid invoices.",
+        "confidence": "inference",
+        "alternatives": "Intentions may not convert; substitution, implementation costs and uneven company exposure can outweigh aggregate optimism. A policy announcement does not establish causation of an index move.",
+        "source_ids": [
+          "boj-tankan-2026",
+          "mas-insurance",
+          "cna-singpost"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: legal measures may create compliance costs only where actual counterparties and applicable obligations match.",
+        "transmission": "Identify relevant contracts and payment or service dependencies before inferring screening costs or operating disruption. See the companion report for the separate cyber instrument.",
+        "confidence": "inference",
+        "alternatives": "Narrow applicability, existing controls and absent relevant exposure can contain effects. Framework adoption, attribution and a new operating incident answer different questions.",
+        "source_ids": [
+          "council-framework",
+          "cyber-companion"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Demand converts to cash",
+        "outcome": "Issuer expectations gain support only where operating evidence confirms conversion.",
+        "trigger": "Original results and subsequent disclosures show financed orders, acceptance, sustained utilization and collections.",
+        "invalidation": "Unfunded commitments, delayed acceptance, customer arrears or costs absorb growth.",
+        "horizon": "15 December existing review and subsequent original issuer evidence; no unannounced date assumed.",
+        "source_ids": [
+          "boj-tankan-2026"
+        ]
+      },
+      {
+        "name": "Cost or funding friction",
+        "outcome": "Reassess exposed operating margins and refinancing sensitivity conditionally.",
+        "trigger": "Released cost components and actual issuer contracts show weaker pass-through, collections or funding.",
+        "invalidation": "Hedges, fixed debt, funded refinancing and resilient volumes offset the pressure.",
+        "horizon": "15–17 December scheduled data and later comparable issuer/trust disclosures.",
+        "source_ids": [
+          "bls-december",
+          "boe-events"
+        ]
+      },
+      {
+        "name": "Uneven evidence persists",
+        "outcome": "Retain independent sector and market gaps without a broad directional call.",
+        "trigger": "Current comparable breadth, volume, sector and cash evidence remains unavailable or contradictory.",
+        "invalidation": "Permitted synchronized observations and original operating evidence resolve each specific gap.",
+        "horizon": "14 December cash session, then the existing 15 December post-close review.",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "name": "Limited policy transmission",
+        "outcome": "Policy and survey developments remain context without a verified broad financial shock.",
+        "trigger": "Named counterparties and operating disclosures show limited incremental exposure or unchanged service.",
+        "invalidation": "Original legal/issuer evidence establishes applicable obligations and material attributable interruption or costs.",
+        "horizon": "15 December existing reviews and subsequent original disclosures.",
+        "source_ids": [
+          "mas-insurance",
+          "boj-tankan-2026",
+          "cyber-companion"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "14 December NYSE cash open, 09:30 EST /22:30 SGT: obtain actual matched cash breadth, volume and sector observations.",
+        "due_at": "2026-12-14T14:30:00Z",
+        "confirms": "Comparable timestamped observations establish the cash-session evidence.",
+        "contradicts": "Historical closes or premarket proxies relabelled as current cash.",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      {
+        "signal": "Oracle call 17:00 EST /06:00 SGT on 15 December; results only scheduled after close, with no exact release hour.",
+        "due_at": "2026-12-14T22:00:00Z",
+        "confirms": "Original results reconcile periods, accounting and cash.",
+        "contradicts": "Notice or expectations substituted for released results.",
+        "source_ids": [
+          "oracle-notice"
+        ]
+      },
+      {
+        "signal": "15 December November PPI at 08:30 EST /21:30 SGT; assess components and revisions.",
+        "due_at": "2026-12-15T13:30:00Z",
+        "confirms": "Original results matched to issuer costs and pass-through.",
+        "contradicts": "Forecasts, unmatched periods or headline prices alone.",
+        "source_ids": [
+          "bls-december"
+        ]
+      },
+      {
+        "signal": "16 December September Employer Costs for Employee Compensation at 10:00 EST /23:00 SGT.",
+        "due_at": "2026-12-16T15:00:00Z",
+        "confirms": "Original wage/benefit components and comparable issuer exposure.",
+        "contradicts": "September historical costs treated as December payroll growth.",
+        "source_ids": [
+          "bls-december"
+        ]
+      },
+      {
+        "signal": "17 December November import/export prices at 08:30 EST /21:30 SGT.",
+        "due_at": "2026-12-17T13:30:00Z",
+        "confirms": "Original components and revisions matched to volumes, currency and margins.",
+        "contradicts": "Nominal prices or unrelated exposures substituted for cash economics.",
+        "source_ids": [
+          "bls-december"
+        ]
+      },
+      {
+        "signal": "15 December 08:00 SGT existing review of changed originals; no announcement time assumed.",
+        "due_at": "2026-12-15T00:00:00Z",
+        "confirms": "Funded orders, usable capacity and customer cash.",
+        "contradicts": "Plans or empty panels treated as confirmation.",
+        "source_ids": [
+          "nvda"
+        ]
+      },
+      {
+        "signal": "15 December 19:00 SGT existing review: UK labour release and unresolved Singapore survey/statistical tables. ONS 7am has no verified timezone; this due_at is a review clock.",
+        "due_at": "2026-12-15T11:00:00Z",
+        "confirms": "Original dated results, components and revisions resolve individual gaps.",
+        "contradicts": "A calendar/footer or inferred timezone substituted for results.",
+        "source_ids": [
+          "ons-calendar",
+          "mas-insurance"
+        ]
+      },
+      {
+        "signal": "17 December 19:00 SGT timing review before BoE page-time 12pm; timezone unverified. This due_at is an editorial review, not the decision instant.",
+        "due_at": "2026-12-17T11:00:00Z",
+        "confirms": "Verified event clock and released decision matched to funding/hedges.",
+        "contradicts": "Calendar treated as decision or inferred timezone treated as verified.",
+        "source_ids": [
+          "boe-events"
+        ]
+      },
+      {
+        "signal": "15 December US post-close review target 06:00 SGT, after 14 December 16:00 EST cash close.",
+        "due_at": "2026-12-14T22:00:00Z",
+        "confirms": "Completed cash session and original follow-through.",
+        "contradicts": "Selector quietness or missing observations treated as completed coverage.",
+        "source_ids": [
+          "nyse"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-14T13:12:57Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-12-14",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE core cash-session anchor; extended-hours trading distinct",
+          "status": "verified-session",
+          "source_ids": [
+            "nyse"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Current risk appetite and a broad Monday direction are unverified.",
+        "indicators": "Dated index closes are separate observations; synchronized current breadth, volume, volatility, futures and sector panels are unavailable.",
+        "source_ids": [
+          "nyse"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Current technology prices/volume and supplier cash comparisons remain unverified.",
+          "implication": "DEDL inference — NVIDIA chain: demand/capital allocation → HBM/memory → foundry/packaging → servers/racks → networking → power/grid → cooling → generation. Commitments require deliveries, commissioning, acceptance, utilization and collections. Countercase: financing constraints, overbuild and delayed cash can break conversion; funded, accepted and paid systems weaken that concern. No fresh supplier audit is certified.",
+          "watchpoint": "15 December original issuer/supplier review; require dated operating evidence.",
+          "source_ids": [
+            "nvda"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No comparable current advertising, subscriber, telecom or platform price/volume panel.",
+          "implication": "AI spending may affect capital intensity and service economics conditionally. Countercase: Resilient advertising/subscriber cash and investment efficiency can offset higher capex.",
+          "watchpoint": "15 December existing review: original platform demand, capex, margins and cash.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No current comparable retail, vehicle, travel, household-credit or sector panel.",
+          "implication": "Input costs, wages and funding may affect discretionary demand and margins differently. Countercase: Resilient unit volumes, product mix and hedges can absorb cost pressure.",
+          "watchpoint": "15 December scheduled US PPI and UK labour evidence; compare original issuer volumes and margins.",
+          "source_ids": [
+            "bls-december",
+            "ons-calendar"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No current comparable units, pricing/mix, procurement and collection panel.",
+          "implication": "Input costs matter only with actual pricing, volume and cash evidence. Countercase: Procurement hedges, resilient volumes and better mix can offset costs; selling-price increases alone do not establish pricing power.",
+          "watchpoint": "15 and 17 December scheduled US price reports and subsequent original issuer cash evidence.",
+          "source_ids": [
+            "bls-december"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No verified synchronized oil/gas, freight, inventories, physical flows or current sector panel.",
+          "implication": "Supply or logistics pressure requires operator-confirmed disruption and matched exposure. Countercase: Unaffected physical flows, inventories, substitution and demand weakness can offset headline supply risk.",
+          "watchpoint": "15 December existing review: original operator flows and comparable dated prices.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "No current comparable funding, deposits, credit, insurer uptake or sector panel.",
+          "implication": "Funding costs, asset income and credit losses transmit differently; MAS framework is policy context. Countercase: Fixed-rate funding, hedges, resilient credit and substitution may contain or offset effects.",
+          "watchpoint": "15 December original adoption and unresolved SG numerical releases; 17 December BoE event timing/outcome verification.",
+          "source_ids": [
+            "mas-insurance",
+            "boe-events"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No new verified comparable regulatory, reimbursement, utilization, cost or sector panel.",
+          "implication": "Insurance policy alone cannot establish provider demand or earnings. Countercase: Reimbursement, competition and treatment costs can offset utilization.",
+          "watchpoint": "15 December existing review: original regulator/provider outcomes, comparable periods and collections.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "No current comparable funded orders, deliveries, utilization, cash or sector panel.",
+          "implication": "AI infrastructure and retained SingPost plans require financed execution and customer use. Countercase: Project delay, substitution and implementation costs can offset backlog or convenience.",
+          "watchpoint": "15 December existing review: original orders, commissioning, utilization and cash.",
+          "source_ids": [
+            "cna-singpost"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No current comparable output, inventories, realized prices, margins or collection panel.",
+          "implication": "AI or policy plans require physical purchasing and named supplier exposure. Countercase: Inventories, substitution and weak end-demand may offset headline price gains.",
+          "watchpoint": "15 and 17 December scheduled US price reports and original producer volumes/costs/cash.",
+          "source_ids": [
+            "bls-december"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "No current trust-level rents, occupancy, tenant credit, maturities, hedges or distributions; direct REIT lane remains distinct.",
+          "implication": "Rate sensitivity depends on actual debt and hedge timing, tenant payments and distribution coverage. Countercase: Fixed debt, funded refinancing and resilient rent collections can offset pressure.",
+          "watchpoint": "17 December actual BoE outcome after timing verification; subsequent trust financing and rent disclosures.",
+          "source_ids": [
+            "boe-events"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No current comparable energized capacity, load, connections, cost recovery, cash or sector panel.",
+          "implication": "AI load plans require funded grid access, generation, cooling and commissioned usable capacity. Countercase: Paid usable capacity, tariff recovery and resilient contracted load can offset bottleneck or stranded-capex risk.",
+          "watchpoint": "15 December existing review: original operator/regulator commissioning, connections and funded returns.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "singapore",
+          "scenario": "DEDL inference: US customer demand, USD funding and compliance requirements may reach local suppliers, insurers and trusts through named contracts.",
+          "trigger": "Original issuer exposure, paid invoices, funding maturities and actual uptake establish a link.",
+          "invalidation": "No relevant exposure, hedged funding, substitution or resilient collections break the link; no Singapore compromise is established.",
+          "source_ids": [
+            "mas-insurance",
+            "cyber-companion"
+          ]
+        },
+        {
+          "market": "asia",
+          "scenario": "DEDL inference: AI supply-chain expectations and Japanese business confidence may affect suppliers unevenly.",
+          "trigger": "Funded orders, accepted shipments and collected cash corroborate survey intentions and customer disclosures.",
+          "invalidation": "Customer mix, inventory, commissioning delays or unpaid commitments prevent cash conversion; one survey cannot certify regional sector returns.",
+          "source_ids": [
+            "boj-tankan-2026"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "DEDL inference: issuer demand, financing and applicable legal measures may alter company expectations through different channels.",
+          "trigger": "Original company exposure, actual legal scope, released policy and cash margins establish transmission.",
+          "invalidation": "Narrow applicability, existing controls, hedges and resilient cash limit effects; separate sanctions instruments cannot be conflated.",
+          "source_ids": [
+            "council-framework",
+            "cyber-companion",
+            "boe-events"
+          ]
+        }
+      ]
+    }
   }
 ]
