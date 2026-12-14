@@ -1,0 +1,143 @@
+{
+  "checkpoint": "15 December2026 Asia pre-open",
+  "expected_main": "b0688a0bb66cddd59a675a83c3405b2015db234a",
+  "base_tree": "cf7a7547974cc7faf6d5af4863cb9b8377c2ea92",
+  "local_exact_tree_snapshot": "5adcb74a514f9b831541ebafc1c692254c6c13c9",
+  "started_at": "2026-12-14T22:59:52Z",
+  "product": {
+    "id": "2026-12-15-asia-open",
+    "key": "asia/2026-12-15/open",
+    "session_date": "2026-12-15",
+    "target": "2026-12-14T23:00:00Z",
+    "cash_open_deadline": "2026-12-15T00:00:00Z",
+    "anchor": "JPX09JST/08SGT"
+  },
+  "deduplication": {
+    "articles_before": 294,
+    "current_Asia_open_absent": true,
+    "pending_accepted_refs": "initial matchingrefs empty",
+    "canonical": "issues/2026/12/14/",
+    "daily_key": "87:2026-12-14:2026-12-14-v1",
+    "next_daily": "full15December canonical due08SGT, notearly",
+    "reused_receipts": {
+      "US_close": 207,
+      "London_close": 206,
+      "US_open": 205,
+      "morning": 200,
+      "London_open": 201,
+      "SG_close": 202,
+      "Asia_close": 203,
+      "evening": 204
+    },
+    "latest_deployment": {
+      "run": 49405576869,
+      "deploy_job": 152066728441,
+      "session_job": 152066986631,
+      "status": "both success; prior maintenance no sends"
+    },
+    "restoration": "Issue06469/London70 retained; neverresend",
+    "unknown_prior_states": "Retained; no blindretry"
+  },
+  "intervening_audit": {
+    "lookback_days": 8,
+    "windows": 44,
+    "retained_old_gap_keys": [
+      "europe/2026-12-08/open",
+      "singapore/2026-12-08/close",
+      "asia/2026-12-08/close",
+      "us/2026-12-08/open",
+      "europe/2026-12-08/close",
+      "us/2026-12-08/close",
+      "asia/2026-12-09/open",
+      "singapore/2026-12-09/open",
+      "europe/2026-12-09/open",
+      "singapore/2026-12-09/close",
+      "asia/2026-12-09/close",
+      "us/2026-12-09/open",
+      "europe/2026-12-09/close",
+      "us/2026-12-09/close",
+      "asia/2026-12-10/open",
+      "singapore/2026-12-10/open",
+      "europe/2026-12-10/open",
+      "europe/2026-12-10/close",
+      "us/2026-12-10/close",
+      "asia/2026-12-11/open",
+      "singapore/2026-12-11/open",
+      "europe/2026-12-11/open",
+      "singapore/2026-12-11/close",
+      "asia/2026-12-11/close",
+      "us/2026-12-11/open",
+      "europe/2026-12-11/close",
+      "us/2026-12-11/close"
+    ],
+    "since_last_completed": "No new elapsed dispatcher target since USclose except nowAsia15open due; legacy07:45helperquietdoesnotreplace07:00currenttarget",
+    "scope": "No invented earlier observations or backalerts; preserve all27old8–11Decembergapkeys"
+  },
+  "routing": {
+    "research": "gpt-6-luna",
+    "compile": "gpt-6.1-sol",
+    "targeted_verification": "Questions returned to Luna, sourced answers fed to Sol before finalization",
+    "gap": null
+  },
+  "source_packets": [
+    {
+      "research": "gpt-6-luna",
+      "review_completed_at": "2026-12-14T23:01:57Z",
+      "scope": "bounded new/changed evidence sinceUSclose22:05:10UTC, JPXanchor and currentNBS/MAS/BI/BOJcalendars",
+      "result": "No qualifyingnewmaterialfactestablished inreviewedscope; notallclear. Currentfutures/FX/rates/sectorinputs notverified. Samsung/TSMCsearch-indexonlyscope, noexhaustivenegative.",
+      "targeted_verification": "Correct2026year,bodypublication/update dates vsURLguess, NBSzoneunlabelled/China-localinference,MAShourunknown,surveynotpolicy,BI/BOJmeetingdateswithoutoutcome/hour",
+      "parent_review_completed_at": "2026-12-14T23:01:56Z",
+      "parent_review": "OpenedoriginalNBS/MAS/BIbodies andBOJPDF;JPXcalendar/hour bodiesreviewcomplete23:01:25UTC; individualretrievalsecondsunknown. Oldcalendarsnewlyreviewednotfreshannouncements.",
+      "rights": "Shortfactualsynthesis only;200wordpersource conservativebudget, nofulltext/images/rawfeed/protecteddata"
+    },
+    {
+      "research": "gpt-6-luna",
+      "targeted_resolution": "Unsupported11:22:39clockwasexpected-livepreparation, notpriorAsiaclosewebaccess. Retainverifiedreportfactual/privacyreview11:17:17 andunderlyingBOJ11:04:48/11:09:29reviewcompletions; individualretrievalsecondsunknown. AnswerfedtoSolbeforefinalization. Noexternalresearchornewsourcefacts."
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "tests": 53,
+    "failures": 0,
+    "daily_dry_run": "passed unchangedIssue087",
+    "context": "passed",
+    "build": "87preservedissues/295reports",
+    "links": "418pagespass",
+    "editorial": "passed; forthcoming08SGTdeskduesnotcurrentAsiareview",
+    "history": "passed;294priorarticlesunchanged",
+    "diff": "passed",
+    "selector": [
+      "asia/2026-12-15/open"
+    ],
+    "session_dry_run_chars": 562,
+    "unchanged": "canonical/issuesindex/promotions/request/workflows/18recordheatmap/priorarticles"
+  },
+  "publication": {
+    "status": "draft; not released",
+    "commit": null,
+    "message_id": null
+  },
+  "next_action": "Finish current due Asiaopen, exacthead atomicconnectorrelease,Pages/exactlive/nativeacceptance before08SGT. Full15Deccanonical/SGopening due08SGT next. No extraheatmap or repeat prior sends.",
+  "compilation_cutoff_at": "2026-12-14T23:02:30Z",
+  "market_boundary": "JPXanchorverified;regionalbasketpartial,otherlocalexchangecalendars/haltsnotexhaustivelycertified. Explicitcashanchor00UTC15Dec;hard08SGTpre-openexpiry. NoheatmapevaluationoutsideUSwindow.",
+  "factual_privacy_review": {
+    "status": "passed",
+    "reviewed_at": "2026-12-14T23:09:03Z",
+    "reviewer": "orchestrator",
+    "scope": "JPXcurrentanchor/partialbasketclock verified. OriginalNBS/MAS/BI/BOJcalendarscorrect2026year/oldpublication/update dates, unlabelledzones/unknownhours, schedulesnotresults. NBSChina-localinference notcertifiedSGT. Priorreportreviewclock11:17:17 fromverifiedhandoff/LunaclarificationfedSol. No freshunderlyingUS/Oracle/Tankan/NVDA/REDLcheck, causalpriceclaim, privateholdings/methods/credentials/tacticaldetails/rawfeeds/copiedassets/trades. All11sectors/fivegroupsincomplete."
+  },
+  "source_word_budgets": {
+    "jpx-calendar": 61,
+    "jpx-hours": 74,
+    "nbs-calendar": 124,
+    "mas-calendar": 99,
+    "bi-calendar": 86,
+    "boj-calendar": 79
+  },
+  "publication_timestamp_scope": "Articlepublished/update/reviewfields are releasepreparation, distinct from acceptedmain/Pages/live/Telegram acceptance.",
+  "expected_live": {
+    "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-15-asia-open/",
+    "sha256": "0a3a97d1c61bcdde5b15de64c64665e1eb741811619f9bc2f6cdf6b39672b729",
+    "session_marker": "d8fcda0a876cdc971168fafbdd33cd9fc3203b67e4bd89d6bfe42c338422c673"
+  }
+}

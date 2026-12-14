@@ -103650,5 +103650,483 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-15-asia-open",
+    "title": "Asia pre-open, 15 December: partial JPX anchor; current regional evidence incomplete",
+    "summary": "The verified JPX opening anchor bounds this partial regional pre-open. Current Asian prices and sector breadth remain unverified. Retained US/Asia close context and old schedules supply conditional watchpoints, with all eleven sectors and five independent coverage boundaries incomplete.",
+    "channel": "markets",
+    "regions": [
+      "asia"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-14T23:09:03Z",
+    "updated_at": "2026-12-14T23:09:03Z",
+    "cutoff_at": "2026-12-14T23:02:30Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "jpx-calendar",
+        "title": "Official holiday reference: no 15 December holiday listed. Undated; publication field is review-date placeholder. Parent review completed 23:01:25 UTC, retrieval seconds unknown; not exhaustive unplanned-closure or halt verification.",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T23:01:25Z"
+      },
+      {
+        "id": "jpx-hours",
+        "title": "Regular domestic cash hours: 09:00–11:30 and 12:30–15:30 Japan local time. Undated; publication field is review-date placeholder. Parent review completed 23:01:25 UTC, individual retrieval seconds unknown.",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T23:01:25Z"
+      },
+      {
+        "id": "nbs-calendar",
+        "title": "2026 preliminary release calendar; date-only publication, timezone unlabelled. Parent body-review completion 23:01:56 UTC; retrieval seconds unknown. Clarification 23:01:57 UTC. Old schedule, not new announcement.",
+        "publisher": "National Bureau of Statistics of China",
+        "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
+        "type": "primary",
+        "published_at": "2025-12-26",
+        "accessed_at": "2026-12-14T23:01:56Z"
+      },
+      {
+        "id": "mas-calendar",
+        "title": "Expected release calendar; publication field is last update, not unknown original publication. Parent body-review completion 23:01:56 UTC; retrieval seconds unknown. Clarification 23:01:57 UTC. Old schedule, not new announcement.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/monetary-policy/advance-release-calendar",
+        "type": "primary",
+        "published_at": "2026-10-13",
+        "accessed_at": "2026-12-14T23:01:56Z"
+      },
+      {
+        "id": "bi-calendar",
+        "title": "2026 meeting schedule; publication hour omitted, timezone unlabelled. Parent body-review completion 23:01:56 UTC; retrieval seconds unknown. Clarification 23:01:57 UTC. Old schedule, not new announcement.",
+        "publisher": "Bank Indonesia",
+        "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2730825.aspx",
+        "type": "primary",
+        "published_at": "2025-12-22",
+        "accessed_at": "2026-12-14T23:01:56Z"
+      },
+      {
+        "id": "boj-calendar",
+        "title": "2026 meeting schedule; PDF header is publication date. Parent body-review completion 23:01:56 UTC; retrieval seconds unknown. Clarification 23:01:57 UTC. Old schedule, not new announcement.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/m_ref/mref250731a.pdf",
+        "type": "primary",
+        "published_at": "2025-07-31",
+        "accessed_at": "2026-12-14T23:01:56Z"
+      },
+      {
+        "id": "prior-us-close",
+        "title": "Approved 14 December US close; cutoff 22:05:10 UTC, publication/review 22:07:27 UTC. Access field retains original report review, not a fresh live-page or underlying-source check.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-us-close/",
+        "type": "primary",
+        "published_at": "2026-12-14T22:07:27Z",
+        "accessed_at": "2026-12-14T22:07:27Z"
+      },
+      {
+        "id": "prior-asia-close",
+        "title": "Retained Asia-close report: cutoff 11:13:09 UTC, published 11:13:38 UTC; factual/privacy review 11:17:17 UTC. Access field records that report review, not underlying retrieval or web access.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-asia-close/",
+        "type": "primary",
+        "published_at": "2026-12-14T11:13:38Z",
+        "accessed_at": "2026-12-14T11:17:17Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "JPX lists no holiday for 15 December 2026. This verifies the scheduled anchor, not every halt or unplanned closure. Asia coverage is partial: other regional venue calendars are omitted and not exhaustively reviewed.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx-calendar"
+        ]
+      },
+      {
+        "text": "JPX regular cash hours are 09:00–11:30 and 12:30–15:30 JST. Opening is 08:00 SGT /00:00 UTC; pre-open target 07:00 SGT and expiry 08:00 SGT. Fixed cutoff is 07:02:30 SGT, after target.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx-hours"
+        ]
+      },
+      {
+        "text": "The supplied bounded review since the prior US cutoff established no qualifying new material fact within its scope. This is not a comprehensive all-clear or fresh issuer comparison. Current timestamped rights-clear futures, FX, rates, commodity and sector panels remain unavailable; Asian opening prices, direction, breadth and positioning are unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-us-close"
+        ]
+      },
+      {
+        "text": "Retained US cash context and the separate Oracle post-cash disclosure are linked in the prior US close without replaying numerical recaps. AP observations describe 14 December US closing losses, not current Asia. No evidence establishes that Oracle’s disclosed results caused earlier cash moves; timing and prior expectations are distinct. Its quarterly operating cash and non-GAAP free cash flow are not TTM, fiscal-year capex is guidance, and year-over-year RPO is neither recognized revenue nor collected cash. Original AP/Oracle review completion remains 22:02:10 UTC, clarification 22:04:46 UTC; no fresh underlying access is claimed.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-us-close"
+        ]
+      },
+      {
+        "text": "The correct-year December 2026 Tankan result was resolved in the prior Asia close. It is dated business-survey context, not a newly released result at this opening checkpoint or proof of realized spending, issuer cash, investor positioning or a price surprise. Original BOJ-body review remains 14 December 11:04:48 UTC, targeted verification 11:09:29 UTC.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-asia-close"
+        ]
+      },
+      {
+        "text": "NBS lists 15 December at displayed 10:00 for national economic performance, industrial production, energy, fixed-asset investment, real estate and retail releases. Beijing-local interpretation is inferred from agency context; the body does not explicitly identify timezone, so 10:00 SGT is not certified. Preliminary timing may change. Indicators concern prior-month or cumulative periods, not realized December results; outcomes remain unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "nbs-calendar"
+        ]
+      },
+      {
+        "text": "MAS expects the December 2026 Survey of Professional Forecasters on 15 December. Hour is unlabelled; date may change. This is a survey, not a policy decision; results remain unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "mas-calendar"
+        ]
+      },
+      {
+        "text": "Bank Indonesia schedules its 2026 two-day meeting for 15–16 December, with decisions on the second day. No decision hour or outcome is verified.",
+        "kind": "fact",
+        "source_ids": [
+          "bi-calendar"
+        ]
+      },
+      {
+        "text": "BOJ schedules its 2026 meeting for 17–18 December. Outcome hour and result remain unknown.",
+        "kind": "fact",
+        "source_ids": [
+          "boj-calendar"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: final index observations do not supply closing breadth, volume, eleven-sector returns, rates, FX, commodities, comparable issuer fundamentals or valuation. No verified market image is available. Retained coverage boundary; this opening review does not resolve it.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-us-close"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: comparable local issuer fundamentals and final breadth/turnover remain unavailable. Retained policy context cannot substitute for current observations. Retained coverage boundary; this opening review does not resolve it.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-us-close"
+        ]
+      },
+      {
+        "text": "Global ex-US/ex-Singapore — DATA INCOMPLETE: synchronized regional closing panels, currencies and comparable issuer cash evidence remain unavailable. Earlier regional context is dated and cannot establish current regional direction. Retained coverage boundary; this opening review does not resolve it.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-us-close"
+        ]
+      },
+      {
+        "text": "Direct listed REITs/property trusts — DATA INCOMPLETE: trust-level occupancy, tenant receipts, debt maturities, hedges, refinancing and distributions remain unverified; sector or fund proxies cannot resolve these gaps. Retained coverage boundary; this opening review does not resolve it.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-us-close"
+        ]
+      },
+      {
+        "text": "Funds/ETFs — DATA INCOMPLETE: current holdings, NAV, spreads, flows, tracking, fees and liquidity remain unverified. These five independent boundaries establish no completed screen. Retained coverage boundary; this opening review does not resolve it.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-us-close"
+        ]
+      },
+      {
+        "text": "NVIDIA is compact retained context, not a fresh complete supplier review: demand/capital allocation → HBM/memory → foundry/packaging → servers/racks → networking → power/grid → cooling → generation requires funded delivery, acceptance, utilization and collections. Financing, overbuild and execution can interrupt conversion. Original filing review remains 13:04:12 UTC; the prior newer-filing comparison gap remains unresolved. REDL retains Altimeter, Himalaya, TCI and Valley Forge disclosure/access gaps; no new screen, holdings reconciliation or daily-buying conclusion is established. Delayed disclosures and selection/survivorship limits remain.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-us-close"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Prior cash losses and later issuer disclosures establish distinct clocks, not a current Asian cause.",
+        "transmission": "Risk repricing could reach exposed suppliers and financing channels only if new constituent and cross-asset evidence corroborates it.",
+        "confidence": "inference",
+        "alternatives": "Concentration, unrelated local developments and already-anticipated information can produce different outcomes; absent current observations, common direction is unknown.",
+        "source_ids": [
+          "prior-us-close",
+          "prior-asia-close"
+        ]
+      },
+      {
+        "explanation": "Scheduled activity releases can inform demand and costs after actual publication.",
+        "transmission": "Match released periods and components to named export, logistics, materials and customer exposures, then orders, margins and receipts.",
+        "confidence": "inference",
+        "alternatives": "Calendars may already be anticipated; a surprise need not be uniform. Inventory, exchange-rate hedges, substitution and weak cash conversion can offset headline strength.",
+        "source_ids": [
+          "prior-us-close",
+          "prior-asia-close"
+        ]
+      },
+      {
+        "explanation": "Survey and policy schedules are catalysts for verification, not decisions or realized business outcomes.",
+        "transmission": "Funding, currency and discount-rate channels require actual communication, market observations and issuer maturities or hedges before an exposure conclusion.",
+        "confidence": "inference",
+        "alternatives": "Forecasters are not the policymaker; unchanged expectations, fixed borrowing and stable collections can limit transmission. No observed price move is attributed to a calendar.",
+        "source_ids": [
+          "prior-us-close",
+          "prior-asia-close"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Demand converts into paid output",
+        "outcome": "Exposed suppliers and logistics businesses may gain operating support, without certifying a regional price direction.",
+        "trigger": "Actual releases and original contracts corroborate funded orders, acceptance, utilization and collection.",
+        "invalidation": "Inventory accumulation, deferred projects, weak payments or unmatched reporting periods break conversion.",
+        "horizon": "15 December releases and subsequent issuer disclosures.",
+        "source_ids": [
+          "prior-us-close",
+          "prior-asia-close"
+        ]
+      },
+      {
+        "name": "Funding pressure reaches exposed businesses",
+        "outcome": "Assess banks, indebted operators and direct trusts separately through repricing and cash obligations.",
+        "trigger": "Actual policy communication and permitted observations show funding changes matched to maturities and hedges.",
+        "invalidation": "Already-anticipated outcomes, fixed liabilities, hedges or resilient receipts absorb the effect.",
+        "horizon": "15–18 December scheduled reviews; decision hours remain unverified.",
+        "source_ids": [
+          "prior-us-close",
+          "prior-asia-close"
+        ]
+      },
+      {
+        "name": "Evidence remains insufficient",
+        "outcome": "Keep all eleven sector gaps and five independent coverage boundaries incomplete.",
+        "trigger": "Current comparable observations or issuer evidence remain unavailable.",
+        "invalidation": "Verified dated originals resolve individual gaps within permitted access and reuse limits.",
+        "horizon": "15 December 08:00 SGT full daily review and later scheduled desk checkpoints.",
+        "source_ids": [
+          "prior-us-close",
+          "prior-asia-close"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "15 December JPX cash open and pre-open expiry: 08:00 SGT.",
+        "due_at": "2026-12-15T00:00:00Z",
+        "confirms": "Scheduled opening boundary.",
+        "contradicts": "Unplanned closure or halt requires correction.",
+        "source_ids": [
+          "jpx-hours"
+        ]
+      },
+      {
+        "signal": "15 December 19:00 SGT editorial review: actual activity releases and forecasters survey; this is not an asserted release instant.",
+        "due_at": "2026-12-15T11:00:00Z",
+        "confirms": "Original results, periods, revisions and publication clocks resolve specific exposure questions.",
+        "contradicts": "A calendar, forecast, unlabelled clock or December relabelling replaces actual prior-period results.",
+        "source_ids": [
+          "nbs-calendar",
+          "mas-calendar"
+        ]
+      },
+      {
+        "signal": "16 December 19:00 SGT editorial review of the two-day Indonesian meeting; no decision hour is assumed.",
+        "due_at": "2026-12-16T11:00:00Z",
+        "confirms": "Actual dated communication and issuer funding evidence establish a channel.",
+        "contradicts": "No published outcome, anticipated news or fixed funding leaves the proposed channel unconfirmed.",
+        "source_ids": [
+          "bi-calendar"
+        ]
+      },
+      {
+        "signal": "18 December 19:00 SGT editorial review of the scheduled Japanese meeting; review time is not the outcome hour.",
+        "due_at": "2026-12-18T11:00:00Z",
+        "confirms": "Original communication and matched currency, funding and supplier exposures support reassessment.",
+        "contradicts": "Calendar entries or broad narratives substitute for actual outcomes and realized cash.",
+        "source_ids": [
+          "boj-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-14T23:09:03Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "asia",
+      "session_date": "2026-12-15",
+      "calendar_status": "partial",
+      "exchanges": [
+        {
+          "name": "JPX scheduled domestic cash anchor only",
+          "status": "verified-session",
+          "source_ids": [
+            "jpx-calendar",
+            "jpx-hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "DATA INCOMPLETE: current Asia risk direction and investor sentiment are not established.",
+        "indicators": "No timestamped rights-clear current regional index, breadth, turnover, sector-return, volatility, futures, rates or FX panel is verified. Prior US closing losses are historical context; Tankan is a business survey, not investor positioning. Only the JPX calendar anchor is verified; omitted venue calendars do not certify an open regional basket. Institutional flows and political-post sentiment remain unverified.",
+        "source_ids": [
+          "prior-us-close",
+          "prior-asia-close"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: current comparable regional semiconductors, software, supplier orders, shipments and investment efficiency and sector-return/breadth panels remain unverified.",
+          "implication": "Conditional inference: Infrastructure commitments require accepted delivery and payment; inventory, financing and overbuild can interrupt conversion.",
+          "watchpoint": "15 December 08:00 SGT daily review: original supplier acceptance, utilization and cash.",
+          "source_ids": [
+            "prior-us-close"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: current comparable regional advertising volumes, subscribers, service continuity and platform capex and sector-return/breadth panels remain unverified.",
+          "implication": "Conditional inference: Capacity may support demand only if monetization covers investment; resilient receipts and efficiency offset cost pressure.",
+          "watchpoint": "15 December 08:00 SGT daily review: disclosed subscriber economics and operating cash.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: current comparable regional retail, autos, travel, household credit and margins and sector-return/breadth panels remain unverified.",
+          "implication": "Conditional inference: Demand changes reach earnings through volumes, mix and financing; hedges and resilient demand can offset weaker confidence.",
+          "watchpoint": "15 December 19:00 SGT editorial review: actual releases and issuer volumes, with matched reporting periods.",
+          "source_ids": [
+            "prior-asia-close"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: current comparable regional units, pricing/mix, procurement and collections and sector-return/breadth panels remain unverified.",
+          "implication": "Conditional inference: Price increases support cash only with retained volumes and collection; substitution and procurement hedges can change margins.",
+          "watchpoint": "15 December 08:00 SGT daily review: issuer volumes, costs and receivables.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: current comparable regional physical flows, inventory, realized prices and operator cash and sector-return/breadth panels remain unverified.",
+          "implication": "Conditional inference: Supply pressure needs verified operating disruption and exposed contracts; inventories, substitution and demand weakness can offset it.",
+          "watchpoint": "15 December 08:00 SGT daily review: operator flow and inventory evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: current comparable regional deposits, funding, credit losses, insurance and capital and sector-return/breadth panels remain unverified.",
+          "implication": "Conditional inference: Policy expectations transmit unevenly through asset repricing and liability costs; fixed funding and sound credit can absorb pressure.",
+          "watchpoint": "16 December 19:00 SGT editorial review: actual policy communication and matched issuer funding exposure.",
+          "source_ids": [
+            "prior-asia-close"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: current comparable regional utilization, reimbursement, approvals, provider costs and cash and sector-return/breadth panels remain unverified.",
+          "implication": "Conditional inference: Patient demand need not improve margins; reimbursement and competition may offset volumes while efficient care can protect cash.",
+          "watchpoint": "15 December 08:00 SGT daily review: original regulatory and provider disclosures.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: current comparable regional orders, funded backlog, deliveries, logistics and working capital and sector-return/breadth panels remain unverified.",
+          "implication": "Conditional inference: Plans require funded scope, accepted output and collection; delayed commissioning or working-capital absorption can limit benefit.",
+          "watchpoint": "15 December 08:00 SGT daily review: original awards, payment milestones and deliveries.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: current comparable regional output, inventories, realized prices, purchasing and margins and sector-return/breadth panels remain unverified.",
+          "implication": "Conditional inference: Infrastructure activity matters through physical procurement and realized spreads; inventories and substitution may weaken transmission.",
+          "watchpoint": "15 December 19:00 SGT editorial review: actual output evidence matched to producer contracts.",
+          "source_ids": [
+            "prior-asia-close"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: current comparable regional leases, occupancy, debt maturities, hedges, rents and distributions and sector-return/breadth panels remain unverified.",
+          "implication": "Conditional inference: Funding effects depend on maturities and tenant receipts; fixed debt and funded refinancing may cushion pressure. Direct trusts require separate evidence.",
+          "watchpoint": "18 December 19:00 SGT editorial review: actual policy communication and trust funding, without assuming a decision hour.",
+          "source_ids": [
+            "prior-asia-close"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: current comparable regional load, funded connections, energized capacity, tariffs and capital recovery and sector-return/breadth panels remain unverified.",
+          "implication": "Conditional inference: Demand plans require commissioning and usable paid capacity; regulated recovery may offset bottlenecks, while idle investment can impair cash.",
+          "watchpoint": "15 December 08:00 SGT daily review: operator/regulator commissioning and funding evidence.",
+          "source_ids": [
+            "prior-us-close"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "us",
+          "scenario": "Conditional inference: regional developments may reach US suppliers and multinationals through Asian customer demand and accepted shipments. No current price response is certified.",
+          "trigger": "Actual releases plus original issuer records establish material exposure, funded delivery and collected cash.",
+          "invalidation": "Already-anticipated information, limited exposure, inventory, substitution, fixed funding or currency hedges limit transmission.",
+          "source_ids": [
+            "prior-us-close",
+            "prior-asia-close"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Conditional inference: regional developments may reach European equipment, industrial and export businesses through named Asian contracts. No current price response is certified.",
+          "trigger": "Actual releases plus original issuer records establish material exposure, funded delivery and collected cash.",
+          "invalidation": "Already-anticipated information, limited exposure, inventory, substitution, fixed funding or currency hedges limit transmission.",
+          "source_ids": [
+            "prior-us-close",
+            "prior-asia-close"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Conditional inference: regional developments may reach Singapore suppliers, logistics providers, banks and direct trusts through actual customer, tenant and funding exposure. No current price response is certified.",
+          "trigger": "Actual releases plus original issuer records establish material exposure, funded delivery and collected cash.",
+          "invalidation": "Already-anticipated information, limited exposure, inventory, substitution, fixed funding or currency hedges limit transmission.",
+          "source_ids": [
+            "prior-us-close",
+            "prior-asia-close"
+          ]
+        }
+      ],
+      "telegram_clock": {
+        "cash_at": "2026-12-15T00:00:00Z",
+        "source_id": "jpx-hours"
+      }
+    }
   }
 ]
