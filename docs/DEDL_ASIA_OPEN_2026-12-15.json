@@ -113,11 +113,47 @@
     "unchanged": "canonical/issuesindex/promotions/request/workflows/18recordheatmap/priorarticles"
   },
   "publication": {
-    "status": "draft; not released",
-    "commit": null,
-    "message_id": null
+    "status": "VERIFIED: exact accepted commit, Pages, exact live hash/marker, original native Telegram acceptance and independently read durable annotated receipt",
+    "commit": "a3a10e11871a77f447212ebd59c0b8f95e843013",
+    "tree": "dabb3bf11034d6bfd37b68965fccd98f7ac9d48e",
+    "expected_parent": "b0688a0bb66cddd59a675a83c3405b2015db234a",
+    "main_update": "accepted nonforced expected-head connector update observed2026-12-14T23:10:10Z",
+    "workflow_run": 49416502842,
+    "deploy_job": 152105341799,
+    "session_job": 152105613973,
+    "jobs_conclusion": {
+      "deploy": "success",
+      "session-notify": "success"
+    },
+    "pages_step_completed_at": "2026-12-14T23:10:36Z",
+    "daily_delivery": {
+      "status": "skipped-unchanged",
+      "logged_at": "2026-12-14T23:10:36.6870239Z",
+      "result": "Issue and delivery revision unchanged; no Telegram message sent."
+    },
+    "live": {
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-15-asia-open/",
+      "HTTP": 200,
+      "sha256": "0a3a97d1c61bcdde5b15de64c64665e1eb741811619f9bc2f6cdf6b39672b729",
+      "session_marker": "d8fcda0a876cdc971168fafbdd33cd9fc3203b67e4bd89d6bfe42c338422c673",
+      "marker_present": true,
+      "checked_at": "2026-12-14T23:11:06Z"
+    },
+    "session_delivery": {
+      "key": "asia/2026-12-15/open",
+      "report": "2026-12-15-asia-open",
+      "status": "accepted",
+      "message_id": 208,
+      "accepted_log_at": "2026-12-14T23:10:48.8953762Z",
+      "accepted_at_sgt": "2026-12-15T07:10:48.8953762+08:00",
+      "durable_log_at": "2026-12-14T23:10:50.1944970Z",
+      "accepted_tag": "bbc00a77f87179b2170e31647798f8be9a0fdbac",
+      "release_commit": "a3a10e11871a77f447212ebd59c0b8f95e843013",
+      "timing": "Delayed versus07SGTtarget, accepted before08SGT JPX cashopen/hardexpiry",
+      "verification": "Original session acceptance log and independently read annotated tag agree on exactkey/report/messageID/releasecommit; no manual, early or retry send."
+    }
   },
-  "next_action": "Finish current due Asiaopen, exacthead atomicconnectorrelease,Pages/exactlive/nativeacceptance before08SGT. Full15Deccanonical/SGopening due08SGT next. No extraheatmap or repeat prior sends.",
+  "next_action": "Reuse acceptedAsiaopen208,USclose207,London206,USopen205andpriorreceipts; preserveUNKNOWN/27oldergapkeys. Docs-only outcome maintenance selects no report and sends nothing. Nextfull15Decembercanonical08SGT includingSGpre-open context/distinctwebsessionifdue, allmorningdesks/Forex/cyber/REDL/11sectors/privatewatchlistdelta/Parliament andduepromotions; prioritizecurrentedition notspecialbulletin. HeatmapnextonlyUSprewindow. Sole recurrence/schedule/permissions unchanged.",
   "compilation_cutoff_at": "2026-12-14T23:02:30Z",
   "market_boundary": "JPXanchorverified;regionalbasketpartial,otherlocalexchangecalendars/haltsnotexhaustivelycertified. Explicitcashanchor00UTC15Dec;hard08SGTpre-openexpiry. NoheatmapevaluationoutsideUSwindow.",
   "factual_privacy_review": {
