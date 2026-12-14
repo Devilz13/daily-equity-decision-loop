@@ -100634,5 +100634,1223 @@
         }
       ]
     }
+  },
+  {
+    "channel": "markets",
+    "regions": [
+      "asia",
+      "singapore",
+      "europe",
+      "us",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgx-calendar",
+        "title": "Retained official calendar review: 14–18 December ordinary scheduled cash days. Review completed 12 December 23:59 UTC at minute precision; seconds unavailable. Undated reference: accompanying date represents review, not verified publication. Current dynamic page was not freshly readable.",
+        "publisher": "Singapore Exchange",
+        "url": "https://www.sgx.com/securities/trading",
+        "type": "primary",
+        "published_at": "2026-12-12",
+        "accessed_at": "2026-12-12T23:59:00Z"
+      },
+      {
+        "id": "sgx-hours",
+        "title": "Official Regulatory Notice 8.2.1: normal cash 09:00–12:00 and 13:00–17:00, closing routine 17:00–17:06, Trade at Close 17:06–17:16 Singapore. Original body opened in supplied research; recorded review 14 December 10:06:53 UTC. Undated publication: date field is review-date placeholder, not a known publication date.",
+        "publisher": "SGX Rulebook",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T10:06:53Z"
+      },
+      {
+        "id": "mas-insurance",
+        "title": "14 December basic-protection advisory framework, immediately effective. Initial body review 10:06:56 UTC; cached-body verification 10:11:22 UTC despite later direct-URL errors. Publication hour unknown; original clock retained.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-introduces-simplified-advisory-framework-to-facilitate-purchase-of-basic-insurance-protection",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T10:06:56Z"
+      },
+      {
+        "id": "cna-singpost",
+        "title": "SingPost upgrade plan; secondary original-body review 10:06:56 UTC, cached-body verification 10:11:22 UTC. Displayed 14 December 12:56 PM lacks timezone; date only. No company original verified.",
+        "publisher": "CNA",
+        "url": "https://www.channelnewsasia.com/singapore/singpost-street-posting-box-upgrade-shoebox-sized-parcels-6714201",
+        "type": "secondary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T10:06:56Z"
+      },
+      {
+        "id": "mas-calendar",
+        "title": "Official calendar schedules 14 December November MAS assets and liabilities; no release hour or outcome verified. Original-page review recorded 14 December 10:06:56 UTC. Undated calendar: date is review-date placeholder, not verified publication.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/monetary-policy/advance-release-calendar",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T10:06:56Z"
+      },
+      {
+        "id": "mas-assets",
+        "title": "Original statistics landing page opened; database link observed, no numerical table retrieved. Displayed update date 14 December is page metadata, not a verified result-publication instant; update hour omitted because timezone unclear. Review 10:06:56 UTC.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/statistics/reserve-statistics/monetary-authority-assets-and-liabilities",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T10:06:56Z"
+      },
+      {
+        "id": "mas-table",
+        "title": "Monthly Statistical Bulletin I.2C target: no figures retrieved in supplied review completed 10:06:56 UTC. Date field identifies review date only; publication/as-of values remain unknown. This source records an access/table gap, not a read of numerical results.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/statistics/monthly-statistical-bulletin/i-2c-monetary-authority-assets-and-liabilities",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T10:06:56Z"
+      },
+      {
+        "id": "singstat-calendar",
+        "title": "Original advance-release calendar lists 14 December November Central Bank Survey; no result or release hour verified. Review recorded 10:06:56 UTC. Undated reference: date is review-date placeholder, not a known publication date.",
+        "publisher": "Singapore Department of Statistics",
+        "url": "https://www.singstat.gov.sg/data-tools-services/advance-release-calendar",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T10:06:56Z"
+      },
+      {
+        "id": "ons-calendar",
+        "title": "Official upcoming calendar: confirmed UK Labour Market December 2026, 15 December 7am. Timezone not labelled; UK-local convention is inferred. Undated calendar: published_at is a review-date placeholder, not a known publication date. Supplied original-page review completed 07:05:07 UTC.",
+        "publisher": "Office for National Statistics",
+        "url": "https://www.ons.gov.uk/releasecalendar?release-type=type-upcoming",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T07:05:07Z"
+      },
+      {
+        "id": "boe-events",
+        "title": "Official upcoming-events page last updated 11 December: 17 December 12pm MPC summary and minutes. Page time has no explicit timezone; UK-local interpretation is an inference. Supplied original-page review completed 07:05:07 UTC; individual retrieval second unavailable.",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/events/upcoming-events?trk=public_post_comment-text",
+        "type": "primary",
+        "published_at": "2026-12-11",
+        "accessed_at": "2026-12-14T07:05:07Z"
+      },
+      {
+        "id": "bls-calendar",
+        "title": "December release calendar, last modified 7 December; Eastern times. Original-page review completed 13 December 11:04:26 UTC.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-13T11:04:26Z"
+      },
+      {
+        "id": "mas-home",
+        "title": "Forecasters survey notice: not later than 16 December, versus calendar's expected 15 December. Page publication date unknown; published_at is a 13 December review-date schema placeholder, not an asserted publication date. Supplied review completed 11:04:30 UTC.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/en/",
+        "type": "primary",
+        "published_at": "2026-12-13",
+        "accessed_at": "2026-12-13T11:04:30Z"
+      },
+      {
+        "id": "council-framework",
+        "title": "Official 14 December release; displayed 11:24 timezone unlabelled. Opened-body review 11:04:52 UTC. Canonical URL corrected and cached body confirmed; no UTC publication-hour assertion.",
+        "publisher": "Council of the European Union",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T11:04:52Z"
+      },
+      {
+        "id": "reuters-india",
+        "title": "India cash close, 14 December. Opened-body review 11:04:48 UTC; targeted verification 11:09:29 UTC. Publication date only; 10:31:02 UTC is metadata, not a displayed body clock.",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/india/indian-shares-end-flat-caution-ahead-inflation-data-2026-12-14/",
+        "type": "secondary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T11:04:48Z"
+      },
+      {
+        "id": "boj-tankan-2026",
+        "title": "Tankan Summary, December 2026, 211th survey. Official PDF discovered through search and opened; initial review 11:04:48 UTC, targeted verification 11:09:29 UTC. Date-only publication; embargo is not measured first publication.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T11:04:48Z"
+      },
+      {
+        "id": "nse-hours",
+        "title": "Opened official regular equity-cash timings: 15:30 IST close /18:00 SGT. Undated page: date is review-date placeholder. Initial review 11:04:48 UTC; targeted verification completed 11:09:29 UTC.",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://www.nseindia.com/static/market-data/market-timings",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T11:04:48Z"
+      },
+      {
+        "id": "nse-calendar",
+        "title": "Official 2026 holiday circular dated 12 December 2025; 14 December is not a listed holiday. Opened initial review 11:04:48 UTC; targeted verification completed 11:09:29 UTC. No exhaustive halt or whole-region certification.",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "type": "primary",
+        "published_at": "2025-12-12",
+        "accessed_at": "2026-12-14T11:04:48Z"
+      },
+      {
+        "id": "morning-review",
+        "title": "Canonical 14 December Issue 087: retained desk-outcome context, compilation reviewed 00:30:27 UTC. This records the report's original review, not a fresh evening source retrieval or live-site check.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/14/",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T00:30:27Z"
+      },
+      {
+        "id": "jpx-calendar",
+        "title": "Official 2026 holiday list: 14 December is not a listed holiday; no special closure exception found in supplied bounded review. Review completed 13 December 22:59:02 UTC; individual retrieval second unavailable. Undated reference page: the accompanying date is the evidence-review date, not a verified publication date. Other regional venues and individual halts are not exhaustively certified.",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html",
+        "type": "primary",
+        "published_at": "2026-12-13",
+        "accessed_at": "2026-12-13T22:59:02Z"
+      }
+    ],
+    "claims": [
+      {
+        "kind": "fact",
+        "text": "14 December Asia close is anchored to NSE regular equity cash ending 15:30 IST /18:00 SGT; editorial target 19:00 SGT, deadline 20:00 SGT. The official holiday circular supports a scheduled NSE day. Coverage is partial: current KRX, Taiwan, mainland China, Hong Kong and other ASEAN calendars are omitted and not certified; Japan has retained ordinary-day calendar context only, with no new final-price certification. Singapore has its own separate close. The NSE anchor does not certify every regional venue, halt or closing phase.",
+        "source_ids": [
+          "nse-hours",
+          "nse-calendar",
+          "sgx-calendar",
+          "jpx-calendar"
+        ]
+      },
+      {
+        "text": "Reuters reports the 14 December Nifty 50 close at 25,931.5 (+0.04%) and Sensex at 84,602.55 (flat); 11 of 16 Indian sector groups declined. This is secondary India cash evidence, not eleven editorial-sector or Asia-basket returns.",
+        "kind": "fact",
+        "source_ids": [
+          "reuters-india"
+        ]
+      },
+      {
+        "text": "The newly verified BOJ original is Tankan Summary, December 2026, 211th survey, dated 14 December, with responses from 10 November to 11 December. Large-manufacturer business-conditions DI rose from September's 24 to December's 27, a three-point increase; DI is favorable minus unfavorable responses in percentage points. This resolves the current checkpoint's correct-year result gap. It does not rewrite prior reports or establish realized orders, capex, earnings, a forecast horizon or a market surprise; forecast and capex figures are not adopted here.",
+        "kind": "fact",
+        "source_ids": [
+          "boj-tankan-2026"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: current issuer fundamentals, valuation, technical histories, matched cash/futures observations and eleven-sector comparisons are missing; no current US flow or positioning signal is certified.",
+        "kind": "fact",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: final STI, breadth, volume and turnover remain unverified; policy context and an attributed operating plan do not complete issuer comparisons. Conflicting indexed and intraday quotes remain excluded.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-hours",
+          "mas-insurance",
+          "cna-singpost"
+        ]
+      },
+      {
+        "text": "Global ex-US/ex-Singapore — DATA INCOMPLETE: the bounded observations do not establish comparable Europe/Asia sector returns, currency exposures, issuer margins or collected cash; verified anchor calendars do not certify all regional venues.",
+        "kind": "fact",
+        "source_ids": [
+          "boj-tankan-2026"
+        ]
+      },
+      {
+        "text": "Direct listed REITs/property trusts — DATA INCOMPLETE: trust-level occupancy, tenant receipts, maturities, hedges, refinancing and distribution coverage remain unavailable; a property-sector or fund proxy cannot replace them.",
+        "kind": "fact",
+        "source_ids": [
+          "boe-events"
+        ]
+      },
+      {
+        "text": "Funds/ETFs — DATA INCOMPLETE: matched holdings, NAV, dealing spreads, flows, tracking, fees and liquidity comparisons remain unavailable. All five lanes remain independent; none establishes a completed security screen or action recommendation.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-calendar",
+          "bls-calendar"
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "14 December desk outcomes: Monday Military review was completed in the morning with no qualifying new strategic change established then; this evening evidence does not certify a fresh comprehensive review. Parliament is not due for the routine Monday review and no new substantive item is verified here. Cybersecurity retains the morning's dated advisory context and discovery gaps, without a fresh comprehensive evening scan or new verified Singapore compromise. Conflict remains material-only, maximum five per Singapore Monday–Sunday week; disputed Hormuz accounts and commercial-flow effects remain unverified, so no new structured conflict event is established. Market image gap: no licensed synchronized sector panel and usable guarded attachment are established; no current image is supplied.",
+        "source_ids": [
+          "morning-review"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "A business survey and a near-flat index session describe different things; neither establishes why prices moved.",
+        "transmission": "If improved business conditions become funded orders, deliveries and collected cash, exposed regional suppliers could benefit. Require named customer exposure and matching reporting periods.",
+        "confidence": "inference",
+        "alternatives": "Survey optimism can precede weak actual spending; financing, capacity, inventories and currency hedges may offset demand. No consensus surprise or causal India/Japan price attribution is established.",
+        "source_ids": [
+          "boj-tankan-2026",
+          "reuters-india"
+        ]
+      },
+      {
+        "explanation": "Cross-border policy and scheduled cost data can alter exposures only through implemented measures and actual contracts.",
+        "transmission": "Assess compliance, financing, input costs and customer demand at the issuer level; distinguish permitted policy scope from named restrictions and realized costs.",
+        "confidence": "inference",
+        "alternatives": "No relevant designation, unaffected counterparties, hedging, substitution or stable demand can limit transmission; coincident reporting is not evidence of causation.",
+        "source_ids": [
+          "council-framework",
+          "bls-calendar",
+          "boe-events"
+        ]
+      },
+      {
+        "explanation": "Singapore policy and an operating plan provide conditional channels for regional distribution and logistics.",
+        "transmission": "Require original issuer implementation, incremental usage, cost recovery and cash before changing an operating view.",
+        "confidence": "inference",
+        "alternatives": "Substitution from existing channels, delayed installation, limited uptake and added costs could absorb benefits. No verified sector return is attributed to either item.",
+        "source_ids": [
+          "mas-insurance",
+          "cna-singpost"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Operating confirmation",
+        "outcome": "Reassess only named suppliers and customers whose actual activity improves.",
+        "trigger": "Original funded orders, deliveries, acceptance, utilization and collections support incremental demand.",
+        "invalidation": "Survey intentions or plans fail to convert, or costs and substitution outweigh demand.",
+        "horizon": "15–18 December reviews and subsequent original issuer reporting; no unscheduled announcement date assumed.",
+        "source_ids": [
+          "boj-tankan-2026",
+          "cna-singpost"
+        ]
+      },
+      {
+        "name": "Legal or financing pressure",
+        "outcome": "Reassess exposed counterparties, input costs and trust refinancing conditionally.",
+        "trigger": "Actual applicable legal measures or original data/policy outcomes coincide with documented issuer exposure.",
+        "invalidation": "No applicable listings, unchanged contracts, hedges, funded refinancing or resilient collections break the channel.",
+        "horizon": "15–18 December dated releases and subsequent issuer evidence.",
+        "source_ids": [
+          "council-framework",
+          "bls-calendar",
+          "boe-events"
+        ]
+      },
+      {
+        "name": "Mixed evidence persists",
+        "outcome": "Retain incomplete sector panels and five separate coverage gaps without a common directional market call.",
+        "trigger": "Comparable final market, issuer, trust and fund evidence remains unavailable.",
+        "invalidation": "Permitted timestamped observations and original cash/funding disclosures resolve each specific gap; one stock or index cannot certify a sector.",
+        "horizon": "Next existing reviews on 15–18 December.",
+        "source_ids": [
+          "sgx-hours",
+          "bls-calendar"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "15 December 08:00 SGT existing daily review: seek permitted regional finals and issuer delivery/cash evidence; correct-year BOJ results belong to this current checkpoint, not earlier reports.",
+        "due_at": "2026-12-15T00:00:00Z",
+        "confirms": "Matched final cash, sector breadth, volume, funding and issuer evidence resolve individual gaps.",
+        "contradicts": "Conflicting indexed quotes, intraday values or survey intentions substituted for final sector performance or realized activity.",
+        "source_ids": [
+          "nse-hours",
+          "nse-calendar",
+          "boj-tankan-2026"
+        ]
+      },
+      {
+        "signal": "15 December November US PPI scheduled 08:30 EST /21:30 SGT; distinguish components and revisions from issuer margins.",
+        "due_at": "2026-12-15T13:30:00Z",
+        "confirms": "Original price components, revisions and actual exposed contracts support a cost reassessment.",
+        "contradicts": "Forecasts substituted for results, weak pass-through or hedges undermine the margin inference.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "17 December November US import/export prices scheduled 08:30 EST /21:30 SGT; Singapore November merchandise trade also scheduled, release hour unknown.",
+        "due_at": "2026-12-17T13:30:00Z",
+        "confirms": "Original prices and trade components, matched volumes, costs and currency exposure establish a channel.",
+        "contradicts": "Nominal totals, unrelated annual periods or missing exposure do not establish issuer earnings.",
+        "source_ids": [
+          "bls-calendar",
+          "singstat-calendar"
+        ]
+      },
+      {
+        "signal": "18 December 19:00 SGT editorial review: Singapore 2025 services-trade advance estimates, publication hour unknown; due_at is a review, not an asserted release time.",
+        "due_at": "2026-12-18T11:00:00Z",
+        "confirms": "Original annual data, composition and definitions support an exposure assessment.",
+        "contradicts": "Annual 2025 results are relabelled as current December demand or cash.",
+        "source_ids": [
+          "singstat-calendar"
+        ]
+      },
+      {
+        "signal": "15 December 19:00 SGT editorial review: original UK Labour Market release, MAS forecasters survey and unresolved Singapore tables. ONS page-time 7am has no labelled timezone; due_at is a desk review.",
+        "due_at": "2026-12-15T11:00:00Z",
+        "confirms": "Actual dated releases, periods, components and revisions resolve specific gaps; forecasters' views remain separate from MAS forecasts.",
+        "contradicts": "An inferred release timezone, calendar or footer replaces actual results, or aggregate data is presented as issuer earnings.",
+        "source_ids": [
+          "ons-calendar",
+          "mas-calendar",
+          "mas-assets",
+          "mas-table",
+          "mas-home",
+          "singstat-calendar"
+        ]
+      },
+      {
+        "signal": "16 December 19:00 SGT editorial review: check actual MAS survey publication within the retained outer bound; additional Wednesday catalysts remain unverified.",
+        "due_at": "2026-12-16T11:00:00Z",
+        "confirms": "Dated original publication and verified event clocks resolve the calendar gap.",
+        "contradicts": "Unsupported events or an invented release hour fill the gap; no-events inference is invalid.",
+        "source_ids": [
+          "mas-home",
+          "mas-calendar"
+        ]
+      },
+      {
+        "signal": "17 December 19:00 SGT editorial timing review before the BoE page-time 12pm event: timezone requires verification, with actual decision assessed after publication. This due_at is not the decision instant.",
+        "due_at": "2026-12-17T11:00:00Z",
+        "confirms": "Verified release timing, original decision and actual funding or hedge exposure establish transmission.",
+        "contradicts": "Calendar treated as a decision, inferred timezone or unchanged financing breaks the proposed channel.",
+        "source_ids": [
+          "boe-events"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-14T11:13:38Z"
+    },
+    "material_reason": null,
+    "id": "2026-12-14-asia-close",
+    "title": "Asia close: India cash evidence, verified Tankan context and regional gaps",
+    "summary": "India cash evidence and the verified December BOJ survey supply bounded context. Broader Asia closing prices, synchronized sentiment and all eleven editorial sector return panels remain DATA INCOMPLETE; NSE is the timing anchor, with partial regional coverage.",
+    "format": "market-close",
+    "market_read": {
+      "market": "asia",
+      "session_date": "2026-12-14",
+      "calendar_status": "partial",
+      "exchanges": [
+        {
+          "name": "NSE India regular scheduled equity cash session; verified anchor only, not all regional venues or instrument-specific halts",
+          "status": "verified-session",
+          "source_ids": [
+            "nse-hours",
+            "nse-calendar"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "DATA INCOMPLETE: no verified common Asia risk direction.",
+        "indicators": "See the dated cash observation above; its universe is limited. The BOJ business survey is distinct from investor positioning. Regional final breadth, volume, turnover, volatility, synchronized rates/FX/commodities, direct political-post sentiment and institutional flows remain unverified.",
+        "source_ids": [
+          "reuters-india",
+          "boj-tankan-2026"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No comparable regional semiconductor, software, orders, shipment or sector-close panel is verified. A verified Japanese business survey supplies context, not technology-sector orders or returns.",
+          "implication": "Conditional analysis: AI commitments require delivery, acceptance and customer payment before supporting revenue or cash; financing and overbuild remain countercases.",
+          "watchpoint": "15 December review: seek issuer and supplier originals across memory, packaging, racks/networking, power and cooling; paid acceptance weakens execution concerns.",
+          "source_ids": [
+            "boj-tankan-2026"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No comparable regional subscriber, advertising, service-continuity, capex or sector-close panel is verified.",
+          "implication": "Conditional analysis: Macro narratives do not measure platform demand; service continuity and collected revenue can counter disruption risk.",
+          "watchpoint": "15 December review: original subscribers, advertising volumes, capex and operating cash.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No comparable regional retail, vehicle, travel, consumer credit or sector-close panel is verified.",
+          "implication": "Conditional analysis: Input inflation may squeeze demand or margins conditionally; resilient volumes, hedges and product mix can offset it.",
+          "watchpoint": "15 December: actual UK labour data and US PPI, then issuer demand and margins; calendars are not outcomes.",
+          "source_ids": [
+            "ons-calendar",
+            "bls-calendar"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No comparable regional staples volume, price/mix, procurement, cash or sector-close panel is verified.",
+          "implication": "Conditional analysis: Higher selling prices do not prove pricing power if volumes or collections fall; procurement hedges can offset costs.",
+          "watchpoint": "15 and 17 December US price releases, matched to actual issuer costs, volumes and collections.",
+          "source_ids": [
+            "bls-calendar"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No synchronized final oil/gas, freight, physical-flow, inventory, margin or sector-close panel is verified.",
+          "implication": "Conditional analysis: A supply-pressure thesis needs operator-confirmed lost deliveries; unaffected flows, inventories and substitution are countercases.",
+          "watchpoint": "15 December review: independent physical operations, comparable prices and named contractual exposure.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Policy context is verified separately; comparable regional bank/insurer earnings, deposits, credit costs, funding and sector closes remain incomplete.",
+          "implication": "Conditional analysis: Implementation and uptake determine distribution economics; substitution, capital needs and costs may absorb benefits. Macro tables are not issuer profits.",
+          "watchpoint": "15 December review: actual MAS/SingStat tables and issuer adoption; 17 December BoE original decision after verifying its timezone.",
+          "source_ids": [
+            "mas-insurance",
+            "mas-table",
+            "singstat-calendar",
+            "boe-events"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No comparable regional clinical, regulatory, reimbursement, utilization, cash or sector-close panel is verified.",
+          "implication": "Conditional analysis: Insurance policy does not establish changed treatment demand or provider earnings; reimbursement and costs can offset utilization.",
+          "watchpoint": "15 December review: original regulator/provider outcomes, comparable periods and cash conversion.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Dated Singapore operating context is separate from implementation; comparable regional orders, deliveries, costs, cash and sector closes remain incomplete.",
+          "implication": "Conditional analysis: Execution, utilization and incremental cash determine operating benefit; delays and substitution can offset convenience.",
+          "watchpoint": "15 December review and later issuer disclosures: original company confirmation, commissioning, usage and operating cash.",
+          "source_ids": [
+            "cna-singpost"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No comparable regional output, inventory, realized-price, customer collection or sector-close panel is verified.",
+          "implication": "Conditional analysis: Policy and price narratives require actual supplier exposure; substitution, inventories and weak demand can offset price gains.",
+          "watchpoint": "15/17 December US price releases, matched to original producer volumes, realized costs and cash.",
+          "source_ids": [
+            "bls-calendar"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No comparable regional leases, occupancy, debt maturities, hedges, distributions, NAV or sector-close panel is verified; direct trusts remain a distinct gap.",
+          "implication": "Conditional analysis: Policy expectations do not determine refinancing costs or distributions; fixed debt, hedges and collected rents can offset rate pressure.",
+          "watchpoint": "17 December review and actual BoE outcome: compare trust refinancing, hedge expiry and distributable cash.",
+          "source_ids": [
+            "boe-events"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No comparable regional load, funded grid connections, commissioning, tariff recovery, cash or sector-close panel is verified.",
+          "implication": "Conditional analysis: AI demand narratives do not certify energized capacity or returns; usable paid capacity and tariff recovery can counter bottleneck concerns.",
+          "watchpoint": "15 December review: original operator/regulator connections, commissioning, funding and collected returns.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "singapore",
+          "scenario": "Conditionally, verified regional demand could reach named Singapore suppliers, logistics providers and financial counterparties; no Singapore closing-price response is established.",
+          "trigger": "Original customer exposure, orders, delivery and collections establish incremental activity.",
+          "invalidation": "Local-only scope, weak conversion, substitution, costs or unchanged cash limit transmission.",
+          "source_ids": [
+            "boj-tankan-2026",
+            "cna-singpost",
+            "mas-insurance"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Conditionally, named European suppliers or exporters could face changed Asian demand and compliance costs; no European intraday or final sector move is certified.",
+          "trigger": "Documented customer exposure and implemented legal scope establish a material channel.",
+          "invalidation": "No applicable listing, unaffected counterparties, inventory, hedging or weak actual demand breaks the link.",
+          "source_ids": [
+            "boj-tankan-2026",
+            "council-framework",
+            "boe-events"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Conditionally, US suppliers and multinationals could transmit Asian demand and price-cost changes through actual contracts; no current US cash/futures, heatmap or flow signal is established.",
+          "trigger": "Original geographic sales, accepted deliveries, margins and collected cash corroborate exposure after scheduled US releases.",
+          "invalidation": "Already-priced expectations, fixed contracts, hedges, unrelated US developments or missing issuer evidence dominate.",
+          "source_ids": [
+            "boj-tankan-2026",
+            "bls-calendar"
+          ]
+        }
+      ],
+      "telegram_clock": {
+        "cash_at": "2026-12-14T10:00:00Z",
+        "source_id": "nse-hours"
+      }
+    },
+    "cutoff_at": "2026-12-14T11:13:09Z",
+    "published_at": "2026-12-14T11:13:38Z",
+    "updated_at": "2026-12-14T11:13:38Z"
+  },
+  {
+    "channel": "markets",
+    "regions": [
+      "asia",
+      "singapore",
+      "europe",
+      "us",
+      "global"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgx-calendar",
+        "title": "Retained official calendar review: 14–18 December ordinary scheduled cash days. Review completed 12 December 23:59 UTC at minute precision; seconds unavailable. Undated reference: accompanying date represents review, not verified publication. Current dynamic page was not freshly readable.",
+        "publisher": "Singapore Exchange",
+        "url": "https://www.sgx.com/securities/trading",
+        "type": "primary",
+        "published_at": "2026-12-12",
+        "accessed_at": "2026-12-12T23:59:00Z"
+      },
+      {
+        "id": "sgx-hours",
+        "title": "Official Regulatory Notice 8.2.1: normal cash 09:00–12:00 and 13:00–17:00, closing routine 17:00–17:06, Trade at Close 17:06–17:16 Singapore. Original body opened in supplied research; recorded review 14 December 10:06:53 UTC. Undated publication: date field is review-date placeholder, not a known publication date.",
+        "publisher": "SGX Rulebook",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T10:06:53Z"
+      },
+      {
+        "id": "mas-insurance",
+        "title": "14 December basic-protection advisory framework, immediately effective. Initial body review 10:06:56 UTC; cached-body verification 10:11:22 UTC despite later direct-URL errors. Publication hour unknown; original clock retained.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-introduces-simplified-advisory-framework-to-facilitate-purchase-of-basic-insurance-protection",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T10:06:56Z"
+      },
+      {
+        "id": "cna-singpost",
+        "title": "SingPost upgrade plan; secondary original-body review 10:06:56 UTC, cached-body verification 10:11:22 UTC. Displayed 14 December 12:56 PM lacks timezone; date only. No company original verified.",
+        "publisher": "CNA",
+        "url": "https://www.channelnewsasia.com/singapore/singpost-street-posting-box-upgrade-shoebox-sized-parcels-6714201",
+        "type": "secondary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T10:06:56Z"
+      },
+      {
+        "id": "mas-calendar",
+        "title": "Official calendar schedules 14 December November MAS assets and liabilities; no release hour or outcome verified. Original-page review recorded 14 December 10:06:56 UTC. Undated calendar: date is review-date placeholder, not verified publication.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/monetary-policy/advance-release-calendar",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T10:06:56Z"
+      },
+      {
+        "id": "mas-assets",
+        "title": "Original statistics landing page opened; database link observed, no numerical table retrieved. Displayed update date 14 December is page metadata, not a verified result-publication instant; update hour omitted because timezone unclear. Review 10:06:56 UTC.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/statistics/reserve-statistics/monetary-authority-assets-and-liabilities",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T10:06:56Z"
+      },
+      {
+        "id": "mas-table",
+        "title": "Monthly Statistical Bulletin I.2C target: no figures retrieved in supplied review completed 10:06:56 UTC. Date field identifies review date only; publication/as-of values remain unknown. This source records an access/table gap, not a read of numerical results.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/statistics/monthly-statistical-bulletin/i-2c-monetary-authority-assets-and-liabilities",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T10:06:56Z"
+      },
+      {
+        "id": "singstat-calendar",
+        "title": "Original advance-release calendar lists 14 December November Central Bank Survey; no result or release hour verified. Review recorded 10:06:56 UTC. Undated reference: date is review-date placeholder, not a known publication date.",
+        "publisher": "Singapore Department of Statistics",
+        "url": "https://www.singstat.gov.sg/data-tools-services/advance-release-calendar",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T10:06:56Z"
+      },
+      {
+        "id": "ons-calendar",
+        "title": "Official upcoming calendar: confirmed UK Labour Market December 2026, 15 December 7am. Timezone not labelled; UK-local convention is inferred. Undated calendar: published_at is a review-date placeholder, not a known publication date. Supplied original-page review completed 07:05:07 UTC.",
+        "publisher": "Office for National Statistics",
+        "url": "https://www.ons.gov.uk/releasecalendar?release-type=type-upcoming",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T07:05:07Z"
+      },
+      {
+        "id": "boe-events",
+        "title": "Official upcoming-events page last updated 11 December: 17 December 12pm MPC summary and minutes. Page time has no explicit timezone; UK-local interpretation is an inference. Supplied original-page review completed 07:05:07 UTC; individual retrieval second unavailable.",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/events/upcoming-events?trk=public_post_comment-text",
+        "type": "primary",
+        "published_at": "2026-12-11",
+        "accessed_at": "2026-12-14T07:05:07Z"
+      },
+      {
+        "id": "bls-calendar",
+        "title": "December release calendar, last modified 7 December; Eastern times. Original-page review completed 13 December 11:04:26 UTC.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-13T11:04:26Z"
+      },
+      {
+        "id": "mas-home",
+        "title": "Forecasters survey notice: not later than 16 December, versus calendar's expected 15 December. Page publication date unknown; published_at is a 13 December review-date schema placeholder, not an asserted publication date. Supplied review completed 11:04:30 UTC.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/en/",
+        "type": "primary",
+        "published_at": "2026-12-13",
+        "accessed_at": "2026-12-13T11:04:30Z"
+      },
+      {
+        "id": "council-framework",
+        "title": "Official 14 December release; displayed 11:24 timezone unlabelled. Opened-body review 11:04:52 UTC. Canonical URL corrected and cached body confirmed; no UTC publication-hour assertion.",
+        "publisher": "Council of the European Union",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T11:04:52Z"
+      },
+      {
+        "id": "sec-1541617",
+        "title": "Altimeter Capital Management, LP; retained 16 November filing baseline. Last successful index comparison approximately 12 December 00:09 UTC, minute precision only; seconds are not known. Current index access gap, no denied endpoint retry, no new successful source access and no holdings-line/full archive review. The 13 December bounded review completion is recorded in the handoff separately.",
+        "publisher": "SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001541617.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-12T00:09:00Z"
+      },
+      {
+        "id": "sec-1709323",
+        "title": "Opened 14 December bounded review completed 11:04:45 UTC: baseline filing-detail body only; not a full current-filings or holdings archive comparison. Filing date 16 November, period 30 September. Acceptance/directory hours omitted: timezone unlabelled.",
+        "publisher": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/0002043585-26-000030-index.html",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-14T11:04:45Z"
+      },
+      {
+        "id": "sec-1647251",
+        "title": "Opened 14 December bounded review completed 11:04:45 UTC: baseline filing-detail body and limited directory; not a full current-filings or holdings archive comparison. Filing date 16 November, period 30 September. Acceptance/directory hours omitted: timezone unlabelled.",
+        "publisher": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1647251/000164725126000011/0001647251-26-000011-index.htm",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-14T11:04:45Z"
+      },
+      {
+        "id": "sec-1697868",
+        "title": "Valley Forge Capital Management, LP; retained 16 November filing baseline. Last successful index comparison approximately 12 December 00:09 UTC, minute precision only; seconds are not known. Current index access gap, no denied endpoint retry, no new successful source access and no holdings-line/full archive review. The 13 December bounded review completion is recorded in the handoff separately.",
+        "publisher": "SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0001697868.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-12T00:09:00Z"
+      },
+      {
+        "id": "tci-directory",
+        "title": "Limited opened directory; baseline latest among visible entries only. Review completed 14 December 11:04:45 UTC. Undated page: date field is review-date placeholder. No full current-filings comparison; unlabelled directory hour omitted.",
+        "publisher": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1647251",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T11:04:45Z"
+      },
+      {
+        "id": "boj-tankan-2026",
+        "title": "Tankan Summary, December 2026, 211th survey. Official PDF discovered through search and opened; initial review 11:04:48 UTC, targeted verification 11:09:29 UTC. Date-only publication; embargo is not measured first publication.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T11:04:48Z"
+      },
+      {
+        "id": "asia-close-report",
+        "title": "Companion 14 December Asia close; compilation reference, with underlying source clocks retained there. Date is report date; accessed_at will mark this compilation's cross-review, not a live-site retrieval.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-asia-close/",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T11:13:38Z"
+      },
+      {
+        "id": "morning-review",
+        "title": "Canonical 14 December Issue 087: retained desk-outcome context, compilation reviewed 00:30:27 UTC. This records the report's original review, not a fresh evening source retrieval or live-site check.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/14/",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T00:30:27Z"
+      },
+      {
+        "id": "nvda",
+        "title": "9 December 10-Q detail for quarter ended 25 October verified in review completed 14 December 00:11:34 UTC. Displayed acceptance 16:41:29 EST equals retained 21:41:29 UTC. No new full financial-statement/supplier audit.",
+        "publisher": "NVIDIA / SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/0001045810-26-000101-index.htm",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-14T00:11:34Z"
+      },
+      {
+        "id": "nvda-index",
+        "title": "Current filing panel did not populate despite known filing; newer disclosures remain unverified. Review completed 14 December 00:11:34 UTC. Undated index: accompanying date is review date, not publication.",
+        "publisher": "SEC EDGAR",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0001045810",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T00:11:34Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "See the companion Asia-close report for current market observations and the newly verified correct-year BOJ original. The earlier result-access gap is resolved at this checkpoint. The bounded evidence does not supply a common global sector direction or a completed issuer screen.",
+        "kind": "fact",
+        "source_ids": [
+          "asia-close-report",
+          "boj-tankan-2026"
+        ]
+      },
+      {
+        "text": "On 14 December the Council established a sanctions framework covering specified organized-crime threats originating outside the EU. The release says no individual or entity had yet been listed under this framework. This is separate from Russia-package reporting and does not establish named designations or commercial disruption. Displayed 11:24 has no labelled timezone; no UTC adoption hour is asserted.",
+        "kind": "fact",
+        "source_ids": [
+          "council-framework"
+        ]
+      },
+      {
+        "text": "Singapore context retained from the earlier close: MAS announced a basic-insurance advisory framework effective immediately. CNA reported SingPost's phased street-box upgrade plan. These are policy and planned activity, with no verified issuer price, revenue or cash impact; the plan is not completed installation. The CNA date remains date-only because its displayed time lacks a verified timezone.",
+        "kind": "fact",
+        "source_ids": [
+          "mas-insurance",
+          "cna-singpost"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: current issuer fundamentals, valuation, technical histories, matched cash/futures observations and eleven-sector comparisons are missing; no current US flow or positioning signal is certified.",
+        "kind": "fact",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: final STI, breadth, volume and turnover remain unverified; policy context and an attributed operating plan do not complete issuer comparisons. Conflicting indexed and intraday quotes remain excluded.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-hours",
+          "mas-insurance",
+          "cna-singpost"
+        ]
+      },
+      {
+        "text": "Global ex-US/ex-Singapore — DATA INCOMPLETE: the bounded observations do not establish comparable Europe/Asia sector returns, currency exposures, issuer margins or collected cash; verified anchor calendars do not certify all regional venues.",
+        "kind": "fact",
+        "source_ids": [
+          "council-framework"
+        ]
+      },
+      {
+        "text": "Direct listed REITs/property trusts — DATA INCOMPLETE: trust-level occupancy, tenant receipts, maturities, hedges, refinancing and distribution coverage remain unavailable; a property-sector or fund proxy cannot replace them.",
+        "kind": "fact",
+        "source_ids": [
+          "boe-events"
+        ]
+      },
+      {
+        "text": "Funds/ETFs — DATA INCOMPLETE: matched holdings, NAV, dealing spreads, flows, tracking, fees and liquidity comparisons remain unavailable. All five lanes remain independent; none establishes a completed security screen or action recommendation.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-calendar",
+          "bls-calendar"
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Observed sentiment is limited to the separate universes of the companion report's cash-market and business-survey evidence. No synchronized global closing/intraday/futures panel, breadth, turnover, volatility, rates, FX, commodities, proprietary flows, public-opinion measure or direct political-post sentiment is verified. Statements and calendars do not establish positioning or price causation. Singapore final-market data and numerical MAS assets/liabilities and Central Bank Survey tables remain unverified; a footer or schedule is not a result.",
+        "source_ids": [
+          "asia-close-report",
+          "boj-tankan-2026",
+          "sgx-hours",
+          "mas-assets",
+          "mas-table",
+          "singstat-calendar"
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "14 December desk outcomes: Monday Military review was completed in the morning with no qualifying new strategic change established then; this evening evidence does not certify a fresh comprehensive review. Parliament is not due for the routine Monday review and no new substantive item is verified here. Cybersecurity retains the morning's dated advisory context and discovery gaps, without a fresh comprehensive evening scan or new verified Singapore compromise. Conflict remains material-only, maximum five per Singapore Monday–Sunday week; disputed Hormuz accounts and commercial-flow effects remain unverified, so no new structured conflict event is established. Market image gap: no licensed synchronized sector panel and usable guarded attachment are established; no current image is supplied.",
+        "source_ids": [
+          "morning-review"
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Week of 14–18 December, retained schedules: Monday 14 December Singapore November MAS assets/liabilities and Central Bank Survey numerical tables remain unverified. Tuesday 15 December: US November PPI 08:30 EST /21:30 SGT; ONS UK Labour Market at page-time 7am, timezone unlabelled. MAS forecasters survey is expected 15 December, with retained homepage outer bound not later than 16 December; no hour verified. Wednesday 16 December: no additional event verified in this bounded calendar review, rather than a no-events finding. Thursday 17 December: US November import/export prices 08:30 EST /21:30 SGT; BoE MPC summary/minutes page-time 12pm, timezone unlabelled; Singapore November merchandise trade, hour unknown. Friday 18 December: Singapore 2025 services-trade advance estimates, hour unknown; annual 2025 is not current December activity. These remain schedules, with source-specific retained clocks. Additional policy, industry, AI, cyber, energy, logistics and space/security dates remain gaps.",
+        "source_ids": [
+          "mas-calendar",
+          "mas-home",
+          "singstat-calendar",
+          "bls-calendar",
+          "ons-calendar",
+          "boe-events"
+        ]
+      },
+      {
+        "text": "NVIDIA — retained 9 December 10-Q baseline for the quarter ended 25 October, reviewed 14 December 00:11:34 UTC. The current index panel did not populate: newer-disclosure comparison remains a GAP, not a no-change finding. No fresh full financial-statement or supplier audit is claimed. HBM/memory, foundry/packaging, racks/networking, power/grid/generation and cooling remain separate bottleneck tests. Conditional analysis: funding and commitments require deliveries, usable commissioned capacity, customer acceptance and collected cash before supporting realized economics; financing constraints, overbuild, weak utilization and delayed collections are countercases. Funded, accepted systems with sustained utilization and customer payment would weaken those risks. Reassess changed originals at the existing 15 December review.",
+        "kind": "fact",
+        "source_ids": [
+          "nvda",
+          "nvda-index"
+        ]
+      },
+      {
+        "text": "14 December checkpoint outcomes: Markets — the Asia close and this evening global watch are prepared for publication; preparation does not certify live release. World Watch — the current verified BOJ original and Council framework supply bounded material context. REDL — the four exact-filer rows retain the current bounded review and comparison gaps. Promotions — retain the morning’s nine unchanged paired reviews completed 00:03:05 UTC, one active DBS welcome-offer PDF access gap with freshness not advanced, and one expired historical record. These are retained outcomes, not new evening reverification; next reviews are 15 December.",
+        "kind": "fact",
+        "source_ids": [
+          "morning-review",
+          "asia-close-report",
+          "boj-tankan-2026",
+          "council-framework",
+          "sec-1541617",
+          "sec-1709323",
+          "sec-1647251",
+          "sec-1697868"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "The new Council framework creates a potential compliance channel, without establishing a current operating shock.",
+        "transmission": "Only actual designations and applicable legal scope matched to counterparties could support changed screening, payment or logistics costs.",
+        "confidence": "inference",
+        "alternatives": "No listings under this framework at release, limited exposure and existing controls can contain effects. Another sanctions regime cannot be substituted as evidence for this one.",
+        "source_ids": [
+          "council-framework"
+        ]
+      },
+      {
+        "explanation": "Policy context and a planned operating change could affect distribution and convenience if execution is verified.",
+        "transmission": "Test adoption, incremental demand, usage, unit costs and customer collections; distinguish policy permission and planned investment from realized cash.",
+        "confidence": "inference",
+        "alternatives": "Substitution, compliance or implementation costs, delays and low utilization can offset benefits; no issuer earnings or market-price causation is demonstrated.",
+        "source_ids": [
+          "mas-insurance",
+          "cna-singpost"
+        ]
+      },
+      {
+        "explanation": "Upcoming price, labour and policy releases can change expectations but do not by themselves establish issuer outcomes.",
+        "transmission": "Match original components and revisions to contracts, wage costs, funding maturities, hedges, margins and cash; the verified Asian survey remains a separate observation.",
+        "confidence": "inference",
+        "alternatives": "Already-priced expectations, mixed components, product mix, fixed debt and resilient volumes can counter an apparent cost or refinancing squeeze.",
+        "source_ids": [
+          "bls-calendar",
+          "ons-calendar",
+          "boe-events",
+          "boj-tankan-2026"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Operating confirmation",
+        "outcome": "Reassess only named suppliers and customers whose actual activity improves.",
+        "trigger": "Original funded orders, deliveries, acceptance, utilization and collections support incremental demand.",
+        "invalidation": "Survey intentions or plans fail to convert, or costs and substitution outweigh demand.",
+        "horizon": "15–18 December reviews and subsequent original issuer reporting; no unscheduled announcement date assumed.",
+        "source_ids": [
+          "boj-tankan-2026",
+          "cna-singpost"
+        ]
+      },
+      {
+        "name": "Legal or financing pressure",
+        "outcome": "Reassess exposed counterparties, input costs and trust refinancing conditionally.",
+        "trigger": "Actual applicable legal measures or original data/policy outcomes coincide with documented issuer exposure.",
+        "invalidation": "No applicable listings, unchanged contracts, hedges, funded refinancing or resilient collections break the channel.",
+        "horizon": "15–18 December dated releases and subsequent issuer evidence.",
+        "source_ids": [
+          "council-framework",
+          "bls-calendar",
+          "boe-events"
+        ]
+      },
+      {
+        "name": "Mixed evidence persists",
+        "outcome": "Retain incomplete sector panels and five separate coverage gaps without a common directional market call.",
+        "trigger": "Comparable final market, issuer, trust and fund evidence remains unavailable.",
+        "invalidation": "Permitted timestamped observations and original cash/funding disclosures resolve each specific gap; one stock or index cannot certify a sector.",
+        "horizon": "Next existing reviews on 15–18 December.",
+        "source_ids": [
+          "sgx-hours",
+          "bls-calendar"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "15 December November US PPI scheduled 08:30 EST /21:30 SGT; distinguish components and revisions from issuer margins.",
+        "due_at": "2026-12-15T13:30:00Z",
+        "confirms": "Original price components, revisions and actual exposed contracts support a cost reassessment.",
+        "contradicts": "Forecasts substituted for results, weak pass-through or hedges undermine the margin inference.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "17 December November US import/export prices scheduled 08:30 EST /21:30 SGT; Singapore November merchandise trade also scheduled, release hour unknown.",
+        "due_at": "2026-12-17T13:30:00Z",
+        "confirms": "Original prices and trade components, matched volumes, costs and currency exposure establish a channel.",
+        "contradicts": "Nominal totals, unrelated annual periods or missing exposure do not establish issuer earnings.",
+        "source_ids": [
+          "bls-calendar",
+          "singstat-calendar"
+        ]
+      },
+      {
+        "signal": "18 December 19:00 SGT editorial review: Singapore 2025 services-trade advance estimates, publication hour unknown; due_at is a review, not an asserted release time.",
+        "due_at": "2026-12-18T11:00:00Z",
+        "confirms": "Original annual data, composition and definitions support an exposure assessment.",
+        "contradicts": "Annual 2025 results are relabelled as current December demand or cash.",
+        "source_ids": [
+          "singstat-calendar"
+        ]
+      },
+      {
+        "signal": "15 December 19:00 SGT editorial review: original UK Labour Market release, MAS forecasters survey and unresolved Singapore tables. ONS page-time 7am has no labelled timezone; due_at is a desk review.",
+        "due_at": "2026-12-15T11:00:00Z",
+        "confirms": "Actual dated releases, periods, components and revisions resolve specific gaps; forecasters' views remain separate from MAS forecasts.",
+        "contradicts": "An inferred release timezone, calendar or footer replaces actual results, or aggregate data is presented as issuer earnings.",
+        "source_ids": [
+          "ons-calendar",
+          "mas-calendar",
+          "mas-assets",
+          "mas-table",
+          "mas-home",
+          "singstat-calendar"
+        ]
+      },
+      {
+        "signal": "16 December 19:00 SGT editorial review: check actual MAS survey publication within the retained outer bound; additional Wednesday catalysts remain unverified.",
+        "due_at": "2026-12-16T11:00:00Z",
+        "confirms": "Dated original publication and verified event clocks resolve the calendar gap.",
+        "contradicts": "Unsupported events or an invented release hour fill the gap; no-events inference is invalid.",
+        "source_ids": [
+          "mas-home",
+          "mas-calendar"
+        ]
+      },
+      {
+        "signal": "17 December 19:00 SGT editorial timing review before the BoE page-time 12pm event: timezone requires verification, with actual decision assessed after publication. This due_at is not the decision instant.",
+        "due_at": "2026-12-17T11:00:00Z",
+        "confirms": "Verified release timing, original decision and actual funding or hedge exposure establish transmission.",
+        "contradicts": "Calendar treated as a decision, inferred timezone or unchanged financing breaks the proposed channel.",
+        "source_ids": [
+          "boe-events"
+        ]
+      },
+      {
+        "signal": "15 December 08:00 SGT existing daily review: assess changed issuer implementation and applicable Council measures; retain bounded four-filer comparison gaps until original evidence resolves them.",
+        "due_at": "2026-12-15T00:00:00Z",
+        "confirms": "Original issuer execution, applicable legal scope and actual exact-CIK comparisons establish specific changes.",
+        "contradicts": "Plans presented as completion, a framework presented as a named designation, or a baseline presented as proof of no later trading.",
+        "source_ids": [
+          "mas-insurance",
+          "cna-singpost",
+          "council-framework",
+          "sec-1541617",
+          "sec-1709323",
+          "sec-1647251",
+          "sec-1697868"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-14T11:15:57Z"
+    },
+    "material_reason": null,
+    "id": "2026-12-14-evening-global-watch",
+    "title": "Monday evening global watch: an EU framework, Asia evidence and the week's tests",
+    "summary": "The Council's new framework has no listed individuals or entities at release. Verified Asia evidence and retained Singapore context inform conditional analysis, with all eleven global sector panels and five research lanes still incomplete. Four exact REDL filers retain baseline-versus-comparison limits; this week's catalysts remain schedules.",
+    "format": "evening-brief",
+    "evening_brief": {
+      "date": "2026-12-14",
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No comparable global semiconductor, software, orders, shipment or sector-close panel is verified. Conditional analysis: AI commitments require delivery, acceptance and customer payment before supporting revenue or cash; financing and overbuild remain countercases. 15 December review: seek issuer and supplier originals across memory, packaging, racks/networking, power and cooling; paid acceptance weakens execution concerns. NVIDIA retains the dated filing baseline and current-index comparison GAP described below; no fresh supplier audit or no-change conclusion is established.",
+          "source_ids": [
+            "boj-tankan-2026",
+            "nvda",
+            "nvda-index"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No comparable global subscriber, advertising, service-continuity, capex or sector-close panel is verified. Conditional analysis: Macro narratives do not measure platform demand; service continuity and collected revenue can counter disruption risk. 15 December review: original subscribers, advertising volumes, capex and operating cash.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No comparable global retail, vehicle, travel, consumer credit or sector-close panel is verified. Conditional analysis: Input inflation may squeeze demand or margins conditionally; resilient volumes, hedges and product mix can offset it. 15 December: actual UK labour data and US PPI, then issuer demand and margins; calendars are not outcomes.",
+          "source_ids": [
+            "ons-calendar",
+            "bls-calendar"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No comparable global staples volume, price/mix, procurement, cash or sector-close panel is verified. Conditional analysis: Higher selling prices do not prove pricing power if volumes or collections fall; procurement hedges can offset costs. 15 and 17 December US price releases, matched to actual issuer costs, volumes and collections.",
+          "source_ids": [
+            "bls-calendar"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No synchronized final oil/gas, freight, physical-flow, inventory, margin or sector-close panel is verified. Conditional analysis: A supply-pressure thesis needs operator-confirmed lost deliveries; unaffected flows, inventories and substitution are countercases. 15 December review: independent physical operations, comparable prices and named contractual exposure.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Policy context is verified separately; comparable global bank/insurer earnings, deposits, credit costs, funding and sector closes remain incomplete. Conditional analysis: Implementation and uptake determine distribution economics; substitution, capital needs and costs may absorb benefits. Macro tables are not issuer profits. 15 December review: actual MAS/SingStat tables and issuer adoption; 17 December BoE original decision after verifying its timezone. Assess compliance effects only with actual legal scope and named exposure.",
+          "source_ids": [
+            "mas-insurance",
+            "mas-table",
+            "singstat-calendar",
+            "boe-events",
+            "council-framework"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No comparable global clinical, regulatory, reimbursement, utilization, cash or sector-close panel is verified. Conditional analysis: Insurance policy does not establish changed treatment demand or provider earnings; reimbursement and costs can offset utilization. 15 December review: original regulator/provider outcomes, comparable periods and cash conversion.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Dated Singapore operating context is separate from implementation; comparable global orders, deliveries, costs, cash and sector closes remain incomplete. Conditional analysis: Execution, utilization and incremental cash determine operating benefit; delays and substitution can offset convenience. 15 December review and later issuer disclosures: original company confirmation, commissioning, usage and operating cash.",
+          "source_ids": [
+            "cna-singpost"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No comparable global output, inventory, realized-price, customer collection or sector-close panel is verified. Conditional analysis: Policy and price narratives require actual supplier exposure; substitution, inventories and weak demand can offset price gains. 15/17 December US price releases, matched to original producer volumes, realized costs and cash.",
+          "source_ids": [
+            "bls-calendar"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No comparable global leases, occupancy, debt maturities, hedges, distributions, NAV or sector-close panel is verified; direct trusts remain a distinct gap. Conditional analysis: Policy expectations do not determine refinancing costs or distributions; fixed debt, hedges and collected rents can offset rate pressure. 17 December review and actual BoE outcome: compare trust refinancing, hedge expiry and distributable cash.",
+          "source_ids": [
+            "boe-events"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No comparable global load, funded grid connections, commissioning, tariff recovery, cash or sector-close panel is verified. Conditional analysis: AI demand narratives do not certify energized capacity or returns; usable paid capacity and tariff recovery can counter bottleneck concerns. 15 December review: original operator/regulator connections, commissioning, funding and collected returns.",
+          "source_ids": []
+        }
+      ],
+      "redl": [
+        {
+          "cik": "1541617",
+          "outcome": "Brad Gerstner / Altimeter Capital Management, LP; CIK 0001541617. Retained 13F-HR: holdings as of 30 September 2026, filed 16 November 2026, accession 0001541617-26-000010. 14 December bounded review: current-comparison access GAP; denied submission endpoints not retried. Last successful comparison retained at approximately 12 December 00:09 UTC, minute precision only; no new source fetch asserted. Growth-oriented ownership and capital allocation are study topics, not established manager motives. Examine failures and exits as well as survivors; concentration and selection limit inference. No holdings-line or full archive reconciliation. Delayed holdings are not current ownership; absence of a verified new filing is not evidence of no trading. Transaction dates and acceptance-hour timezones are not established.",
+          "source_ids": [
+            "sec-1541617"
+          ]
+        },
+        {
+          "cik": "1709323",
+          "outcome": "Li Lu / Himalaya Capital Management LLC; CIK 0001709323. Retained 13F-HR: holdings as of 30 September 2026, filed 16 November 2026, accession 0002043585-26-000030. 14 December 11:04:45 UTC opened filing-detail body verifies the baseline only; it does not establish the absence of later filings. Concentration and long-duration business economics are study topics, not established manager motives. Examine failures and exits as well as survivors; concentration and selection limit inference. No holdings-line or full archive reconciliation. Delayed holdings are not current ownership; absence of a verified new filing is not evidence of no trading. Transaction dates and acceptance-hour timezones are not established.",
+          "source_ids": [
+            "sec-1709323"
+          ]
+        },
+        {
+          "cik": "1647251",
+          "outcome": "Chris Hohn / TCI Fund Management Ltd; CIK 0001647251. Retained 13F-HR: holdings as of 30 September 2026, filed 16 November 2026, accession 0001647251-26-000011. 14 December 11:04:45 UTC opened filing detail and limited directory: baseline latest among entries visible, without a complete current-filings comparison. Engaged ownership and capital discipline are study topics, not established manager motives. Examine failures and exits as well as survivors; concentration and selection limit inference. No holdings-line or full archive reconciliation. Delayed holdings are not current ownership; absence of a verified new filing is not evidence of no trading. Transaction dates and acceptance-hour timezones are not established.",
+          "source_ids": [
+            "sec-1647251",
+            "tci-directory"
+          ]
+        },
+        {
+          "cik": "1697868",
+          "outcome": "Dev Kantesaria / Valley Forge Capital Management, LP; CIK 0001697868. Retained 13F-HR: holdings as of 30 September 2026, filed 16 November 2026, accession 0001697868-26-000007. 14 December bounded review: current-comparison access GAP; denied submission endpoints not retried. Last successful comparison retained at approximately 12 December 00:09 UTC, minute precision only; no new source fetch asserted. Business durability and concentration are study topics, not established manager motives. Examine failures and exits as well as survivors; concentration and selection limit inference. No holdings-line or full archive reconciliation. Delayed holdings are not current ownership; absence of a verified new filing is not evidence of no trading. Transaction dates and acceptance-hour timezones are not established.",
+          "source_ids": [
+            "sec-1697868"
+          ]
+        }
+      ]
+    },
+    "cutoff_at": "2026-12-14T11:13:09Z",
+    "published_at": "2026-12-14T11:15:57Z",
+    "updated_at": "2026-12-14T11:15:57Z"
   }
 ]

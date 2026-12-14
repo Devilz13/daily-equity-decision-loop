@@ -1,0 +1,150 @@
+{
+  "checkpoint": "14 December Asia close and distinct evening global watch",
+  "expected_main": "a28ec10e1ca921cdf0bb5869e0fa04d29779b27c",
+  "base_tree": "67649c58d936acf27df72ef637ccff679a82e702",
+  "local_exact_tree_snapshot": "c937a97c19afc5900aff46e651a4b1258a8c744c",
+  "prepared_at": "2026-12-14T11:07:12Z",
+  "products": [
+    {
+      "id": "2026-12-14-asia-close",
+      "key": "asia/2026-12-14/close",
+      "cash_end": "2026-12-14T10:00:00Z",
+      "target": "2026-12-14T11:00:00Z",
+      "deadline": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "2026-12-14-evening-global-watch",
+      "key": "evening/2026-12-14/brief",
+      "target": "2026-12-14T11:00:00Z",
+      "deadline": "2026-12-14T12:00:00Z"
+    }
+  ],
+  "deduplication": {
+    "reports_before": 288,
+    "matching_articles": false,
+    "pending_accepted_refs": "both productsinitial404absent",
+    "reuse": "SGclose202/London201/morning200/Asiaopen199/13Decevening198/restoration69/70; priorUNKNOWNstates untouched"
+  },
+  "intervening_audit": {
+    "today": "Morning/Asiaopen/Londonopen/SGclosepublishedandreceipted; nointerveningnewmissingwindow beforethese19products.",
+    "legacy_targets": "Old18:15Asiaclosemetadataselector notdispatcher19:00; existingdeliveryClockverified18:00NSEcash/19target/20deadline. Evening19target/20deadline.",
+    "lookback_days": 7,
+    "old_gap_candidates": 27,
+    "old_gap_scope": "8–11Decmetadata candidatesretaincalendar/access/receipt distinctions, not inventedobservations/back-send instructions.",
+    "US_heatmap": "NotdueuntilUSpreopen; nonewrows/paragraphsoutsidewindow"
+  },
+  "routing": {
+    "research": "gpt-6-luna",
+    "compiler": "gpt-6.1-sol",
+    "gap": null,
+    "targeted_crosschecks": "BOJactualPDFyear/discovery/tables; ReutersIndiafinal/asof/metadata; Councilindexvsbody/TZ; exactREDLfilings/indexscope andacceptancezoneinference. Feedanswersbeforefinalization."
+  },
+  "shared_evidence": {
+    "Asia": {
+      "initial_review_completed_at": "2026-12-14T11:04:48Z",
+      "targeted_review_completed_at": "2026-12-14T11:09:29Z",
+      "anchor_urls": [
+        "https://www.nseindia.com/static/market-data/market-timings",
+        "https://archives.nseindia.com/content/circulars/CMTR71775.pdf"
+      ],
+      "calendar_scope": "OpenedNSEnormal15:30ISTcashcloseand2026holidaycircular dated12Dec2025;14Decscheduledday, notallregionalvenues/absenceofhalts. JPX/Nikkeiclosebodyunavailable,indexedconflicts excluded."
+    },
+    "India_close": {
+      "url": "https://www.reuters.com/world/india/indian-shares-end-flat-caution-ahead-inflation-data-2026-12-14/",
+      "publication_date": "2026-12-14",
+      "metadata_time": "10:31:02UTCmetadata, notbody-stampedclock",
+      "scope": "Opened14Decbodycashclose headline/India16-group breadth verified; numeric observation recordedonce inAsiareport, notfullregionalbreadth/volume or11editorial-sectorreturns. Individualstock/tradepactcausationnotadopted.",
+      "rights_budget": "<=100wordsderivedfactsacrossbothnewreports; no copiedarticle",
+      "temporal_crosscheck": "RelatedlaterReutersCPIreportmetadata14Dec10:38UTCbodyopenedbyLuna11:11:11Z; no primarygovtableverified. CPIvalueexcluded, earlierclose-storyupcoming-dataframingnotcarriedascurrent."
+    },
+    "BOJ": {
+      "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf#page=2",
+      "discovery": "OfficialPDFsearchresultthenopened; notconstructedURL. ParentearlierdirectbaseURLInternalError, cachedoriginalbodyretrievedverifiedtitle/date/tables.",
+      "publication_date": "2026-12-14",
+      "timing": "Releaseembargo08:50JST14Dec isrestriction/schedule, notmeasuredfirstpublishedtime; responseNov10–Dec11",
+      "verified_values": "VerifiedDIcomparisonandlarge-manufacturingFY2026investmentforecast recordedinAsiareport; denominator/units/landinclusion/software-R&Dexclusionexplicit. Forecastnotrealizedspending/all-firmscash.",
+      "excluded": "Forecast23horizonand-0.2revisionunitunverifiedsoomitted; no consensus/surprise/marketcausation.",
+      "historical_boundary": "Nowverifiedcurrent19checkpoint; earliermorning/London/SGclosegapsremainhonestattheiroriginalcutoffs,nohistoryrewrite",
+      "rights_budget": "<=200derivedwordsacrossbothnewreports"
+    },
+    "Council": {
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/",
+      "publication_date": "2026-12-14",
+      "displayed_time": "11:24timezoneunlabelled, notcertifiedUTC",
+      "scope": "Openedbodyestablishesorganized-crimeframework; noindividual/entitylistedunderthisframeworkatrelease. NotRussia22ndpackage/nameddesignations/currentoperatingdisruption.",
+      "lineage": "Lunasearchthenopenedbody, parentcachedbodyconfirm11:08:14Z; initialsuppliedliteralURLtruncatedslug correctedtocanonical-to-the-eu suffix, notactualCouncilaccessblock.",
+      "rights_budget": "<=150derivedwordsacrosstworeports"
+    },
+    "SG_reuse": {
+      "handoff": "docs/DEDL_SG_CLOSE_2026-12-14.json",
+      "scope": "MASbasicinsurancepolicy/CNApostalplanalreadyverified10:06:56Z,parentcached10:11:22Z, same-datecontextnotnewpostcloseevent; no re-fetch. MacrovaluesandSGfinalmarketdataunverified, keepgaps/clocks unchanged.",
+      "CNA_clock": "12:56PMtimezoneunlabelled,dateonly; no certifiedSGT/UTCconversion",
+      "rights_budget": "MAS/CNAeach<=150derivedwordsacrosstworeports; no copiedassets/rawfeeds"
+    },
+    "exclusions": "UnverifiedG20Miami14–15scheduleomitted; noUSheatmapoutsideUSprewindow; military/cyberunchangednotnewescalation/incident; noquotafiller orsourceblockretry"
+  },
+  "redl": {
+    "review_completed_at": "2026-12-14T11:04:45Z",
+    "baselines": "Allfour13F-HRfiled16Nov2026holdings30Sep2026; exactCIKs/accessions incompilerpacket/currentmorninghandoff",
+    "Altimeter": "CIK0001541617/accession0001541617-26-000010 comparisonGAP; deniedsubmissionendpointnotretried, oldsourceclockretained",
+    "Himalaya": "CIK0001709323/accession0002043585-26-000030 baselineonlyfromopenedSECindex, notcurrentfilingsnegative",
+    "TCI": "CIK0001647251/accession0001647251-26-000011 openedindex/limiteddirectorylatestamonglisted; notcompletecurrentnegative/archive",
+    "ValleyForge": "CIK0001697868/accession0001697868-26-000007 comparisonGAP; deniedendpointnotretried, oldsourceclockretained",
+    "time_scope": "Noacceptancehours or ESTconversionsadopted: displayedacceptance/directoryTZunstated, directorymodifiedclocknotacceptedtimeverification",
+    "privacy": "Disclosurecheckseparatefromholdingsarchive; delayed13Fnotcurrentownership/dailytrades/ownerpositions, privateREDLmechanicsnotpublic"
+  },
+  "weekly_catalysts": {
+    "scope": "14–18Decdatedofficialcalendarsretained; publicationtimesnotoutcomes. BLS15PPI/17importexport08:30EST=21:30SGT original13Dec11:04:26Z; UKONS15Dec7am/BOE17Dec12pmTZunstated source07:05:07Z; SG14assets/17trade/18annual2025serviceshoursunknown, source13Dec22:59:02Z. Wednesdayexplicitadditionalcalendargapnotnoevents.",
+    "G20": "Unverifiedtwo-dayMiami14–15schedule excluded."
+  },
+  "validation": {
+    "completed_at": "2026-12-14T11:17:17Z",
+    "tests": "53passed",
+    "daily_dry_run": "passed; Issue087/index/revisionunchangedmustskip",
+    "context": "completed; separately7day27oldgapmetadataretained, nohistoricalalerts",
+    "build": "87editions/290reports/6offers/5cards",
+    "links": "413pagespassed",
+    "editorial": "passed; both19productswithall11sectorsandfourfilerrows/weeklydatedwatchpoints",
+    "history": "passed vsimmutableexact-main-tree localbase c937a97c19afc5900aff46e651a4b1258a8c744c",
+    "diff_check": "passed",
+    "preservation": "288priorarticles/canonical/index/promotions/request/workflowsunchanged",
+    "selected_keys": [
+      "asia/2026-12-14/close",
+      "evening/2026-12-14/brief"
+    ],
+    "session_message_characters": [
+      541,
+      1153
+    ]
+  },
+  "factual_privacy_review": {
+    "reviewed_at": "2026-12-14T11:17:17Z",
+    "result": "passed independentorchestratorreview aftertargetedLunacrosschecksandSolcompilation",
+    "scope": "OpenedcurrentBOJyear/date/DIunitsverified, optionalforecast/capex/revisionnotadopted; onlycurrentcheckpointresolvespriorgap. ReutersIndiafullbody14Decclose, metadatahourqualified, India16groupsnot11regional/global. CPIlaterreportnotstillupcoming, valueexcludedwithoutprimarytable. CouncilcanonicalURLcorrected/bodyverified, unzonedhourdateonly, noentitieslistedunderthisframeworkatrelease, notRussia/newcommercialdisruption. PartialAsiahasverifiedNSE18SGTcashclockandexplicitomissions. ExactfourCIKs/accessions/baselines,2comparisonaccessgapsnotretried; other2boundednotarchive/negative. Sourceclocksretained, weeklyTZ/hourgaps/imagesafe-routegap explicit. NVIDIA/deskcarryforwardnotfreshre-audit. No privateholdings/method/debate/credentials/tacticaldetail/trades/rawfeed/copiedassets."
+  },
+  "publication": {
+    "commit": null,
+    "pages": null,
+    "receipts": []
+  },
+  "next_action": "Rereadlivehead/dedupe exact2keys, publishcheckedcoherenttree throughauthorizedGitHubconnector expectedheadnoforce, verifyPages/bothexactlivehashmarkers/originalnativeacceptances anddurabletags before20SGT. Reuseearlier202/201/200/199/198 and UNKNOWNstate/no blindretry; no extra notification/manualpost/permission/schedule change.",
+  "expected_live": [
+    {
+      "id": "2026-12-14-asia-close",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-asia-close/",
+      "sha256": "ca3475e6cea7fa65c12de858d8e905776980436d65014c24ff49996d417b81e1",
+      "session_marker": "900470ce8b0cf89d6f4e10a67813c092e33e0f38e9dab1b03dcbfba0a1cfd3a5",
+      "cutoff_at": "2026-12-14T11:13:09Z",
+      "reviewed_at": "2026-12-14T11:13:38Z"
+    },
+    {
+      "id": "2026-12-14-evening-global-watch",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-evening-global-watch/",
+      "sha256": "1c39aa6e56c75d2ec7440c4bf79428272d1bf525ae44f2fec8101ed3c8f02776",
+      "session_marker": "fd1862294281b6c687d928d199e1a3a95a4f077b936d72bab0b59d303732c136",
+      "cutoff_at": "2026-12-14T11:13:09Z",
+      "reviewed_at": "2026-12-14T11:15:57Z"
+    }
+  ],
+  "publication_timestamp_scope": "Cutoff19:13:09SGT retained; preparation/review fields not measuredfirst-live. Commit, Pages, firstobservedlive and Telegram clocks recorded separately."
+}
