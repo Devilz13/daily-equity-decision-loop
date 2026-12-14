@@ -99012,5 +99012,596 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-14-singapore-open",
+    "title": "Singapore pre-open: verified cash clock, unverified Tankan results and disputed shipping claims",
+    "summary": "SGX cash starts at 09:00 SGT; the 08:30 opening routine is separate. Reviewed BOJ pages did not verify December 2026 Tankan results. Current prices, five independent research statuses and all eleven sector screens remain incomplete.",
+    "channel": "markets",
+    "regions": [
+      "singapore",
+      "asia",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-14T00:28:49Z",
+    "updated_at": "2026-12-14T00:28:49Z",
+    "cutoff_at": "2026-12-14T00:28:49Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgx-calendar",
+        "title": "Retained official calendar review: 14–18 December ordinary scheduled cash days. Review completed 12 December 23:59 UTC at minute precision; seconds unavailable. Undated reference: accompanying date represents review, not verified publication. Current dynamic page was not freshly readable.",
+        "publisher": "Singapore Exchange",
+        "url": "https://www.sgx.com/securities/trading",
+        "type": "primary",
+        "published_at": "2026-12-12",
+        "accessed_at": "2026-12-12T23:59:00Z"
+      },
+      {
+        "id": "sgx-hours",
+        "title": "Official Regulatory Notice 8.2.1 sections 3.2/3.3: 08:30 opening routine, 09:00 cash start, 09:00–12:00 and 13:00–17:00 cash, Trade at Close ending 17:16 SGT. Original-page review completed 14 December 00:08:09 UTC. Undated reference: accompanying date is review date, not verified publication.",
+        "publisher": "SGX Rulebook",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T00:08:09Z"
+      },
+      {
+        "id": "boj-calendar",
+        "title": "Official calendar last updated 11 December: 14 December 08:50 JST Tankan Summary and Outline. Supplied calendar review completed 13 December 22:59:02 UTC; independent successful original-page review completed 22:59:24 UTC. accessed_at records the latter review completion, not a per-request retrieval second. Calendar evidence only, no Tankan values.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/calendar",
+        "type": "primary",
+        "published_at": "2026-12-11",
+        "accessed_at": "2026-12-13T22:59:24Z"
+      },
+      {
+        "id": "boj-news",
+        "title": "14 December 2026 NewsList entry led to a reviewed December 2025 survey page. Review completed 14 December 00:06:49 UTC; no actual 2026 results verified. Date represents the reviewed entry date.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/whatsnew/index.htm",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T00:06:49Z"
+      },
+      {
+        "id": "boj-linked",
+        "title": "Reviewed body headed December 2025 Survey and dated 15 December 2025. Not adopted as 2026 results. Review completed 14 December 00:06:49 UTC; source/link view mismatch does not establish a release delay.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+        "type": "primary",
+        "published_at": "2025-12-15",
+        "accessed_at": "2026-12-14T00:06:49Z"
+      },
+      {
+        "id": "reuters-hormuz",
+        "title": "Original 13 December Dubai-datelined report, published 15:40:49 UTC /23:40:49 SGT. Supplied targeted original-page review completed 22:59:45 UTC; individual retrieval second unavailable. Independent direct-reader access unavailable. Underlying IRGC claims and reported CENTCOM denial are unverified here; no operator confirmation reviewed.",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/",
+        "type": "secondary",
+        "published_at": "2026-12-13T15:40:49Z",
+        "accessed_at": "2026-12-13T22:59:45Z"
+      },
+      {
+        "id": "mas-calendar",
+        "title": "Official advance-release calendar: 14 December November MAS assets and liabilities; release hour not shown. Supplied review completed 13 December 22:59:02 UTC, not an exact retrieval second. Retained page footer date 13 October is page metadata rather than publication of future results.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/monetary-policy/advance-release-calendar",
+        "type": "primary",
+        "published_at": "2026-10-13",
+        "accessed_at": "2026-12-13T22:59:02Z"
+      },
+      {
+        "id": "singstat-calendar",
+        "title": "Official advance-release calendar: 14 December November Central Bank Survey; release hour not shown. Supplied review completed 13 December 22:59:02 UTC, not an exact retrieval second. Undated reference page: the accompanying date is the evidence-review date, not a verified publication date.",
+        "publisher": "Singapore Department of Statistics",
+        "url": "https://www.singstat.gov.sg/data-tools-services/advance-release-calendar",
+        "type": "primary",
+        "published_at": "2026-12-13",
+        "accessed_at": "2026-12-13T22:59:02Z"
+      },
+      {
+        "id": "bls-calendar",
+        "title": "Retained Sunday original-page review; no new retrieval claimed. December calendar last modified 7 December: 15 December November PPI and 17 December November import/export prices, each 08:30 Eastern. Original review completion 13 December 11:04:26 UTC remains unchanged; schedules are not results.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-13T11:04:26Z"
+      },
+      {
+        "id": "ecb",
+        "title": "Displayed observation 11 December 2026: EUR 1 = SGD 1.4024. Original access retained 13 December 00:01:25 UTC; older URL query does not govern the displayed date. Publication hour unknown. Reference only, not current spot.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html?date=2026-11-16",
+        "type": "primary",
+        "published_at": "2026-12-11",
+        "accessed_at": "2026-12-13T00:01:25Z"
+      },
+      {
+        "id": "nvda",
+        "title": "9 December 10-Q detail for quarter ended 25 October verified in review completed 14 December 00:11:34 UTC. Displayed acceptance 16:41:29 EST equals retained 21:41:29 UTC. No new full financial-statement/supplier audit.",
+        "publisher": "NVIDIA / SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/0001045810-26-000101-index.htm",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-14T00:11:34Z"
+      },
+      {
+        "id": "nvda-index",
+        "title": "Current filing panel did not populate despite known filing; newer disclosures remain unverified. Review completed 14 December 00:11:34 UTC. Undated index: accompanying date is review date, not publication.",
+        "publisher": "SEC EDGAR",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0001045810",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T00:11:34Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Monday 14 December is an ordinary scheduled SGX cash day under the retained official calendar review completed 12 December 23:59 UTC at minute precision. Fresh official rulebook review completed 14 December 00:08:09 UTC verifies 08:30 opening routine, 09:00 cash start, 09:00–12:00 and 13:00–17:00 trading and Trade at Close ending 17:16 SGT. The current dynamic SGX trading page was not freshly readable; the clock comes from the rulebook. No current cash print is adopted.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-calendar",
+          "sgx-hours"
+        ]
+      },
+      {
+        "text": "BOJ scheduled Tankan Summary and Outline for 14 December 08:50 JST /07:50 SGT. At review completion 00:06:49 UTC, a 14 December 2026 NewsList entry led to a page headed December 2025 Survey, dated 15 December 2025. This reviewed source/link view mismatch leaves actual 2026 results, units, populations, prior values and revisions unverified. It does not establish delay or absence of publication. No DI, capex value, surprise, policy change or market response is adopted.",
+        "kind": "fact",
+        "source_ids": [
+          "boj-calendar",
+          "boj-news",
+          "boj-linked"
+        ]
+      },
+      {
+        "text": "Reuters’ 13 December report attributes to Iran’s IRGC claims that five tankers struck naval mines and caught fire from early Sunday 13 December, initially three and then two more. Reuters also reports CENTCOM denying ships struck mines in internationally recognised traffic lanes and asserting primary routes remain clear. These are disputed attributed accounts with differently bounded wording, not established attacks, a verified vessel count, damage or a confirmed transport interruption. The report’s publication clock is 13 December 15:40:49 UTC /23:40:49 SGT; the claimed events concern Sunday, not Monday Asian cash trading.",
+        "kind": "allegation",
+        "source_ids": [
+          "reuters-hormuz"
+        ]
+      },
+      {
+        "text": "Independent primary verification of either Hormuz account remains unavailable. The linked CENTCOM post could not be read directly; its original exact timestamp and wording are not independently confirmed. No operator confirmation was reviewed. No verified Asian price response, oil settlement, physical-flow loss, freight increase or insurance repricing is established by this evidence.",
+        "kind": "fact",
+        "source_ids": [
+          "reuters-hormuz"
+        ]
+      },
+      {
+        "text": "Current synchronized Singapore/Asian prices, futures, breadth, turnover, volatility, rates and FX are not verified. ECB EUR/SGD 1.4024 is an 11 December reference, originally accessed 13 December 00:01:25 UTC, not Monday spot or an executable conversion.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-hours",
+          "ecb"
+        ]
+      },
+      {
+        "text": "All five independent research statuses remain DATA INCOMPLETE: US; Singapore; global ex-US/ex-Singapore; direct REITs/property trusts; and funds/ETFs. Full issuer fundamentals, valuation, technical and breadth evidence; trust collections, debt and distributions; and fund holdings, NAV spreads, fees, liquidity and actual flows are incomplete. No security or fund screen is completed.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-calendar",
+          "mas-calendar"
+        ]
+      },
+      {
+        "text": "The 9 December NVIDIA 10-Q baseline was verified today; an unpopulated current company filing panel leaves newer disclosures unverified. This is an access gap, not a no-change result or fresh full financial-statement/supplier re-audit.",
+        "kind": "fact",
+        "source_ids": [
+          "nvda",
+          "nvda-index"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: comparable actual business-survey components could refine regional demand and pricing hypotheses; the reviewed link mismatch supports no direction.",
+        "transmission": "Require correct 2026 populations, units, prior values and revisions, then corroborate intentions with issuer orders, accepted output and collected cash.",
+        "confidence": "inference",
+        "alternatives": "Sampling, sector mix, expectations already in prices, hedges and execution may dominate; a calendar is not an outcome.",
+        "source_ids": [
+          "boj-calendar",
+          "boj-news",
+          "boj-linked"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: a confirmed physical shipping interruption could affect Asian energy costs, freight and insurance; the conflicting report alone does not establish that channel.",
+        "transmission": "Require named operator evidence of missed voyages or cargoes, port or route restrictions, and dated contract or insurance changes before mapping import costs to refinery, transport or manufacturing cash margins.",
+        "confidence": "inference",
+        "alternatives": "Routes may remain usable; inventories, alternative supply, hedges and contract terms could absorb costs. A denial limited to recognised lanes does not independently settle every allegation, and an allegation does not prove a disruption.",
+        "source_ids": [
+          "reuters-hormuz"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: prospective price and banking aggregates can inform cost and funding questions across desks.",
+        "transmission": "Match actual released definitions and periods to deposit pricing, borrowing costs, imported inputs, volumes and collected revenue at exposed issuers.",
+        "confidence": "inference",
+        "alternatives": "Different customer mixes, hedges, fixed contracts and unrelated local developments may dominate; aggregate balance sheets and US producer prices are not individual Asian profits.",
+        "source_ids": [
+          "mas-calendar",
+          "singstat-calendar",
+          "bls-calendar"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Evidence gap persists",
+        "outcome": "No broad Singapore sector direction is justified from unverified survey results or disputed shipping assertions.",
+        "trigger": "Correct 2026 tables and independent commercial-service evidence remain unavailable.",
+        "invalidation": "Original comparable results or independently confirmed material lost flows and contract changes are obtained.",
+        "horizon": "14 December session and next original-source update; no release hour assumed.",
+        "source_ids": [
+          "boj-news",
+          "boj-linked",
+          "reuters-hormuz"
+        ]
+      },
+      {
+        "name": "Verified costs reach exposed issuers",
+        "outcome": "Only documented unhedged costs and delivery obligations support a differentiated cash-margin effect.",
+        "trigger": "Independent operators confirm disruption and dated freight, insurance or contract changes map to actual issuer exposures.",
+        "invalidation": "Intact deliveries, alternatives, inventories, hedges or fixed contracts prevent a material cash impact.",
+        "horizon": "14 December and subsequent original contract and issuer disclosures.",
+        "source_ids": [
+          "reuters-hormuz"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "14 December 09:00 SGT verified SGX cash start, distinct from the 08:30 opening routine.",
+        "due_at": "2026-12-14T01:00:00Z",
+        "confirms": "Dated venue-specific prices, breadth and turnover establish actual opening observations.",
+        "contradicts": "Order routine or stale foreign quotes described as Singapore cash trading.",
+        "source_ids": [
+          "sgx-hours"
+        ]
+      },
+      {
+        "signal": "14 December 19:00 SGT editorial review: correct 2026 Tankan tables and original operator evidence. This is a review checkpoint, not a release promise.",
+        "due_at": "2026-12-14T11:00:00Z",
+        "confirms": "Comparable released components or independently verified commercial effects support specific hypotheses.",
+        "contradicts": "A prior-year table, calendar or disputed assertion adopted as a current result.",
+        "source_ids": [
+          "boj-news",
+          "boj-linked",
+          "reuters-hormuz"
+        ]
+      },
+      {
+        "signal": "14 December 19:00 SGT editorial checkpoint: check actual MAS November assets/liabilities and SingStat November Central Bank Survey publications. Their release hours remain unknown.",
+        "due_at": "2026-12-14T11:00:00Z",
+        "confirms": "Original released aggregates with correct periods are distinguished from issuer profits and funding costs.",
+        "contradicts": "The checkpoint presented as a release hour, or aggregate balances substituted for company earnings.",
+        "source_ids": [
+          "mas-calendar",
+          "singstat-calendar"
+        ]
+      },
+      {
+        "signal": "15 December 08:30 EST /21:30 SGT November US PPI; 17 December at the same local hours, November US import/export prices. Retained schedules remain changeable and are not outcomes.",
+        "due_at": "2026-12-15T13:30:00Z",
+        "confirms": "Original values and revisions, matched to exposed issuer costs and volumes, inform a conditional margin channel.",
+        "contradicts": "Expected values or headline price changes alone presented as realised Asian costs or an observed market cause.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-14T00:28:49Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-12-14",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX",
+          "status": "verified-session",
+          "source_ids": [
+            "sgx-calendar",
+            "sgx-hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Direction unverified: a synchronized current Singapore price and breadth panel is unavailable.",
+        "indicators": "Official cash clock only; unverified Tankan results and disputed shipping assertions are context, not observed sentiment proxies. No proprietary flows or synthetic score.",
+        "source_ids": [
+          "sgx-hours",
+          "boj-news",
+          "reuters-hormuz"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Today’s NVIDIA filing baseline check does not resolve newer disclosures; memory, packaging and accepted output incomplete.",
+          "implication": "Funded demand must convert to integrated paid systems.",
+          "watchpoint": "14 Dec 19:00 review: accepted deliveries and collections challenge execution stress.",
+          "source_ids": [
+            "nvda",
+            "nvda-index"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "Current operator/platform service, demand, capital spending and breadth unverified.",
+          "implication": "Cloud and network dependencies transmit only actual disruption; redundancy and contracts may contain it.",
+          "watchpoint": "14 Dec 19:00: original service/issuer notices; continuity weakens outage claims.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Comparable spending, travel, credit and margins incomplete.",
+          "implication": "Currency and energy liabilities matter; hedges and real-income growth may offset costs.",
+          "watchpoint": "14–18 Dec actual price and volume evidence; stable cash margins contradict broad stress.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "Comparable sales, input costs, inventory and margins missing.",
+          "implication": "Imported costs require matched currency, inventory and pricing evidence.",
+          "watchpoint": "14–18 Dec originals; stable margins and inventory turn weaken a squeeze thesis.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "Sunday disputed claims establish no confirmed lost flow, freight change or current oil price.",
+          "implication": "Refining/transport margins depend on realised supply, contracts, demand and hedges.",
+          "watchpoint": "14 Dec 19:00 original operators; intact deliveries invalidate assumed disruption.",
+          "source_ids": [
+            "reuters-hormuz"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Bank funding, deposit mix, credit and breadth incomplete; scheduled aggregates are not earnings.",
+          "implication": "Asset yield gains can be offset by deposit repricing and credit costs.",
+          "watchpoint": "14 Dec aggregate publications, hours unknown; corroborate with bank originals.",
+          "source_ids": [
+            "mas-calendar",
+            "singstat-calendar"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "Issuer operations, reimbursement, procurement and financial comparisons incomplete.",
+          "implication": "Remediation costs require actual relevant exposure; no local victim established here.",
+          "watchpoint": "14 Dec 19:00 operator/regulator notices; continuity and limited exposure weaken stress.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Paid orders, acceptance, cash conversion and current breadth missing.",
+          "implication": "Aviation/logistics/automation suppliers need funded work and payment; exercises are not awards.",
+          "watchpoint": "14–18 Dec originals; absent orders or delayed cash weaken backlog extrapolation.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "Matched production, inventory, selling prices, costs and returns missing.",
+          "implication": "AI demand can coexist with inventory accumulation or weak supplier margins.",
+          "watchpoint": "14–18 Dec output/inventory evidence; cash-backed demand challenges overbuild.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Trust collections, occupancy, maturities, hedges and distributions incomplete.",
+          "implication": "Funding, tenant demand and power availability differ by property and trust.",
+          "watchpoint": "14–18 Dec trust originals; receipts and funded refinancing must support resilience.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "Funded connections, generation economics, commissioning and cooling incomplete.",
+          "implication": "AI power demand does not establish commissioned capacity or attractive returns.",
+          "watchpoint": "14–18 Dec project originals; tested paid capacity challenges a bottleneck thesis.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Correct Japan survey detail may refine regional supplier-demand and pricing hypotheses.",
+          "trigger": "Verified comparable 2026 tables and issuer orders agree.",
+          "invalidation": "Prior-year or population-mismatched data, or divergent issuer execution, prevents corroboration.",
+          "source_ids": [
+            "boj-news",
+            "boj-linked"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Confirmed energy or transport costs could affect European issuers with matched exposures.",
+          "trigger": "Independent commercial evidence and dated contracts establish relevant costs.",
+          "invalidation": "Intact deliveries, alternative supply, fixed contracts or hedges absorb effects.",
+          "source_ids": [
+            "reuters-hormuz"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Actual US price releases can inform costs and funding for globally exposed firms.",
+          "trigger": "Released PPI/import-export components and issuer cash evidence show comparable pressure.",
+          "invalidation": "Expectations, mix, hedges or volume changes offset headline price changes.",
+          "source_ids": [
+            "bls-calendar"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-cyber-continuing-exposure-review",
+    "title": "Cybersecurity: dated F5 and IIS warnings require exposure and recovery checks",
+    "summary": "DEDL’s first 14 December review of two earlier CERT-EU advisories concerns continuing exposure. No Singapore victim, airport link or completed remediation is verified.",
+    "channel": "cybersecurity",
+    "regions": [
+      "global",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "cybersecurity",
+      "cyber-frontier"
+    ],
+    "format": "material-update",
+    "published_at": "2026-12-14T00:28:49Z",
+    "updated_at": "2026-12-14T00:28:49Z",
+    "cutoff_at": "2026-12-14T00:28:49Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "cert-f5",
+        "title": "Advisory 2026-025, 10 December v1, concerning F5 publication of 9 December. Supplied original review completed 14 December 00:02:02 UTC, not an exact retrieval second. Displayed publication hour has unverified timezone: date only adopted.",
+        "publisher": "CERT-EU",
+        "url": "https://cert.europa.eu/publications/security-advisories/2026-025",
+        "type": "primary",
+        "published_at": "2026-12-10",
+        "accessed_at": "2026-12-14T00:02:02Z"
+      },
+      {
+        "id": "cert-iis",
+        "title": "Advisory 2026-024 initially 9 December, version 1.1 updated 10 December. Supplied original review completed 14 December 00:02:02 UTC, not an exact retrieval second. Displayed publication hour has unverified timezone: date only adopted.",
+        "publisher": "CERT-EU",
+        "url": "https://cert.europa.eu/publications/security-advisories/2026-024",
+        "type": "primary",
+        "published_at": "2026-12-10",
+        "accessed_at": "2026-12-14T00:02:02Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "CERT-EU 2026-025, dated 10 December, covers CVE-2026-145717 following F5’s 9 December publication. Scope is BIG-IP APM only where provisioned and VDI configured. It relays F5’s in-the-wild exploitation report and recommends a hotfix and compromise checks; a fix alone is not assurance of no compromise.",
+        "kind": "fact",
+        "source_ids": [
+          "cert-f5"
+        ]
+      },
+      {
+        "text": "CERT-EU 2026-024 began 9 December and was updated 10 December to add CVE-2026-105519. It relays Microsoft’s active-exploitation report for that vulnerability; CVE-2026-142748 exploitation reporting has GreyNoise researcher lineage. These are distinct source chains, not independent vendor confirmation of the same event.",
+        "kind": "fact",
+        "source_ids": [
+          "cert-iis"
+        ]
+      },
+      {
+        "text": "This is the first DEDL review of these advisories on 14 December, not a new incident or advisory today. No affected Singapore deployment, victim, local compromise, airport relationship or patch completion is verified. Earlier DEDL Azure API Management/Exchange and NCSC coverage is distinct.",
+        "kind": "fact",
+        "source_ids": [
+          "cert-f5",
+          "cert-iis"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: relevant exposure may require investigation and validated restoration, potentially affecting continuity and spending.",
+        "transmission": "First establish affected product scope and actual organisational dependencies. Only original operating disclosures can connect restoration, staffing, customer or supplier costs to a particular issuer.",
+        "confidence": "inference",
+        "alternatives": "An organisation may have no relevant deployment, may have remediated safely, or may maintain redundancy. An advisory establishes neither local compromise nor loss.",
+        "source_ids": [
+          "cert-f5",
+          "cert-iis"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: security-service spending and business interruption can move differently.",
+        "transmission": "Investigation work may increase external service demand while segregation preserves customer service. Contracts, insurance and cost recovery determine the eventual cash effect.",
+        "confidence": "inference",
+        "alternatives": "Existing arrangements and internal capacity may absorb the work; enquiries or remediation tasks are not recognised supplier revenue or audited breach counts.",
+        "source_ids": [
+          "cert-f5",
+          "cert-iis"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Limited relevant exposure",
+        "outcome": "No issuer-specific disruption or incremental financial loss is established.",
+        "trigger": "Authoritative inventory and validated remediation identify no relevant exposure or confirm continued protected service.",
+        "invalidation": "An operator or regulator confirms affected services or a material attributable recovery obligation.",
+        "horizon": "14 December review and subsequent original operator/vendor disclosures.",
+        "source_ids": [
+          "cert-f5",
+          "cert-iis"
+        ]
+      },
+      {
+        "name": "Confirmed business interruption",
+        "outcome": "Costs may reach restoration, staffing, customers and suppliers only where actual dependencies are demonstrated.",
+        "trigger": "Original evidence confirms relevant exposure plus an attributable interruption or material recovery cost.",
+        "invalidation": "Verified continuity, isolation and recoverable costs prevent a material cash effect.",
+        "horizon": "Next original operator/regulatory update; no announcement time assumed.",
+        "source_ids": [
+          "cert-f5",
+          "cert-iis"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "14 December 19:00 SGT editorial review of original vendor/CERT changes and operator statements; not a promised announcement.",
+        "due_at": "2026-12-14T11:00:00Z",
+        "confirms": "Changed scope, validated remediation or attributable operating costs are documented by originals.",
+        "contradicts": "An older advisory relabelled today’s incident, a patch treated as forensic assurance or local exposure assumed.",
+        "source_ids": [
+          "cert-f5",
+          "cert-iis"
+        ]
+      },
+      {
+        "signal": "15 December 08:00 SGT next daily global cyber review, retaining separate source chains and actual access times.",
+        "due_at": "2026-12-15T00:00:00Z",
+        "confirms": "New originals resolve exposure, continuity or remediation without conflating vendor and researcher reporting.",
+        "contradicts": "Discovery copies counted as independent confirmation or source gaps represented as an all-clear.",
+        "source_ids": [
+          "cert-f5",
+          "cert-iis"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-14T00:28:49Z"
+    },
+    "material_reason": "First DEDL structured review of two distinct dated advisories with reported exploitation and conditional continuity implications; no claim of a new 14 December event."
   }
 ]
