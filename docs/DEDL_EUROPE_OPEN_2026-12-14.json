@@ -1,0 +1,117 @@
+{
+  "checkpoint": "14 December London pre-open",
+  "expected_main": "3e461618cd2bc8455838a17e52e80308c0ac4400",
+  "base_tree": "e0fd7efba92202be19aff49cec045e147d812d1b",
+  "local_exact_tree_snapshot": "ab9914ca6a3b38b516862739b2b3effc02258f45",
+  "prepared_at": "2026-12-14T07:05:43Z",
+  "report_id": "2026-12-14-europe-open",
+  "delivery_key": "europe/2026-12-14/open",
+  "target_at": "2026-12-14T07:00:00Z",
+  "cash_deadline": "2026-12-14T08:00:00Z",
+  "timezone_check": "London GMT; New York independently EST; no schedule edits",
+  "deduplication": {
+    "existing_matching_report": false,
+    "accepted_ref": "404 absent on initial check",
+    "pending_ref": "404 absent on initial check",
+    "current_reports": 286,
+    "canonical": "Issue08714Decalreadyverified; key87:2026-12-14:2026-12-14-v1 accepted200 at00:31:36.3165786Z",
+    "reuse": "Asia14open199/evening13brief198/restoration69/70 retained; prior Issue086/US UNKNOWN states untouched, no retry"
+  },
+  "intervening_audit": {
+    "since_last_completed": "No additional target between morning publication and London07GMT. Current07GMT London target follows dispatcher/user; legacy07:45 editorial selector is not the current delivery target.",
+    "lookback_days": 7,
+    "old_gaps": "8–11Dec metadata reports incomplete; retained as calendar-unverified/missing artifact candidates, not invented session observations or back-send orders. Earlier known UNKNOWN receipts/orphan drafts stay unchanged. No historical burst."
+  },
+  "routing": {
+    "research": "gpt-6-luna",
+    "compiler": "gpt-6.1-sol",
+    "gap": null,
+    "crosscheck": "Initial quote-asof/URL/clock and primary Council/BOJ questions returned to Luna before compilation."
+  },
+  "scope": "Only London due report and changed evidence; no daily/index revision, optional broad daily desks, portfolio/weekly replay or US heatmap outside US window.",
+  "source_evidence": {
+    "london_packet_review_completed_at": "2026-12-14T07:05:07Z",
+    "global_packet_review_completed_at": "2026-12-14T07:05:10Z",
+    "calendar": {
+      "urls": [
+        "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "https://www.londonstockexchange.com/en/resources/faqs/personal-investing?accordionId=0-87cc6e10-b537-4fc8-9f19-7d5994ce1e52"
+      ],
+      "scope": "Opened official calendar/FAQ support ordinary14Dec weekday and08:00–16:30London; no scheduled exception14Dec. London GMT calculation separately verified. Undated source publication not invented; source-review completion is not per-request second."
+    },
+    "UK_catalysts": {
+      "urls": [
+        "https://www.bankofengland.co.uk/events/upcoming-events?trk=public_post_comment-text",
+        "https://www.ons.gov.uk/releasecalendar?release-type=type-upcoming"
+      ],
+      "scope": "Opened BOEpage updated11Dec lists17Dec12pm MPCsummary/minutes; ONS listsconfirmed15Dec7am UKLabourMarket. Page timezones unstated; no fixedUTC assertion. UKlocal convention is inference ifmentioned, not verifiedtimezone. NoUKCPIclaimadopted."
+    },
+    "Council": {
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/",
+      "publication_date": "2026-12-11",
+      "displayed_time": "17:31 timezone unspecified",
+      "scope": "Opened original14DecForeignAffairsCouncil forwardlook: RussiaUkraine/winterresilience/pressure/criticalrawmaterials/IsraelPalestine. Meetingcontext, not adoption of sanctions or a new policy outcome. Unofficial package speculation excluded."
+    },
+    "qualitative_context": {
+      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-14/",
+      "publication_date": "2026-12-14",
+      "indexed_publication_time": "05:37:26UTC, indexed metadata only",
+      "scope": "Public article body opened; central-bank expectations are Reuters interpretation, not official forecast or currentcash sentiment."
+    },
+    "excluded_numeric_candidates": [
+      {
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
+        "reason": "No identifiable quote-asof for preopenfutures; numericindication excluded."
+      },
+      {
+        "url": "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/",
+        "reason": "No identifiablequoteasof forGBP; numericquote excluded."
+      },
+      {
+        "url": "https://www.brecorder.com/news/amp/40453461",
+        "reason": "IndexedFridayrecaponly; bodyunavailable/originalReutersclockunverified; prices/sectorfigures excluded, not treated as fullpageverification."
+      },
+      {
+        "url": "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/",
+        "reason": "Initialpublication/update clock not resolved against quotedasof; numericquoteexcluded."
+      }
+    ],
+    "reused_morning": "Morning BOJ/Hormuz URLs and actualsourceclocks retained; no actualTankan2026figure/incidentcount/commercialflowconfirmed. New LunaBOJ review07:03:45Z(clockmeasured) also found no verifiedfigures; no oldreportrewrite. IMO11Decindexedincidentlistpredates13Decclaim, not confirmation or disproof. NoCENTCOMretry. Unchangedcybernotreplayed.",
+    "market_coverage": "No dependablecurrentcash/breadth/fullsectorpanel or verifiedprimaryissuerannouncementlist; all11sectorsDATAINCOMPLETE, not negativeissuernewsfinding or directionalcall.",
+    "rights": "Permittedfreepublictext only; no protectedfullarticle/rawfeed/heatmap copying or accesscontrol bypass. Aggregated copies one lineage."
+  },
+  "validation": {
+    "completed_at": "2026-12-14T07:11:47Z",
+    "tests": "53 passed",
+    "daily_dry_run": "passed; Issue087 unchanged, must not resend",
+    "context": "completed; separately audited7day metadata gaps, no expired alerts",
+    "build": "87 editions/287reports/6offers/5cards",
+    "links": "410pages passed",
+    "editorial": "passed; no daily/weekly replay",
+    "history": "passed against immutable exact-main-tree-equivalent ab9914ca6a3b38b516862739b2b3effc02258f45",
+    "diff_check": "passed",
+    "preservation": "All286priorarticles unchanged; canonical/index/promotions/workflows/request untouched",
+    "session_selection": [
+      "europe/2026-12-14/open"
+    ],
+    "session_message_characters": 693
+  },
+  "factual_privacy_review": {
+    "reviewed_at": "2026-12-14T07:11:47Z",
+    "result": "passed; separate orchestrator review after corrected Luna packets and Sol compilation",
+    "scope": "Official normal LSE anchor; continental/instrument exceptions not implied. Date-only unknown publication and UK-event timezone gaps explicit. All11sector/5lane gaps, no dubiousnumericquote or sector-from-stock inference. Reuters expectations attributed; Council agenda not adoption, BOJ source-view gap not result/delay, Hormuz disputed not confirmed disruption. No private holdings/method/debate/credential, tactical information, trade, copied asset or restricted raw feed."
+  },
+  "publication": {
+    "commit": null,
+    "pages": null,
+    "telegram_acceptance": null
+  },
+  "next_action": "Re-read live main and deduplicate; publish exact checked tree through authorized connector with expected-main lease, no force. Verify native Pages/exact live marker/hash and original session acceptance key+messageID before08GMT cash; daily Issue087 must skip. If blocked or uncertain, retain exact stage and never blindretry/routearound.",
+  "cutoff_at": "2026-12-14T07:09:31Z",
+  "publication_timestamp_scope": "Article published_at/reviewed_at marks reviewed release preparation, not measured first-live time; accepted-main, Pages and independent first observed-live clocks are recorded separately.",
+  "expected_live": {
+    "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-europe-open/",
+    "sha256": "366808577145e839b8e9ef75f8e80af731261da1c48b582d0410ba5bd7ceb4be",
+    "session_marker": "30a0e0d2685bf5f8c4013ee4ebe387d569cae0755742bbd49520d6718f94fb0c"
+  }
+}

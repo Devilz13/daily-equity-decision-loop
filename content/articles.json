@@ -99603,5 +99603,491 @@
       "reviewed_at": "2026-12-14T00:28:49Z"
     },
     "material_reason": "First DEDL structured review of two distinct dated advisories with reported exploitation and conditional continuity implications; no claim of a new 14 December event."
+  },
+  {
+    "id": "2026-12-14-europe-open",
+    "title": "London pre-open: verified cash anchor, policy dates and explicit market-data gaps",
+    "summary": "14 December London pre-open, prepared after the 07:00 GMT /15:00 Singapore target and before the official 08:00 GMT cash anchor. UK labour, BoE and Council calendars provide context, with release-timezone gaps retained. No verified current direction call: all eleven sectors and five independent research boundaries remain DATA INCOMPLETE. BOJ results and disputed Hormuz accounts remain unresolved at their original evidence clocks.",
+    "channel": "markets",
+    "regions": [
+      "europe"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-14T07:09:31Z",
+    "updated_at": "2026-12-14T07:09:31Z",
+    "cutoff_at": "2026-12-14T07:09:31Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "lse-calendar",
+        "title": "Official business-day calendar: 14 December normal weekday; Christmas exceptions listed separately. Undated page: published_at is a review-date placeholder, not a known publication date. Supplied original-page review completed 07:05:07 UTC; individual retrieval second unavailable.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T07:05:07Z"
+      },
+      {
+        "id": "lse-hours",
+        "title": "Official FAQ: normal trading 08:00–16:30 London time. Undated page: published_at is a review-date placeholder, not a known publication date. Supplied original-page review completed 07:05:07 UTC; individual retrieval second unavailable.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing?accordionId=0-87cc6e10-b537-4fc8-9f19-7d5994ce1e52",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T07:05:07Z"
+      },
+      {
+        "id": "boe-events",
+        "title": "Official upcoming-events page last updated 11 December: 17 December 12pm MPC summary and minutes. Page time has no explicit timezone; UK-local interpretation is an inference. Supplied original-page review completed 07:05:07 UTC; individual retrieval second unavailable.",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/events/upcoming-events?trk=public_post_comment-text",
+        "type": "primary",
+        "published_at": "2026-12-11",
+        "accessed_at": "2026-12-14T07:05:07Z"
+      },
+      {
+        "id": "ons-calendar",
+        "title": "Official upcoming calendar: confirmed UK Labour Market December 2026, 15 December 7am. Timezone not labelled; UK-local convention is inferred. Undated calendar: published_at is a review-date placeholder, not a known publication date. Supplied original-page review completed 07:05:07 UTC.",
+        "publisher": "Office for National Statistics",
+        "url": "https://www.ons.gov.uk/releasecalendar?release-type=type-upcoming",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T07:05:07Z"
+      },
+      {
+        "id": "council",
+        "title": "Original Forward Look: 14 December Foreign Affairs Council agenda. Page publication 11 December 17:31 has unspecified timezone; date only retained. Supplied original-page review completed 14 December 07:05:10 UTC; individual retrieval second unavailable. Agenda is not evidence of an adopted decision.",
+        "publisher": "Council of the European Union",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/",
+        "type": "primary",
+        "published_at": "2026-12-11",
+        "accessed_at": "2026-12-14T07:05:10Z"
+      },
+      {
+        "id": "reuters-europe",
+        "title": "Original 14 December Europe market preview opened in supplied research. Publication 05:37:26 UTC appears in indexed metadata and was not independently verified against a page clock; date only retained. Review completed 07:05:07 UTC. Commentary about central-bank expectations is Reuters interpretation. Current futures/GBP numbers excluded for missing quote-as-of; gold excluded for unresolved update clock.",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-14/",
+        "type": "secondary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T07:05:07Z"
+      },
+      {
+        "id": "boj-calendar",
+        "title": "Official calendar last updated 11 December: 14 December 08:50 JST Tankan Summary and Outline. Supplied calendar review completed 13 December 22:59:02 UTC; independent successful original-page review completed 22:59:24 UTC. accessed_at records the latter review completion, not a per-request retrieval second. Calendar evidence only, no Tankan values.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/calendar",
+        "type": "primary",
+        "published_at": "2026-12-11",
+        "accessed_at": "2026-12-13T22:59:24Z"
+      },
+      {
+        "id": "boj-news",
+        "title": "14 December 2026 NewsList entry led to a reviewed December 2025 survey page. Review completed 14 December 00:06:49 UTC; no actual 2026 results verified. Date represents the reviewed entry date.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/whatsnew/index.htm",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T00:06:49Z"
+      },
+      {
+        "id": "boj-linked",
+        "title": "Reviewed body headed December 2025 Survey and dated 15 December 2025. Not adopted as 2026 results. Review completed 14 December 00:06:49 UTC; source/link view mismatch does not establish a release delay.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+        "type": "primary",
+        "published_at": "2025-12-15",
+        "accessed_at": "2026-12-14T00:06:49Z"
+      },
+      {
+        "id": "reuters-hormuz",
+        "title": "Original 13 December Dubai-datelined report, published 15:40:49 UTC /23:40:49 SGT. Supplied targeted original-page review completed 22:59:45 UTC; individual retrieval second unavailable. Independent direct-reader access unavailable. Underlying IRGC claims and reported CENTCOM denial are unverified here; no operator confirmation reviewed.",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/",
+        "type": "secondary",
+        "published_at": "2026-12-13T15:40:49Z",
+        "accessed_at": "2026-12-13T22:59:45Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "London cash anchor: the LSE business-day calendar supports a normal Monday 14 December session, and the official FAQ gives normal trading hours 08:00–16:30 London. On this date Europe/London is GMT; the 08:00 GMT opening anchor is 16:00 Singapore. The editorial pre-open target was 07:00 GMT /15:00 Singapore. This report is prepared after that target and before cash opens; actual timestamps below are not a backdated 07:00 observation. London and New York seasonal offsets are calculated independently. London anchors this Europe read; continental calendars, instrument-specific halts and auction executions are not comprehensively verified.",
+        "kind": "fact",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours"
+        ]
+      },
+      {
+        "text": "Scheduled events, not outcomes: ONS lists confirmed UK Labour Market December 2026 for 15 December at the page time 7am; the BoE lists MPC summary and minutes on 17 December at the page time 12pm. Neither reviewed page explicitly labels the timezone. Interpreting these as UK-local times is an inference; fixed UTC release instants are not certified here. No labour result, policy decision or numerical policy forecast is adopted.",
+        "kind": "fact",
+        "source_ids": [
+          "ons-calendar",
+          "boe-events"
+        ]
+      },
+      {
+        "text": "The Council Forward Look, published 11 December, lists the 14 December Foreign Affairs Council agenda covering Russia/Ukraine, winter resilience, pressure on Russia, critical raw materials and Israel/Palestine. This confirms meeting context, not sanctions adoption, a particular package, implementation or a measured supply disruption.",
+        "kind": "fact",
+        "source_ids": [
+          "council"
+        ]
+      },
+      {
+        "text": "Source assertion: Reuters frames the coming central-bank decisions and the BoE choice as uncertain. This is attributed reporting and interpretation, not an official forecast, independent evidence of investor positioning, or proof of market causation. Indexed publication metadata gives 14 December 05:37:26 UTC, without independent page-clock verification; no numeric current futures, sterling or gold proxy is adopted.",
+        "kind": "allegation",
+        "source_ids": [
+          "reuters-europe"
+        ]
+      },
+      {
+        "text": "Current European sentiment DATA INCOMPLETE: no verified synchronized current prices, breadth, volume, volatility, credit spreads, rates, FX, commodities or full eleven-sector return panel is available in this bounded evidence set. A primary issuer RNS list was not verified; this does not establish an absence of issuer news. Friday recap values from an inaccessible indexed secondary page are excluded. Calendar facts and Reuters commentary cannot fill these market-data gaps.",
+        "kind": "fact",
+        "source_ids": [
+          "lse-hours",
+          "reuters-europe"
+        ]
+      },
+      {
+        "text": "Retained morning BOJ context, not a fresh result: the calendar scheduled Tankan Summary and Outline for 14 December 08:50 JST. At the original 00:06:49 UTC review, a 14 December 2026 NewsList entry led to a body headed December 2025 Survey dated 15 December 2025. The view mismatch leaves actual 2026 values, comparison periods and revisions unverified; it does not establish publication delay or absence. Original 13 December 22:59:24 UTC calendar and 14 December 00:06:49 UTC page-review clocks are unchanged. No survey surprise, policy outcome or Asian market response is adopted.",
+        "kind": "fact",
+        "source_ids": [
+          "boj-calendar",
+          "boj-news",
+          "boj-linked"
+        ]
+      },
+      {
+        "text": "Unresolved source assertions retained at their original clocks: Reuters on 13 December reported an IRGC claim about five tankers and a CENTCOM denial scoped to recognized shipping lanes. Neither account is independently established here. The linked CENTCOM post was not directly readable; no new access or retry is claimed. No operator or physical-flow confirmation, freight/insurance repricing, oil settlement or European price response is verified. These are disputed accounts, not a confirmed disruption.",
+        "kind": "allegation",
+        "source_ids": [
+          "reuters-hormuz"
+        ]
+      },
+      {
+        "text": "Five independent research boundaries remain DATA INCOMPLETE: US—current comparable prices and issuer evidence incomplete; Singapore—current SGX prices and issuer exposures incomplete; global ex-US/ex-Singapore—complete current regional and issuer comparisons unavailable; direct listed REITs/property trusts—leases, occupancy, refinancing, distributions and cash evidence incomplete; funds/ETFs—current holdings, NAV, flows, tracking, costs and liquidity comparisons incomplete. No completed security-screen pass or action recommendation is established by this session read.",
+        "kind": "fact",
+        "source_ids": [
+          "lse-hours",
+          "reuters-europe",
+          "boe-events"
+        ]
+      },
+      {
+        "text": "Evidence/access boundary: new sources reflect supplied original-page reviews completed 07:05:07 UTC for London markets and 07:05:10 UTC for Council context, not per-request retrieval seconds or a compiler re-fetch. Retained BOJ and Hormuz sources keep their original clocks and lineage. No paid feed, inaccessible recap value, copied asset or restricted raw feed is incorporated. Public accessibility is not a blanket redistribution or AI licence; no such permission is asserted. No additional material global change was verified in this bounded packet; that is a coverage limit, not an all-clear finding.",
+        "kind": "fact",
+        "source_ids": [
+          "lse-calendar",
+          "boe-events",
+          "council",
+          "reuters-europe",
+          "boj-news",
+          "reuters-hormuz"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: labour and monetary-policy outcomes could change financing and demand assumptions after their actual publication.",
+        "transmission": "Reassess issuer borrowing costs, deposit/loan margins, consumer finance and property refinancing using original outcomes and actual maturity or hedge exposure.",
+        "confidence": "inference",
+        "alternatives": "Expectations may already be priced; wages, employment, inflation and policy guidance can give conflicting signals. Hedging and balance-sheet structure can offset headline rate changes. A calendar or Reuters interpretation is not a measured price driver.",
+        "source_ids": [
+          "ons-calendar",
+          "boe-events",
+          "reuters-europe"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: Council decisions could affect energy, industrial inputs and logistics only if a concrete measure or operating disruption follows.",
+        "transmission": "Verify adopted legal text, implementation dates, affected goods and counterparties, then actual physical supply, costs and issuer exposure.",
+        "confidence": "inference",
+        "alternatives": "An agenda can produce no material change. Exemptions, substitution, inventories and unaffected routes can absorb a policy change; no unofficial sanctions package or current disruption is adopted.",
+        "source_ids": [
+          "council",
+          "reuters-hormuz"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: overseas demand information and risk narratives may transmit to European exporters, but the current BOJ result and market response remain unverified.",
+        "transmission": "Require correct-year original survey tables and named customer exposure before linking Japanese demand to European orders or cash.",
+        "confidence": "uncertain",
+        "alternatives": "The source-view mismatch is a verification problem, not an economic signal. Currency hedges, geography and company mix can outweigh an aggregate survey; repeated headlines are one source chain.",
+        "source_ids": [
+          "boj-calendar",
+          "boj-news",
+          "boj-linked"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Calendar-led reassessment",
+        "outcome": "Financing and demand assumptions can be revised once original releases resolve the uncertainty; no directional opening call is made.",
+        "trigger": "Verified ONS labour and BoE decision documents, with explicit timestamps and comparable components, substantiate a change.",
+        "invalidation": "Revisions, mixed components, unchanged financing or already-priced expectations undermine the proposed channel.",
+        "horizon": "15–17 December 2026, after actual releases; timezone gaps require verification.",
+        "source_ids": [
+          "ons-calendar",
+          "boe-events"
+        ]
+      },
+      {
+        "name": "Policy or physical supply becomes material",
+        "outcome": "Reassess specific energy, materials and logistics exposures conditionally.",
+        "trigger": "Original adopted Council measures or independently confirmed operator/flow evidence establish an implemented economic change.",
+        "invalidation": "Only meeting discussion, disputed claims or duplicate reporting is available; flows and issuer exposure do not corroborate disruption.",
+        "horizon": "14 December Council and subsequent official/operating updates.",
+        "source_ids": [
+          "council",
+          "reuters-hormuz"
+        ]
+      },
+      {
+        "name": "Evidence gaps persist through the open",
+        "outcome": "Keep aggregate sentiment, all sector return claims and five research boundaries incomplete.",
+        "trigger": "Comparable timestamped cash, breadth, sector, rates/FX and issuer evidence remains unavailable.",
+        "invalidation": "Permitted original market and issuer evidence resolves the gaps with explicit observation periods; one stock cannot certify a sector return.",
+        "horizon": "14 December London opening and next existing 19:00 Singapore editorial checkpoint.",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours",
+          "reuters-europe"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "14 December 08:00 GMT /16:00 Singapore LSE normal cash anchor. Check actual session status and distinguish opening cash from futures or Friday closes.",
+        "due_at": "2026-12-14T08:00:00Z",
+        "confirms": "Official session evidence and dated comparable market observations resolve opening-state gaps.",
+        "contradicts": "An unverified quote, old close or one issuer is presented as current European sector performance.",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours"
+        ]
+      },
+      {
+        "signal": "14 December 19:00 Singapore editorial verification checkpoint, not a promised release instant: check correct-year BOJ tables, Council outcomes and any changed operator evidence.",
+        "due_at": "2026-12-14T11:00:00Z",
+        "confirms": "Correct-year originals, adopted documents or independently confirmed operations establish a material change.",
+        "contradicts": "The BOJ view mismatch, a Council agenda or repeated disputed accounts is treated as a result.",
+        "source_ids": [
+          "boj-calendar",
+          "boj-news",
+          "boj-linked",
+          "council",
+          "reuters-hormuz"
+        ]
+      },
+      {
+        "signal": "14 December 19:00 Singapore editorial checkpoint: verify the timezone conventions for ONS 15 December 7am and BoE 17 December 12pm before assigning fixed UTC release times.",
+        "due_at": "2026-12-14T11:00:00Z",
+        "confirms": "Primary timezone documentation and actual releases resolve the calendar and outcome gaps.",
+        "contradicts": "An inferred UK-local convention or scheduled event is presented as an explicitly verified UTC instant or completed outcome.",
+        "source_ids": [
+          "ons-calendar",
+          "boe-events"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-14T07:09:31Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-12-14",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "London Stock Exchange normal cash anchor; continental and instrument-specific exceptions not comprehensively verified",
+          "status": "verified-session",
+          "source_ids": [
+            "lse-calendar",
+            "lse-hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "DATA INCOMPLETE: no verified aggregate European pre-open risk direction.",
+        "indicators": "Observed inputs are official session/event calendars and attributed Reuters qualitative interpretation. Current futures/GBP quote-as-of is missing; gold update clock is unclear; inaccessible indexed Friday recap values are excluded. No verified synchronized cash, breadth, turnover, volatility, credit, rates/FX, commodity or eleven-sector return panel. A scheduled event or one stock is not a sector return or sentiment measurement.",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours",
+          "boe-events",
+          "ons-calendar",
+          "council",
+          "reuters-europe"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No current European software/hardware, semiconductor orders, issuer RNS or sector return/volume panel verified.",
+          "implication": "AI and foreign demand narratives do not establish current European revenue or sector performance.",
+          "watchpoint": "At the 14 December open and next 19:00 Singapore review, require original orders, deliveries, margins and cash; verify correct-year BOJ evidence first.",
+          "source_ids": [
+            "boj-news",
+            "boj-linked"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No synchronized advertising, subscriber, pricing, capex, cash or sector performance panel verified.",
+          "implication": "Central-bank commentary cannot establish advertising demand or telecom pricing power.",
+          "watchpoint": "At the next 14 December review, check original subscriber/advertising and issuer funding disclosures.",
+          "source_ids": [
+            "reuters-europe"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No current comparable retail, auto, travel, inventory, financing or sector price panel verified.",
+          "implication": "Scheduled labour data may inform demand only after release; employment, wages, credit costs and price/mix can diverge.",
+          "watchpoint": "Verify ONS 15 December page-time 7am timezone and actual components; check issuer volumes and margins.",
+          "source_ids": [
+            "ons-calendar",
+            "boe-events"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No comparable current volumes, mix, input costs, pricing or sector performance verified.",
+          "implication": "A defensive label does not prove pricing power; monetary-policy expectations do not measure realized margins.",
+          "watchpoint": "At the next 14 December review, require issuer volumes, realized costs and collected cash.",
+          "source_ids": [
+            "boe-events",
+            "reuters-europe"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified current fuel-price/flow/settlement, inventory, issuer margin or European sector panel; Hormuz accounts remain disputed.",
+          "implication": "A claim or meeting agenda is not confirmed lost supply or higher issuer receipts.",
+          "watchpoint": "At the 14 December 19:00 Singapore checkpoint, require independent operator/flow evidence and actual Council decisions.",
+          "source_ids": [
+            "reuters-hormuz",
+            "council"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No current comparable bank funding, credit, margins, capital or sector return panel verified; BoE publication is scheduled for 17 December page-time 12pm.",
+          "implication": "Policy effects depend on deposit repricing, asset duration, credit losses and hedges; the sign is not established.",
+          "watchpoint": "Verify BoE time convention and actual 17 December decision; check original balance-sheet exposure.",
+          "source_ids": [
+            "boe-events",
+            "ons-calendar"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No current trial, regulatory, reimbursement, utilization, issuer cash or sector performance panel verified.",
+          "implication": "General risk commentary cannot establish a clinical outcome or health-care earnings change.",
+          "watchpoint": "At the next 14 December review, require original regulator/issuer outcomes and comparable financial periods.",
+          "source_ids": [
+            "reuters-europe"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Council agenda provides dated policy context; current European orders, backlog conversion, margins and sector returns remain unverified.",
+          "implication": "Critical-materials discussion is not a delivered input or funded order; bookings can diverge from revenue and cash.",
+          "watchpoint": "Check 14 December adopted Council documents and named supplier/customer exposure, delivery and collections.",
+          "source_ids": [
+            "council",
+            "boj-news"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Critical raw materials feature on the 14 December Council agenda; current quantities, inventories, realized prices, costs and sector returns are unverified.",
+          "implication": "Policy discussion does not establish an implemented restriction or producer margin.",
+          "watchpoint": "At the 14 December 19:00 Singapore review, check legal scope, implementation, supply substitution and realized costs.",
+          "source_ids": [
+            "council"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No current direct REIT/property-trust lease, occupancy, refinancing, distributions, NAV or sector return panel verified.",
+          "implication": "Scheduled BoE policy may affect funding, but lease duration, hedges and debt maturities can offset or delay the effect.",
+          "watchpoint": "Verify the 17 December BoE time convention/outcome and original property cash/distribution coverage.",
+          "source_ids": [
+            "boe-events"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No current funded grid capex, connections, commissioning, tariff recovery, load, operating cash or sector performance panel verified.",
+          "implication": "Winter-resilience or AI-demand narratives do not prove energized capacity, cost recovery or funded returns.",
+          "watchpoint": "At the next 14 December review, check original operator/regulator evidence, funding and actual cash recovery.",
+          "source_ids": [
+            "council",
+            "boe-events"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Conditional European policy and demand changes could affect identified Asian exporters, energy users and supply chains; no current Asian response or BOJ 2026 result is established.",
+          "trigger": "Actual Council measures or UK outcomes and named customer/physical-flow evidence substantiate a cross-border channel.",
+          "invalidation": "Substitution, hedges, different geographic mix or missing correct-year data breaks the link.",
+          "source_ids": [
+            "council",
+            "ons-calendar",
+            "boj-news",
+            "reuters-hormuz"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Conditional financing, property, logistics and energy effects require actual Singapore issuer exposure; the separate SGX research boundary remains incomplete.",
+          "trigger": "Verified policy or physical-flow changes reach named Singapore funding, leases, customers or operating costs.",
+          "invalidation": "Hedges, fixed contracts, unaffected routes or unchanged cash receipts contradict transmission; a European narrative alone is insufficient.",
+          "source_ids": [
+            "boe-events",
+            "council",
+            "reuters-hormuz"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Europe could transmit policy, currency or demand changes to US multinationals and financing conditions; no current US futures, positioning or cash direction is inferred.",
+          "trigger": "Original outcomes and issuer geographic/currency disclosures corroborate a material channel.",
+          "invalidation": "Already-priced expectations, different customer mix, hedging or independent US developments dominate.",
+          "source_ids": [
+            "boe-events",
+            "ons-calendar",
+            "council",
+            "reuters-europe"
+          ]
+        }
+      ]
+    }
   }
 ]
