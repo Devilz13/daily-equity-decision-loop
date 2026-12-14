@@ -1,0 +1,148 @@
+{
+  "checkpoint": "London14December2026post-close, delivered15DecemberSingapore",
+  "expected_main": "9480fe0d4d13df5122432c02ff91182bd28fb146",
+  "base_tree": "eea016f4750849c55dcd593b19fc23f2e0c1947a",
+  "local_exact_tree_snapshot": "ea399452025bed75a208ba5f18a1096ab3ee88ea",
+  "started_at": "2026-12-14T17:00:36Z",
+  "product": {
+    "id": "2026-12-14-europe-close",
+    "key": "europe/2026-12-14/close",
+    "session_date": "2026-12-14",
+    "cash_end": "2026-12-14T16:30:00Z",
+    "target": "2026-12-14T17:30:00Z",
+    "deadline": "2026-12-14T18:30:00Z"
+  },
+  "deduplication": {
+    "reports_before": 292,
+    "current_article_absent": true,
+    "pending_and_accepted_refs": "initial404absent",
+    "canonical": "issues/2026/12/14/Issue087accepted200;15Deceditionnotyetduebefore08SGT",
+    "reused_receipts": "US205/Asia203/evening204/SG202/Londonopen201/morning200/Asiaopen199/13Decevening198, restoration06469/London70; olderUNKNOWNstatesuntouched",
+    "latest_maintenance": {
+      "run": 49297983992,
+      "jobs": [
+        151682385749,
+        151682672479
+      ],
+      "status": "bothsuccess; no extra send"
+    }
+  },
+  "intervening_audit": {
+    "current7day_windows": 35,
+    "current7day_old_gap_candidates": 25,
+    "retained8day_windows": 43,
+    "retained_old_gap_keys": [
+      "europe/2026-12-08/open",
+      "singapore/2026-12-08/close",
+      "asia/2026-12-08/close",
+      "us/2026-12-08/open",
+      "europe/2026-12-08/close",
+      "us/2026-12-08/close",
+      "asia/2026-12-09/open",
+      "singapore/2026-12-09/open",
+      "europe/2026-12-09/open",
+      "singapore/2026-12-09/close",
+      "asia/2026-12-09/close",
+      "us/2026-12-09/open",
+      "europe/2026-12-09/close",
+      "us/2026-12-09/close",
+      "asia/2026-12-10/open",
+      "singapore/2026-12-10/open",
+      "europe/2026-12-10/open",
+      "europe/2026-12-10/close",
+      "us/2026-12-10/close",
+      "asia/2026-12-11/open",
+      "singapore/2026-12-11/open",
+      "europe/2026-12-11/open",
+      "singapore/2026-12-11/close",
+      "asia/2026-12-11/close",
+      "us/2026-12-11/open",
+      "europe/2026-12-11/close",
+      "us/2026-12-11/close"
+    ],
+    "scope": "27older8–11Decmetadata candidates retained;twoagedoutof7dayviewatSGTmidnightnotresolved. No inventedobservations orback-sends. OnlynewcurrentduewindowEurope14close; legacy16:50helperdoesnotreplace17:30dispatcher."
+  },
+  "routing": {
+    "research": "gpt-6-luna",
+    "compiler": "gpt-6.1-sol",
+    "gap": null,
+    "method": "BoundedUKcloseandchangedglobalpackets; questionsreturnedtoLunafortargetedchecks thenfedtoSol beforefinalization."
+  },
+  "source_packets": {
+    "UK_close": {
+      "review_completed_at": "2026-12-14T17:02:50Z",
+      "body_review": "OfficialLSEcalendar/LSEGhours/ONSandReutersUK/Europe originals opened perLuna; parentprimarycalendar/hours/ONSreview completedapproximately17:05UTC, exactindividualretrievalsecondsunknown.",
+      "calendar_url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+      "hours_url": "https://www.lseg.com/en/media-centre/press-releases/2026/london-stock-exchange-to-launch-lse-24",
+      "hours_scope": "July21announcement: normalMainMarket08–16:30UK maintained; plannedseparateLSE24venue isnotcertifiedlive/currentcorehourschange. Generalcalendarno14Decexceptionnotexhaustivehalts.",
+      "UK_url": "https://www.reuters.com/world/uk/uk-stocks-edge-higher-with-financials-energy-lift-2026-12-14/",
+      "Europe_url": "https://www.reuters.com/markets/europe/european-shares-open-higher-strength-banks-autos-puma-falls-2026-12-14/",
+      "status": "Originalverifiedearlierintradayobservationsonly; lasttargetedfinalclosingstorycheckpending. Closingindices/sectorbreadth/volume/yieldsFXcommoditiesunverified. SecondaryhistoricalFTSE100/250andlivevaluesconflict;FridayquoteandMondaymorningquotesnotfinalMondaycash.",
+      "source_clock_limits": "UK09:59GMTandEurope10:01GMTintraday; Europeinitialpub08:25precedesobstime, updateclockunverified=>dateonlypublication. No pre-publicationknowledge inferred.",
+      "excluded": "PumaissuerandS&Pconsumersentimentmetricslackprimarybody; no sourceinvented orapproximateclose adopted.",
+      "final_targeted_result": "Opened14DecemberInvesting.comPranavKashyaparticle, ReuterscreditimageonlynotReutersreport. No explicitfinalcashclose/time; allnumericdaymovesomitted. Unlabelledpublicationzonealonewasnotexclusioncriterion; finalsessiondefinitionnotverified.",
+      "excluded_close_style_url": "https://au.investing.com/news/stock-market-news/european-shares-edge-off-two-week-lows-as-central-bank-super-week-looms-4832186",
+      "parent_cached_body_review": "ReutersUK09:59GMTandEurope10:01GMT originals verified viaLunacachedbodyrefs afterUKdirectreaderInternalError; no newaccessdenial bypass. FinalSTOXX/FTSE/DAX/CACnotverified.",
+      "final_targeted_review_completed_at": "2026-12-14T17:05:39Z"
+    },
+    "global_changed": {
+      "review_completed_at": "2026-12-14T17:02:51Z",
+      "result": "No additionalqualifyingnewprimarychangeestablishedinboundedcheck; notallclear. ReutersAIhackingreportonlysearch-layer/bodynotretrieved andpublished11:06:38UTCbeforeprior13:08cutoff=>notadopted; no attackerlogs ordata dumpsretrieved.",
+      "BLS": "Officiallistbodyconfirms16Dec10ETEmployerCostsforEmployeeCompensationSep2026(ECEC). AgentinitialECIterminologywaswrong; no contradictiontoverifiedpriorECEC/no publishedcorrectionwarranted.15PPIand17importexport08:30ETretained.",
+      "US_heatmap": "NotdueatLondonwindow;17priorhealthrecords unchanged; nextUSpostwindowonly."
+    },
+    "reported_RR_contract": {
+      "url": "https://www.reuters.com/business/aerospace-defense/uk-awards-rolls-royce-773-million-contract-expand-submarine-reactor-core-2026-12-14/",
+      "review_completed_at": "2026-12-14T17:06:26Z",
+      "targeted_clarification_completed_at": "2026-12-14T17:08:03Z",
+      "publication_date": "2026-12-14",
+      "publication_metadata": "16:41:39UTC search-layer metadata only; not body/event timestamp. Actual award hour/first-public time unknown; no proof of no preclose knowledge or price causation.",
+      "verified_scope": "Opened Reuters original cached body reports£600m three-yearcontract attributedtoMoD. No matching new primaryawardrecord retrieved. Value vsceiling/options/fundedobligations/payment/timing/revenue/backlog/margin/startenddates unresolved.",
+      "primary_context_url": "https://www.gov.uk/government/publications/defence-nuclear-enterprise-2026-annual-update-to-parliament/defence-nuclear-enterprise-2026-annual-update-to-parliament",
+      "primary_context_date": "2026-09-15",
+      "primary_scope": "Earlier~£6bnSpendingReviewindustrialmodernisationcontext, notconfirmationofnewaward/incrementalbacklog; no ratio against unmatchedperiod/scope.",
+      "omitted": "USDconversion/jobs/facilitycounts/nuclearproductiondetails/coordinates andolderRRpressreleaseunresolvedpubdate. No newcore/USAspendingscreen orseparateMilitarydeskcompletion claimed.",
+      "countercase": "May advance alreadypublicprogramme ratherthannewstrategicdirection; costs/funding/execution/cashanddirectSGexposureunverified.",
+      "rights_budget": "Reuters<=100derivedwordsinonecurrentreport; onlyshortpublicstrategiccontext, no copiedassets/technicaldetail"
+    }
+  },
+  "validation": {
+    "completed_at": "2026-12-14T17:13:44Z",
+    "tests": "53passed",
+    "daily_dry_run": "passed; Issue087/index/revisionunchanged mustskip;15Decemberdaily notyetduebefore08SGT",
+    "context": "completed;35current7daywindows/25oldgaps;43bounded8daywindowsretainall27oldergapkeys",
+    "build": "87editions/293reports/6offers/5cards",
+    "links": "416pagespassed",
+    "editorial": "passed;11sectorrows/fiveindependentmarketboundaries/countercases/scenarios/dates/spillovers/marketimagegap",
+    "history": "passed vsimmutableexacttreebaseea399452025bed75a208ba5f18a1096ab3ee88ea",
+    "diff_check": "passed",
+    "preservation": "All292priorarticles/canonical/index/promotions/request/workflows/USheatmaplog unchanged",
+    "selected_keys": [
+      "europe/2026-12-14/close"
+    ],
+    "message_characters": 568
+  },
+  "publication": {
+    "status": "validated draft; no acceptedcommit/live/Telegram claimed"
+  },
+  "next_action": "Re-readmain/deduplicate;atomicexactcheckedtreeconnectorcommitandnonforcedexpectedheadupdate. VerifyPages/exactlive/receipt after01:30SGTtargetbefore02:30deadline. Nootherkey/dailyrevision/send. ReuseUS205andprioracceptedreceipts, preserveUNKNOWN/oldgaps. NextUS14Decpostclose06SGT15Decincludesproperheatmapwindow;15Decfullcanonicaldue08SGT.",
+  "compilation_cutoff_at": "2026-12-14T17:09:09Z",
+  "factual_privacy_review": {
+    "reviewed_at": "2026-12-14T17:13:44Z",
+    "result": "passed aftertargetedLunaanswersfedtoSol andseparateorchestratororiginal/cachedbodyreview",
+    "scope": "LSEcalendar14Decnoexception andJuly21LSEGMainMarkethours08–16:30UK verified;separateplannedLSE24notcurrentvenueevidence. LondonGMTandNewYorkESTindependent. ReutersUK09:59andEurope10:01intradayonly,notfinals/sectorclose/causation. SecondaryFTSE100/250conflicts/Fridaystaleprices andInvestingarticle(noexplicitfinalcash;Reutersimagecreditonlynotauthorlineage)excluded. FinalFTSE/STOXX/DAX/CAC/breadth/volume/yieldsFXcommodities gaps. ReutersRR£600m3yearMoDattributedonly,newprimaryawardnotverified;fundedobligationsvsceiling/payment/revenue/backlog/margin/startend/firstpublichourunknown.16:41:39UTCsearchmetadata notbody/event/marketawareness;no categoricalpricecausation. MoD15Sep~£6bncontextnotnewawardconfirmation;nomismatchedratio/USD/jobs/facilitycounts/technicaldetail. ONS15Dec7amzoneunlabellednoGMTconversion;BLS16December ECEC September2026 costs10ETnotECI/Decemberpayroll,15PPI17importexport08:30ETschedulesnotresults. OracleafterUSclose/call17ESTschedulednotreleased. NVDAcomparisonandretainedBOJ/SG/REDLgaps/clocks unchanged. NoUSheatmap/weekly/ownerreplay ornewMilitarydeskcompletion claimed.",
+    "privacy": "Onlypublicstrategicbudget/marketcontext; no nucleartechnical/tactical/coordinate detail,privateholdings/methods/scores/credentials/chatIDs/debate/trades/copiedassets/rawfeeds.",
+    "rights": "Soltotalderivedwordestimatesincludingmetadata: ReutersUK67/100,Europe69/100,RRcontract71/100; no article/table/imagecopied."
+  },
+  "expected_live": [
+    {
+      "id": "2026-12-14-europe-close",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-europe-close/",
+      "sha256": "5ce485cc45db5f8a53842668e67ca1578031473dab7cfb201045a7edf7cd7f5b",
+      "session_marker": "db9c162ac34923e0fad240d24f660ad4a3e1cc5f1c02e5886f331bde3f7ecedc",
+      "published_at": "2026-12-14T17:12:28Z",
+      "cutoff_at": "2026-12-14T17:09:09Z"
+    }
+  ],
+  "publication_timestamp_scope": "Cutoff01:09:09SGT retained; JSONpublication/review fieldsidentifyreviewedreleasepreparation, notmeasuredfirstlive. Acceptedcommit/Pages/firstobservedlive/nativeacceptanceclocks recordedseparately."
+}

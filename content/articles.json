@@ -102602,5 +102602,606 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-14-europe-close",
+    "title": "London close: final-price gaps, dated morning context and a reported UK contract",
+    "summary": "14 December London close, published 15 December in Singapore. Approved European price observations are morning intraday context; final indices, breadth, volume and all eleven closing sector returns remain unverified. A reported UK contract retains a primary-award gap. Five market boundaries remain independently DATA INCOMPLETE. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "europe",
+      "us",
+      "asia",
+      "singapore",
+      "global"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "status": "published",
+    "cutoff_at": "2026-12-14T17:09:09Z",
+    "sources": [
+      {
+        "id": "lse",
+        "title": "Official calendar: no 14 December holiday listed. Undated page; publication field is review-date placeholder. Supplied body-review completion, individual retrieval seconds unknown.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T17:02:50Z"
+      },
+      {
+        "id": "hours",
+        "title": "21 July announcement retains Main Market 08:00–16:30 UK hours; the separate LSE 24 plan is not proof it is currently operating. Supplied body-review completion 17:02:50 UTC; exact retrieval seconds unknown. Scheduled hours, not exhaustive halt verification.",
+        "publisher": "LSEG",
+        "url": "https://www.lseg.com/en/media-centre/press-releases/2026/london-stock-exchange-to-launch-lse-24",
+        "type": "primary",
+        "published_at": "2026-07-21",
+        "accessed_at": "2026-12-14T17:02:50Z"
+      },
+      {
+        "id": "reuters-uk",
+        "title": "Opened original; morning observation only. Date-only publication; access denotes supplied review completion, not exact retrieval. Brief attributed synthesis.",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/uk/uk-stocks-edge-higher-with-financials-energy-lift-2026-12-14/",
+        "type": "secondary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T17:02:50Z"
+      },
+      {
+        "id": "reuters-europe",
+        "title": "Opened original; morning observation only. Update clock unverified; date-only publication. Access denotes supplied review completion, not exact retrieval. Brief attributed synthesis.",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/markets/europe/european-shares-open-higher-strength-banks-autos-puma-falls-2026-12-14/",
+        "type": "secondary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T17:02:50Z"
+      },
+      {
+        "id": "ons",
+        "title": "Opened upcoming calendar confirms 15 December 7am; timezone unlabelled. Undated calendar; review-date publication placeholder. Access denotes supplied review completion, individual retrieval seconds unknown.",
+        "publisher": "Office for National Statistics",
+        "url": "https://www.ons.gov.uk/releasecalendar?keywords=labour+market&release-type=type-upcoming",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T17:02:50Z"
+      },
+      {
+        "id": "oracle-notice",
+        "title": "7 December original announcement body; supplied review completion, exact retrieval unknown. Parent review 13:04:58 UTC. Short factual synthesis; no transcript or image reuse. Retained original access clock; not re-fetched for this report.",
+        "publisher": "Oracle Investor Relations",
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-14T13:04:12Z"
+      },
+      {
+        "id": "bls-december",
+        "title": "Official December list calendar, modified 7 December. Eastern release times. Supplied body review completed 13:04:12 UTC; retrieval seconds unknown. Parent revalidation through 13:05:34. Public government schedule summarized; calendars are not released results. Retained original access clock; not re-fetched for this report.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-14T13:04:12Z"
+      },
+      {
+        "id": "nvda",
+        "title": "9 December filing detail and linked 10-Q; supplied review completion, retrieval seconds unknown. Public filing summarized; no tables reproduced. Retained original access clock; not re-fetched for this report.",
+        "publisher": "NVIDIA / SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+        "type": "primary",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-14T13:04:12Z"
+      },
+      {
+        "id": "nvda-index",
+        "title": "Unpopulated browse panel. Undated; publication date is review-date placeholder. Access is supplied review completion. Retained original access clock; not re-fetched for this report.",
+        "publisher": "SEC EDGAR",
+        "url": "https://www.sec.gov/edgar/browse/?cik=1045810",
+        "type": "primary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T13:04:12Z"
+      },
+      {
+        "id": "boe-events",
+        "title": "Official upcoming-events page last updated 11 December: 17 December 12pm MPC summary and minutes. Page time has no explicit timezone; UK-local interpretation is an inference. Supplied original-page review completed 07:05:07 UTC; individual retrieval second unavailable. Retained context; original access clock unchanged. Public-source short synthesis only; no broader redistribution licence assumed. Retained original access clock; not re-fetched for this report.",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/events/upcoming-events?trk=public_post_comment-text",
+        "type": "primary",
+        "published_at": "2026-12-11",
+        "accessed_at": "2026-12-14T07:05:07Z"
+      },
+      {
+        "id": "bls-ecec",
+        "title": "Opened calendar reconfirms 16 December September Employer Costs for Employee Compensation, 10:00 Eastern. Supplied review completion; individual retrieval seconds unknown. Other BLS dates retain their earlier source clock.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-14T17:02:51Z"
+      },
+      {
+        "id": "reuters-contract",
+        "title": "Opened original; date-only publication. Supplied initial review completed 17:06:26 UTC, clarification 17:08:03; exact retrieval unknown. Brief attributed synthesis.",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/business/aerospace-defense/uk-awards-rolls-royce-773-million-contract-expand-submarine-reactor-core-2026-12-14/",
+        "type": "secondary",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-14T17:06:26Z"
+      },
+      {
+        "id": "mod-context",
+        "title": "15 September annual update: already-public infrastructure-modernisation programme context only, not confirmation of the new award. Parent original-body/date/budget review completed 17:08:04 UTC; this is the measured review-completion clock, not an exact retrieval time.",
+        "publisher": "UK Ministry of Defence",
+        "url": "https://www.gov.uk/government/publications/defence-nuclear-enterprise-2026-annual-update-to-parliament/defence-nuclear-enterprise-2026-annual-update-to-parliament",
+        "type": "primary",
+        "published_at": "2026-09-15",
+        "accessed_at": "2026-12-14T17:08:04Z"
+      },
+      {
+        "id": "prior-us",
+        "title": "Retained approved report and recorded review clock; compact context link, not a fresh underlying-source retrieval or live-page check. US pre-open: dated cash context, Oracle's after-close test and explicit evidence gaps",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-us-open/",
+        "type": "primary",
+        "published_at": "2026-12-14T13:12:57Z",
+        "accessed_at": "2026-12-14T13:12:57Z"
+      },
+      {
+        "id": "prior-asia",
+        "title": "Retained approved report and recorded review clock; compact context link, not a fresh underlying-source retrieval or live-page check. Asia close: India cash evidence, verified Tankan context and regional gaps",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-asia-close/",
+        "type": "primary",
+        "published_at": "2026-12-14T11:13:38Z",
+        "accessed_at": "2026-12-14T11:22:39Z"
+      },
+      {
+        "id": "prior-evening",
+        "title": "Retained approved report and recorded review clock; compact context link, not a fresh underlying-source retrieval or live-page check. Monday evening global watch: an EU framework, Asia evidence and the week's tests",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-evening-global-watch/",
+        "type": "primary",
+        "published_at": "2026-12-14T11:15:57Z",
+        "accessed_at": "2026-12-14T11:22:39Z"
+      },
+      {
+        "id": "cyber-companion",
+        "title": "Retained approved report and recorded review clock; compact context link, not a fresh underlying-source retrieval or live-page check. EU cyber sanctions: adoption and attribution limits",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-eu-cyber-sanctions-iran/",
+        "type": "primary",
+        "published_at": "2026-12-14T13:12:57Z",
+        "accessed_at": "2026-12-14T13:12:57Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Monday 14 December is the London desk-local session date; publication falls on 15 December in Singapore. The official calendar lists no 14 December holiday, and primary hours support the regular 08:00–16:30 UK cash anchor. London is GMT; cash close is 15 December 00:30 SGT, post-close briefing target 01:30 SGT and deadline 02:30 SGT. These scheduled hours do not certify every auction, individual halt or continental venue.",
+        "kind": "fact",
+        "source_ids": [
+          "lse",
+          "hours"
+        ]
+      },
+      {
+        "text": "Reuters reports that at 09:59 GMT the FTSE 100 was 10,801.43, up 0.1%, and the FTSE 250 up 0.21%; financials and energy supported the morning move while metal miners weighed. This is intraday context, not a verified cash close or closing cause.",
+        "kind": "fact",
+        "source_ids": [
+          "reuters-uk"
+        ]
+      },
+      {
+        "text": "Reuters reports the STOXX 600 at 645.15, up 0.23%, by 10:01 GMT, with banks and autos supporting the morning advance. The observation is intraday, not a final European or UK sector return; publication is date-only because the update clock is unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "reuters-europe"
+        ]
+      },
+      {
+        "text": "Final 14 December FTSE 100/250, STOXX, DAX and CAC cash levels, closing breadth, volume and all eleven sector returns remain unverified. Provisional, stale, conflicting and live-labelled figures are excluded. Current yields, GBP/FX and commodity marks are also unavailable. Morning observations do not establish closing risk appetite, leadership or causation. Market image unavailable: no usable verified attachment is established.",
+        "kind": "fact",
+        "source_ids": [
+          "lse",
+          "hours"
+        ]
+      },
+      {
+        "text": "Reuters attributes to the MoD a £600 million, three-year Rolls-Royce contract. A matching new primary award record is unverified. Funding obligations versus ceilings/options, payment, revenue, backlog, margins and exact contract dates remain unknown. Award hour and first public awareness are unknown; no price causation is certified.",
+        "kind": "fact",
+        "source_ids": [
+          "reuters-contract"
+        ]
+      },
+      {
+        "text": "The MoD annual update was published 15 September 2026 and already described an approximately £6 billion infrastructure-modernisation programme. It provides dated context, not confirmation of the reported new award or proof of incremental funding. Programme and contract scope and periods are not reconciled; no ratio or cash-recognition inference is made. Strategic budget context only.",
+        "kind": "fact",
+        "source_ids": [
+          "mod-context"
+        ]
+      },
+      {
+        "text": "ONS confirms UK Labour Market December 2026 for 15 December at 7am, with timezone unlabelled; no GMT conversion is certified. BLS retains November PPI on 15 December at 08:30 EST /21:30 SGT and November import/export prices on 17 December at that clock. The current bounded calendar review reconfirms September 2026 Employer Costs for Employee Compensation on 16 December at 10:00 EST /23:00 SGT. This is ECEC, not ECI; these are schedules, not results.",
+        "kind": "fact",
+        "source_ids": [
+          "ons",
+          "bls-december",
+          "bls-ecec"
+        ]
+      },
+      {
+        "text": "Oracle fiscal Q2 2027 results remain scheduled after 14 December US cash close; no exact release hour or results are established here. The call is scheduled 17:00 EST /06:00 SGT on 15 December. New York is independently EST and its cash session is still underway at this cutoff. The retained US report provides the earlier calendar and source clocks, not a current US price panel.",
+        "kind": "fact",
+        "source_ids": [
+          "oracle-notice",
+          "prior-us"
+        ]
+      },
+      {
+        "text": "NVIDIA retains the verified 9 December 10-Q for the quarter ended 25 October. The unpopulated browse panel leaves newer-filing comparison unresolved, not a no-change conclusion. No fresh full supplier audit is claimed.",
+        "kind": "fact",
+        "source_ids": [
+          "nvda",
+          "nvda-index"
+        ]
+      },
+      {
+        "text": "Use the linked Asia close and evening watch for dated BOJ, Singapore and four-filer REDL context; their original access clocks and comparison gaps remain intact. This window performs no fresh four-filer replay. The existing cyber companion covers the separate EU cyber action and its chronology, attribution and legal-access limits; the organized-crime framework is distinct. No new incident, Singapore compromise or fresh military-desk completion is established here.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-asia",
+          "prior-evening",
+          "cyber-companion"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: comparable current cash breadth, volume, sector performance, valuation and issuer cash evidence remain unavailable; the earlier pre-open report is dated context.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-us"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: current comparable issuer fundamentals, final breadth/turnover and unresolved numerical statistical releases are not supplied by retained policy context.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-evening"
+        ]
+      },
+      {
+        "text": "Global ex-US/ex-Singapore — DATA INCOMPLETE: morning European observations and retained Asian survey evidence cannot replace synchronized final prices, sector panels, currencies and issuer cash comparisons.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-asia",
+          "lse"
+        ]
+      },
+      {
+        "text": "Direct listed REITs/property trusts — DATA INCOMPLETE: trust-level occupancy, collections, debt maturities, hedges, refinancing costs and distributions are unverified; a sector or fund proxy cannot replace them.",
+        "kind": "fact",
+        "source_ids": [
+          "boe-events"
+        ]
+      },
+      {
+        "text": "Funds/ETFs — DATA INCOMPLETE: comparable holdings, NAV, spreads, flows, tracking, fees and liquidity are unverified. Quote provenance, session basis and reuse rights remain gaps. These five independent boundaries establish no completed screen or investment action.",
+        "kind": "fact",
+        "source_ids": [
+          "prior-us"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: macro costs and financing transmit through actual exposures, not calendar entries.",
+        "transmission": "Labour, producer and traded-goods costs may affect demand, margins and refinancing only where contracts, pricing and funding match the relevant periods.",
+        "confidence": "inference",
+        "alternatives": "Hedges, fixed funding, product mix and resilient volumes can offset pressure; a scheduled release is not a surprise or policy outcome.",
+        "source_ids": [
+          "ons",
+          "bls-december",
+          "bls-ecec",
+          "boe-events"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: programme scale and demand intentions require evidence of execution and cash conversion.",
+        "transmission": "Assess actual funded obligations, delivery, acceptance, utilization and collections before revising issuer economics or supplier expectations.",
+        "confidence": "inference",
+        "alternatives": "Previously announced plans, substitution, delay, financing constraints and overbuild can prevent incremental cash; no current market cause is established.",
+        "source_ids": [
+          "mod-context",
+          "nvda"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Operating confirmation",
+        "outcome": "Reassess exposed issuers only when original records establish incremental activity and cash.",
+        "trigger": "Primary awards, funded orders, accepted deliveries and collections resolve the relevant evidence gaps.",
+        "invalidation": "Existing commitments, options, delays or unpaid deliveries explain the announcement without incremental cash.",
+        "horizon": "15 December existing reviews and subsequent original issuer or government disclosures.",
+        "source_ids": [
+          "mod-context",
+          "nvda"
+        ]
+      },
+      {
+        "name": "Cost and funding pressure",
+        "outcome": "Assess company and trust sensitivity conditionally rather than extrapolating a headline.",
+        "trigger": "Released components and matched contracts show weaker pass-through, rent collections or funding access.",
+        "invalidation": "Hedges, fixed debt, funded refinancing and resilient demand offset the pressure.",
+        "horizon": "15–17 December scheduled releases and later comparable disclosures.",
+        "source_ids": [
+          "ons",
+          "bls-december",
+          "bls-ecec",
+          "boe-events"
+        ]
+      },
+      {
+        "name": "Closing evidence remains incomplete",
+        "outcome": "Keep sector and five-market statuses independently incomplete without a broad directional conclusion.",
+        "trigger": "Verified final cash panels, usable source rights and issuer comparisons remain unavailable.",
+        "invalidation": "Permitted original final-session evidence resolves each specific gap.",
+        "horizon": "15 December existing morning review; no retrospective price fabrication.",
+        "source_ids": [
+          "lse",
+          "hours"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "15 December 06:00 SGT: existing US post-close review and scheduled Oracle call at 17:00 EST. Results are only scheduled after cash close, without a release hour.",
+        "due_at": "2026-12-14T22:00:00Z",
+        "confirms": "Completed cash evidence and original results with reconciled periods, accounting and cash.",
+        "contradicts": "A notice, expectation or earlier observation substituted for results or final prices.",
+        "source_ids": [
+          "oracle-notice",
+          "prior-us"
+        ]
+      },
+      {
+        "signal": "15 December 08:00 SGT existing morning review: seek primary award evidence, resolve closing-data gaps and review changed issuer originals. This is a review clock, not an announcement time.",
+        "due_at": "2026-12-15T00:00:00Z",
+        "confirms": "Primary scope, dated obligations and operating cash evidence resolve individual gaps.",
+        "contradicts": "An annual programme or search metadata treated as the new award, funding or first-public time.",
+        "source_ids": [
+          "mod-context",
+          "nvda",
+          "lse"
+        ]
+      },
+      {
+        "signal": "15 December 19:00 SGT existing review of UK labour results and unresolved Singapore statistics; ONS lists 7am without a verified timezone. due_at is the editorial review clock.",
+        "due_at": "2026-12-15T11:00:00Z",
+        "confirms": "Original releases, periods, components and revisions resolve the gaps.",
+        "contradicts": "An inferred timezone, calendar or retained policy substituted for released data.",
+        "source_ids": [
+          "ons",
+          "prior-evening"
+        ]
+      },
+      {
+        "signal": "15 December November PPI, 08:30 EST /21:30 SGT.",
+        "due_at": "2026-12-15T13:30:00Z",
+        "confirms": "Original components and revisions matched to issuer costs and pass-through.",
+        "contradicts": "Forecasts or unmatched periods substituted for results and margins.",
+        "source_ids": [
+          "bls-december"
+        ]
+      },
+      {
+        "signal": "16 December September Employer Costs for Employee Compensation, 10:00 EST /23:00 SGT.",
+        "due_at": "2026-12-16T15:00:00Z",
+        "confirms": "Original wage/benefit costs matched to relevant issuer exposure.",
+        "contradicts": "ECEC labelled ECI or September costs treated as December payroll growth.",
+        "source_ids": [
+          "bls-ecec"
+        ]
+      },
+      {
+        "signal": "17 December November import/export prices, 08:30 EST /21:30 SGT.",
+        "due_at": "2026-12-17T13:30:00Z",
+        "confirms": "Original components matched to currency, volumes, costs and cash.",
+        "contradicts": "Nominal prices alone treated as realized profitability.",
+        "source_ids": [
+          "bls-december"
+        ]
+      },
+      {
+        "signal": "17 December 19:00 SGT timing review before the BoE page-time 12pm MPC publication; timezone unlabelled. due_at is a review clock, not the decision instant.",
+        "due_at": "2026-12-17T11:00:00Z",
+        "confirms": "Verified clock and released outcome matched to debt and hedges.",
+        "contradicts": "An inferred timezone or calendar substituted for the decision.",
+        "source_ids": [
+          "boe-events"
+        ]
+      }
+    ],
+    "corrections": [],
+    "material_reason": null,
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-12-14",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "London Stock Exchange regular GMT cash anchor; individual halts, auctions and continental exceptions not comprehensively verified.",
+          "status": "verified-session",
+          "source_ids": [
+            "lse",
+            "hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Closing risk appetite and sector leadership remain unverified.",
+        "indicators": "Only dated morning observations are approved; final breadth, volume, volatility, sector and cross-asset panels are unavailable. A morning move does not establish closing sentiment or cause.",
+        "source_ids": [
+          "lse",
+          "hours"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No verified closing technology panel or fresh full supplier comparison.",
+          "implication": "NVIDIA chain: demand/capital allocation → HBM/memory → foundry/packaging → servers/racks → networking → power/grid → cooling → generation. DEDL inference: commitments require delivery, acceptance, utilization and cash. Countercase: financing, overbuild or execution delays can break conversion.",
+          "watchpoint": "15 December original issuer/supplier review; require funded, accepted and paid activity.",
+          "source_ids": [
+            "nvda",
+            "nvda-index"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No verified closing platform, advertising, subscriber or telecom panel.",
+          "implication": "DEDL inference: AI spending can affect capital intensity. Countercase: resilient customer cash and investment efficiency may offset costs.",
+          "watchpoint": "15 December existing review: original demand, capex, margins and cash.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No verified closing retail, vehicle, travel or household-credit panel.",
+          "implication": "DEDL inference: wages and funding may alter demand and margins. Countercase: resilient volumes, mix and hedges can absorb costs.",
+          "watchpoint": "15 December original UK labour and US PPI releases, then comparable issuer evidence.",
+          "source_ids": [
+            "ons",
+            "bls-december"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No verified closing units, pricing/mix, procurement or cash panel.",
+          "implication": "DEDL inference: input pressure depends on actual pass-through. Countercase: hedges and volumes may offset costs; higher prices alone do not prove pricing power.",
+          "watchpoint": "15 and 17 December original price components and later issuer cash evidence.",
+          "source_ids": [
+            "bls-december"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No verified closing sector, physical-flow, inventory, freight or commodity panel.",
+          "implication": "DEDL inference: supply pressure needs operator-confirmed disruption and matched exposure. Countercase: inventories, substitution and weaker demand can offset headline risks.",
+          "watchpoint": "15 December existing review: original operator flows and comparable dated observations.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "No verified closing banking/insurance, credit, deposit or funding panel.",
+          "implication": "DEDL inference: asset income, funding costs and losses transmit differently. Countercase: hedges, fixed funding and resilient credit can offset pressure.",
+          "watchpoint": "15 December original data and 17 December verified BoE timing/outcome.",
+          "source_ids": [
+            "ons",
+            "boe-events"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No verified closing regulatory, reimbursement, utilization or provider-cost panel.",
+          "implication": "DEDL inference: policy context alone cannot establish provider earnings. Countercase: reimbursement, competition and treatment costs may offset demand.",
+          "watchpoint": "15 December existing review: original regulator/provider outcomes and cash.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Closing sector performance unverified; see the attributed contract claim.",
+          "implication": "DEDL inference: an existing programme can provide context without proving incremental funded cash. Primary award verification and comparable issuer disclosures are required.",
+          "watchpoint": "15 December existing review: seek original award scope, obligations and cash timing.",
+          "source_ids": [
+            "mod-context"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No verified closing output, inventories, realized-price or margin panel.",
+          "implication": "DEDL inference: infrastructure plans need physical purchasing and named exposure. Countercase: substitution, inventory and weak demand can offset expectations.",
+          "watchpoint": "15 and 17 December original price components and producer volumes/cash.",
+          "source_ids": [
+            "bls-december"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "No verified closing sector or trust-level rents, occupancy, debt and distribution comparisons.",
+          "implication": "DEDL inference: rate sensitivity depends on maturities, hedges and tenant collections. Countercase: fixed debt, funded refinancing and resilient rent can offset pressure.",
+          "watchpoint": "17 December actual BoE outcome after timing verification; later trust disclosures.",
+          "source_ids": [
+            "boe-events"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No verified closing energized-capacity, connections, tariff-recovery or cash panel.",
+          "implication": "DEDL inference: AI load plans need funded grid access and commissioned capacity. Countercase: paid usable capacity and regulated returns can offset bottleneck or stranded-capex risk.",
+          "watchpoint": "15 December existing operator/regulator review: connections, commissioning and funded returns.",
+          "source_ids": [
+            "nvda"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "us",
+          "scenario": "DEDL inference: European customer demand, funding and actual issuer obligations may affect US suppliers unevenly.",
+          "trigger": "Named exposure, original issuer results, financed orders and paid invoices establish transmission.",
+          "invalidation": "Limited exposure, hedges, substitution or delayed cash break the link; morning European prices do not establish current US direction.",
+          "source_ids": [
+            "oracle-notice",
+            "mod-context",
+            "prior-us"
+          ]
+        },
+        {
+          "market": "asia",
+          "scenario": "DEDL inference: infrastructure demand and AI supply-chain expectations may reach Asian suppliers through identifiable orders.",
+          "trigger": "Original orders, accepted shipments, commissioned capacity and collections corroborate customer plans.",
+          "invalidation": "Inventory, financing, project delay or customer mix prevent conversion; retained survey evidence is not a regional return panel.",
+          "source_ids": [
+            "nvda",
+            "prior-asia"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "DEDL inference: European demand, currencies and funding may reach local suppliers and trusts through actual contracts and maturities.",
+          "trigger": "Named issuer exposure, realized sales, tenant receipts and hedged or unhedged obligations establish a link.",
+          "invalidation": "No relevant exposure, hedges, substitution or resilient collections limit transmission; no Singapore price effect or compromise is verified.",
+          "source_ids": [
+            "prior-evening",
+            "boe-events",
+            "cyber-companion"
+          ]
+        }
+      ]
+    },
+    "published_at": "2026-12-14T17:12:28Z",
+    "updated_at": "2026-12-14T17:12:28Z",
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-14T17:12:28Z"
+    }
   }
 ]
