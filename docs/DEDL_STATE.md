@@ -1700,3 +1700,7 @@ Both19products VERIFIED: acceptedmain `37537ae83bbfdc7caca9903c7ed31603489e1859`
 ### 2026-12-14 19:27 SGT — source access-stage correction
 
 Two dated metadata-only corrections distinguish Council indexed discovery (11:04:52 UTC) from independently verified cached original body (11:08:14 UTC). Facts, conclusions, original publication/cutoff and delivery keys remain fixed. All earlier reports remain unchanged. Accepted Asia/evening receipts 203/204 are reused; the correction selector is empty and no resend is authorized. Validated 53 tests, build/link/editorial/context/history/diff checks. Original release evidence remains preserved in docs/DEDL_EVENING_2026-12-14.json; corrected live verification is the next stage.
+
+### 2026-12-14 19:29 SGT — corrected pages verified, accepted receipts retained
+
+Metadata correction commit `52d22f67e4e5324f46db84e2e28a488ba42e3f4a` deployed successfully (run 49275605462; jobs 151604843423/151605241103). Both corrected report pages returned HTTP 200 and exact checked hashes/markers at 19:28:24/19:28:29 SGT. Native logs explicitly skipped daily delivery at 19:27:51 and session delivery at 19:28:02; no resend. Original accepted keys/messages 203 and 204 remain authoritative, alongside original live hashes. Full evidence in docs/DEDL_EVENING_2026-12-14.json. Both 19:00 products complete; next existing 20:00 spare check is calendar/receipt-only unless changed work is due; US pre-open remains 21:30 SGT with heatmap evaluation only in that due window.

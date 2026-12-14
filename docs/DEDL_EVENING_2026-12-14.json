@@ -229,7 +229,40 @@
     "scope": "Two dated article corrections distinguish indexed discovery from known original-body verification; source metadata only. All 288 earlier reports unchanged. Facts, conclusions, publication times, cutoffs and delivery keys preserved.",
     "routing": "Luna targeted verification returned to Sol compiler before correction finalization.",
     "validation": "53 tests pass; build 87 editions/290 reports; all 413 pages links pass; editorial/context/history/diff checks pass. Selector against original accepted release is empty; no resend.",
-    "status": "validated; awaiting atomic expected-head publication and corrected live verification",
-    "receipt_policy": "Reuse accepted messages 203 and 204 from original release. No new Telegram key or delivery revision."
+    "status": "published and corrected live pages verified; no resend",
+    "receipt_policy": "Reuse accepted messages 203 and 204 from original release. No new Telegram key or delivery revision.",
+    "commit": "52d22f67e4e5324f46db84e2e28a488ba42e3f4a",
+    "tree": "c3597704819ae1889466d552ac24613bdbf41f80",
+    "workflow_run": 49275605462,
+    "deploy_job": 151604843423,
+    "session_job": 151605241103,
+    "jobs": "both completed success",
+    "pages": [
+      {
+        "id": "2026-12-14-asia-close",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-asia-close/",
+        "HTTP": 200,
+        "sha256": "ced45775ba05465676d09ae8ad3e54a7431b8482fbb228e0b9f7e904e9391d3e",
+        "session_marker": "da998abd56dcb61cd3f1af7eaa7034109d1e9d1435031df03d6781818c532cfb",
+        "checked_at": "2026-12-14T11:28:24Z"
+      },
+      {
+        "id": "2026-12-14-evening-global-watch",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-evening-global-watch/",
+        "HTTP": 200,
+        "sha256": "f071eced72202d35aec87de95578fb848bceb38419deebadbc0206324ba25e47",
+        "session_marker": "4ecac0cee501d35899974e59b5ecf88faf02714856f1db33709635fbe6a4ef38",
+        "checked_at": "2026-12-14T11:28:29Z"
+      }
+    ],
+    "daily_skip": {
+      "logged_at": "2026-12-14T11:27:51.6681981Z",
+      "result": "Issue and delivery revision unchanged; no Telegram message sent."
+    },
+    "session_skip": {
+      "logged_at": "2026-12-14T11:28:02.7016561Z",
+      "result": "No eligible new market session reports; no Telegram message sent."
+    },
+    "factual_privacy_review": "Only sources, updated_at, reviewed_at and appended dated corrections differ from original release. Article body, earlier records, issue and delivery keys unchanged. No new private material."
   }
 }
