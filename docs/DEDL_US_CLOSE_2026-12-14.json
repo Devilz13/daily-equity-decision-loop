@@ -123,11 +123,47 @@
     "unchanged": "canonical/issuesindex/promotions/request/workflows/priorarticles; noheatmapparagraph"
   },
   "publication": {
-    "status": "draft; not yet released",
-    "commit": null,
-    "Telegram_message_id": null
+    "status": "VERIFIED: accepted commit, Pages, exact live hash/marker, original native Telegram acceptance and independently read durable annotated receipt",
+    "commit": "293e96df75883b2b0cc9db821561cdbfa2e0aea1",
+    "tree": "d00d4277fc2afbe19a8d95e368af7a3a6799e2be",
+    "expected_parent": "b3a52350512ad0aeab8da5ba7d5ac3f51d2a3a01",
+    "main_update": "accepted nonforced expected-head connector update observed2026-12-14T22:08:40Z",
+    "workflow_run": 49405159311,
+    "deploy_job": 152065232297,
+    "session_job": 152065556543,
+    "jobs_conclusion": {
+      "deploy": "success",
+      "session-notify": "success"
+    },
+    "daily_delivery": {
+      "status": "skipped-unchanged",
+      "logged_at": "2026-12-14T22:09:08.0622818Z",
+      "result": "Issue and delivery revision unchanged; no Telegram message sent."
+    },
+    "live": {
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-us-close/",
+      "HTTP": 200,
+      "sha256": "c375e96b372dea062b229e338302c48f1c5c2a30f4a5583f55149a9114856eca",
+      "session_marker": "e27b38dc7e4540da51f56b40b130249b0f7ce86e3444f5a92c5bdedc23cdce4c",
+      "marker_present": true,
+      "checked_at": "2026-12-14T22:09:45Z"
+    },
+    "session_delivery": {
+      "key": "us/2026-12-14/close",
+      "report": "2026-12-14-us-close",
+      "status": "accepted",
+      "message_id": 207,
+      "accepted_log_at": "2026-12-14T22:09:20.6555114Z",
+      "accepted_at_sgt": "2026-12-15T06:09:20.6555114+08:00",
+      "durable_log_at": "2026-12-14T22:09:21.8185814Z",
+      "accepted_tag": "d40c25a8be2e677e57eca6c54bacf474d5d70ada",
+      "release_commit": "293e96df75883b2b0cc9db821561cdbfa2e0aea1",
+      "timing": "Delayed versus06:00SGTtarget, before07:00expiry; no manual/early/retry send",
+      "verification": "Original session log plus annotated tag agree on key/report/messageID/releasecommit."
+    },
+    "pages_step_completed_at": "2026-12-14T22:09:08Z"
   },
-  "next_action": "Finish reviewed sourced USclose batch, exact-head atomic connector publication, Pages/exactlive/native receipt verification; nextAsia15open07SGT and full15Decdaily08SGT. No repeat old sends or heatmap-only delivery.",
+  "next_action": "Reuse acceptedUSclose207/London206/USopen205 and prior receipts; UNKNOWN reservations/27oldergapkeys retained. Docs-only outcome maintenance selects no report and sends nothing. NextdueAsia15Decemberpre-open07SGT, full15Decembercanonical08SGT includingSGopening; heatmapnextonlyat15DecemberUSpre-open. Sole recurrence/schedule unchanged.",
   "compilation_cutoff_at": "2026-12-14T22:05:10Z",
   "factual_privacy_review": {
     "status": "passed",
