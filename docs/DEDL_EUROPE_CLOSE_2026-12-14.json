@@ -123,9 +123,49 @@
     "message_characters": 568
   },
   "publication": {
-    "status": "validated draft; no acceptedcommit/live/Telegram claimed"
+    "status": "VERIFIED: accepted commit, Pages, exact live marker, native Telegram acceptance and durable annotated receipt",
+    "commit": "439cadc2a861deebfeded6eea262f74af5f931bb",
+    "tree": "990d1653e5fc1abf14acc6bf1230b3912df08562",
+    "expected_parent": "9480fe0d4d13df5122432c02ff91182bd28fb146",
+    "main_update": "accepted nonforced expectedhead connectorupdate observed2026-12-14T17:14:51Z",
+    "workflow_run": 49345219299,
+    "deploy_job": 151851085606,
+    "session_job": 151851442415,
+    "pages_step_completed_at": "2026-12-14T17:15:19Z",
+    "pages": [
+      {
+        "id": "2026-12-14-europe-close",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-europe-close/",
+        "HTTP": 200,
+        "sha256": "5ce485cc45db5f8a53842668e67ca1578031473dab7cfb201045a7edf7cd7f5b",
+        "session_marker": "db9c162ac34923e0fad240d24f660ad4a3e1cc5f1c02e5886f331bde3f7ecedc",
+        "checked_at": "2026-12-14T17:16:05Z"
+      }
+    ],
+    "daily_delivery": {
+      "status": "skipped-unchanged",
+      "logged_at": "2026-12-14T17:15:19.3281977Z",
+      "result": "Issue and delivery revision unchanged; no Telegram message sent."
+    },
+    "Europe_delivery": {
+      "key": "europe/2026-12-14/close",
+      "report": "2026-12-14-europe-close",
+      "status": "accepted",
+      "message_id": 206,
+      "accepted_log_at": "2026-12-14T17:30:01.9283747Z",
+      "accepted_at_sgt": "2026-12-15T01:30:01.9283747+08:00",
+      "durable_log_at": "2026-12-14T17:30:03.2565734Z",
+      "accepted_tag": "fd6b6ae60d08dce22146dd7cfe405f660ddd2aa4",
+      "release_commit": "439cadc2a861deebfeded6eea262f74af5f931bb",
+      "timing": "after 01:30 SGT target and before 02:30 SGT expiry",
+      "verification": "Original session job acceptance log and independently read annotated accepted tag agree on exact key, report, message ID and release commit."
+    },
+    "jobs_conclusion": {
+      "deploy": "success",
+      "session-notify": "success"
+    }
   },
-  "next_action": "Re-readmain/deduplicate;atomicexactcheckedtreeconnectorcommitandnonforcedexpectedheadupdate. VerifyPages/exactlive/receipt after01:30SGTtargetbefore02:30deadline. Nootherkey/dailyrevision/send. ReuseUS205andprioracceptedreceipts, preserveUNKNOWN/oldgaps. NextUS14Decpostclose06SGT15Decincludesproperheatmapwindow;15Decfullcanonicaldue08SGT.",
+  "next_action": "Reuse Europe close receipt206, US205 and prior accepted receipts; preserve UNKNOWN reservations and all27 older gap keys. Docs-only outcome reconciliation must select no report and send nothing. Next existing US14Dec post-close at06SGT15Dec includes the due heatmap observation; full15Dec canonical edition due08SGT. Sole recurrence, schedule and permissions unchanged.",
   "compilation_cutoff_at": "2026-12-14T17:09:09Z",
   "factual_privacy_review": {
     "reviewed_at": "2026-12-14T17:13:44Z",
