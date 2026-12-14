@@ -1,0 +1,119 @@
+{
+  "checkpoint": "14 December Singapore post-close",
+  "expected_main": "4a1f7d0054a2a6db0d1c7c48a85c0f2d8eb76e9c",
+  "base_tree": "e05a81a7fb1ad2a5bc37fae77e8cfd6587b0d296",
+  "local_exact_tree_snapshot": "00aacf14e13ef7f5d3f95b30d88deb14c673ed9f",
+  "prepared_at": "2026-12-14T10:09:00Z",
+  "report_id": "2026-12-14-singapore-close",
+  "delivery_key": "singapore/2026-12-14/close",
+  "cash_end": "2026-12-14T09:16:00Z",
+  "target_at": "2026-12-14T10:16:00Z",
+  "deadline": "2026-12-14T11:16:00Z",
+  "deduplication": {
+    "current_reports": 287,
+    "matching_report": false,
+    "accepted_ref": "404 absent initialcheck",
+    "pending_ref": "404 absent initialcheck",
+    "reuse": "London201, morning200, Asia199, prior evening198 and restoration69/70; old UNKNOWN states untouched"
+  },
+  "intervening_audit": {
+    "current": "London14open alreadylive/accepted; no other product due between London and SGclose18:16. Asia close/evening19 and USpre21:30 not researched early.",
+    "legacy_selector": "17:30SGT metadata target superseded by dispatcher18:16; exact delivery clock17:16cash/18:16target/19:16deadline verified.",
+    "lookback_days": 7,
+    "old_gap_candidates": 27,
+    "scope": "8–11Dec metadata gaps remain calendar-unverified/missing artifacts, not invented trading observations or back-send instructions; prior UNKNOWN receipts/orphan drafts unchanged."
+  },
+  "routing": {
+    "research": "gpt-6-luna",
+    "compiler": "gpt-6.1-sol",
+    "gap": null,
+    "targeted_crosschecks": "SGXcalendar vsMOM, actualclockprecision; MASreleasebody/accessscope and unlabeled5PMtimezone; SingPostplanpublication beforeLondoncutoff. FeedanswersbeforeSol finalization."
+  },
+  "source_evidence": {
+    "SG_market_review": {
+      "recorded_clock_utc": "2026-12-14T10:06:53Z",
+      "initial_display": "10:07UTC roundedminute; correction retains actualclockreading",
+      "calendar_url": "https://www.sgx.com/securities/trading",
+      "calendar_review": "2026-12-12T23:59Z, minuteprecision retained Sundayofficialcheck14–18regular; not recheckedcalendarbody",
+      "hours_url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+      "hours_scope": "Opened primary normalhours and17:16TACend; publicationdateunknown. Calendar scheduling does not certifyabsenceofhalts. MOMholidays notusedasexchangegate."
+    },
+    "final_data_gap": {
+      "status": "DATA INCOMPLETE",
+      "scope": "No verifiedfinalSTI/breadth/volume/turnover or full11sectorpanel. ConflictingindexedYahoo/Investingvalues excluded; SGXindexed16:31andSGinvestors15:49 arepreclose/intraday, notfinal. No primaryissuerdailylistverified; notnonewsfinding.",
+      "urls": [
+        "https://www.sgx.com/securities/securities-prices?code=stocks",
+        "https://finance.yahoo.com/quote/%5ESTI/history/",
+        "https://www.investing.com/indices/singapore-straits-time-historical-data",
+        "https://sginvestors.io/market/ftse-st-indices-straits-times-index-constituents",
+        "https://www.sgx.com/research-education/market-updates"
+      ],
+      "access": "PrimaryrulebookandMOMpagesopened; SGXdynamicpagesnotreadableforfinalevidence; Yahoo/otherquotesonlyindexedexcerpts, no protectedfeedcopied."
+    },
+    "global_review": {
+      "completed_at": "2026-12-14T10:06:56Z",
+      "clarification_completed_at": "2026-12-14T10:09:05Z"
+    },
+    "MAS_insurance": {
+      "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-introduces-simplified-advisory-framework-to-facilitate-purchase-of-basic-insurance-protection",
+      "publication_date": "2026-12-14",
+      "publication_hour_timezone": "notshown",
+      "lineage": "Luna initially opened actualrelease viaMAShomepage; laterdirectURLreadsInternalError. Parent retrieved the same earlier publicsource reference successfully at review10:11:22Z and confirmed originalbody. No further failingURLretry/controlbypass.",
+      "scope": "MASannouncedbasicprotectionadviceframework effectiveimmediately perinitialbody; Financialscontext, not confirmedissuerearnings/marketreturn orconsumeradvice. Detailedeligibility/inputsnotnecessarytoadopt.",
+      "parent_review_completed_at": "2026-12-14T10:11:22Z"
+    },
+    "MAS_SingStat_macro": {
+      "urls": [
+        "https://www.mas.gov.sg/monetary-policy/advance-release-calendar",
+        "https://www.mas.gov.sg/statistics/reserve-statistics/monetary-authority-assets-and-liabilities",
+        "https://www.mas.gov.sg/statistics/monthly-statistical-bulletin/i-2c-monetary-authority-assets-and-liabilities",
+        "https://www.singstat.gov.sg/data-tools-services/advance-release-calendar"
+      ],
+      "scope": "Calendars14DecNovemberassetsliabilities/CentralBankSurvey; openedlinksnounderlyingfigures. Numericresultsandexactpublicationhourremainunverified. MASpage5PMlastupdatedtimezoneunresolvedsohourclaimexcluded. No calendar-as-result inference."
+    },
+    "SingPost_plan": {
+      "url": "https://www.channelnewsasia.com/singapore/singpost-street-posting-box-upgrade-shoebox-sized-parcels-6714201",
+      "publisher": "CNA",
+      "publication_at": "2026-12-14",
+      "displayed_time": "14Dec12:56PM; retrievedbodydoesnotexplicitlylabeltimezone, Singapore-localconventionnotcertifiedasoffset",
+      "review_completed_at": "2026-12-14T10:06:56Z",
+      "scope": "OpenedCNAsecondaryattribution ofcompanyphasedupgradeplan, confirmedbyparentcachedsourcereference10:11:22Z afterdirectURLInternalError. Not completedinstallation/capex/revenue/cash. No separatecompanyoriginalreadcertified. Newlyreviewedcontext, notpresentedasnewpostcloseevent; no preciseUTCpublicationcomparison adoptedwithoutoffsetverification.",
+      "materiality": "CompactIndustrialscontextonly; permit/execution/cost/cashuncertainty, nosectorreturnorrecommendation.",
+      "parent_review_completed_at": "2026-12-14T10:11:22Z"
+    },
+    "reused_context": "London/MorningBOJ2026figuresandHormuzcommercialimpactunverified atoriginalclocks; nonewverifiedresultsclaimed. No unchangedcyberreplay, noUSheatmapwindow, no19fulldeskresearch.",
+    "rights": "Freepermittedpublictext andboundedparaphrases only; publicvisibilitynotblanketredistributionpermission. No rawfeed, copiedasset, accountcreation orcontrolbypass."
+  },
+  "validation": {
+    "completed_at": "2026-12-14T10:16:17Z",
+    "tests": "53 passed",
+    "daily_dry_run": "passed; unchangedIssue087 must notresend",
+    "context": "completed; legacy3dayemptydoesnoterase7dayoldgaps",
+    "build": "87editions/288reports/6offers/5cards",
+    "links": "411pages passed",
+    "editorial": "passed; dueSGclosereadonly, no daily/weekly/19researchreplay",
+    "history": "passed against immutableexact-main-tree localbase 00aacf14e13ef7f5d3f95b30d88deb14c673ed9f",
+    "diff_check": "passed",
+    "preservation": "All287priorarticles/canonical/index/promotions/request/workflows unchanged",
+    "selected_key": "singapore/2026-12-14/close",
+    "dry_run_characters_before_delay_label": 474
+  },
+  "factual_privacy_review": {
+    "reviewed_at": "2026-12-14T10:16:17Z",
+    "result": "passed independentorchestratorreview afterLuna targetedchecks/Solcompilation",
+    "scope": "OfficialretainedSGXcalendar notMOMholidayassumption; normal17:16cashendpoint, no impliedabsenceofhalts. Conflictingindexed/preclosequotesexcluded, all11sector/five-lane gaps explicit. MASprimarybodyandCNAsecondarybodyconfirmedviaearlierpublicsource refs afterdirecterrors. MASpolicy not earnings, postalplan notcompletion, CNAdateonly/unlabelledTZ; underlyingmacrovalues unverified. RetainedBOJ/Hormuzclocksnotadvanced. No privateportfolio/method/debate/credentials/tacticaldetail/trade/rawfeed/copiedasset. Fourmacrocalendar/tableaccessclocks correctedto globalLuna10:06:56Z; SGXclock10:06:53Z retained."
+  },
+  "publication": {
+    "commit": null,
+    "pages": null,
+    "telegram_acceptance": null
+  },
+  "next_action": "Rereadlive main/deduplicate; checkedexacttree atomicconnectorcommit with expectedhead,no force. Existingnativeguard sends onlyat/after18:16 andbefore19:16; verifyPages/exactlivehashmarker/originalacceptance key+messageID, preserveacceptedref. No routineapproval or uncertainretry/manualsend.",
+  "cutoff_at": "2026-12-14T10:14:53Z",
+  "publication_timestamp_scope": "Article publication/review fields mark reviewedreleasepreparation; acceptedmain/Pages/firstobservedlive/Telegramclocks are recorded separately, not backdated to18:16.",
+  "expected_live": {
+    "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-singapore-close/",
+    "sha256": "f4882c209bd4aff6cbec6ce073b37e80a2021796269f1b82c23778ca0ba254fe",
+    "session_marker": "59a300d7bef5dce969e2b204e426e9174a1ce2b00f8b965f10c20ea9c748c52b"
+  }
+}
