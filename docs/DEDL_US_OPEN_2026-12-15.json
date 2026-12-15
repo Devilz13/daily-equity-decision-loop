@@ -1,0 +1,104 @@
+{
+  "checkpoint": "15December2026USpreopen",
+  "expected_main": "8968eac79ce2c0a9d4be6f6ee829b77778a8ee93",
+  "base_tree": "c9ae0c821a0cf1bef2fa84e93ead630647a3408a",
+  "local_immutable_base": "07a23bbef36c449bf756e218da3f8dcbbdb7757c",
+  "report_id": "2026-12-15-us-open",
+  "delivery_key": "us/2026-12-15/open",
+  "target_at": "2026-12-15T13:30:00Z",
+  "cash_open": "2026-12-15T14:30:00Z",
+  "hard_expiry": "2026-12-15T14:30:00Z",
+  "snapshot": "fresh186blobs matchedofficialcurrenttree/localexacttree",
+  "precheck": {
+    "report_and_receipts": "absent13:07UTC",
+    "canonical": "Issue088indexed209accepted reuse",
+    "eveningAsia": "213/212annotatedtagsindependentlyreread; maintenance49528454963bothjobssuccess",
+    "calendar": "NYSEnormalDec15supportedbyfresh20SGTofficialcalendar/NISTDST and13:08independentNYSEoriginalreview, actualclockpermarketpacket"
+  },
+  "audit": {
+    "lookback_days": 8,
+    "legacy_windows": 45,
+    "retained_old_gap_keys": [
+      "europe/2026-12-08/open",
+      "singapore/2026-12-08/close",
+      "asia/2026-12-08/close",
+      "us/2026-12-08/open",
+      "europe/2026-12-08/close",
+      "us/2026-12-08/close",
+      "asia/2026-12-09/open",
+      "singapore/2026-12-09/open",
+      "europe/2026-12-09/open",
+      "singapore/2026-12-09/close",
+      "asia/2026-12-09/close",
+      "us/2026-12-09/open",
+      "europe/2026-12-09/close",
+      "us/2026-12-09/close",
+      "asia/2026-12-10/open",
+      "singapore/2026-12-10/open",
+      "europe/2026-12-10/open",
+      "europe/2026-12-10/close",
+      "us/2026-12-10/close",
+      "asia/2026-12-11/open",
+      "singapore/2026-12-11/open",
+      "europe/2026-12-11/open",
+      "singapore/2026-12-11/close",
+      "asia/2026-12-11/close",
+      "us/2026-12-11/open",
+      "europe/2026-12-11/close",
+      "us/2026-12-11/close"
+    ],
+    "current_due_override": "Historical preparation at 13 UTC; pre-open hard expiry 14:30 UTC has now passed.",
+    "limits": "27 older gaps retained plus newly reconciled missing US15 open and Europe15 close; no historical observations backfilled."
+  },
+  "routing": {
+    "research": "gpt-6-luna",
+    "compile": "gpt-6.1-sol",
+    "gap": null,
+    "assignments": [
+      "USchangedmacro/issuer/market/calendar",
+      "permittedheatmapsourcehealthonly"
+    ],
+    "crosscheck": "Missingfact/sourceclock/questionsreturnedLuna thenSolbeforefinalization"
+  },
+  "publication": {
+    "status": "EXPIRED — unpublished draft; no repository release or Telegram reservation/acceptance observed",
+    "commit": null,
+    "telegram": null
+  },
+  "scope": "NoREDL/cards/weekly/owner/genericglobalresearch replay; useaccepted213/212/211/210/209andoldsourceclocks wherecontextretained. HeatmapnoextraTelegramkey/message/revision; no independentsourceclaimsfromduplicates.",
+  "next_action": "Do not send expired pre-open. Retain bounded sourced research with original clocks; obtain fresh evidence only for next due US post-close at 2026-12-15T22:00:00Z (16 December 06:00 SGT). Reconcile the next two due live outputs and receipts.",
+  "heatmap_audit": {
+    "status": "DATA UNAVAILABLE",
+    "checked_at": "2026-12-15T13:07:07Z",
+    "parent_reader_review_completed_at": "2026-12-15T13:08:21Z",
+    "record_count": 19,
+    "completed_sessions_checked": 9,
+    "reproducible_observations": 0,
+    "public_context": "omitted",
+    "accounting_repair": "Completed-key index was8whileexistingcounter9/post14recordpresent; appendedalreadyverified14Decindex only. Current15predoesnotincrementcounter. All18priorrecordsunchanged; no historybackfill/performanceinvented."
+  },
+  "source_packets": [
+    {
+      "desk": "USmarkets/calendar/issuer",
+      "initial_review": "13:07–13:08UTC15Dec; exactindividualretrievalsecondsunavailable",
+      "targeted_review_completed_at": "2026-12-15T13:10:20Z",
+      "facts_scope": "OfficialNYSEscheduledhours/DST; PPIcalendarfutureuntil13:30UTC. Issuerguidanceforecasts/nonGAAPunits/sourceclockinference resolved; no consensus/currentquote/causal-priceclaim. Reutersattributednarrative notindependentinstrumentverification.",
+      "excluded_policy_scope": "OfficialFederalRegistersectionidentified butsupersession/currentoperativestatusandaftercutoffnoveltyunverified; excludedfromconfirmedcurrentpolicychange, no blankettechnologybanassumed.",
+      "parent_access": "NYSEoriginalindependentlyopened13:08:21UTC; directissuerURLreaderInternalErroronce13:11:09UTC/notretried; suppliedLunabody/tablechecksnotclaimedindependentduplicateconfirmation."
+    },
+    {
+      "desk": "Heatmapsourcehealth",
+      "review_completed_at": "2026-12-15T13:07:07Z",
+      "scope": "Publicshell/controls observable; no datedrows/UIclock/tickers/ratio/currentlicensedreproducibleinputs. No qualifyingindependentchecks/no conclusionchange, audituntestable/no publicparagraph. No directHTTPdenialretry/browserworkaround/privateendpoint."
+    }
+  ],
+  "macro_release_gate": "One PPI check after 13:30 UTC was planned but no completed check is evidenced in retained draft. Do not invent a release observation or result.",
+  "reconciled_at": "2026-12-15T21:03:12Z",
+  "validation": {
+    "tests": "53 passed",
+    "history": "passed against immutable local base da3033fbba213aea983b960d03124c3c176419eb",
+    "build": "88 issues / 301 reports, no source report changes",
+    "links": "425 pages passed",
+    "factual_privacy": "Separate review: operational artifact absence and actual retained source-health only; no market outcomes/positions/private data. No alert eligible."
+  }
+}
