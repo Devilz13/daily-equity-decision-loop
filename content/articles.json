@@ -104128,5 +104128,428 @@
         "source_id": "jpx-hours"
       }
     }
+  },
+  {
+    "id": "2026-12-15-global-cyber-operator-disclosures",
+    "title": "Operator cyber disclosures: Singapore exposure and separate overseas investigations",
+    "summary": "Separate operator disclosures require scoped verification; a cluster establishes no common campaign or cause.",
+    "channel": "cybersecurity",
+    "regions": [
+      "global",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "cybersecurity"
+    ],
+    "format": "material-update",
+    "published_at": "2026-12-15T00:20:20Z",
+    "updated_at": "2026-12-15T00:20:20Z",
+    "cutoff_at": "2026-12-15T00:12:30Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "parking",
+        "title": "Operator notice; published_at is 14 December footer update, original publication date/hour unknown; accessed_at is 00:07:35 UTC review completion, individual retrieval second unknown",
+        "publisher": "Parking.sg",
+        "url": "https://www.parking.sg/",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-15T00:07:35Z",
+        "type": "primary"
+      },
+      {
+        "id": "atlas",
+        "title": "14 December operator release, publication hour unknown; accessed_at is 00:07:35 UTC review completion, individual retrieval second unknown",
+        "publisher": "Atlas Copco Group",
+        "url": "https://www.atlascopcogroup.com/en/media/press-releases/2026/20261214-cyber",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-15T00:07:35Z",
+        "type": "primary"
+      },
+      {
+        "id": "origin",
+        "title": "14 December operator release, publication hour unknown; accessed_at is 00:07:35 UTC review completion, individual retrieval second unknown",
+        "publisher": "Origin Energy",
+        "url": "https://www.originenergy.com.au/about/investors-media/1bill-investigating-cyber-security-incident/",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-15T00:07:35Z",
+        "type": "primary"
+      },
+      {
+        "id": "athene",
+        "title": "14 December Form 8-K, publication hour unknown; accessed_at is 00:07:35 UTC review completion, individual retrieval second unknown",
+        "publisher": "Athene Holding Ltd",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527469/000152746926000095/ahl-20261214.htm",
+        "published_at": "2026-12-14",
+        "accessed_at": "2026-12-15T00:07:35Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "The operator says some parking information was accessed without permission on 12 December; it reports no access to personal or payment details. This is an operator statement, not independent forensic assurance.",
+        "kind": "fact",
+        "source_ids": [
+          "parking"
+        ]
+      },
+      {
+        "text": "On 14 December the company reported an ongoing incident and temporary disconnection of internet-facing applications for remediation. Detection day, full impact and restoration remain unknown.",
+        "kind": "fact",
+        "source_ids": [
+          "atlas"
+        ]
+      },
+      {
+        "text": "Origin reports unauthorized access identified during testing at wholly owned standalone 1Bill, taken offline as a precaution; data scope remains under investigation. It reported no evidence of a specific threat to Origin’s own systems as of its statement.",
+        "kind": "fact",
+        "source_ids": [
+          "origin"
+        ]
+      },
+      {
+        "text": "The 14 December 8-K reports detection on 9 December and anticipated personal-information exposure affecting a substantial number, without a verified count. Payments continued substantially ordinarily; no fund loss identified or material operating impact as of filing. Likely material financial impact remained unconcluded.",
+        "kind": "fact",
+        "source_ids": [
+          "athene"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: investigation and containment can create costs before loss or compromise scope is established.",
+        "transmission": "Relevant customers may face service workarounds, supplier checks, restoration expense and confidence effects. Overseas Singapore transmission requires a demonstrated dependency; none is verified here.",
+        "confidence": "inference",
+        "alternatives": "Precautionary shutdowns may preserve continuity. Limited exposure, redundancy and no customer linkage can contain effects; early scope may also expand.",
+        "source_ids": [
+          "parking",
+          "atlas",
+          "origin",
+          "athene"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Contained exposure",
+        "outcome": "Costs remain bounded and service continuity improves.",
+        "trigger": "Operators substantiate restored service and limited scope.",
+        "invalidation": "Expanded exposure, prolonged interruption or disclosed financial losses.",
+        "horizon": "15 December operator updates and later investigation findings.",
+        "source_ids": [
+          "parking",
+          "atlas",
+          "origin",
+          "athene"
+        ]
+      },
+      {
+        "name": "Scope expands",
+        "outcome": "Affected counterparties may incur additional response and continuity costs.",
+        "trigger": "Original operator or regulator evidence establishes additional affected data or dependencies.",
+        "invalidation": "Documented limited exposure and resilient operations.",
+        "horizon": "15 December review and subsequent disclosures.",
+        "source_ids": [
+          "parking",
+          "atlas",
+          "origin",
+          "athene"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "15 December 19:00 SGT editorial review of operator scope and restoration; not an asserted announcement time.",
+        "due_at": "2026-12-15T11:00:00Z",
+        "confirms": "Original notices substantiate scope, continuity and actual customer linkage.",
+        "contradicts": "Unsupported counts, common-campaign assertions or blanket unaffected assurances substitute for evidence.",
+        "source_ids": [
+          "parking",
+          "atlas",
+          "origin",
+          "athene"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-15T00:20:20Z"
+    },
+    "material_reason": null
+  },
+  {
+    "id": "2026-12-15-singapore-open",
+    "title": "Singapore scheduled opening context: evidence gaps and conditional transmission",
+    "summary": "Scheduled cash anchor verified; current prices, breadth and comparable issuer inputs remain incomplete. Normal opening digest is included in the daily edition. Five independent boundaries remain DATA INCOMPLETE: US issuer fundamentals/valuation; Singapore issuer cash/funding; global ex-US/ex-Singapore comparable observations; direct REIT tenant receipts/maturities; funds/ETF holdings, NAV, spreads, fees and liquidity. No completed screen is established.",
+    "channel": "markets",
+    "regions": [
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-15T00:20:20Z",
+    "updated_at": "2026-12-15T00:20:20Z",
+    "cutoff_at": "2026-12-15T00:12:30Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgx",
+        "title": "Undated trading-hours rulebook; publication date is review-date placeholder; accessed_at denotes review completion, individual retrieval second unknown",
+        "publisher": "SGX",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+        "type": "primary",
+        "published_at": "2026-12-15",
+        "accessed_at": "2026-12-15T00:09:50Z"
+      },
+      {
+        "id": "mom",
+        "title": "2026 public-holiday release, published 16 June 2025; accessed_at denotes review completion, individual retrieval second unknown",
+        "publisher": "MOM",
+        "url": "https://www.mom.gov.sg/newsroom/press-releases/2025/0616-public-holidays-for-2026",
+        "type": "primary",
+        "published_at": "2025-06-16",
+        "accessed_at": "2026-12-15T00:09:50Z"
+      },
+      {
+        "id": "prior-us-close",
+        "title": "Retained DEDL context; accessed_at is original editorial review/preparation bound, not fresh retrieval",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-14-us-close/",
+        "type": "secondary",
+        "published_at": "2026-12-14T22:07:27Z",
+        "accessed_at": "2026-12-14T22:07:27Z"
+      },
+      {
+        "id": "prior-asia-open",
+        "title": "Retained DEDL context; accessed_at is original editorial review/preparation bound, not fresh retrieval",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-15-asia-open/",
+        "type": "secondary",
+        "published_at": "2026-12-14T23:09:03Z",
+        "accessed_at": "2026-12-14T23:09:03Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "SGX regular cash opens at 09:00 SGT. The official holiday list contains no 15 December holiday; exceptional halts are not audited.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "mom"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: funding, demand and continuity matter through actual issuer exposure.",
+        "transmission": "Banks face deposit and asset repricing; exporters face currency and volume exposure; trusts face tenant receipts and refinancing.",
+        "confidence": "inference",
+        "alternatives": "Fixed funding, hedges, inventories, redundant services and resilient collections can absorb pressure.",
+        "source_ids": [
+          "prior-us-close",
+          "prior-asia-open"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Evidence resolves individual gaps",
+        "outcome": "Assess named issuer cash and exposure without certifying a whole-market pass.",
+        "trigger": "Permitted dated originals establish current conditions and operating effects.",
+        "invalidation": "Unmatched periods, unverified dependency or weak collections defeat the proposed channel.",
+        "horizon": "15 December cash session and 19:00 SGT editorial review.",
+        "source_ids": [
+          "prior-us-close",
+          "prior-asia-open"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "15 December 19:00 SGT editorial review of issuer cash, service continuity and current market observations; not a release instant.",
+        "due_at": "2026-12-15T11:00:00Z",
+        "confirms": "Matched original data resolves individual exposure and operating questions.",
+        "contradicts": "Missing observations or stable operations leave broad direction unproven.",
+        "source_ids": [
+          "prior-us-close",
+          "prior-asia-open"
+        ]
+      },
+      {
+        "signal": "15 December scheduled cash-opening boundary at 09:00 SGT; verify exceptional venue notices separately.",
+        "due_at": "2026-12-15T01:00:00Z",
+        "confirms": "Ordinary cash session starts on the scheduled boundary.",
+        "contradicts": "An official exceptional halt or closure supersedes the regular schedule.",
+        "source_ids": [
+          "sgx",
+          "mom"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-15T00:20:20Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-12-15",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX scheduled cash session",
+          "status": "verified-session",
+          "source_ids": [
+            "sgx",
+            "mom"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "DATA INCOMPLETE: current investor risk direction unverified.",
+        "indicators": "No matched current index, breadth, turnover, sector, volatility, futures, yield or FX panel; public commentary is not proprietary order flow.",
+        "source_ids": [
+          "prior-us-close",
+          "prior-asia-open"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Semiconductors, software, paid orders and accepted output; current comparable sector returns and breadth unverified.",
+          "implication": "DEDL inference: Financed infrastructure must become delivered, utilized and paid systems. Inventory, delayed acceptance and weak collections challenge demand extrapolation.",
+          "watchpoint": "15 December 19:00 SGT editorial review of original issuer/operator evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Subscribers, advertising, platform spending and service continuity; current comparable sector returns and breadth unverified.",
+          "implication": "DEDL inference: Capacity supports cash only with monetization and reliable service. Redundancy and efficiency may absorb costs; idle capacity weakens returns.",
+          "watchpoint": "15 December 19:00 SGT editorial review of original issuer/operator evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Travel, retail volumes, household credit and margins; current comparable sector returns and breadth unverified.",
+          "implication": "DEDL inference: Volumes, financing and mix determine discretionary cash generation. Hedges and resilient income can offset cost pressure; weak collections contradict growth.",
+          "watchpoint": "15 December 19:00 SGT editorial review of original issuer/operator evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Units, pricing, procurement, inventories and receipts; current comparable sector returns and breadth unverified.",
+          "implication": "DEDL inference: Input costs matter through actual contracts and customer retention. Substitution and inventory timing can offset pricing; stable margins weaken squeeze claims.",
+          "watchpoint": "15 December 19:00 SGT editorial review of original issuer/operator evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Physical flows, inventories, realized prices and operator continuity; current comparable sector returns and breadth unverified.",
+          "implication": "DEDL inference: Only verified disruption and exposed supply contracts support cost transmission. Intact deliveries, demand weakness and alternative supply challenge shortage inference.",
+          "watchpoint": "15 December 19:00 SGT editorial review of original issuer/operator evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Deposit mix, repricing, credit losses, capital and insurance exposure; current comparable sector returns and breadth unverified.",
+          "implication": "DEDL inference: Asset yield gains may be offset by liability repricing and credit cost. Fixed funding and sound collections can contain pressure; no common bank outcome follows.",
+          "watchpoint": "15 December 19:00 SGT editorial review of original issuer/operator evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Utilization, reimbursement, provider eligibility and operating costs; current comparable sector returns and breadth unverified.",
+          "implication": "DEDL inference: Implemented access rules and actual treatment economics determine demand. Limited participation and unchanged effective rules weaken broad revenue assumptions.",
+          "watchpoint": "15 December 19:00 SGT editorial review of original issuer/operator evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Funded backlog, deliveries, logistics and working capital; current comparable sector returns and breadth unverified.",
+          "implication": "DEDL inference: Awards require financing, acceptance and collection to support earnings. Delayed milestones and cash absorption challenge backlog extrapolation.",
+          "watchpoint": "15 December 19:00 SGT editorial review of original issuer/operator evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Production, inventories, procurement and realized spreads; current comparable sector returns and breadth unverified.",
+          "implication": "DEDL inference: Demand plans matter through physical purchases and profitable conversion. Stock accumulation and substitution can offset volume growth.",
+          "watchpoint": "15 December 19:00 SGT editorial review of original issuer/operator evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Occupancy, tenant receipts, maturities, hedges and distributions; current comparable sector returns and breadth unverified.",
+          "implication": "DEDL inference: Funding and demand effects differ by property and trust. Fixed debt, resilient tenants and funded refinancing can cushion stress.",
+          "watchpoint": "15 December 19:00 SGT editorial review of original issuer/operator evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Funded connections, usable capacity, tariffs and recovery; current comparable sector returns and breadth unverified.",
+          "implication": "DEDL inference: Power demand requires commissioned infrastructure and economic cost recovery. Idle projects, delayed connection and uneconomic tariffs challenge benefit assumptions.",
+          "watchpoint": "15 December 19:00 SGT editorial review of original issuer/operator evidence.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Conditional funding, trade and service dependencies may transmit to asia only with verified exposure.",
+          "trigger": "Original issuer evidence establishes material dependency, accepted output and cash effects.",
+          "invalidation": "Limited linkage, fixed funding, hedges or resilient operations contain the effect.",
+          "source_ids": [
+            "prior-us-close",
+            "prior-asia-open"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Conditional funding, trade and service dependencies may transmit to europe only with verified exposure.",
+          "trigger": "Original issuer evidence establishes material dependency, accepted output and cash effects.",
+          "invalidation": "Limited linkage, fixed funding, hedges or resilient operations contain the effect.",
+          "source_ids": [
+            "prior-us-close",
+            "prior-asia-open"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Conditional funding, trade and service dependencies may transmit to us only with verified exposure.",
+          "trigger": "Original issuer evidence establishes material dependency, accepted output and cash effects.",
+          "invalidation": "Limited linkage, fixed funding, hedges or resilient operations contain the effect.",
+          "source_ids": [
+            "prior-us-close",
+            "prior-asia-open"
+          ]
+        }
+      ]
+    }
   }
 ]
