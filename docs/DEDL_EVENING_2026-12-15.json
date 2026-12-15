@@ -77,11 +77,59 @@
     "military_parliament": "Tuesdaymaterialmilitaryonly;ParliamentmorningJSverificationgap retained, no deniedendpointretry"
   },
   "publication": {
-    "status": "research/draftpending",
-    "commit": null,
-    "telegram": null
+    "status": "exact checked commit accepted; Pages/exactlive/two native durable receipts verified",
+    "commit": "70a27d2de6028a6dbf2541ba39114d13765f5d0a",
+    "tree": "fca59e21ded814de9127caef5727ddd0cf8f38c0",
+    "expected_parent": "4315994f3d6d3575cebf5901cf44e49b3f4a3aac",
+    "main_update_observed_at": "2026-12-15T11:19:19Z",
+    "workflow_run": 49527985347,
+    "deploy_job": 152484474683,
+    "first_live_read": "both404beforedeploymentfinished; no receipt/delivery inferred",
+    "receipts": [
+      {
+        "key": "asia/2026-12-15/close",
+        "report": "2026-12-15-asia-close",
+        "message_id": 212,
+        "accepted_at": "2026-12-15T11:20:16.9762914Z",
+        "durable_at": "2026-12-15T11:20:18.2686833Z",
+        "tag": "59788b0e63880ec4dd20d99a050bf1f80d0a93bf",
+        "live_marker": "9eef259213da884b1582cf0ad618fe0e98c9ecffdb3e64f5f4ab901c82f10fef"
+      },
+      {
+        "key": "evening/2026-12-15/brief",
+        "report": "2026-12-15-evening-global-watch",
+        "message_id": 213,
+        "accepted_at": "2026-12-15T11:20:20.0661193Z",
+        "durable_at": "2026-12-15T11:20:21.2821616Z",
+        "tag": "72a3c61ad925c2a37ab8712ce0830722ddaabcc1",
+        "live_marker": "1e787b6ce70644150b7f078393007b991afca204bfdd74f634b31695479fd618"
+      }
+    ],
+    "session_job": 152484910796,
+    "jobs": "bothcompleted/success",
+    "pages": "native deploysuccessful; original daily skip11:20:03.0889803UTC",
+    "live": [
+      {
+        "path": "reports/2026-12-15-asia-close/",
+        "status": 200,
+        "sha256": "d1f9d2d1b48bc6545bdee072a5c63a5ca13ae53eb922f4c210fa838158d4e7b1",
+        "hash_matches": true,
+        "marker_matches": true,
+        "checked_at": "2026-12-15T11:20:42.214597+00:00"
+      },
+      {
+        "path": "reports/2026-12-15-evening-global-watch/",
+        "status": 200,
+        "sha256": "3c8255a46668e09fe5ea691960d97346207d7ed48e9f0db326f0e851ecfd6777",
+        "hash_matches": true,
+        "marker_matches": true,
+        "checked_at": "2026-12-15T11:20:47.278100+00:00"
+      }
+    ],
+    "daily_result": "Issue and delivery revision unchanged; no Telegram message sent.",
+    "subscriber_receipt": "notinferred;nativeAPIacceptanceonly"
   },
-  "next_action": "Completebothcurrentreviewedreports atomically withrequiredtests/separatefactualprivacyreview,Pages/exactlive/receipts before20SGThardexpiry; no outdatedalerts/manualposts/blindretry. NextUSpre21:30SGT withheatmapsourcehealthonlyifdue.",
+  "next_action": "Reuse213/212/211/210/209/208/207/206andpriorreceipts. Records-only update selectsno messages. Next20SGTcheapcalendar/receiptcheckifnothingchanged; nextUSpre21:30SGT/21hourprep includesheatmapsourcehealthwithpermittedprior-sessionobservationsonly. Keepold27gaps/UNKNOWN, noexpired/manual/blindretrysends.",
   "research_assignment_scope": "SharedAsiachangedmacro/calendar packet, globalmaterial+weeklycatalyst packet, exactfourREDLpacket; unansweredclock/source-lineage/comparisonquestions returned Luna beforeSolfinalization.",
   "source_packets": [
     {
