@@ -1,0 +1,134 @@
+{
+  "checkpoint": "US 15 December post-close / 16 December 06:00 SGT",
+  "expected_main": "a12e3913a14282c0c8737ac173203d461a84b75a",
+  "base_tree": "f55815b7e1abecba763ebc2f5fcb9db576c5d4d8",
+  "local_immutable_base": "daa2ad07f56b0266030afba95abd24864cc6b31b",
+  "snapshot": "187 official Git blob hashes matched into fresh snapshot, exact tree verified",
+  "report_id": "2026-12-15-us-close",
+  "delivery_key": "us/2026-12-15/close",
+  "target_at": "2026-12-15T22:00:00Z",
+  "cash_close": "2026-12-15T21:00:00Z",
+  "hard_expiry": "2026-12-15T23:00:00Z",
+  "precheck": {
+    "structured_report": "absent",
+    "pending_and_accepted_refs": [],
+    "latest_maintenance_run": 49646957881,
+    "jobs": [
+      {
+        "id": 152908933502,
+        "conclusion": "success"
+      },
+      {
+        "id": 152909298160,
+        "conclusion": "success"
+      }
+    ],
+    "previous_evening_acceptance": {
+      "key": "evening/2026-12-15/brief",
+      "message_id": 213,
+      "tag": "72a3c61ad925c2a37ab8712ce0830722ddaabcc1"
+    }
+  },
+  "audit": {
+    "legacy_windows_at_check": 44,
+    "lookback_days": 8,
+    "selector_clock_warning": "Legacy 21:20UTC close selector is metadata; owner target22UTC applies.",
+    "current_gap_keys": [
+      "us/2026-12-15/open",
+      "europe/2026-12-15/close"
+    ],
+    "expired_alerts": "Do not resend. Older27keys/UNKNOWN retained in prior handoff; rolling local-date helper may age some out, not resolution.",
+    "next_two_due_followup": [
+      "us/2026-12-15/close",
+      "asia/2026-12-16/open"
+    ]
+  },
+  "routing": {
+    "research": "gpt-6-luna",
+    "compile": "gpt-6.1-sol",
+    "gap": null,
+    "scope": "Current post-close macro/market/calendar and one source-health check only. No morning/owner/REDL/cards/weekly replay.",
+    "crosscheck": "Return missing facts/questions to Luna and feed sourced answers to Sol before finalization."
+  },
+  "heatmap": {
+    "checked_at": "2026-12-15T21:56:39Z",
+    "source_url": "https://darkpoolheatmap.com/heatmap",
+    "status": "DATA UNAVAILABLE / shell-only / untestable",
+    "records": 20,
+    "completed_checked_session_dates": 10,
+    "reproducible_observations": 0,
+    "public_paragraph": "omitted",
+    "limits": "20 checks are not20 completed evaluated sessions; no predictive performance, direction, ratio or actual print invented."
+  },
+  "publication": {
+    "status": "reviewed preparation; actual accepted commit/Pages/live/Telegram separately pending",
+    "commit": null,
+    "pages": null,
+    "telegram": null
+  },
+  "next_action": "Complete source checks, factual/privacy review, tests/dryrun/context/build/link/editorial/history/diff; exact atomic connector expected-head release, Pages exact live marker then guarded Telegram acceptance. No denial/uncertain send retry.",
+  "source_review": {
+    "parent_completed_by": "2026-12-15T21:58:55Z",
+    "scope": "Original BLS release header, November2026 period, monthlySA/annualNSA and three-exclusion definition; official NYSE hours/calendar independently read. AP and Reuters direct readers each InternalError once, not retried; supplied Luna body checks not independent parent confirmation.",
+    "rights": "Brief paraphrases only; no article/market-feed republication or copied heatmap.",
+    "pending": null,
+    "parent_nist_completed_at": "2026-12-15T22:01:02Z",
+    "nist_updated_date": "2026-02-09",
+    "targeted_luna_completed_at": "2026-12-15T21:59:10Z",
+    "successful_reuters_ap_body_access_window": [
+      "2026-12-15T21:56:35Z",
+      "2026-12-15T21:57:28Z"
+    ],
+    "metadata_limits": "Reuters closing update time unknown; original11:20:46UTC metadata not closing publication. AP21:16:21UTC is search metadata, not body clock. Public source dates date-only; source access timestamp explicitly bound, not exact retrieval. Later direct readers failed, not retried, no freshness advanced. NIST parent independently read current2026rule and updated9February footer.",
+    "answers": "All Sol factual questions returned Luna and supplied back before finalization. UNH original guidance not found/summit body failed: omit UNH facts/consensus/extended-hours quote/event. Full11return vector/volume/volatility/rates/FX/commodity and comprehensive issuer/political checks remain gaps. PPI exactmonthlySA/annualNSA, three-exclusion definition, July–October revision scope and SeptemberECEC schedule confirmed; no claim PPI caused cash losses."
+  },
+  "cutoff_at": "2026-12-15T22:01:02Z",
+  "source_packets": [
+    {
+      "chain": "NYSE and NIST",
+      "original_urls": [
+        "https://www.nyse.com/trade/hours-calendars",
+        "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst"
+      ],
+      "facts": "15December normal scheduled cash21UTC; actual core holiday/half-day references checked, individual security halts not exhaustively certified. NYSE parent review completed by21:58:55UTC, NIST22:01:02UTC."
+    },
+    {
+      "chain": "Closing cash reports",
+      "original_urls": [
+        "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
+        "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc"
+      ],
+      "facts": "Luna original-body review established15December completed cash observations; AP independently corroborates index levels, Reuters supplies breadth/aggregate sectors. Publication date only; changing Reuters URL retains prior futures slug but body explicitly closed Tuesday. Access bounds recorded; later reader failures do not advance freshness. Narrative explanations are not causal proof."
+    },
+    {
+      "chain": "BLS official release/calendar",
+      "original_urls": [
+        "https://www.bls.gov/news.release/ppi.nr0.htm",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+      ],
+      "facts": "November2026 PPI released15December13:30UTC; monthlySA/annualNSA, three-exclusion measure and July–October revisions preserved. September2026 ECEC scheduled16December15UTC, not ECI or outcome. Parent independently read release header/figures."
+    }
+  ],
+  "prepared_and_reviewed_at": "2026-12-15T22:04:10Z",
+  "factual_privacy_review": {
+    "completed_at": "2026-12-15T22:04:10Z",
+    "facts": "Luna evidence and targeted sourced answers checked against final Sol text; independent parent BLS/NYSE/NIST originals. Exact core definition/SA/NSA periods, cash-vs-intraday, source windows and update gaps retained. UNH omitted. No marketcausation from co-movement.",
+    "privacy": "No private positions, methods, debate, identifiers, credentials, tactical detail, copied assets, raw feeds or trades. All11sector/fiveboundary gaps explicit.",
+    "source_budget": "Reuters99/AP54/BLSnews84 factual/metadata/sentiment words; other conditional analysis original DEDL inference, not asserted source outcomes. Brief paraphrases only.",
+    "compiler": "gpt-6.1-sol finalized; all7 questions resolved via Luna or explicit retained gaps; no substitute."
+  },
+  "built_report_sha256": "3a87eef217e6945fe901a8a264e17c642359797262d0b5720ffb458330c3402c",
+  "live_marker": "ee18920f19c455a065fb33a0d2e469aa319f4d393f616d1a59354e27ae8a3a75",
+  "validation": {
+    "tests": "53 passed",
+    "daily_dry_run": "passed; original Issue088 delivery key/revision unchanged",
+    "session_selector": "Exactly2026-12-15-us-close, keyus/2026-12-15/close; delayed label correct, no expired keys selected. No sender called.",
+    "context": "passed metadata only",
+    "build": "88 editions /302 reports",
+    "links": "426 pages passed",
+    "editorial": "read-only checklist completed; retained desk/data gaps not fabricated reviews",
+    "history": "301 prior articles and all preserved issues unchanged against daa2ad07f56b0266030afba95abd24864cc6b31b",
+    "diff": "passed",
+    "separate_factual_privacy": "completed2026-12-15T22:04:10Z"
+  }
+}

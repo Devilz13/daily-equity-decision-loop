@@ -106632,5 +106632,426 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-15-us-close",
+    "title": "US close: broad losses and a mixed producer-cost signal",
+    "summary": "Cash indices fell, while producer-price components pointed in different directions. Breadth supports a weak session, but does not establish its cause. Sector comparisons and five independent research boundaries remain incomplete.",
+    "channel": "markets",
+    "regions": [
+      "us",
+      "asia",
+      "europe",
+      "singapore",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-15T22:04:10Z",
+    "updated_at": "2026-12-15T22:04:10Z",
+    "cutoff_at": "2026-12-15T22:01:02Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "reuters-close",
+        "title": "Closing body at former futures URL; update time unknown. Publication date only. Access is upper bound of successful body-access window 21:56:35–21:57:28 UTC; exact retrieval seconds unknown. Later reader failed; no freshness advanced.",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
+        "published_at": "2026-12-15",
+        "accessed_at": "2026-12-15T21:57:28Z",
+        "type": "secondary"
+      },
+      {
+        "id": "ap-close",
+        "title": "Tuesday cash finals. Publication date only; indexed 21:16:21 UTC is not verified body publication time. Access is upper bound of successful body-access window 21:56:35–21:57:28 UTC; exact retrieval seconds unknown. Later reader failed; no freshness advanced. Supplied body review, not independent parent corroboration.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc",
+        "published_at": "2026-12-15",
+        "accessed_at": "2026-12-15T21:57:28Z",
+        "type": "secondary"
+      },
+      {
+        "id": "ppi",
+        "title": "November 2026 PPI, USDL 26-1858; released 15 December 08:30 EST. Access records targeted body-review completion, not exact retrieval. Independently checked by parent.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+        "published_at": "2026-12-15T13:30:00Z",
+        "accessed_at": "2026-12-15T21:59:10Z",
+        "type": "primary"
+      },
+      {
+        "id": "bls-calendar",
+        "title": "December schedule, modified 7 December; publication field records modification date. Access records targeted review completion, not exact retrieval. Calendar entries are schedules.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-15T21:59:10Z",
+        "type": "primary"
+      },
+      {
+        "id": "nyse",
+        "title": "Official regular hours/calendar. Actual publication date unknown; publication field is reviewed-date placeholder. Access records parent review completion by 21:58:55 UTC, not exact retrieval. Individual-security halts not exhaustively checked.",
+        "publisher": "NYSE",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "published_at": "2026-12-15",
+        "accessed_at": "2026-12-15T21:58:55Z",
+        "type": "primary"
+      },
+      {
+        "id": "nist",
+        "title": "Daylight saving reference, updated 9 February 2026; published_at records updated date, not original creation on 2 March 2010. Access records parent independent body-review completion, not exact retrieval.",
+        "publisher": "National Institute of Standards and Technology",
+        "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst",
+        "published_at": "2026-02-09",
+        "accessed_at": "2026-12-15T22:01:02Z",
+        "type": "primary"
+      },
+      {
+        "id": "canonical",
+        "title": "Canonical Issue 088: retained five independent research boundaries. Local snapshot read bounded by report cutoff; access field records that upper bound, not a fresh underlying-source retrieval or renewed research.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/15/",
+        "published_at": "2026-12-15",
+        "accessed_at": "2026-12-15T22:01:02Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "15 December is a regular NYSE session, 09:30–16:00 EST. Daylight saving ended 1 November. Cash closed at 21:00 UTC /16 December 05:00 SGT. The post-close target is 22:00 UTC /06:00 SGT; expiry is 23:00 UTC /07:00 SGT. Evidence cutoff 22:01:02 UTC is after target; actual publication and delivery must be recorded separately. Calendar confirmation does not certify every security’s trading continuity.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse",
+          "nist"
+        ]
+      },
+      {
+        "text": "AP reports Tuesday cash closes: S&P 500 6,893.46; Dow 47,713.51; Nasdaq 23,106.43.",
+        "kind": "fact",
+        "source_ids": [
+          "ap-close"
+        ]
+      },
+      {
+        "text": "Reuters reports cash changes of −1.30%, −1.62% and −0.87%, respectively. All eleven S&P sectors fell; Energy −2.4%, Financials −1.6%. The complete eleven-sector return vector is unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "reuters-close"
+        ]
+      },
+      {
+        "text": "BLS November 2026 PPI: final demand −0.1% monthly seasonally adjusted (SA), +5.7% annually not seasonally adjusted (NSA). Final demand less foods, energy AND trade services: +0.4% monthly SA, +4.9% annually NSA. Goods −1.4% and services +0.5% monthly SA. July–October estimates were revised for late reports and corrections. These are producer prices, not consumer inflation, realized issuer margins or a measured policy surprise.",
+        "kind": "fact",
+        "source_ids": [
+          "ppi"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: closing indices and limited breadth do not resolve comparable issuer fundamentals, valuation, cash conversion, individual sector returns or synchronized cross-assets.",
+        "kind": "fact",
+        "source_ids": [
+          "canonical"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: current issuer exposures, cash generation, funding, STI breadth and turnover remain unverified. US closing observations cannot complete the Singapore screen.",
+        "kind": "fact",
+        "source_ids": [
+          "canonical"
+        ]
+      },
+      {
+        "text": "Global ex-US / ex-Singapore — DATA INCOMPLETE: comparable regional issuers, currency exposures and synchronized session observations remain unverified. No regional direction is inferred from US indices.",
+        "kind": "fact",
+        "source_ids": [
+          "canonical"
+        ]
+      },
+      {
+        "text": "Direct listed REITs / property trusts — DATA INCOMPLETE: trust-specific tenant receipts, occupancy, maturities, hedges, refinancing and distributions remain unverified. Sector moves cannot complete a trust review.",
+        "kind": "fact",
+        "source_ids": [
+          "canonical"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE: current holdings, NAV, spreads, tracking, fees, liquidity and actual flows remain unverified. No research boundary inherits another boundary’s pass; none establishes a completed screen.",
+        "kind": "fact",
+        "source_ids": [
+          "canonical"
+        ]
+      },
+      {
+        "text": "The BLS calendar schedules September 2026 Employer Costs for Employee Compensation for 16 December at 10:00 EST /15:00 UTC /23:00 SGT. This is ECEC, not ECI; the schedule is not a released result.",
+        "kind": "fact",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: divergent producer-cost components require exposure matching rather than a single inflation label.",
+        "transmission": "Procurement contracts, service inputs, inventory timing and pricing resets determine whether a producer-price change reaches cost of sales. Compare reporting periods and revisions before assessing operating margins.",
+        "confidence": "inference",
+        "alternatives": "Fixed contracts, substitution, productivity and customer mix can absorb pressure. A national price index does not establish a company’s realized purchasing costs.",
+        "source_ids": [
+          "ppi"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: funding effects depend on the liability structure and subsequent policy expectations.",
+        "transmission": "If cost evidence changes financing expectations, borrowers with near maturities or floating debt may face different cash burdens from firms with fixed long-term funding; banks also face deposit repricing and credit costs.",
+        "confidence": "inference",
+        "alternatives": "Current yields, credit spreads and policy surprises are unavailable. Fixed debt, hedges and sound collections can cushion exposure. The cash decline is not evidence that PPI caused a funding shock.",
+        "source_ids": [
+          "ppi",
+          "canonical"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: demand, output and receipts must align before price changes support earnings conclusions.",
+        "transmission": "Retailers need sell-through and collections; manufacturers need accepted delivery; infrastructure suppliers need funded orders, commissioning and utilization. Compare those business records before extending a macro observation across sectors.",
+        "confidence": "inference",
+        "alternatives": "Lower input prices may help margins or accompany weak volumes. Pricing power, resilient demand and efficient investment can offset pressure; absent issuer comparisons leave the balance unresolved.",
+        "source_ids": [
+          "ppi",
+          "canonical"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Cost relief reaches cash",
+        "outcome": "Assess margin resilience only where cheaper procurement becomes retained cash.",
+        "trigger": "Comparable issuer records show lower realized inputs, stable volumes and collections through contract resets.",
+        "invalidation": "Discounting, service costs, inventory losses or weak receipts absorb the benefit.",
+        "horizon": "16 December editorial follow-up and subsequent comparable issuer reporting.",
+        "source_ids": [
+          "ppi"
+        ]
+      },
+      {
+        "name": "Service and financing burdens dominate",
+        "outcome": "Assess operating and funding pressure separately for exposed firms and trusts.",
+        "trigger": "Realized labour/service costs outrun pass-through and documented refinancing raises cash obligations.",
+        "invalidation": "Productivity, hedging, fixed funding or resilient customer receipts contain the burden.",
+        "horizon": "16 December ECEC and subsequent issuer/refinancing disclosures.",
+        "source_ids": [
+          "ppi",
+          "bls-calendar",
+          "canonical"
+        ]
+      },
+      {
+        "name": "The evidence remains insufficient",
+        "outcome": "Keep sector economics and all five research boundaries incomplete rather than extrapolating index direction.",
+        "trigger": "Matched issuer accounts, current cross-assets and the full sector comparison remain unavailable.",
+        "invalidation": "Permitted, dated observations resolve each named gap with comparable periods and actual exposures.",
+        "horizon": "16 December existing morning review; no claim of a new research cycle.",
+        "source_ids": [
+          "canonical"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "16 December 08:00 SGT existing morning editorial checkpoint; this is a review time, not a promised issuer release.",
+        "due_at": "2026-12-16T00:00:00Z",
+        "confirms": "New permitted originals identify actual contracts, service continuity, deliveries, collections and financing exposure.",
+        "contradicts": "An earlier source, forecast or aggregate move is substituted for a current issuer observation.",
+        "source_ids": [
+          "canonical"
+        ]
+      },
+      {
+        "signal": "16 December September 2026 ECEC, 10:00 EST /15:00 UTC /23:00 SGT; scheduled, not yet an outcome.",
+        "due_at": "2026-12-16T15:00:00Z",
+        "confirms": "Released wage/benefit definitions and periods can be matched to issuer labour intensity and pass-through.",
+        "contradicts": "The compensation-level release is treated as ECI, December payroll growth or immediate evidence of a policy response.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": false,
+      "reviewed_at": "2026-12-15T22:04:10Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-12-15",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE regular cash anchor; individual-security halts not exhaustively checked.",
+          "status": "verified-session",
+          "source_ids": [
+            "nyse"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "DEDL inference: reported breadth supports a broadly weak cash session, without establishing a cause.",
+        "indicators": "Reuters decliners/advancers: NYSE 3.2:1; Nasdaq 1.83:1. Volume, volatility, positioning, direct political-post evidence and matched rates, FX and commodities are unavailable. Closing losses do not establish PPI causation.",
+        "source_ids": [
+          "reuters-close"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Comparable semiconductor/software revenue, accepted systems, utilization and cash receipts are unavailable; aggregate sector direction does not resolve subsector economics.",
+          "implication": "DEDL inference: funded infrastructure demand must pass through memory, foundry/packaging, servers, networks, power and cooling into usable output and collections. Delays, idle capacity and concentrated financing can interrupt conversion.",
+          "watchpoint": "16 December morning checkpoint: original delivery, commissioning and payment records; efficient investment and cash-backed utilization are counterevidence to stress.",
+          "source_ids": [
+            "canonical"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "Advertising volumes, subscriber economics, platform spending and service continuity lack a current comparable panel.",
+          "implication": "DEDL inference: monetization and reliable service must cover operating and capital costs. Customer retention and efficient capacity can offset expense pressure; unused capacity weakens conversion.",
+          "watchpoint": "16 December morning checkpoint: original subscriber, advertising, service-restoration and investment-efficiency evidence.",
+          "source_ids": [
+            "canonical"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Retail/travel volumes, vehicle demand, household-credit performance and collection comparisons are unavailable.",
+          "implication": "DEDL inference: financing burdens and service costs can constrain demand where income and pass-through are weak. Resilient volumes, favourable mix and fixed funding can preserve cash.",
+          "watchpoint": "16 December ECEC: match labour exposure to actual staffing and subsequent receipts, without treating national compensation levels as company growth.",
+          "source_ids": [
+            "bls-calendar"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "Current unit sales, pricing/mix, inventory cost layers and procurement contracts remain unverified.",
+          "implication": "DEDL inference: input relief helps only where contracts reset and discounting does not surrender it. Inventory timing, substitution and stable customer demand may offset pressures.",
+          "watchpoint": "16 December morning checkpoint: realized purchase costs, unit volumes and cash collections rather than headline price-index extrapolation.",
+          "source_ids": [
+            "ppi"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "The packet lacks matched commodity marks, physical flows, inventories and operator cash comparisons; an aggregate sector decline cannot fill them.",
+          "implication": "DEDL inference: physical supply, realized contract prices and demand determine producer and user effects differently. Alternative supply, inventory buffers and hedges can contain disruption costs.",
+          "watchpoint": "16 December morning checkpoint: dated operator flows, realized prices and inventory evidence; intact deliveries challenge shortage claims.",
+          "source_ids": [
+            "canonical"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Deposit mix, liability repricing, credit losses, capital and insurance exposures lack current issuer comparisons.",
+          "implication": "DEDL inference: asset yields and deposit costs can move in opposing directions, while defaults affect cash independently. Fixed funding, diversified income and sound borrowers can cushion pressure.",
+          "watchpoint": "16 December morning checkpoint: issuer funding maturities, deposit pricing and collections; no common bank outcome follows from an index.",
+          "source_ids": [
+            "canonical"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "Current reimbursement, utilization, regulatory decisions and provider-cost comparisons are unverified; no new issuer guidance is adopted.",
+          "implication": "DEDL inference: treatment volumes create earnings only with reimbursement, manageable care costs and collection. Payer mix, productivity and stable effective rules can limit cost pressure.",
+          "watchpoint": "16 December morning checkpoint: original effective rules and provider receipts; an unconfirmed forecast cannot fill the guidance gap.",
+          "source_ids": [
+            "canonical"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Funded orders, backlog composition, accepted deliveries, logistics and working capital lack a comparable current review.",
+          "implication": "DEDL inference: awards become cash through financing, execution, acceptance and payment milestones. Options, customer delays and inventory funding may absorb apparent order growth.",
+          "watchpoint": "16 December morning checkpoint: funded scope, delivery acceptance and actual collections; cancellations or delayed milestones challenge conversion.",
+          "source_ids": [
+            "canonical"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "Production, inventories, physical purchasing, realized spreads and cash conversion remain unavailable.",
+          "implication": "DEDL inference: infrastructure plans matter through actual purchases and profitable conversion. Substitution, recycled supply and inventory accumulation can weaken the link from planned demand to cash.",
+          "watchpoint": "16 December morning checkpoint: producer volumes, contract resets and inventory movements matched to reporting periods.",
+          "source_ids": [
+            "canonical"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "Property-level occupancy, tenant receipts, debt maturities, hedges and distributions remain unverified.",
+          "implication": "DEDL inference: refinancing changes affect cash according to maturity and rate structure; tenant payment matters separately. Fixed debt, funded refinancing and durable leases can cushion pressure.",
+          "watchpoint": "16 December morning checkpoint: original trust debt ladders, hedges and rent collections; sector direction is not a distribution forecast.",
+          "source_ids": [
+            "canonical"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "Funded connections, usable capacity, commissioning, tariffs and recovery of capital lack a comparable current review.",
+          "implication": "DEDL inference: demand plans require energized infrastructure and economic recovery of costs. Regulated recovery and customer funding may help; delayed connections or stranded projects can prevent benefits.",
+          "watchpoint": "16 December morning checkpoint: operator commissioning and regulator-approved recovery, with idle capacity or unfunded obligations as counterevidence.",
+          "source_ids": [
+            "canonical"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "DEDL inference: US customer demand and cost changes can reach Asian component manufacturers through actual procurement and delivery obligations.",
+          "trigger": "Named funded orders, accepted shipments and collections establish exposure, with contract currencies and reporting periods matched.",
+          "invalidation": "Inventory buffers, customer substitution, project delays or local demand offset the linkage; US cash losses do not establish Asian price direction.",
+          "source_ids": [
+            "ppi",
+            "canonical"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "DEDL inference: European equipment makers and service providers may face different combinations of US order demand, labour expense and currency translation.",
+          "trigger": "Named contracts and realized margins show transmission after delivery schedules, invoice currencies and hedges are reconciled.",
+          "invalidation": "Domestic revenue, fixed-price procurement, currency hedges or weak direct exposure contain the effect; no synchronized European close is supplied.",
+          "source_ids": [
+            "ppi",
+            "canonical"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "DEDL inference: Singapore lenders, service firms and property trusts depend on their own funding and customer exposures to US-linked demand.",
+          "trigger": "Issuer records identify borrower repricing, cross-border contracts, tenant receipts and trust maturities that create a direct cash pathway.",
+          "invalidation": "Fixed funding, limited linkage, funded refinancing or stable tenant collections contain pressure; US breadth cannot establish SGX direction or trust distributions.",
+          "source_ids": [
+            "ppi",
+            "canonical"
+          ]
+        }
+      ]
+    }
   }
 ]
