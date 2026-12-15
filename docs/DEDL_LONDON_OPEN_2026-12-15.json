@@ -1,0 +1,103 @@
+{
+  "checkpoint": "2026-12-15 London pre-open",
+  "expected_main": "bdb4d53c454713624d9b7193e4f68eb6c7900276",
+  "base_tree": "9af5f23acaa3a59ae2402edfb2776779c7087a1b",
+  "local_immutable_base": "541aec2fd6e9ca52b7cc2867c734a7733b224da1",
+  "report_id": "2026-12-15-europe-open",
+  "session_key": "europe/2026-12-15/open",
+  "target_at": "2026-12-15T07:00:00Z",
+  "cash_open": "2026-12-15T08:00:00Z",
+  "precheck": {
+    "main_unchanged_since_morning": true,
+    "canonical": "Issue088 issues/2026/12/15/ indexed; accepted209 at08:22:36SGT reuse",
+    "London15_report_and_receipts": "absent at07:04–07:05UTC connector reconciliation",
+    "prior_maintenance": "49429379935 successful; no new message",
+    "legacy_selector": "quiet due original07:45 clock; owner/currentdispatcher07:00 override honored"
+  },
+  "audit": {
+    "lookback_days": 8,
+    "legacy_windows": 42,
+    "retained_old_gap_keys": [
+      "europe/2026-12-08/open",
+      "singapore/2026-12-08/close",
+      "asia/2026-12-08/close",
+      "us/2026-12-08/open",
+      "europe/2026-12-08/close",
+      "us/2026-12-08/close",
+      "asia/2026-12-09/open",
+      "singapore/2026-12-09/open",
+      "europe/2026-12-09/open",
+      "singapore/2026-12-09/close",
+      "asia/2026-12-09/close",
+      "us/2026-12-09/open",
+      "europe/2026-12-09/close",
+      "us/2026-12-09/close",
+      "asia/2026-12-10/open",
+      "singapore/2026-12-10/open",
+      "europe/2026-12-10/open",
+      "europe/2026-12-10/close",
+      "us/2026-12-10/close",
+      "asia/2026-12-11/open",
+      "singapore/2026-12-11/open",
+      "europe/2026-12-11/open",
+      "singapore/2026-12-11/close",
+      "asia/2026-12-11/close",
+      "us/2026-12-11/open",
+      "europe/2026-12-11/close",
+      "us/2026-12-11/close"
+    ],
+    "new_due_override": "europe/2026-12-15/open",
+    "limits": "No other intervening targets since morning; no historical observation or expired alerts invented"
+  },
+  "routing": {
+    "research": "gpt-6-luna",
+    "compile": "gpt-6.1-sol",
+    "gap": null,
+    "crosscheck": "ONS changing release view and exact reference periods/revisions/source timezone questions sent back to Luna; final answers must feed Sol"
+  },
+  "publication": {
+    "status": "research/draft pending validation",
+    "commit": null,
+    "pages": null,
+    "telegram": null
+  },
+  "next_action": "Complete reviewed London pre-open release before08:00UTC; reuse209/208/207/206; nextSGclose18:16SGT, evening/NSEclose19SGT. No heatmapoutsideUSwindow, no other morning/weekly research replay.",
+  "research": {
+    "review_completed_at": "2026-12-15T07:17:30Z",
+    "targeted_employment_awe_crosscheck_at": "2026-12-15T07:18:58Z",
+    "cutoff_at": "2026-12-15T07:19:30Z",
+    "changed_evidence": "ONS first review unpublished/November linked views superseded by later Released index and verified December employment/payroll/AWE/vacancy bulletins. A01 metadata still November; no workbook claim. Exact comparison periods and AWE preliminary quality caveat crosschecked; final answers supplied Sol. No current market response verified.",
+    "timezone_scope": "ONS7am/BoE17Dec12pm pages do not explicitly label timezone; UK-local inference distinguished from certified UTC instant. LSE08–16:30London normal cash anchor; independent GMT/EST seasonal offsets.",
+    "excluded": "AFRY framework materiality/value unverified omitted; no copied assets, raw feeds, historical numerical replay, current aggregate sentiment or causal price claims.",
+    "rights": "ONS public material OGLv3 except otherwise; no market-feed rights assumed.",
+    "parent_factual_review": "Release index and LSEhours/BoEcalendar independently opened; direct employment/overview/AWE readers returned InternalError once, not retried. Supplied Luna original-body reviews and targeted answers retained, no claim of independent second body confirmation."
+  },
+  "prepared_at": "2026-12-15T07:26:21Z",
+  "cutoff_at": "2026-12-15T07:19:30Z",
+  "validation": {
+    "status": "passed",
+    "tests": 53,
+    "failures": 0,
+    "daily_dry_run": "passed; Issue088/key unchanged, native push must skip",
+    "context": "passed",
+    "build": "88issues/298reports",
+    "links": "422pagespassed",
+    "editorial": "passed; explicit gaps retained",
+    "history": "passed;297priorarticles preserved, issues/promotions byteunchanged",
+    "diff": "passed",
+    "session_selector": [
+      "europe/2026-12-15/open"
+    ],
+    "source_budgets": "maximum193derivedwords/page percompiler"
+  },
+  "factual_privacy_review": {
+    "status": "passed",
+    "reviewed_at": "2026-12-15T07:26:21Z",
+    "scope": "Separate from tests. Supplied primary-body reviews and targeted date/period/quality answers reconciled against actual index/calendar review. Parent body-reader access limitation explicit; no independent duplicate confirmation claimed. No vintage mixing, mechanical earnings correction, market causation, financial advice, private material or tactical detail. Source-derived budgets maximum193words/page per compiler; no copied assets/rawfeeds."
+  },
+  "expected_live": {
+    "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-15-europe-open/",
+    "sha256": "eb3b44a1d0847ac3876972ef2ef6bc707a31e53aba7d3c5763c147385316e71f",
+    "marker": "c37a59185bdc8b8503998892be5d96f48be649074e3883a0408265ba34430e6f"
+  }
+}
