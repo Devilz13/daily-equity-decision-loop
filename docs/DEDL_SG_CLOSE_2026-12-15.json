@@ -1,0 +1,114 @@
+{
+  "checkpoint": "15December2026 Singaporepostclose",
+  "expected_main": "3a4ec0c99fb42c0db4fff62a837b2779af472b32",
+  "base_tree": "c86b03854dfc47ecfc68257b5a3a1437432211cb",
+  "local_immutable_base": "c6789599cf45cfa32410262f5faf675e460f0bfc",
+  "report_id": "2026-12-15-singapore-close",
+  "delivery_key": "singapore/2026-12-15/close",
+  "target_at": "2026-12-15T10:16:00Z",
+  "scheduled_trade_at_close_end": "2026-12-15T09:16:00Z",
+  "hard_expiry": "2026-12-15T11:16:00Z",
+  "precheck": {
+    "current_report_and_receipts": "absent at10:00UTC",
+    "canonical": "Issue088 unchanged indexed; reuse209",
+    "London": "210 accepted15:28:08SGT, annotatedtagb44dac659b0c84d113ebaa25c6fa8b97f7c13881 independentlyreread",
+    "latest_maintenance": "49488377406 bothjobscompleted/success",
+    "routing": "Luna6research/Sol6.1synthesis, questionsbacktoLuna beforefinalization",
+    "snapshot": "fresh184blobs verifiedagainstofficialrecursivecurrenttree, localtreeexact"
+  },
+  "audit": {
+    "lookback_days": 8,
+    "legacy_windows": 44,
+    "old_gap_keys": [
+      "europe/2026-12-08/open",
+      "singapore/2026-12-08/close",
+      "asia/2026-12-08/close",
+      "us/2026-12-08/open",
+      "europe/2026-12-08/close",
+      "us/2026-12-08/close",
+      "asia/2026-12-09/open",
+      "singapore/2026-12-09/open",
+      "europe/2026-12-09/open",
+      "singapore/2026-12-09/close",
+      "asia/2026-12-09/close",
+      "us/2026-12-09/open",
+      "europe/2026-12-09/close",
+      "us/2026-12-09/close",
+      "asia/2026-12-10/open",
+      "singapore/2026-12-10/open",
+      "europe/2026-12-10/open",
+      "europe/2026-12-10/close",
+      "us/2026-12-10/close",
+      "asia/2026-12-11/open",
+      "singapore/2026-12-11/open",
+      "europe/2026-12-11/open",
+      "singapore/2026-12-11/close",
+      "asia/2026-12-11/close",
+      "us/2026-12-11/open",
+      "europe/2026-12-11/close",
+      "us/2026-12-11/close"
+    ],
+    "current_due": [
+      "singapore/2026-12-15/close"
+    ],
+    "limits": "Originalselector09:30UTC notdeliverytarget10:16; normalclosinganchor17:16SGT percurrentdispatcher. No otherinterveningmissedwindows/newhistoricalobservations. Preserve27oldergaps/UNKNOWN."
+  },
+  "routing": {
+    "research": "gpt-6-luna",
+    "compile": "gpt-6.1-sol",
+    "gap": null,
+    "crosscheck": "SolquestionssentbacktoLuna;10:02:33/10:04:01sourcedanswers fedSolbeforefinalization"
+  },
+  "publication": {
+    "status": "research/draftpending",
+    "commit": null,
+    "telegram": null
+  },
+  "next_action": "PublishreviewedSGclose with18:16guard; noearlysend/retry. Separate19SGTAsia/NSEclose andeveningglobalwatchremain due; no othermorning/weekly/heatmapresearch replay.",
+  "source_precheck": {
+    "Luna_initial_research_completed_at": "2026-12-15T10:01:20Z",
+    "parent_SGX_MOM_review_completed_at": "2026-12-15T10:01:19Z",
+    "parent_MAS_reader": "direct official PDF reader InternalError once; not retried; no claim of independent duplicate body confirmation",
+    "market_panel": "No final quote/panel admitted; explicit intraday/preclose/previousdate observations excluded",
+    "crosscheck": "MAS forecast period/previoussurvey/responsecount and CPIcalendar/sourceclock questions sent Luna; answers required beforeSol finalization",
+    "scope": "SGcloseonly; no replay14DecMASinsurance/SingPost oroldBOJ/Hormuz; no REDL/cards/owner/weekly/heatmapoutsideUS"
+  },
+  "research": {
+    "initial_review_completed_at": "2026-12-15T10:01:20Z",
+    "first_crosscheck_completed_at": "2026-12-15T10:02:33Z",
+    "final_crosscheck_completed_at": "2026-12-15T10:04:01Z",
+    "scope": "DecemberMASSPFtables1–2explicitSeptcomparisons;annualmedians/periods/20of25respondents andsurveyissue dateconfirmed. NotMASownprojections/actualGDP/pricecause. Dec15datednewlyreviewedcontext notcertifiedpostcloseannouncement. Closingquotespreclose/oldexcluded.",
+    "calendar": "SGXRule/MOMordinaryscheduled15Decnormal17:16end verified; dynamicSGXscheduleJSwarning,indexedhalfdayonly noPDFopened, allhaltsnotcertified. MAScalendarupdated13Oct2026;23DecNovConsumerPriceDevelopments,hourTZunknown,coretimingnotseparatelyverified.",
+    "lineage": "DecSPFprimarysourceincludespriorSeptcomparisons; noSeptpublicationdayinvented/separateoldPDFunnecessary. NoindependentparentPDFbodyconfirmationclaimed.",
+    "rights": "Publicoriginalsbriefparaphrase; noassumptionpublicvisibilitylicensesrawfeeds/assets orallmarketdata.",
+    "gaps": "FinalSTI/breadth/turnover/11sectorpanel andfiveindependentcoverageboundariesincomplete; nofullissuer-negativeclaim.",
+    "source_question_resolution": "All Sol questions including exact MOM URL answered from Luna sourcechecks beforefinalization; remaining request is synthesis quality/refinement, not missing factual inputs."
+  },
+  "cutoff_at": "2026-12-15T10:05:00Z",
+  "prepared_at": "2026-12-15T10:07:24Z",
+  "factual_privacy_review": {
+    "status": "passed",
+    "reviewed_at": "2026-12-15T10:07:24Z",
+    "scope": "Separate from tests: sourceclocks/forecastvintages/units/20of25responsebasis/calendarvsactualclose/unknownreleasehour andparentPDFbodyaccessgap reviewed. AllLunaanswersfedSol; no invented quote/causation/priceperformance/sourcepermission/stockpass. Original conditional analysis expanded for explicit channels and opposing explanations; no additional sourcefacts. No ownerpositions/privateinputs/methods/trades/tactical/rawfeeds/assets."
+  },
+  "validation": {
+    "status": "passed",
+    "tests": 53,
+    "failures": 0,
+    "daily_dry_run": "passed;Issue088keyunchanged",
+    "context": "passed",
+    "build": "88issues/299reports",
+    "links": "423pagespassed",
+    "editorial": "passed;explicitgapsretained",
+    "history": "passed;298priorarticlesretained",
+    "diff": "passed",
+    "selector": [
+      "singapore/2026-12-15/close"
+    ],
+    "source_factual_budget": "MAS95words factualparaphrase percompiler;originalconditionalanalysis separately labelled"
+  },
+  "expected_live": {
+    "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-15-singapore-close/",
+    "sha256": "1297f7b74885ac17bd0b12230d61d5724d4a46e9f72bd0f5d2ac5d145aaf48f1"
+  }
+}

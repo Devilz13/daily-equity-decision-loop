@@ -105013,5 +105013,324 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-15-singapore-close",
+    "title": "Singapore post-close: forecast context; final cash evidence incomplete",
+    "summary": "MAS survey medians put GDP growth higher, inflation lower and finance/insurance growth lower. These are forecasts, not outcomes; final cash quotes and the eleven-sector panel remain unavailable.",
+    "channel": "markets",
+    "regions": [
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-15T10:07:24Z",
+    "updated_at": "2026-12-15T10:07:24Z",
+    "cutoff_at": "2026-12-15T10:05:00Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "mas-spf",
+        "title": "December SPF Tables 1–2; publication hour unknown. Supplied body-review completion 10:04:01Z, not retrieval second. Independent reader failed around 10:02Z; duplicate confirmation unavailable.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/-/media/mas-media-library/monetary-policy/mas-survey-of-professional-forecasters/2026/survey-writeup-dec-2026-web.pdf",
+        "type": "primary",
+        "published_at": "2026-12-15",
+        "accessed_at": "2026-12-15T10:04:01Z"
+      },
+      {
+        "id": "sgx-rule",
+        "title": "Regulatory Notice 8.2.1; undated: publication date is review-date placeholder. Supplied review completion 10:01:20Z, not retrieval second; independent original-page review 10:01:19Z.",
+        "publisher": "SGX Rulebook",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+        "type": "primary",
+        "published_at": "2026-12-15",
+        "accessed_at": "2026-12-15T10:01:20Z"
+      },
+      {
+        "id": "mas-calendar",
+        "title": "Advance release calendar; date denotes displayed 13 October update, not first publication. Supplied original-page review completed 10:04:01Z, not individual retrieval second.",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/monetary-policy/advance-release-calendar",
+        "type": "primary",
+        "published_at": "2026-10-13",
+        "accessed_at": "2026-12-15T10:04:01Z"
+      },
+      {
+        "id": "mom-holidays",
+        "title": "Public holidays for 2026; published 16 June 2025. Supplied initial review completion 10:01:20Z, not retrieval second; independent original-body review 10:01:19Z; metadata reconfirmed 10:04:01Z.",
+        "publisher": "Ministry of Manpower",
+        "url": "https://www.mom.gov.sg/newsroom/press-releases/2025/0616-public-holidays-for-2026",
+        "type": "primary",
+        "published_at": "2025-06-16",
+        "accessed_at": "2026-12-15T10:01:20Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Annual median forecasts, December versus September: 2026 GDP growth 6.0%/5.0%; finance/insurance 4.9%/5.4%; headline CPI 1.9%/2.1%; MAS core inflation 1.7%/1.9%. December survey’s 2027 GDP-growth median: 3.8%. Sent 24 November; 20/25 responses; closing date unknown. Respondent forecasts, not MAS projections. Newly reviewed same-day context; post-close or post-morning-cutoff release unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "mas-spf"
+        ]
+      },
+      {
+        "text": "Normal cash ends 17:00, closing routine ends 17:06 and Trade at Close ends 17:16 SGT. Scheduled-session scope only: MOM’s holiday original does not list 15 December as a public holiday. Dynamic SGX pages showed JavaScript warnings; half-day references were indexed only. Halts and exceptions are not comprehensively verified.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-rule",
+          "mom-holidays"
+        ]
+      },
+      {
+        "text": "DATA INCOMPLETE: final STI, breadth, turnover and eleven-sector returns unavailable. Indexed intraday SGX/SGinvestors observations and the prior-day homepage snapshot are excluded; market as-of remains unknown. No comprehensive absence-of-issuer-news finding.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-rule"
+        ]
+      },
+      {
+        "text": "Calendar schedules November 2026 Consumer Price Developments for 23 December. Hour/timezone unknown; core timing not separately verified. A schedule is not a result.",
+        "kind": "fact",
+        "source_ids": [
+          "mas-calendar"
+        ]
+      },
+      {
+        "text": "Five independent research boundaries remain DATA INCOMPLETE: US; Singapore; global excluding US/Singapore; direct listed REITs/property trusts; funds/ETFs. No ownership or security-screen pass. Public accessibility does not establish redistribution rights; no raw feed or licensed asset adopted.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-rule"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: stronger aggregate growth expectations could improve demand assumptions, but do not establish new orders or a stock-price cause.",
+        "transmission": "For an exposed issuer, verify which customers generate orders, whether deliveries carry adequate margins and whether receivables become collected cash.",
+        "confidence": "inference",
+        "alternatives": "Growth can be concentrated outside a particular issuer’s customers. Imported inputs, discounting, labour costs and weak collections can prevent aggregate activity from broadening into profits.",
+        "source_ids": [
+          "mas-spf"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: lower inflation expectations could inform cost and affordability assessments; a forecast does not demonstrate lower realized procurement or funding costs.",
+        "transmission": "Compare actual purchase prices, wage costs, customer volumes and debt repricing periods before judging a margin or financing effect.",
+        "confidence": "inference",
+        "alternatives": "Weak demand can absorb cost relief through discounting. Sticky contracts, hedges and debt maturities can delay or offset benefits; lower consumer inflation does not mechanically lower borrowing costs.",
+        "source_ids": [
+          "mas-spf"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Growth without broad profits",
+        "outcome": "Inference: aggregate strength coexists with weak issuer cash.",
+        "trigger": "Orders concentrate; margins lag.",
+        "invalidation": "Broad profitable cash conversion.",
+        "horizon": "Subsequent issuer reporting.",
+        "source_ids": [
+          "mas-spf"
+        ]
+      },
+      {
+        "name": "Cost relief versus demand",
+        "outcome": "Inference: margins improve only if demand holds.",
+        "trigger": "Costs fall; volumes hold.",
+        "invalidation": "Discounting or weak volumes absorbs relief.",
+        "horizon": "Subsequent comparable operating periods.",
+        "source_ids": [
+          "mas-spf"
+        ]
+      },
+      {
+        "name": "Evidence unresolved",
+        "outcome": "Keep closing sentiment and sector direction unclassified; do not treat forecasts as realized activity.",
+        "trigger": "Comparable final cash observations and issuer outcomes remain unavailable.",
+        "invalidation": "Timestamped final observations and original issuer disclosures resolve the relevant gaps.",
+        "horizon": "Next editorial verification checkpoint and subsequent disclosures.",
+        "source_ids": [
+          "sgx-rule"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "15 December 19:00 SGT editorial verification checkpoint, not a CPI release instant: check final cash evidence and calendar timing.",
+        "due_at": "2026-12-15T11:00:00Z",
+        "confirms": "Dated final observations and explicit official release timing resolve specific gaps.",
+        "contradicts": "Snapshots or inferred release hours leave gaps unresolved.",
+        "source_ids": [
+          "sgx-rule",
+          "mas-calendar"
+        ]
+      },
+      {
+        "signal": "23 December 2026, 19:00 SGT editorial verification checkpoint for November Consumer Price Developments; not a certified release instant. Official hour/timezone unknown; core timing not separately verified.",
+        "due_at": "2026-12-23T11:00:00Z",
+        "confirms": "Original dated results establish the relevant inflation outcome; separately verified timing resolves the calendar gap.",
+        "contradicts": "A calendar entry alone, assumed release hour or forecast cannot establish the result.",
+        "source_ids": [
+          "mas-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-15T10:07:24Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-12-15",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX normal scheduled cash; MOM holiday original verified; halts/exceptions unverified",
+          "status": "verified-session",
+          "source_ids": [
+            "sgx-rule",
+            "mom-holidays"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "DATA INCOMPLETE: closing sentiment unclassified.",
+        "indicators": "Observed final-price, breadth, turnover and sector proxies unavailable. Survey narrative is expectations context, not observed flows or sentiment.",
+        "source_ids": [
+          "sgx-rule"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: comparable orders and deliveries and final sector returns unverified.",
+          "implication": "Conditional: Hardware demand requires booked sales and cash.",
+          "watchpoint": "Check delivery conversion and customer concentration.",
+          "source_ids": []
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: comparable subscribers and advertising and final sector returns unverified.",
+          "implication": "Conditional: Pricing power requires subscriber retention and collected revenue.",
+          "watchpoint": "Check churn, pricing and advertising receipts.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: comparable retail and travel demand and final sector returns unverified.",
+          "implication": "Conditional: Household expectations need not translate into discretionary spending.",
+          "watchpoint": "Check volumes, discounts and financing costs.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: comparable volumes and procurement and final sector returns unverified.",
+          "implication": "Conditional: Stable demand can coexist with input-cost pressure.",
+          "watchpoint": "Check price/mix, procurement and cash conversion.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: comparable physical flows and realized margins and final sector returns unverified.",
+          "implication": "Conditional: Supply narratives cannot establish producer receipts.",
+          "watchpoint": "Check contracts, inventories and realized margins.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: comparable credit and insurer earnings and final sector returns unverified.",
+          "implication": "Conditional: Survey expectations cannot establish realized bank or insurer profits.",
+          "watchpoint": "Check credit costs, deposit pricing and underwriting.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: comparable utilization and reimbursement and final sector returns unverified.",
+          "implication": "Conditional: Aggregate growth does not establish treatment demand.",
+          "watchpoint": "Check utilization, reimbursement and operating cash.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: comparable orders and execution and final sector returns unverified.",
+          "implication": "Conditional: Backlogs need not convert into profitable deliveries.",
+          "watchpoint": "Check cancellations, project costs and collections.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: comparable quantities and realized prices and final sector returns unverified.",
+          "implication": "Conditional: Commodity expectations may diverge from local margins.",
+          "watchpoint": "Check inventories, realized prices and energy inputs.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: comparable leases and refinancing and final sector returns unverified.",
+          "implication": "Conditional: Rate expectations need not improve distribution coverage.",
+          "watchpoint": "Check occupancy, maturities, hedges and distributions.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: comparable load and tariff recovery and final sector returns unverified.",
+          "implication": "Conditional: Demand narratives do not establish commissioned capacity.",
+          "watchpoint": "Check connections, funded capex and tariff recovery.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "DEDL inference: changes in Singapore customer demand could reach identified regional suppliers and logistics providers; no regional cash direction is established.",
+          "trigger": "Named customer exposure, incremental orders, delivery margins and collections corroborate transmission.",
+          "invalidation": "Local demand, supplier substitution, limited Singapore exposure or weak cash conversion breaks the channel.",
+          "source_ids": [
+            "mas-spf"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "DEDL inference: European issuers with Singapore customers or financing exposure could face a demand or funding channel; current European price response is unverified.",
+          "trigger": "Original issuer geographic exposure and actual order or financing changes establish a material link.",
+          "invalidation": "Currency hedges, fixed contracts, small exposure or independent European conditions dominate.",
+          "source_ids": [
+            "mas-spf"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "DEDL inference: Singapore demand and financing could affect exposed US multinationals; no US futures, cash-market or positioning conclusion follows.",
+          "trigger": "Public issuer geographic disclosures and realized orders or funding costs corroborate a material Singapore channel.",
+          "invalidation": "Different customer mix, limited Singapore revenue, hedging or independent US developments outweigh the proposed link.",
+          "source_ids": [
+            "mas-spf"
+          ]
+        }
+      ]
+    }
   }
 ]
