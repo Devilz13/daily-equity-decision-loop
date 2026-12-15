@@ -56,12 +56,31 @@
     "crosscheck": "ONS changing release view and exact reference periods/revisions/source timezone questions sent back to Luna; final answers must feed Sol"
   },
   "publication": {
-    "status": "research/draft pending validation",
-    "commit": null,
-    "pages": null,
-    "telegram": null
+    "status": "accepted exact checked commit; Pages/live marker and durable native receipt verified",
+    "commit": "85bfb800928e00661d9841643c230708a5100daa",
+    "tree": "376a3859b7747653329f3b3a71e6205c7defceaf",
+    "expected_parent": "bdb4d53c454713624d9b7193e4f68eb6c7900276",
+    "main_update_observed_at": "2026-12-15T07:27:34Z",
+    "workflow_run": 49488159767,
+    "telegram_key": "europe/2026-12-15/open",
+    "message_id": 210,
+    "deploy_job": 152347919789,
+    "session_job": 152348101725,
+    "pages": "native deploy successful; original daily skip07:27:56.8092067UTC",
+    "live": {
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-15-europe-open/",
+      "status": 200,
+      "sha256": "eb3b44a1d0847ac3876972ef2ef6bc707a31e53aba7d3c5763c147385316e71f",
+      "marker_matches": true,
+      "checked_at": "2026-12-15T07:28:06.879190+00:00"
+    },
+    "telegram_accepted_at": "2026-12-15T07:28:08.4794741Z",
+    "durable_receipt_at": "2026-12-15T07:28:09.6298899Z",
+    "accepted_tag": "b44dac659b0c84d113ebaa25c6fa8b97f7c13881",
+    "daily_result": "Issue and delivery revision unchanged; no Telegram message sent.",
+    "subscriber_receipt": "not inferred; native API acceptance only"
   },
-  "next_action": "Complete reviewed London pre-open release before08:00UTC; reuse209/208/207/206; nextSGclose18:16SGT, evening/NSEclose19SGT. No heatmapoutsideUSwindow, no other morning/weekly research replay.",
+  "next_action": "Reuse210/209/208/207/206 and previous accepted receipts. Records-only outcome update selects no message; nextSGclose18:16SGT/evening+NSEclose19SGT. Existing27older gaps/UNKNOWN unchanged; no extra heatmap outside USwindow.",
   "research": {
     "review_completed_at": "2026-12-15T07:17:30Z",
     "targeted_employment_awe_crosscheck_at": "2026-12-15T07:18:58Z",
