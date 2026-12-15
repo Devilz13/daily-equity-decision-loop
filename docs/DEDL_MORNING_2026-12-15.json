@@ -142,9 +142,29 @@
     "factual_privacy_review": "separateorchestratorreviewpassed"
   },
   "publication": {
-    "status": "draft;notreleased",
-    "commit": null,
-    "message_id": null
+    "status": "accepted commit; Pages and exact live artifacts verified; native daily Telegram accepted",
+    "commit": "c65d0b6860a1cf1c439cd262ef602b04d4e92b14",
+    "tree": "e512aefddc45e3d10ab34a75b978bd102ee0b89b",
+    "expected_parent": "ca0e5d509032de32686c2898f3d2c36342c5af6a",
+    "main_update": "accepted nonforced expected-head connector update observed2026-12-15T00:22:08Z",
+    "daily_key": "88:2026-12-15:2026-12-15-v1",
+    "message_id": 209,
+    "workflow_run": 49428387983,
+    "deploy_job": 152146744333,
+    "session_job": 152146992791,
+    "pages_completed_at": "2026-12-15T00:22:35Z",
+    "telegram_accepted_at": "2026-12-15T00:22:36.2721125Z",
+    "session_result": "No eligible new market session reports; no Telegram message sent.",
+    "session_result_at": "2026-12-15T00:22:46.8994143Z",
+    "live_checked_at": "2026-12-15T00:23:26Z",
+    "live_sha256": {
+      "canonical": "33f8c0667816239ffee1596fe37059f4f2b96ff34389800be0c860994369d136",
+      "cyber": "2b140d92c49fdc9e4c130bcf8c9b6d12a900f68aa1c6c77e63a160799312a42f",
+      "singapore_open": "35d55ac79618c9a83006af473de6983e0abc58437b6c7264336c260f3cfb0bd1"
+    },
+    "singapore_live_marker": "bb24ad8218ab433f4ad61525ffc63d092853dbe8b569b5402483c74320ca5a68",
+    "owner_note_status": "Prepared privately; initial save returned internal error; read-only reconciliation found the saved artifact and verified its exact content. No write retry.",
+    "next_action": "Reuse acceptance 209; records-only outcome update must not trigger delivery. Next due London pre-open 15:00 SGT, SGX close 18:16 SGT, evening global watch and NSE close 19:00 SGT, subject to calendars and freshness guards."
   },
   "next_action": "Finish reviewedcurrentfullcanonicalfirst;validate/exactexpectedheadatomicconnectorrelease,Pages/exactdailyrevision andnativeacceptance. SGwebsessionnormaldigestonly andnoexpiredprealert; nextLondon15SGT/SG18:16/evening19. Keepsolemasterenabled/scheduleunchanged.",
   "cutoff_at": "2026-12-15T00:12:30Z",
