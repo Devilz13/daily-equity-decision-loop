@@ -105332,5 +105332,1305 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-15-asia-close",
+    "title": "Asia close: uneven Chinese activity, with market confirmation still missing",
+    "summary": "November Chinese activity offers a mixed operating picture across different measurement bases. The NSE regular-cash anchor is verified, but final regional prices, breadth and all eleven sector-return panels remain unverified; five independent research boundaries remain DATA INCOMPLETE.",
+    "channel": "markets",
+    "regions": [
+      "asia"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-15T11:18:01Z",
+    "updated_at": "2026-12-15T11:18:01Z",
+    "cutoff_at": "2026-12-15T11:12:00Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nbs",
+        "publisher": "National Bureau of Statistics of China",
+        "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html",
+        "published_at": "2026-12-15",
+        "accessed_at": "2026-12-15T11:08:02Z",
+        "type": "primary",
+        "title": "Chinese activity release; English is the same chain. Publication-hour timezone unstated. Supplied body crosscheck recorded; independent direct access failed."
+      },
+      {
+        "id": "nse-hours",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://www.nseindia.com/static/market-data/market-timings",
+        "published_at": "2026-12-15",
+        "accessed_at": "2026-12-15T11:08:02Z",
+        "type": "primary",
+        "title": "Regular cash-session timing; undated; date field is review-date placeholder, publication date unknown. Official ordinary redirect verified. Recorded access is the supplied timing-body crosscheck."
+      },
+      {
+        "id": "nse-calendar",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "published_at": "2025-12-12",
+        "accessed_at": "2026-12-15T11:08:02Z",
+        "type": "primary",
+        "title": "Official holiday circular supports the scheduled NSE day only; other regional venues and halts are not certified."
+      },
+      {
+        "id": "bls",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-15T11:08:43Z",
+        "type": "primary",
+        "title": "December release calendar; modified 7 December, Eastern times explicit. Scheduled releases, not outcomes."
+      },
+      {
+        "id": "bi",
+        "publisher": "Bank Indonesia",
+        "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2730825.aspx",
+        "published_at": "2025-12-22",
+        "accessed_at": "2026-12-15T11:08:43Z",
+        "type": "primary",
+        "title": "Meeting calendar: 15–16 December; decision hour unknown."
+      },
+      {
+        "id": "boj",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/m_ref/mref250731a.pdf",
+        "published_at": "2025-07-31",
+        "accessed_at": "2026-12-15T11:08:43Z",
+        "type": "primary",
+        "title": "Meeting calendar: 17–18 December; decision hour unknown. No prior survey result adopted."
+      },
+      {
+        "id": "boe",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+        "published_at": "2026-12-15",
+        "accessed_at": "2026-12-15T11:08:43Z",
+        "type": "primary",
+        "title": "December decision schedule; undated; date field is review-date placeholder, publication date unknown. Page-time noon has no timezone; UK-local interpretation remains inference."
+      },
+      {
+        "id": "dedl-issue088",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/15/",
+        "published_at": "2026-12-15",
+        "accessed_at": "2026-12-15T11:15:34Z",
+        "type": "primary",
+        "title": "Issue 088 prepared 00:20:20 UTC; existing coverage record reviewed now. Underlying source clocks retained; no fresh evening external checks implied."
+      }
+    ],
+    "claims": [
+      {
+        "text": "US — DATA INCOMPLETE: issuer fundamentals, valuation, technical histories and comparable sector observations remain unverified in the screened inputs. This independent coverage boundary is not a completed screen.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-issue088"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: final prices, breadth, turnover and issuer comparisons remain unverified in the screened inputs. This independent coverage boundary is not a completed screen.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-issue088"
+        ]
+      },
+      {
+        "text": "Global ex-US/ex-Singapore — DATA INCOMPLETE: comparable regional returns, currencies and issuer cash remain unverified in the screened inputs. This independent coverage boundary is not a completed screen.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-issue088"
+        ]
+      },
+      {
+        "text": "Direct listed REITs/property trusts — DATA INCOMPLETE: leases, occupancy, debt, hedges and distribution coverage remain unverified in the screened inputs. This independent coverage boundary is not a completed screen.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-issue088"
+        ]
+      },
+      {
+        "text": "Funds/ETFs — DATA INCOMPLETE: holdings, NAV, spreads, flows, tracking, fees and liquidity remain unverified in the screened inputs. This independent coverage boundary is not a completed screen.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-issue088"
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Access and reuse audit: source bodies or metadata were publicly accessible without account or bypass; no specific reuse or AI licence was verified. Reuters and Nakilat copyright notices were observed. Brief factual paraphrases only; no full text, raw feeds or assets reproduced. Market data remain excluded because synchronized timestamps and reuse basis are unverified. The Chinese and English NBS releases form one chain; Chinese controls interpretation. Direct independent NBS body access failed; supplied body reviews support the evidence. Conditional causal interpretation is original DEDL inference, not provider analysis.",
+        "source_ids": [
+          "dedl-issue088"
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "NBS reports November above-designated-size industrial value added +4.6% year on year (real), total retail sales of consumer goods +0.5% (nominal), and high-tech manufacturing value added +18.3% (real comparable prices). January–November fixed-asset investment excluding rural households fell 8.9% year on year and property-development investment fell 22.1%, cumulatively. Different universes and price bases prevent a comparable growth-gap calculation: retail is not all household services or GDP; investment is not November-only, property prices or additive independent aggregates. High-tech growth counters uniform weakness; none measures listed-sector returns.",
+        "source_ids": [
+          "nbs"
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Official holiday and timing bodies support the 15 December regular NSE equity-cash close at 15:30 IST /18:00 SGT. This anchors the Asia closing read, whose basket spans different local clocks; it does not certify every regional closing print, halt or venue. Singapore remains a separate desk. No verified synchronized final prices, breadth, volume or eleven editorial-sector returns are available; conflicting secondary Nifty observations are excluded.",
+        "source_ids": [
+          "nse-hours",
+          "nse-calendar"
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Desk coverage record, not an independent comprehensive rescan: Tuesday military has no routine quota; bounded maritime review establishes no independent cause, flow impact or escalation. No standalone Conflict post is justified; retained weekly count is 0/5. Parliament retains the morning 00:07:54 UTC proceeding-access/search barrier, not a new decision or fresh retry. Cybersecurity’s existing daily operator-disclosure report remains the day’s structured record (cutoff 00:12:30 UTC, publication 00:20:20 UTC); no additional material original was verified in the evening packet and no global all-clear follows. Issue 088, SG211 and London210 are unchanged; no repeat delivery. Promotions are not due until 16 December 00:08:24 UTC. No private owner work or prior incomplete award work is replayed. No heatmap is supplied outside the US window.",
+        "source_ids": [
+          "dedl-issue088"
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Market image gap: no verified current sector panel or guarded attachment route is established. Text coverage is retained; no copied image or heatmap is supplied.",
+        "source_ids": [
+          "dedl-issue088"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Original DEDL conditional inference — Information Technology; not provider analysis or demonstrated price causation.",
+        "transmission": "funded orders → deliveries → acceptance → collections",
+        "confidence": "inference",
+        "alternatives": "customer financing, inventory and overbuild",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Communication Services; not provider analysis or demonstrated price causation.",
+        "transmission": "advertising/subscriber demand → monetization → operating cash",
+        "confidence": "inference",
+        "alternatives": "weak engagement, capex and service costs",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Consumer Discretionary; not provider analysis or demonstrated price causation.",
+        "transmission": "household income/credit → purchases → margins → cash",
+        "confidence": "inference",
+        "alternatives": "discounting, weak volumes and financing costs",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Consumer Staples; not provider analysis or demonstrated price causation.",
+        "transmission": "procurement → price/mix and volumes → collections",
+        "confidence": "inference",
+        "alternatives": "elastic demand, hedges and adverse mix",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Energy; not provider analysis or demonstrated price causation.",
+        "transmission": "physical deliveries → realized prices → refining/production margins",
+        "confidence": "inference",
+        "alternatives": "inventories, substitution and unaffected flows",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Financials; not provider analysis or demonstrated price causation.",
+        "transmission": "funding/deposits → lending margins → credit losses → capital",
+        "confidence": "inference",
+        "alternatives": "deposit competition, fixed debt and credit deterioration",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Health Care; not provider analysis or demonstrated price causation.",
+        "transmission": "regulatory/reimbursement outcomes → utilization → receipts",
+        "confidence": "inference",
+        "alternatives": "approval delays, reimbursement limits and treatment costs",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Industrials; not provider analysis or demonstrated price causation.",
+        "transmission": "funded backlog → production → delivery → working-capital recovery",
+        "confidence": "inference",
+        "alternatives": "cancellations, capacity limits and delayed acceptance",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Materials; not provider analysis or demonstrated price causation.",
+        "transmission": "customer orders → output/inventories → realized spreads → cash",
+        "confidence": "inference",
+        "alternatives": "substitution, stockpiles and weak end demand",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Real Estate; not provider analysis or demonstrated price causation.",
+        "transmission": "leases/occupancy → rent collection → refinancing → distributions",
+        "confidence": "inference",
+        "alternatives": "hedges, fixed debt, vacancies and capital expenditure",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Utilities; not provider analysis or demonstrated price causation.",
+        "transmission": "funded grid connections → energized load → tariff recovery → returns",
+        "confidence": "inference",
+        "alternatives": "connection delays, funding limits and unrecovered costs",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Information Technology conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "funded orders → deliveries → acceptance → collections",
+        "invalidation": "customer financing, inventory and overbuild",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Communication Services conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "advertising/subscriber demand → monetization → operating cash",
+        "invalidation": "weak engagement, capex and service costs",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Consumer Discretionary conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "household income/credit → purchases → margins → cash",
+        "invalidation": "discounting, weak volumes and financing costs",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Consumer Staples conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "procurement → price/mix and volumes → collections",
+        "invalidation": "elastic demand, hedges and adverse mix",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Energy conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "physical deliveries → realized prices → refining/production margins",
+        "invalidation": "inventories, substitution and unaffected flows",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Financials conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "funding/deposits → lending margins → credit losses → capital",
+        "invalidation": "deposit competition, fixed debt and credit deterioration",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Health Care conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "regulatory/reimbursement outcomes → utilization → receipts",
+        "invalidation": "approval delays, reimbursement limits and treatment costs",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Industrials conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "funded backlog → production → delivery → working-capital recovery",
+        "invalidation": "cancellations, capacity limits and delayed acceptance",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Materials conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "customer orders → output/inventories → realized spreads → cash",
+        "invalidation": "substitution, stockpiles and weak end demand",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Real Estate conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "leases/occupancy → rent collection → refinancing → distributions",
+        "invalidation": "hedges, fixed debt, vacancies and capital expenditure",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Utilities conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "funded grid connections → energized load → tariff recovery → returns",
+        "invalidation": "connection delays, funding limits and unrecovered costs",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "15 December US producer prices, scheduled 08:30 Eastern /21:30 SGT; inspect components, reference periods and revisions rather than treating aggregate prices as issuer margins.",
+        "due_at": "2026-12-15T13:30:00Z",
+        "confirms": "Original release, components and documented issuer exposure support reassessment.",
+        "contradicts": "Calendar substituted for outcome, mixed components, hedges or absent exposure invalidate the channel.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "16 December 19:00 SGT existing review of Bank Indonesia’s 15–16 December meeting; decision hour unknown. Review time is not a release clock.",
+        "due_at": "2026-12-16T11:00:00Z",
+        "confirms": "Original release, components and documented issuer exposure support reassessment.",
+        "contradicts": "Calendar substituted for outcome, mixed components, hedges or absent exposure invalidate the channel.",
+        "source_ids": [
+          "bi"
+        ]
+      },
+      {
+        "signal": "16 December Employer Costs for Employee Compensation, September 2026, scheduled 10:00 Eastern /23:00 SGT; ECEC, not ECI. Assess employer-cost composition and historical reference period.",
+        "due_at": "2026-12-16T15:00:00Z",
+        "confirms": "Original release, components and documented issuer exposure support reassessment.",
+        "contradicts": "Calendar substituted for outcome, mixed components, hedges or absent exposure invalidate the channel.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "17 December 19:00 SGT existing timing review for BoE page-time 12pm; timezone unstated and UK-local interpretation unconfirmed. Assess original decision only after release.",
+        "due_at": "2026-12-17T11:00:00Z",
+        "confirms": "Original release, components and documented issuer exposure support reassessment.",
+        "contradicts": "Calendar substituted for outcome, mixed components, hedges or absent exposure invalidate the channel.",
+        "source_ids": [
+          "boe"
+        ]
+      },
+      {
+        "signal": "17 December US import/export prices, scheduled 08:30 Eastern /21:30 SGT; match price components to actual contracts and currency exposure.",
+        "due_at": "2026-12-17T13:30:00Z",
+        "confirms": "Original release, components and documented issuer exposure support reassessment.",
+        "contradicts": "Calendar substituted for outcome, mixed components, hedges or absent exposure invalidate the channel.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "18 December 19:00 SGT existing review of BOJ’s 17–18 December meeting; decision hour unknown. No decision or rate forecast inferred from calendar.",
+        "due_at": "2026-12-18T11:00:00Z",
+        "confirms": "Original release, components and documented issuer exposure support reassessment.",
+        "contradicts": "Calendar substituted for outcome, mixed components, hedges or absent exposure invalidate the channel.",
+        "source_ids": [
+          "boj"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-15T11:18:01Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "asia",
+      "session_date": "2026-12-15",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NSE",
+          "status": "verified-session",
+          "source_ids": [
+            "nse-hours",
+            "nse-calendar"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "DATA INCOMPLETE: no synchronized final Asia sentiment panel.",
+        "indicators": "Final prices, breadth, volume and eleven-sector returns unverified; conflicting secondary Nifty quotes excluded. Regional venues have different clocks; NSE does not certify the whole basket.",
+        "source_ids": [
+          "nbs",
+          "nse-hours"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no matched final sector panel. NBS manufacturing is an activity proxy, not listed-sector returns.",
+          "implication": "Original DEDL conditional inference: funded orders → deliveries → acceptance → collections. Countercase: customer financing, inventory and overbuild.",
+          "watchpoint": "15 December, before the scheduled US PPI release at 21:30 SGT: compare available sector-specific original inputs and cash-conversion evidence; no new scheduled job implied.",
+          "source_ids": [
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no matched final sector panel. Macro narratives do not establish this sector’s observed performance.",
+          "implication": "Original DEDL conditional inference: advertising/subscriber demand → monetization → operating cash. Countercase: weak engagement, capex and service costs.",
+          "watchpoint": "15 December, before the scheduled US PPI release at 21:30 SGT: compare available sector-specific original inputs and cash-conversion evidence; no new scheduled job implied.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no matched final sector panel. Macro narratives do not establish this sector’s observed performance.",
+          "implication": "Original DEDL conditional inference: household income/credit → purchases → margins → cash. Countercase: discounting, weak volumes and financing costs.",
+          "watchpoint": "15 December, before the scheduled US PPI release at 21:30 SGT: compare available sector-specific original inputs and cash-conversion evidence; no new scheduled job implied.",
+          "source_ids": [
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no matched final sector panel. Macro narratives do not establish this sector’s observed performance.",
+          "implication": "Original DEDL conditional inference: procurement → price/mix and volumes → collections. Countercase: elastic demand, hedges and adverse mix.",
+          "watchpoint": "15 December, before the scheduled US PPI release at 21:30 SGT: compare available sector-specific original inputs and cash-conversion evidence; no new scheduled job implied.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no matched final sector panel. Macro narratives do not establish this sector’s observed performance.",
+          "implication": "Original DEDL conditional inference: physical deliveries → realized prices → refining/production margins. Countercase: inventories, substitution and unaffected flows.",
+          "watchpoint": "15 December, before the scheduled US PPI release at 21:30 SGT: compare available sector-specific original inputs and cash-conversion evidence; no new scheduled job implied.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no matched final sector panel. Macro narratives do not establish this sector’s observed performance.",
+          "implication": "Original DEDL conditional inference: funding/deposits → lending margins → credit losses → capital. Countercase: deposit competition, fixed debt and credit deterioration.",
+          "watchpoint": "15 December, before the scheduled US PPI release at 21:30 SGT: compare available sector-specific original inputs and cash-conversion evidence; no new scheduled job implied.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no matched final sector panel. Macro narratives do not establish this sector’s observed performance.",
+          "implication": "Original DEDL conditional inference: regulatory/reimbursement outcomes → utilization → receipts. Countercase: approval delays, reimbursement limits and treatment costs.",
+          "watchpoint": "15 December, before the scheduled US PPI release at 21:30 SGT: compare available sector-specific original inputs and cash-conversion evidence; no new scheduled job implied.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no matched final sector panel. NBS manufacturing is an activity proxy, not listed-sector returns.",
+          "implication": "Original DEDL conditional inference: funded backlog → production → delivery → working-capital recovery. Countercase: cancellations, capacity limits and delayed acceptance.",
+          "watchpoint": "15 December, before the scheduled US PPI release at 21:30 SGT: compare available sector-specific original inputs and cash-conversion evidence; no new scheduled job implied.",
+          "source_ids": [
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no matched final sector panel. NBS manufacturing is an activity proxy, not listed-sector returns.",
+          "implication": "Original DEDL conditional inference: customer orders → output/inventories → realized spreads → cash. Countercase: substitution, stockpiles and weak end demand.",
+          "watchpoint": "15 December, before the scheduled US PPI release at 21:30 SGT: compare available sector-specific original inputs and cash-conversion evidence; no new scheduled job implied.",
+          "source_ids": [
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no matched final sector panel. Macro narratives do not establish this sector’s observed performance.",
+          "implication": "Original DEDL conditional inference: leases/occupancy → rent collection → refinancing → distributions. Countercase: hedges, fixed debt, vacancies and capital expenditure.",
+          "watchpoint": "15 December, before the scheduled US PPI release at 21:30 SGT: compare available sector-specific original inputs and cash-conversion evidence; no new scheduled job implied.",
+          "source_ids": [
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no matched final sector panel. Macro narratives do not establish this sector’s observed performance.",
+          "implication": "Original DEDL conditional inference: funded grid connections → energized load → tariff recovery → returns. Countercase: connection delays, funding limits and unrecovered costs.",
+          "watchpoint": "15 December, before the scheduled US PPI release at 21:30 SGT: compare available sector-specific original inputs and cash-conversion evidence; no new scheduled job implied.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "singapore",
+          "scenario": "Original DEDL inference: regional demand → trade/logistics and financing cash",
+          "trigger": "Verified named cross-border exposure and matching periods.",
+          "invalidation": "Hedges, local demand or absent exposure break transmission.",
+          "source_ids": [
+            "nbs",
+            "bls"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Original DEDL inference: Asian orders and input costs → exporter margins",
+          "trigger": "Verified named cross-border exposure and matching periods.",
+          "invalidation": "Hedges, local demand or absent exposure break transmission.",
+          "source_ids": [
+            "nbs",
+            "bls"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Original DEDL inference: Asian technology demand → supplier deliveries and collections",
+          "trigger": "Verified named cross-border exposure and matching periods.",
+          "invalidation": "Hedges, local demand or absent exposure break transmission.",
+          "source_ids": [
+            "nbs",
+            "bls"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-evening-global-watch",
+    "title": "Evening global watch: Asia’s uneven activity, attributed maritime risk and the week’s tests",
+    "summary": "China’s mixed activity evidence informs conditional global channels; the detailed source-grounded Asia report carries the numerical observations. Attributed maritime damage does not establish cause or supply disruption. All eleven sector panels, five research boundaries and the four-filer comparison limits remain explicit.",
+    "channel": "markets",
+    "regions": [
+      "global"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "evening-brief",
+    "published_at": "2026-12-15T11:18:01Z",
+    "updated_at": "2026-12-15T11:18:01Z",
+    "cutoff_at": "2026-12-15T11:12:00Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nbs",
+        "publisher": "National Bureau of Statistics of China",
+        "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html",
+        "published_at": "2026-12-15",
+        "accessed_at": "2026-12-15T11:08:02Z",
+        "type": "primary",
+        "title": "Chinese activity release; English is the same chain. Publication-hour timezone unstated. Supplied body crosscheck recorded; independent direct access failed."
+      },
+      {
+        "id": "nse-hours",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://www.nseindia.com/static/market-data/market-timings",
+        "published_at": "2026-12-15",
+        "accessed_at": "2026-12-15T11:08:02Z",
+        "type": "primary",
+        "title": "Regular cash-session timing; undated; date field is review-date placeholder, publication date unknown. Official ordinary redirect verified. Recorded access is the supplied timing-body crosscheck."
+      },
+      {
+        "id": "nse-calendar",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "published_at": "2025-12-12",
+        "accessed_at": "2026-12-15T11:08:02Z",
+        "type": "primary",
+        "title": "Official holiday circular supports the scheduled NSE day only; other regional venues and halts are not certified."
+      },
+      {
+        "id": "bls",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-15T11:08:43Z",
+        "type": "primary",
+        "title": "December release calendar; modified 7 December, Eastern times explicit. Scheduled releases, not outcomes."
+      },
+      {
+        "id": "bi",
+        "publisher": "Bank Indonesia",
+        "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2730825.aspx",
+        "published_at": "2025-12-22",
+        "accessed_at": "2026-12-15T11:08:43Z",
+        "type": "primary",
+        "title": "Meeting calendar: 15–16 December; decision hour unknown."
+      },
+      {
+        "id": "boj",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/m_ref/mref250731a.pdf",
+        "published_at": "2025-07-31",
+        "accessed_at": "2026-12-15T11:08:43Z",
+        "type": "primary",
+        "title": "Meeting calendar: 17–18 December; decision hour unknown. No prior survey result adopted."
+      },
+      {
+        "id": "boe",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+        "published_at": "2026-12-15",
+        "accessed_at": "2026-12-15T11:08:43Z",
+        "type": "primary",
+        "title": "December decision schedule; undated; date field is review-date placeholder, publication date unknown. Page-time noon has no timezone; UK-local interpretation remains inference."
+      },
+      {
+        "id": "reuters-maritime",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-strait-hormuz-iran-says-two-tankers-struck-naval-mines-2026-12-15/",
+        "published_at": "2026-12-15",
+        "accessed_at": "2026-12-15T11:08:43Z",
+        "type": "secondary",
+        "title": "Attributed operator statement; report dated 15 December, event 14 December. Index publication-hour metadata is not a certified page clock; specific original advisory unread."
+      },
+      {
+        "id": "nvda-index",
+        "publisher": "NVIDIA",
+        "url": "https://nvidianews.nvidia.com/",
+        "published_at": "2026-12-15",
+        "accessed_at": "2026-12-15T11:08:43Z",
+        "type": "primary",
+        "title": "Visible news-index scan only; undated; date field is review-date placeholder, publication date unknown. Latest visible item dated 14 December; no complete filing comparison."
+      },
+      {
+        "id": "sec-1541617",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://www.sec.gov/Archives/edgar/data/1541617/000154161726000010/0001541617-26-000010-index.html",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-15T00:09:50Z",
+        "type": "primary",
+        "title": "Verified filing date; array/page publication clock unknown. Retained baseline identity access only; no evening reopen. Last current comparison 12 December 00:09 UTC, minute precision."
+      },
+      {
+        "id": "sec-1709323",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-15T11:06:31Z",
+        "type": "primary",
+        "title": "Verified filing date; array/page publication clock unknown. Limited RECENT array checked; full archive and holdings-line comparison not completed."
+      },
+      {
+        "id": "sec-1647251",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-15T11:06:31Z",
+        "type": "primary",
+        "title": "Verified filing date; array/page publication clock unknown. Limited RECENT array checked; full archive and holdings-line comparison not completed."
+      },
+      {
+        "id": "sec-1697868",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697868/000169786826000007/0001697868-26-000007-index.htm",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-15T00:09:50Z",
+        "type": "primary",
+        "title": "Verified filing date; array/page publication clock unknown. Retained baseline identity access only; no evening reopen. Last current comparison 12 December 00:09 UTC, minute precision."
+      },
+      {
+        "id": "dedl-issue088",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/15/",
+        "published_at": "2026-12-15",
+        "accessed_at": "2026-12-15T11:15:34Z",
+        "type": "primary",
+        "title": "Issue 088 prepared 00:20:20 UTC; existing coverage record reviewed now. Underlying source clocks retained; no fresh evening external checks implied."
+      }
+    ],
+    "claims": [
+      {
+        "text": "US — DATA INCOMPLETE: issuer fundamentals, valuation, technical histories and comparable sector observations remain unverified in the screened inputs. This independent coverage boundary is not a completed screen.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-issue088"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: final prices, breadth, turnover and issuer comparisons remain unverified in the screened inputs. This independent coverage boundary is not a completed screen.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-issue088"
+        ]
+      },
+      {
+        "text": "Global ex-US/ex-Singapore — DATA INCOMPLETE: comparable regional returns, currencies and issuer cash remain unverified in the screened inputs. This independent coverage boundary is not a completed screen.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-issue088"
+        ]
+      },
+      {
+        "text": "Direct listed REITs/property trusts — DATA INCOMPLETE: leases, occupancy, debt, hedges and distribution coverage remain unverified in the screened inputs. This independent coverage boundary is not a completed screen.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-issue088"
+        ]
+      },
+      {
+        "text": "Funds/ETFs — DATA INCOMPLETE: holdings, NAV, spreads, flows, tracking, fees and liquidity remain unverified in the screened inputs. This independent coverage boundary is not a completed screen.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-issue088"
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Access and reuse audit: source bodies or metadata were publicly accessible without account or bypass; no specific reuse or AI licence was verified. Reuters and Nakilat copyright notices were observed. Brief factual paraphrases only; no full text, raw feeds or assets reproduced. Market data remain excluded because synchronized timestamps and reuse basis are unverified. The Chinese and English NBS releases form one chain; Chinese controls interpretation. Direct independent NBS body access failed; supplied body reviews support the evidence. Conditional causal interpretation is original DEDL inference, not provider analysis.",
+        "source_ids": [
+          "dedl-issue088"
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Reuters attributes to Nakilat a company statement reporting carrier damage and no crew injuries from a 14 December incident. The 15 December report does not independently establish forensic cause, responsibility, supply interruption, a transit stop or market-price causation. Unverified actor claims do not establish escalation.",
+        "source_ids": [
+          "reuters-maritime"
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Companion report 2026-12-15-asia-close records NBS measurements and their qualifications. Shared evidence is not independent confirmation. Original DEDL inference: uneven activity requires named exposure, orders and cash conversion before an earnings conclusion.",
+        "source_ids": [
+          "nbs"
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "NVIDIA visible-index coverage is bounded; no new material infrastructure item was identified there. Current filings, supplier comparisons, orders, shipments, acceptance, customer funding, memory, packaging, racks/networking, grid connections, power and cooling remain gaps. Original DEDL inference: commitments must convert through delivery, energized usable capacity and paid acceptance to support cash; financing constraints, overbuild and delayed commissioning are countercases. No old conditional guarantee amount is replayed as current cash.",
+        "source_ids": [
+          "nvda-index"
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Desk coverage record, not an independent comprehensive rescan: Tuesday military has no routine quota; bounded maritime review establishes no independent cause, flow impact or escalation. No standalone Conflict post is justified; retained weekly count is 0/5. Parliament retains the morning 00:07:54 UTC proceeding-access/search barrier, not a new decision or fresh retry. Cybersecurity’s existing daily operator-disclosure report remains the day’s structured record (cutoff 00:12:30 UTC, publication 00:20:20 UTC); no additional material original was verified in the evening packet and no global all-clear follows. Issue 088, SG211 and London210 are unchanged; no repeat delivery. Promotions are not due until 16 December 00:08:24 UTC. No private owner work or prior incomplete award work is replayed. No heatmap is supplied outside the US window.",
+        "source_ids": [
+          "dedl-issue088"
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Market image gap: no verified current sector panel or guarded attachment route is established. Text coverage is retained; no copied image or heatmap is supplied.",
+        "source_ids": [
+          "dedl-issue088"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Original DEDL conditional inference — Information Technology; not provider analysis or demonstrated price causation.",
+        "transmission": "funded orders → deliveries → acceptance → collections",
+        "confidence": "inference",
+        "alternatives": "customer financing, inventory and overbuild",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Communication Services; not provider analysis or demonstrated price causation.",
+        "transmission": "advertising/subscriber demand → monetization → operating cash",
+        "confidence": "inference",
+        "alternatives": "weak engagement, capex and service costs",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Consumer Discretionary; not provider analysis or demonstrated price causation.",
+        "transmission": "household income/credit → purchases → margins → cash",
+        "confidence": "inference",
+        "alternatives": "discounting, weak volumes and financing costs",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Consumer Staples; not provider analysis or demonstrated price causation.",
+        "transmission": "procurement → price/mix and volumes → collections",
+        "confidence": "inference",
+        "alternatives": "elastic demand, hedges and adverse mix",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Energy; not provider analysis or demonstrated price causation.",
+        "transmission": "physical deliveries → realized prices → refining/production margins",
+        "confidence": "inference",
+        "alternatives": "inventories, substitution and unaffected flows",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Financials; not provider analysis or demonstrated price causation.",
+        "transmission": "funding/deposits → lending margins → credit losses → capital",
+        "confidence": "inference",
+        "alternatives": "deposit competition, fixed debt and credit deterioration",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Health Care; not provider analysis or demonstrated price causation.",
+        "transmission": "regulatory/reimbursement outcomes → utilization → receipts",
+        "confidence": "inference",
+        "alternatives": "approval delays, reimbursement limits and treatment costs",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Industrials; not provider analysis or demonstrated price causation.",
+        "transmission": "funded backlog → production → delivery → working-capital recovery",
+        "confidence": "inference",
+        "alternatives": "cancellations, capacity limits and delayed acceptance",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Materials; not provider analysis or demonstrated price causation.",
+        "transmission": "customer orders → output/inventories → realized spreads → cash",
+        "confidence": "inference",
+        "alternatives": "substitution, stockpiles and weak end demand",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Real Estate; not provider analysis or demonstrated price causation.",
+        "transmission": "leases/occupancy → rent collection → refinancing → distributions",
+        "confidence": "inference",
+        "alternatives": "hedges, fixed debt, vacancies and capital expenditure",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "explanation": "Original DEDL conditional inference — Utilities; not provider analysis or demonstrated price causation.",
+        "transmission": "funded grid connections → energized load → tariff recovery → returns",
+        "confidence": "inference",
+        "alternatives": "connection delays, funding limits and unrecovered costs",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Information Technology conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "funded orders → deliveries → acceptance → collections",
+        "invalidation": "customer financing, inventory and overbuild",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Communication Services conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "advertising/subscriber demand → monetization → operating cash",
+        "invalidation": "weak engagement, capex and service costs",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Consumer Discretionary conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "household income/credit → purchases → margins → cash",
+        "invalidation": "discounting, weak volumes and financing costs",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Consumer Staples conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "procurement → price/mix and volumes → collections",
+        "invalidation": "elastic demand, hedges and adverse mix",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Energy conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "physical deliveries → realized prices → refining/production margins",
+        "invalidation": "inventories, substitution and unaffected flows",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Financials conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "funding/deposits → lending margins → credit losses → capital",
+        "invalidation": "deposit competition, fixed debt and credit deterioration",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Health Care conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "regulatory/reimbursement outcomes → utilization → receipts",
+        "invalidation": "approval delays, reimbursement limits and treatment costs",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Industrials conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "funded backlog → production → delivery → working-capital recovery",
+        "invalidation": "cancellations, capacity limits and delayed acceptance",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Materials conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "customer orders → output/inventories → realized spreads → cash",
+        "invalidation": "substitution, stockpiles and weak end demand",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Real Estate conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "leases/occupancy → rent collection → refinancing → distributions",
+        "invalidation": "hedges, fixed debt, vacancies and capital expenditure",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      },
+      {
+        "name": "Utilities conversion test",
+        "outcome": "Reassess named exposures only after matched original evidence.",
+        "trigger": "funded grid connections → energized load → tariff recovery → returns",
+        "invalidation": "connection delays, funding limits and unrecovered costs",
+        "horizon": "15–18 December 2026 editorial reviews; no issuer release date assumed.",
+        "source_ids": [
+          "nbs",
+          "bls",
+          "dedl-issue088"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "15 December US producer prices, scheduled 08:30 Eastern /21:30 SGT; inspect components, reference periods and revisions rather than treating aggregate prices as issuer margins.",
+        "due_at": "2026-12-15T13:30:00Z",
+        "confirms": "Original release, components and documented issuer exposure support reassessment.",
+        "contradicts": "Calendar substituted for outcome, mixed components, hedges or absent exposure invalidate the channel.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "16 December 19:00 SGT existing review of Bank Indonesia’s 15–16 December meeting; decision hour unknown. Review time is not a release clock.",
+        "due_at": "2026-12-16T11:00:00Z",
+        "confirms": "Original release, components and documented issuer exposure support reassessment.",
+        "contradicts": "Calendar substituted for outcome, mixed components, hedges or absent exposure invalidate the channel.",
+        "source_ids": [
+          "bi"
+        ]
+      },
+      {
+        "signal": "16 December Employer Costs for Employee Compensation, September 2026, scheduled 10:00 Eastern /23:00 SGT; ECEC, not ECI. Assess employer-cost composition and historical reference period.",
+        "due_at": "2026-12-16T15:00:00Z",
+        "confirms": "Original release, components and documented issuer exposure support reassessment.",
+        "contradicts": "Calendar substituted for outcome, mixed components, hedges or absent exposure invalidate the channel.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "17 December 19:00 SGT existing timing review for BoE page-time 12pm; timezone unstated and UK-local interpretation unconfirmed. Assess original decision only after release.",
+        "due_at": "2026-12-17T11:00:00Z",
+        "confirms": "Original release, components and documented issuer exposure support reassessment.",
+        "contradicts": "Calendar substituted for outcome, mixed components, hedges or absent exposure invalidate the channel.",
+        "source_ids": [
+          "boe"
+        ]
+      },
+      {
+        "signal": "17 December US import/export prices, scheduled 08:30 Eastern /21:30 SGT; match price components to actual contracts and currency exposure.",
+        "due_at": "2026-12-17T13:30:00Z",
+        "confirms": "Original release, components and documented issuer exposure support reassessment.",
+        "contradicts": "Calendar substituted for outcome, mixed components, hedges or absent exposure invalidate the channel.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "18 December 19:00 SGT existing review of BOJ’s 17–18 December meeting; decision hour unknown. No decision or rate forecast inferred from calendar.",
+        "due_at": "2026-12-18T11:00:00Z",
+        "confirms": "Original release, components and documented issuer exposure support reassessment.",
+        "contradicts": "Calendar substituted for outcome, mixed components, hedges or absent exposure invalidate the channel.",
+        "source_ids": [
+          "boj"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-15T11:18:01Z"
+    },
+    "material_reason": null,
+    "evening_brief": {
+      "date": "2026-12-15",
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: global comparable sector observations absent. Original DEDL conditional inference: funded orders → deliveries → acceptance → collections. Countercase: customer financing, inventory and overbuild. At the next US pre-release review before 15 December 21:30 SGT, compare available issuer originals.",
+          "source_ids": [
+            "nvda-index",
+            "nbs"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: global comparable sector observations absent. Original DEDL conditional inference: advertising/subscriber demand → monetization → operating cash. Countercase: weak engagement, capex and service costs. At the next US pre-release review before 15 December 21:30 SGT, compare available issuer originals.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: global comparable sector observations absent. Original DEDL conditional inference: household income/credit → purchases → margins → cash. Countercase: discounting, weak volumes and financing costs. At the next US pre-release review before 15 December 21:30 SGT, compare available issuer originals.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: global comparable sector observations absent. Original DEDL conditional inference: procurement → price/mix and volumes → collections. Countercase: elastic demand, hedges and adverse mix. At the next US pre-release review before 15 December 21:30 SGT, compare available issuer originals.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: global comparable sector observations absent. Original DEDL conditional inference: physical deliveries → realized prices → refining/production margins. Countercase: inventories, substitution and unaffected flows. At the next US pre-release review before 15 December 21:30 SGT, compare available issuer originals. Attributed damage is context only; actual lost deliveries and physical-flow evidence remain absent.",
+          "source_ids": [
+            "reuters-maritime"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: global comparable sector observations absent. Original DEDL conditional inference: funding/deposits → lending margins → credit losses → capital. Countercase: deposit competition, fixed debt and credit deterioration. At the next US pre-release review before 15 December 21:30 SGT, compare available issuer originals.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: global comparable sector observations absent. Original DEDL conditional inference: regulatory/reimbursement outcomes → utilization → receipts. Countercase: approval delays, reimbursement limits and treatment costs. At the next US pre-release review before 15 December 21:30 SGT, compare available issuer originals.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: global comparable sector observations absent. Original DEDL conditional inference: funded backlog → production → delivery → working-capital recovery. Countercase: cancellations, capacity limits and delayed acceptance. At the next US pre-release review before 15 December 21:30 SGT, compare available issuer originals.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: global comparable sector observations absent. Original DEDL conditional inference: customer orders → output/inventories → realized spreads → cash. Countercase: substitution, stockpiles and weak end demand. At the next US pre-release review before 15 December 21:30 SGT, compare available issuer originals.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: global comparable sector observations absent. Original DEDL conditional inference: leases/occupancy → rent collection → refinancing → distributions. Countercase: hedges, fixed debt, vacancies and capital expenditure. At the next US pre-release review before 15 December 21:30 SGT, compare available issuer originals.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: global comparable sector observations absent. Original DEDL conditional inference: funded grid connections → energized load → tariff recovery → returns. Countercase: connection delays, funding limits and unrecovered costs. At the next US pre-release review before 15 December 21:30 SGT, compare available issuer originals.",
+          "source_ids": []
+        }
+      ],
+      "redl": [
+        {
+          "cik": "1541617",
+          "outcome": "Altimeter Capital Management LP: 13F-HR filed 16 November 2026, period 30 September 2026, accession 0001541617-26-000010. Current-comparison GAP. Denied endpoint not retried or routed around. Baseline identity access retained at 15 December 00:09:50 UTC; last successful current comparison 12 December 00:09 UTC, minute precision only. Study context: assess business economics, capital allocation and concentration without assuming manager motivations. Survivorship requires failures/exits as well as survivors; filing lag prevents current-holding inference. Full archive reconciliation and holdings-line comparison are separate, neither completed. No transaction, intent, trading or screen-pass claim.",
+          "source_ids": [
+            "sec-1541617"
+          ]
+        },
+        {
+          "cik": "1709323",
+          "outcome": "Himalaya Capital Management LLC: 13F-HR filed 16 November 2026, period 30 September 2026, accession 0002043585-26-000030. Fresh limited RECENT array reviewed 15 December 11:06:31 UTC; no later entry of any form reported within that array. Study context: assess business economics, capital allocation and concentration without assuming manager motivations. Survivorship requires failures/exits as well as survivors; filing lag prevents current-holding inference. Full archive reconciliation and holdings-line comparison are separate, neither completed. No transaction, intent, trading or screen-pass claim.",
+          "source_ids": [
+            "sec-1709323"
+          ]
+        },
+        {
+          "cik": "1647251",
+          "outcome": "TCI Fund Management Ltd: 13F-HR filed 16 November 2026, period 30 September 2026, accession 0001647251-26-000011. Fresh limited RECENT array reviewed 15 December 11:06:31 UTC; no later entry of any form reported within that array. Study context: assess business economics, capital allocation and concentration without assuming manager motivations. Survivorship requires failures/exits as well as survivors; filing lag prevents current-holding inference. Full archive reconciliation and holdings-line comparison are separate, neither completed. No transaction, intent, trading or screen-pass claim.",
+          "source_ids": [
+            "sec-1647251"
+          ]
+        },
+        {
+          "cik": "1697868",
+          "outcome": "Valley Forge Capital Management LP: 13F-HR filed 16 November 2026, period 30 September 2026, accession 0001697868-26-000007. Current-comparison GAP. Denied endpoint not retried or routed around. Baseline identity access retained at 15 December 00:09:50 UTC; last successful current comparison 12 December 00:09 UTC, minute precision only. Study context: assess business economics, capital allocation and concentration without assuming manager motivations. Survivorship requires failures/exits as well as survivors; filing lag prevents current-holding inference. Full archive reconciliation and holdings-line comparison are separate, neither completed. No transaction, intent, trading or screen-pass claim.",
+          "source_ids": [
+            "sec-1697868"
+          ]
+        }
+      ]
+    }
   }
 ]
