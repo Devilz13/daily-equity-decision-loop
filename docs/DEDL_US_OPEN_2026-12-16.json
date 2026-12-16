@@ -37,8 +37,8 @@
     "verification_loop": "Reportcutoffvsnewspubwindowcorrected; ReutersbodyvsBarronsindex/excludedaggregators; Jabilcallvsrelease/linkbody/GAAPcoreperiodforecast verified; clinicalPraxissearch-onlyomitted; actualheatmapclockcorrected; answersfedSolbeforefinal."
   },
   "repair_followup": {
-    "current": "Firstnextduefutureoutputafter20recovery, exactlive/receiptstillpending",
-    "next": "europe/2026-12-16/close"
+    "current": "Firstnextduefutureoutputafter20recoveryverifiedexactlive+accepted218",
+    "next": "europe/2026-12-16/close actualreport/receiptstillunverified"
   },
   "heatmap": {
     "attempts": 21,
@@ -52,12 +52,46 @@
     "log": "docs/US_DARK_POOL_EVALUATION.json"
   },
   "publication": {
-    "status": "Fullvalidationpassed;checkedatomicconnectorreleasepending",
-    "commit": null,
-    "Pages": null,
-    "Telegram": null
+    "status": "Acceptedcommit/Pages/exactlive/nativeTelegramacceptance/durabletagverified",
+    "commit": "666a8f9f5375795c9cf6b4a5fd46dc74450f7678",
+    "tree": "0b2c97605741908c8bca773cb7b56568187744a5",
+    "ref_update_confirmed_by": "2026-12-16T13:09:18Z",
+    "workflow_run": 49804184733,
+    "deploy_job": 153443823662,
+    "session_job": 153444150457,
+    "Pages": "success2026-12-16T13:09:47.1777173Z",
+    "daily_guard": "2026-12-16T13:09:47.2434441Z unchangedissue/revision/noTelegram",
+    "live": {
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-16-us-open/",
+      "sha256": "78085bdb74416e43bfded43fff223973a87fa2c7bf5d14a5142a24bee5f5a301",
+      "marker": "acf4486422bb889c84ab0ec91ca4cf8f2d7019906d202660022b0daa134d26c3",
+      "http": 200,
+      "checked_at": "2026-12-16T13:10:38.558494+00:00"
+    },
+    "Telegram": {
+      "key": "us/2026-12-16/open",
+      "report": "2026-12-16-us-open",
+      "status": "accepted",
+      "message_id": 218,
+      "accepted_log_at": "2026-12-16T13:30:01.9504810Z",
+      "durable_log_at": "2026-12-16T13:30:03.2883098Z",
+      "accepted_tag": "7991e30696da5d41fdcff6ab76e593735cd2a7f9",
+      "tag_independently_read_and_matched": true,
+      "release_commit": "666a8f9f5375795c9cf6b4a5fd46dc74450f7678",
+      "no_early_send": true,
+      "before_cash_deadline": true,
+      "subscriber_read_proof": false
+    },
+    "jobs": "bothcompleted/success",
+    "live_after_receipt": {
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-16-us-open/",
+      "sha256": "78085bdb74416e43bfded43fff223973a87fa2c7bf5d14a5142a24bee5f5a301",
+      "marker": "acf4486422bb889c84ab0ec91ca4cf8f2d7019906d202660022b0daa134d26c3",
+      "http": 200,
+      "checked_at": "2026-12-16T13:31:11.399049+00:00"
+    }
   },
-  "next_action": "ReviewfreshboundedUSpreopen, fullvalidation/factualprivacy/expectedheadatomicconnector/Pages/exactlive/guardedacceptance beforecash. Recurrence/schedule/permissionsunchanged.",
+  "next_action": "Reuse218, no resend/research/heatmapduplicate forUS16preopen. NextLondon16close01:30SGT17December thenUS16postclose06SGT; existingrecurrenceenabled/scheduleunchanged. Verifysecondnextliveoutput/receipt after20recovery.",
   "source_review": {
     "Reuters": "LunaopenedInvestingsyndicatedbody; asof07:03ET/12:03UTC ES+0.51/NQ+1.04/Dow+0.02EARLIERpremarketnotcurrentquote. OriginalreaderandparentInvestingreadererroronce/no retry; notindependentparentbodyconfirmation. Originalsearchpub11:03:25notcertifiedupdatedbody; syndication06:03/07:37timezoneunstated, useDATEONLYqualifier.",
     "Jabil": "Parenteventbody13:02:39bound verifies16Dec08:30ETwebcast, notfinancialreleaseinstant. ActualseparatePressReleaselinkcheckingbyLuna beforefinal, no guessedearningsoutcome.",
