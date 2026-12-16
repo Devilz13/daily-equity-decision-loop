@@ -50,12 +50,39 @@
   },
   "heatmap": "OutsideUSwindow notdue;20attempts10checkeddates0reproducibleunchanged/no paragraph/extrasend",
   "publication": {
-    "status": "Fullbatchvalidated; expected-headatomicreleasepending",
-    "commit": null,
-    "Pages": null,
-    "Telegram": "EXPIRED/SUPPRESSED; no send attempted"
+    "status": "Acceptedcheckedcommit/Pages/exact3live verified; expiredTelegramsuppressed",
+    "commit": "853863df062bc359350f2207cd3483e8108dad79",
+    "tree": "03121cc1a3f71b30e439ea710b5966acb63a8836",
+    "ref_update_confirmed_by": "2026-12-16T12:16:38Z",
+    "workflow_run": 49794479741,
+    "deploy_job": 153410230926,
+    "session_job": 153410566679,
+    "jobs": "bothcompleted/success",
+    "Pages_reported_success_at": "2026-12-16T12:17:09.3304570Z",
+    "daily_guard": "2026-12-16T12:17:09.3988435Z Issue and delivery revision unchanged; no Telegram message sent.",
+    "session_guard": "2026-12-16T12:17:21.1699994Z No eligible new market session reports; no Telegram message sent.",
+    "live": {
+      "id": "2026-12-16-singapore-close",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-16-singapore-close/",
+      "sha256": "87c65e535ba96270788ab0824a9804391f91813544f939d69c276c69d52d4780",
+      "marker": "a545cbddd1680ade7461bfc8e314da3621d17c636aa91822a59b730ac7ee5f6a",
+      "key": "singapore/2026-12-16/close",
+      "http": 200,
+      "checked_at": "2026-12-16T12:18:07.477576+00:00"
+    },
+    "Telegram": {
+      "status": "NOT SENT: expired/suppressed all3keys",
+      "message_id": null,
+      "keys": [
+        "singapore/2026-12-16/close",
+        "asia/2026-12-16/close",
+        "evening/2026-12-16/brief"
+      ],
+      "pending_and_accepted_refs": "all3emptyafterrelease; no sendattempt inferredfromlogs+refs, not successfulacceptance",
+      "no_retry": "No manualsend/request/revision/clockchange or uncertain/deniedretry"
+    }
   },
-  "next_action": "OnecoherentSG/Asia/eveningwebcatchupbatch, freshchangedsourcecontext, requiredSolcompile/factualprivacy/fullchecks/expectedheadconnector/Pages/exact3live; selectorNONE.",
+  "next_action": "Reuseall3publishedwebcatchups, neverbacksendtheiralerts. ExistingUS16preopen21:30SGT andLondon16close01:30SGTnextdatearethenexttwofutureoutputs/receipts toverify afterthisinterruption. No newautomation, pause, scheduleorpermissionchange.",
   "source_review": {
     "initial_Luna_packet_completed_at": "2026-12-16T10:09:48.023472Z",
     "scope": "BoundedSGclose/currentmarketquotes/issuerdiscovery; initialpacketmainlyindexedmetadata, no newearningsbodyverified.",
