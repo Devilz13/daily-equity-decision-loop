@@ -1,0 +1,57 @@
+{
+  "checkpoint": "17 December 2026 07:00 SGT Asia pre-open",
+  "expected_main": "8598d457733dde9abccba0dc2bb69c617988ea16",
+  "base_tree": "99655535033a6583c63e93a457826e50bc96f8d3",
+  "local_immutable_base": "7b02af3dcea9be06e822099c1d25cad670093f7e",
+  "snapshot": "Fresh detached checkout matched all 198 official remote blobs. Latest canonical Issue089 16 December; prior US16close receipt 220 reused, no current Asia report or receipt.",
+  "report_id": "2026-12-17-asia-open",
+  "key": "asia/2026-12-17/open",
+  "cutoff_at": "2026-12-16T23:04:55Z",
+  "prepared_and_reviewed_at": "2026-12-16T23:07:37Z",
+  "clock": {
+    "desk_local_date": "2026-12-17",
+    "cash_at": "2026-12-17T00:00:00Z",
+    "target": "2026-12-16T23:00:00Z",
+    "deadline": "2026-12-17T00:00:00Z",
+    "verified_calendar_hours_by": "2026-12-16T23:02:53Z",
+    "scope": "Official JPX holiday calendar and standard 09:00 JST (08:00 SGT) cash auction; orders accepted earlier, not trades. No exhaustive security halt check or region-wide calendar certification."
+  },
+  "routing": {
+    "research": "gpt-6-luna",
+    "compile": "gpt-6.1-sol",
+    "targeted_answers_returned": true
+  },
+  "factual_privacy_review": "Parent reviewed article against permitted evidence and retained source clocks, separate from code checks. Market facts vs inference, session dates, conditional links and gaps reviewed. No unpublished owner work, methods, positions, credentials or tactical details.",
+  "retained_unresolved": [
+    "US15 open",
+    "London15 close",
+    "27 older unknown windows",
+    "3 expired SG/Asia/evening 16 Dec alerts"
+  ],
+  "publication": {
+    "status": "Validated; accepted commit, Pages/live marker and guarded receipt pending"
+  },
+  "next_action": "Publish only the checked tree via expected-head connector. Verify exact live marker and original receipt; never send after JPX cash opens.",
+  "expected_live": {
+    "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-17-asia-open/",
+    "sha256": "0d5c8295cb57317450f3d4fba50d801f061e8a8dec8356673c6519c042da7b59",
+    "marker": "67f1475c17328d0bf6ac807314b449c6e044deba1ef0d02464a1ea8c944efed9"
+  },
+  "validation": {
+    "tests": "53 passed",
+    "dry_run": "passed; prior Issue089 unchanged",
+    "context": "passed",
+    "build": "89 editions,314 reports",
+    "links": "439 pages",
+    "editorial": "passed",
+    "history": "313 prior reports, issues, promotions, request and US audit unchanged",
+    "diff": "passed",
+    "selector": "exactly asia/2026-12-17/open; delayed label before cash"
+  },
+  "source_review": {
+    "JPX_body_completed_by": "2026-12-16T23:02:53Z",
+    "NBS_and_BOJ_bodies_completed_by": "2026-12-16T23:04:20Z",
+    "MOF_schedule_body_completed_by": "2026-12-16T23:05:14Z",
+    "scope": "Review completion bounds, not exact fetch or publication seconds. MOF scheduled weekly data not released in this brief. Parent direct Customs PDF reader failed once; retained Issue089 body evidence and earlier clock. No current quotes, broad calendar clearance or guessed release times."
+  }
+}
