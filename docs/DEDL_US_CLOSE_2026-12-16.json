@@ -36,9 +36,39 @@
     "3 expired 16 December SG/Asia/evening alert gaps"
   ],
   "publication": {
-    "status": "Validated exact release pending connector commit/Pages/receipt"
+    "status": "Verified live and Telegram accepted",
+    "commit": "bc9c875247f33faff66d2efda7a56137450335c9",
+    "tree": "c83fd5c07a3b3796c0d4a8a5a98b043d3c7fffa3",
+    "ref_update_confirmed_by": "2026-12-16T22:10:43Z",
+    "workflow_run": 49917601840,
+    "deploy_job": 153847379886,
+    "session_job": 153847669853,
+    "Pages": "2026-12-16T22:11:08.3523792Z Reported success!",
+    "daily_guard": "2026-12-16T22:11:08.4200453Z Issue and delivery revision unchanged; no Telegram message sent.",
+    "live": {
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-16-us-close/",
+      "sha256": "86c5e94f7d6ef67343685266a9b3832b0ceb5bf5853ea55f168bf094e28d1d84",
+      "marker": "52c4dc76a565ca8f012606f3feafe8e2dc8dbd7b993e1d5785104239cc238a69",
+      "http": 200,
+      "checked_at": "2026-12-16T22:11:51.486016+00:00",
+      "actual_sha256": "86c5e94f7d6ef67343685266a9b3832b0ceb5bf5853ea55f168bf094e28d1d84",
+      "marker_match": true
+    },
+    "Telegram": {
+      "status": "accepted",
+      "key": "us/2026-12-16/close",
+      "report": "2026-12-16-us-close",
+      "message_id": 220,
+      "accepted_log_at": "2026-12-16T22:11:42.8623214Z",
+      "durable_log_at": "2026-12-16T22:11:44.1689790Z",
+      "accepted_tag": "777b0517b15efdb09c197f85f65f501ec79d055a",
+      "tag_independently_read_and_matched": true,
+      "release_commit": "bc9c875247f33faff66d2efda7a56137450335c9",
+      "subscriber_read_proof": false
+    },
+    "jobs": "both completed/success"
   },
-  "next_action": "Validate, publish exact checked tree against expected head and reconcile original guarded Telegram key. Do not retry unknown acceptance.",
+  "next_action": "Reuse accepted US close receipt. Next due JPX 17 December pre-open followed by the 08:00 SGT canonical edition. Preserve source gaps and unresolved earlier windows; no retry or backsend.",
   "expected_live": {
     "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-16-us-close/",
     "sha256": "86c5e94f7d6ef67343685266a9b3832b0ceb5bf5853ea55f168bf094e28d1d84",
