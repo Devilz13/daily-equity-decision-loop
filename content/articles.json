@@ -108489,5 +108489,1376 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-16-singapore-close",
+    "title": "Singapore 16 December: late web catch-up on qualified historical close evidence",
+    "summary": "WEB ONLY late historical catch-up prepared after 20:00 SGT; evidence frozen at 16 December 2026 18:11 SGT, not refreshed for evening preparation. The earlier 19:00 SGT checkpoint has passed; no completed verification is implied. Next editorial verification: 21:00 SGT, not an economic release. Five independent research statuses: US issuers—DATA INCOMPLETE (fundamentals, cash and valuation); Singapore issuers—DATA INCOMPLETE (operating cash, funding and valuation); global excluding US/Singapore—DATA INCOMPLETE (comparable issuer and market observations); direct listed REITs/property trusts—DATA INCOMPLETE (tenant receipts, maturities and distribution coverage); funds/ETFs—DATA INCOMPLETE (holdings, NAV, spreads, fees and liquidity). These are separate research gaps, not completed screens. Eleven sector comparisons remain incomplete.",
+    "channel": "markets",
+    "regions": [
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-16T12:15:21Z",
+    "updated_at": "2026-12-16T12:15:21Z",
+    "cutoff_at": "2026-12-16T10:11:00Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgx-rule",
+        "title": "Undated trading-hours notice; publication date is review-date proxy; access is original review-completion bound, not retrieval seconds.",
+        "publisher": "SGX Rulebook",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+        "type": "primary",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-16T10:06:59Z"
+      },
+      {
+        "id": "mom-holidays",
+        "title": "2026 public holidays; access is original review-completion bound, not retrieval seconds.",
+        "publisher": "Ministry of Manpower",
+        "url": "https://www.mom.gov.sg/newsroom/press-releases/2025/0616-public-holidays-for-2026",
+        "type": "primary",
+        "published_at": "2025-06-16",
+        "accessed_at": "2026-12-16T10:06:59Z"
+      },
+      {
+        "id": "longbridge-sti",
+        "title": "STI quote; publication unknown, session-date proxy; access is original review-completion bound, not retrieval seconds.",
+        "publisher": "Longbridge",
+        "url": "https://longbridge.com/en/quote/STI.SG",
+        "type": "secondary",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-16T10:11:00Z"
+      },
+      {
+        "id": "investing-sti",
+        "title": "STI history; publication unknown, session-date proxy; access is original review-completion bound, not retrieval seconds.",
+        "publisher": "Investing.com",
+        "url": "https://www.investing.com/indices/singapore-straits-time-historical-data",
+        "type": "secondary",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-16T10:11:00Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Vendor STI: 4,754.80 on 16 December versus 4,759.52 on 15 December; DEDL calculation -4.72 points/-0.10% rounded. Official cash-close/TAC scope and upstream-feed independence unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "longbridge-sti",
+          "investing-sti"
+        ]
+      },
+      {
+        "text": "Longbridge displays Closed Dec 16, 17:20:00 (year contextual); Investing.com has a 16 December 2026 row and header Closed 04:15:29. Both timezones and publication clocks unknown; neither clock certified SGT. Reviewed bodies supersede snippets.",
+        "kind": "fact",
+        "source_ids": [
+          "longbridge-sti",
+          "investing-sti"
+        ]
+      },
+      {
+        "text": "SGX normal continuous trading ends at 17:00 SGT, the closing routine at 17:06 and Trade at Close at 17:16. MOM lists no 16 December 2026 public holiday. These support the normal scheduled session only; exceptional halts or exchange notices have not been exhaustively certified.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-rule",
+          "mom-holidays"
+        ]
+      },
+      {
+        "text": "Evidence gaps: breadth, exchange turnover and sector returns; conflicting ranges and provider volume excluded. Public factual paraphrases only; no raw feed or redistribution rights asserted.",
+        "kind": "fact",
+        "source_ids": [
+          "longbridge-sti",
+          "investing-sti"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Original conditional DEDL analysis: the observed vendor index comparison does not identify why prices moved. Attribution requires temporally matched issuer or macro evidence and exposure.",
+        "transmission": "A broad demand explanation would need paid orders and margins across exposed businesses; an index can change without comparable operating changes across all eleven sectors.",
+        "confidence": "uncertain",
+        "alternatives": "Concentrated constituent changes, unrelated issuer information or measurement timing could explain a small aggregate move. These are competing hypotheses, not observed drivers or verified constituent contributions.",
+        "source_ids": [
+          "longbridge-sti",
+          "investing-sti"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis: cash costs transmit through procurement and contract lags, rather than through the index level itself.",
+        "transmission": "If actual fuel, freight, staffing or imported-input invoices rise, exposed operators need pricing, productivity or volume to protect margins; longer inventories and receivables can increase working-capital needs before earnings convert to cash.",
+        "confidence": "inference",
+        "alternatives": "Hedges, indexed contracts, existing inventory and efficient operations can absorb costs. Softer demand or discounting can absorb cost relief. No current input-cost shock or realized margin change is established here.",
+        "source_ids": [
+          "longbridge-sti",
+          "investing-sti"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis: funding effects differ between bank assets, bank liabilities, corporate borrowers and property trusts.",
+        "transmission": "If effective financing costs change, deposit repricing, maturity schedules, hedge expiry and collections determine timing. A bank asset-yield benefit can be offset by deposit costs or credit losses; a trust refinancing burden can precede rent adjustment.",
+        "confidence": "inference",
+        "alternatives": "Fixed debt, staggered maturities, committed facilities and resilient collections can contain pressure. Lower inflation expectations or a lower index alone do not establish lower borrowing costs or improved distributions.",
+        "source_ids": [
+          "longbridge-sti",
+          "investing-sti"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis: demand and infrastructure spending matter only when funded capacity becomes accepted output and collected revenue.",
+        "transmission": "If customers place funded orders, suppliers must deliver, gain acceptance and collect. Networks, industrial projects and utilities may incur commissioning, resilience and grid costs before utilization produces economic returns.",
+        "confidence": "inference",
+        "alternatives": "Order cancellation, idle capacity and delayed acceptance can break conversion; diversified customers, staged funding and working redundancy can sustain it. No current outage, new contract or issuer cash outcome is inferred from the index.",
+        "source_ids": [
+          "longbridge-sti",
+          "investing-sti"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Conditional operating improvement",
+        "outcome": "Original DEDL scenario: selected issuers could improve cash conversion even with a slightly lower vendor index; no whole-sector or research-group pass follows.",
+        "trigger": "Dated original disclosures establish funded demand, accepted deliveries, collected revenue and costs that leave sustainable margins.",
+        "invalidation": "Receivables rise, volume relies on discounts, projects remain idle or funding needs outrun receipts.",
+        "horizon": "16 December 2026 21:00 SGT next editorial verification checkpoint (not an economic release) and subsequent dated issuer disclosures; no announcement time is promised.",
+        "source_ids": [
+          "longbridge-sti",
+          "investing-sti"
+        ]
+      },
+      {
+        "name": "Conditional cost or funding pressure",
+        "outcome": "Original DEDL scenario: exposed issuers or trusts could face weaker margins and cash coverage; the aggregate index does not establish this outcome.",
+        "trigger": "Original invoices, funding terms or operating disclosures show material cost increases, unfavorable refinancing or weaker collections at a named exposure.",
+        "invalidation": "Hedges, fixed funding, cost recovery, funded maturities or stable receipts contain the proposed pressure.",
+        "horizon": "16 December 2026 21:00 SGT next editorial verification checkpoint (not an economic release) and subsequent comparable reporting periods.",
+        "source_ids": [
+          "longbridge-sti",
+          "investing-sti"
+        ]
+      },
+      {
+        "name": "Market and operating evidence remain separate",
+        "outcome": "Original DEDL scenario: retain the vendor index comparison while leaving official cash scope, all eleven sector comparisons and each independent research group incomplete.",
+        "trigger": "Official closing methodology, market-wide measures and comparable issuer, trust and fund inputs remain unavailable or unmatched.",
+        "invalidation": "Dated original evidence resolves a specified gap; resolution in one instrument or group cannot certify another.",
+        "horizon": "16 December 2026 21:00 SGT next editorial verification checkpoint (not an economic release); this is a review time, not an exchange event or economic release.",
+        "source_ids": [
+          "longbridge-sti",
+          "investing-sti",
+          "sgx-rule",
+          "mom-holidays"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "16 December 2026 21:00 SGT next editorial verification checkpoint (not an economic release): reconcile vendor index evidence with an official dated cash-close observation and closing methodology. This is not a scheduled exchange release.",
+        "due_at": "2026-12-16T13:00:00Z",
+        "confirms": "Official dated evidence identifies the close, units, publication clock, session and whether TAC is included; separately sourced breadth and market turnover carry explicit units.",
+        "contradicts": "Another snippet, an intraday or delayed cash snapshot, a futures quote, an unstated timezone or provider volume cannot certify the official close or exchange totals.",
+        "source_ids": [
+          "longbridge-sti",
+          "investing-sti",
+          "sgx-rule",
+          "mom-holidays"
+        ]
+      },
+      {
+        "signal": "16 December 2026 21:00 SGT next editorial verification checkpoint (not an economic release): test issuer cost, demand and funding channels with dated original bodies; not an expected earnings-release instant.",
+        "due_at": "2026-12-16T13:00:00Z",
+        "confirms": "Comparable orders, invoice costs, deliveries, deposits, credit losses and receipts establish the timing and materiality of a named operating channel.",
+        "contradicts": "Indexed filing metadata without the original results, unmatched periods or stable cash leave an earnings or price-causation claim unsupported.",
+        "source_ids": [
+          "longbridge-sti",
+          "investing-sti"
+        ]
+      },
+      {
+        "signal": "16 December 2026 21:00 SGT next editorial verification checkpoint (not an economic release): assess US, Singapore, global ex-US/ex-Singapore, direct REIT/property-trust and funds/ETF completeness separately.",
+        "due_at": "2026-12-16T13:00:00Z",
+        "confirms": "Each group has its own comparable evidence: issuer fundamentals and valuation; trust collections and maturities; or fund holdings, NAV, spreads, fees and liquidity.",
+        "contradicts": "A single index, ticker or filing is used to pass a sector or another group; distribution coverage or fund liquidity is inferred from a cash-index move.",
+        "source_ids": [
+          "longbridge-sti",
+          "investing-sti"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-16T12:15:21Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-12-16",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX normal scheduled cash session; exceptional halts and notices not exhaustively certified",
+          "status": "verified-session",
+          "source_ids": [
+            "sgx-rule",
+            "mom-holidays"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Original DEDL inference: modestly negative index proxy; broader sentiment DATA INCOMPLETE.",
+        "indicators": "Claimed observation and clock limits appear once in the evidence claims; no flow or causal conclusion.",
+        "source_ids": [
+          "longbridge-sti",
+          "investing-sti"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable Singapore semiconductor, hardware and software results, accepted orders, receivables and closing sector returns are unverified.",
+          "implication": "Original conditional DEDL analysis: Component, packaging, power and customer-finance costs could delay conversion of orders into accepted systems and cash. Countercase: funded customers, efficient designs and timely acceptance could preserve margins despite higher inputs.",
+          "watchpoint": "16 December 2026 21:00 SGT next editorial verification checkpoint (not an economic release): review original supplier delivery, renewal and collection evidence; rising inventory or delayed acceptance would challenge demand extrapolation.",
+          "source_ids": []
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable subscriber, advertising-yield, network-utilization and service-receipt evidence, and closing sector returns, are unverified.",
+          "implication": "Original conditional DEDL analysis: Network resilience and compute spending consume cash before traffic is monetized. Paid subscriptions, retention and advertising yield would need to cover those costs. Countercase: working redundancy, improved utilization and richer customer mix could absorb spending.",
+          "watchpoint": "16 December 2026 21:00 SGT next editorial verification checkpoint (not an economic release): review operator churn, paid usage and network expenditure; idle capacity or falling advertising receipts would weaken the benefit case.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable retail units, travel bookings, cancellations, collected margins and closing sector returns are unverified.",
+          "implication": "Original conditional DEDL analysis: Fuel, freight, labor and household financing could constrain discretionary spending and working capital. Nominal booking growth would require profitable completion and collection. Countercase: hedges, resilient customer income and premium mix could cushion cost pressure.",
+          "watchpoint": "16 December 2026 21:00 SGT next editorial verification checkpoint (not an economic release): review issuer volumes, cancellations, discounts and receipts; larger sales values with weak units or cash would not establish stronger demand.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable unit sales, procurement contracts, pricing mix, inventories, receipts and closing sector returns are unverified.",
+          "implication": "Original conditional DEDL analysis: Commodity invoices and inventory finance could squeeze margins before retail prices reset; price increases would support cash only if repeat purchases hold. Countercase: sourcing flexibility, substitution and existing stock could soften procurement costs.",
+          "watchpoint": "16 December 2026 21:00 SGT next editorial verification checkpoint (not an economic release): review original unit-volume, gross-margin and inventory disclosures; falling units or slower collections would challenge a pricing-strength claim.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable physical deliveries, realized contract prices, inventories, project funding and closing sector returns are unverified.",
+          "implication": "Original conditional DEDL analysis: Shipping, insurance and development costs would affect exposed contracts; actual consumption and paid offtake would determine realization. Countercase: intact deliveries, alternative supply and weaker demand could offset proposed shortage pressure.",
+          "watchpoint": "16 December 2026 21:00 SGT next editorial verification checkpoint (not an economic release): review operator delivery and realized-margin evidence; a headline or an index observation would not establish disrupted supply or producer receipts.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable bank deposit mix, loan repricing, credit losses, insurer underwriting, capital and closing sector returns are unverified.",
+          "implication": "Original conditional DEDL analysis: Higher asset yields could be offset by deposit migration, wholesale funding costs and impaired collections. Loan growth would need sound credit rather than just larger balances. Countercase: stable deposits, hedges, fixed funding and resilient borrowers could contain pressure.",
+          "watchpoint": "16 December 2026 21:00 SGT next editorial verification checkpoint (not an economic release): review bank-specific deposit pricing, loss allowances and collected interest, with separate insurer evidence; an STI change would not certify either industry.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable provider utilization, reimbursement, staffing costs, payment timing and closing sector returns are unverified; verified original earnings figures are unavailable.",
+          "implication": "Original conditional DEDL analysis: Treatment volumes would need reimbursable procedures and timely payment to cover staffing, equipment and receivable finance. Countercase: efficient staffing, resilient utilization and prompt reimbursement could protect cash; limited participation could constrain volume benefits.",
+          "watchpoint": "16 December 2026 21:00 SGT next editorial verification checkpoint (not an economic release): review original provider results and reimbursement implementation; filing metadata alone would not establish earnings, utilization or a sector outcome.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable funded backlog, delivery acceptance, logistics costs, working-capital recovery and closing sector returns are unverified.",
+          "implication": "Original conditional DEDL analysis: Materials, freight and milestone finance could consume cash before project collection; awards would need funded execution and acceptance. Countercase: indexed contracts, customer advances, flexible suppliers and timely milestones could cushion delays.",
+          "watchpoint": "16 December 2026 21:00 SGT next editorial verification checkpoint (not an economic release): review issuer funded orders, cancellations, milestone receipts and cash conversion; growing backlog with delayed acceptance would weaken earnings extrapolation.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable physical quantities, stock levels, procurement costs, realized conversion spreads and closing sector returns are unverified.",
+          "implication": "Original conditional DEDL analysis: Energy, feedstock, transport and stock finance would determine spreads; construction plans would need actual purchases and collection. Countercase: substitution, spare supply and destocking could offset nominal demand growth or ease costs.",
+          "watchpoint": "16 December 2026 21:00 SGT next editorial verification checkpoint (not an economic release): review original inventory, tonnage and realized-spread disclosures; higher nominal sales or imports would not establish stronger physical demand.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable property occupancy, lease receipts, arrears, maturities, hedges, distribution coverage and closing sector returns are unverified.",
+          "implication": "Original conditional DEDL analysis: Refinancing and property expenses could reduce distributable cash before rent resets; signed leases would need occupied space and collected rent. Countercase: fixed debt, funded maturities and resilient tenants could contain stress. Direct trusts require their own evidence, separate from funds holding them.",
+          "watchpoint": "16 December 2026 21:00 SGT next editorial verification checkpoint (not an economic release): review trust-specific tenant cash, debt maturity and hedge-expiry evidence; headline occupancy without receipts would not establish distribution coverage.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable funded connections, commissioned capacity, grid access, tariffs, cost recovery and closing sector returns are unverified.",
+          "implication": "Original conditional DEDL analysis: Generation, grid and cooling expenditure would precede recoverable receipts; proposed load would need connection, utilization and economic payment. Countercase: staged funding, enforceable tariffs and dependable offtake could protect returns; idle connections could weaken them.",
+          "watchpoint": "16 December 2026 21:00 SGT next editorial verification checkpoint (not an economic release): review operator commissioned capacity, paid load and tariff recovery; planned demand or a pilot target would not establish current output.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Original conditional DEDL analysis: a material Singapore customer, port or supplier dependency could transmit to Asian manufacturers and logistics providers through order timing, landed costs and working capital. No regional market direction follows from the STI proxy.",
+          "trigger": "Named original disclosures establish cross-border exposure, funded orders, changed delivery costs and subsequent acceptance or collections.",
+          "invalidation": "Alternative sourcing, inventories, hedges, small Singapore exposure or uninterrupted collections contain transmission; unmatched Asian session clocks would defeat a common-return comparison.",
+          "source_ids": [
+            "longbridge-sti",
+            "investing-sti"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Original conditional DEDL analysis: European equipment suppliers, exporters or lenders could face Singapore-linked demand or funding effects where contracts and customer exposure are material. Current European cash performance is not established.",
+          "trigger": "Original geographic disclosures and contract evidence link Singapore demand, settlement currencies or refinancing changes to realized European issuer margins and cash.",
+          "invalidation": "Fixed contracts, currency hedges, diversified customers, small exposure or independent European conditions outweigh the channel; the Singapore vendor clock supplies no European session observation.",
+          "source_ids": [
+            "longbridge-sti",
+            "investing-sti"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Original conditional DEDL analysis: exposed US technology, consumer or financial issuers could experience Singapore-linked paid demand, infrastructure acceptance or funding effects. No US cash or futures outcome is established.",
+          "trigger": "Named original issuer evidence identifies material Singapore revenue or infrastructure dependency and links it to funded delivery, service receipts or effective financing cost.",
+          "invalidation": "Limited geographic exposure, funded redundant capacity, hedges and strong collections contain the effect; prior US cash observations would not establish the next session response.",
+          "source_ids": [
+            "longbridge-sti",
+            "investing-sti"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-asia-close",
+    "title": "Asia 16 December: late web catch-up after the NSE cash session",
+    "summary": "Late WEB ONLY catch-up prepared after 20:00 SGT, with intake cutoff 20:06:03 SGT. Secondary closing observations are historical, not current evening quotes; India supplies only limited sector evidence. Five independent statuses: US issuers—DATA INCOMPLETE (fundamentals, cash and valuation); Singapore issuers—DATA INCOMPLETE (operating cash, funding and valuation); global ex-US/ex-Singapore issuers—DATA INCOMPLETE (comparable results and exposure); direct listed REITs/property trusts—DATA INCOMPLETE (tenant receipts, maturities and distribution coverage); funds/ETFs—DATA INCOMPLETE (holdings, NAV, spreads, fees and liquidity). None is a completed screen. Intake cutoff bounds supplied evidence review, not individual market observation times. Source access fields explicitly identify review-completion bounds; original publication clocks and unknown-clock proxies remain distinct.",
+    "channel": "markets",
+    "regions": [
+      "asia"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-16T12:15:21Z",
+    "updated_at": "2026-12-16T12:15:21Z",
+    "cutoff_at": "2026-12-16T12:06:03Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nse-hours",
+        "title": "Undated; review-date proxy. Parent ordinary redirect/body review completed by 12:03:04 UTC, not retrieval seconds.",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://www.nseindia.com/static/market-data/market-timings",
+        "type": "primary",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-16T12:03:04Z"
+      },
+      {
+        "id": "nse-calendar",
+        "title": "Capital-market holidays; parent body review completed by 12:03:04 UTC, not retrieval seconds.",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "type": "primary",
+        "published_at": "2025-12-12",
+        "accessed_at": "2026-12-16T12:03:04Z"
+      },
+      {
+        "id": "nse-cas",
+        "title": "FAQ updated 6 November; parent body review completed by 12:06:03 UTC, not retrieval seconds.",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-11/FAQs_for_CM_and_FO_FOR_CAS_2.0_20261109152618.pdf",
+        "type": "primary",
+        "published_at": "2026-11-06",
+        "accessed_at": "2026-12-16T12:06:03Z"
+      },
+      {
+        "id": "india-reuters",
+        "title": "Closing body; update clock unknown. Access: supplied review completed by 12:05:53 UTC, not retrieval seconds.",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/india/indian-shares-likely-open-subdued-lower-crude-oil-prices-support-2026-12-16/",
+        "type": "secondary",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-16T12:05:53Z"
+      },
+      {
+        "id": "rthk",
+        "title": "17:26 HKT publication; supplied body reviewed by 12:05:53 UTC, not retrieval seconds; parent reader failed.",
+        "publisher": "RTHK",
+        "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/en/component/k2/1881775-20261216.htm",
+        "type": "secondary",
+        "published_at": "2026-12-16T09:26:00Z",
+        "accessed_at": "2026-12-16T12:05:53Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "NSE ordinary continuous cash: 09:15–15:30 IST; 16 December is absent from the official holiday list. Anchor: 15:30 IST = 10:00 UTC = 18:00 SGT. This verifies the normal NSE schedule, not every Asian venue or exceptional halt.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-hours",
+          "nse-calendar"
+        ]
+      },
+      {
+        "text": "Eligible CAS follows continuous trading: entry/random close 15:30–15:40 IST, matching to 15:45, transition to 15:50, post-close 15:50–16:00; effective 7 December. Generic hours show a different post-market start. Continuous-session end is not every security’s final price. No exceptional desk clock is inferred.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-cas",
+          "nse-hours"
+        ]
+      },
+      {
+        "text": "Reuters closing body: Nifty 50 25,666.70 (-0.90%); Sensex 83,537.32 (-1.09%); 14 of 16 major sectors down. Official index files were not retrieved; an earlier automated snapshot is excluded. The syndication is the same Reuters chain, not independent corroboration.",
+        "kind": "fact",
+        "source_ids": [
+          "india-reuters"
+        ]
+      },
+      {
+        "text": "RTHK closing body: Hang Seng 21,956 (-0.77%), Shanghai Composite 3,622 (-0.15%), Shenzhen Component 10,806 (+0.32%); levels rounded as printed. Nikkei -0.28%, with no verified level. Xinhua/Reuters attribution; supplied body review, not independent parent confirmation.",
+        "kind": "fact",
+        "source_ids": [
+          "rthk"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Original conditional DEDL analysis — Information Technology; no demonstrated explanation of the index move.",
+        "transmission": "Funded customer orders would need manufactured systems, delivery acceptance and collected invoices before supplier cash improves. Packaging, power and customer finance can postpone that conversion.",
+        "confidence": "inference",
+        "alternatives": "Funded customers, efficient designs and prompt acceptance could preserve margins; cancellations and inventory accumulation could overturn demand extrapolation.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Communication Services; no demonstrated explanation of the index move.",
+        "transmission": "Network resilience and compute expenditure consume cash before paid traffic and advertising monetize. Customer retention and utilization would need to cover service and financing costs.",
+        "confidence": "inference",
+        "alternatives": "Working redundancy and richer customer mix could sustain cash; idle capacity, churn or weak advertising receipts could offset usage growth.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Consumer Discretionary; no demonstrated explanation of the index move.",
+        "transmission": "Household income, credit and transport invoices would affect discretionary demand; bookings need profitable fulfillment and collection before they strengthen cash.",
+        "confidence": "inference",
+        "alternatives": "Resilient income, hedges and premium mix could cushion costs; discounts, cancellations and unpaid sales could erase nominal growth.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Consumer Staples; no demonstrated explanation of the index move.",
+        "transmission": "Input invoices and inventory funding can pressure margins before shelf prices reset. Price increases would support cash only if repeat purchases and collections hold.",
+        "confidence": "inference",
+        "alternatives": "Sourcing flexibility and existing inventory could soften costs; substitution or weaker units could absorb price increases.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Energy; no demonstrated explanation of the index move.",
+        "transmission": "Actual consumption and paid offtake would determine realization while shipping, insurance and development costs affect contract margins. A headline alone cannot establish lost supply.",
+        "confidence": "inference",
+        "alternatives": "Alternative supply, intact deliveries and weaker consumption could contain pressure; hedges can separate spot prices from realized receipts.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Financials; no demonstrated explanation of the index move.",
+        "transmission": "Asset yields would need to exceed deposit and wholesale-funding costs after credit losses. Loan growth requires sound collections; public-sector-bank observations cannot establish an entire financial system outcome.",
+        "confidence": "inference",
+        "alternatives": "Stable deposits, fixed funding and resilient borrowers could contain pressure; deposit migration or impaired loans could offset asset-yield gains.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Health Care; no demonstrated explanation of the index move.",
+        "transmission": "Treatment volumes would need reimbursable procedures and timely receipts to cover staffing, equipment and receivable finance. Authorization alone would not establish paid utilization.",
+        "confidence": "inference",
+        "alternatives": "Efficient staffing and prompt reimbursement could protect cash; reimbursement limits and slower payments could overwhelm volume growth.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Industrials; no demonstrated explanation of the index move.",
+        "transmission": "Orders would need funded production, accepted delivery and collected milestones. Freight, materials and project finance can consume working capital before revenue becomes cash.",
+        "confidence": "inference",
+        "alternatives": "Customer advances, indexed contracts and flexible suppliers could cushion delays; cancellations or delayed acceptance could weaken backlog quality.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Materials; no demonstrated explanation of the index move.",
+        "transmission": "Customer construction and manufacturing plans would need actual purchases and collection; energy, feedstock, transport and stock finance determine realized spreads.",
+        "confidence": "inference",
+        "alternatives": "Substitution, spare supply and destocking could ease costs or weaken nominal demand; larger sales values alone need not imply stronger tonnage.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Real Estate; no demonstrated explanation of the index move.",
+        "transmission": "Signed leases would need occupied space and collected rent; refinancing and property costs can reduce distributable cash before rent resets. Direct trusts require separate evidence from funds holding them.",
+        "confidence": "inference",
+        "alternatives": "Fixed debt, funded maturities and resilient tenants could contain stress; vacancies, arrears and capital expenditure could offset nominal rent growth.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Utilities; no demonstrated explanation of the index move.",
+        "transmission": "Grid, generation and cooling expenditure would precede recoverable receipts. Proposed load needs usable connections, actual utilization and economic payment.",
+        "confidence": "inference",
+        "alternatives": "Staged funding and enforceable tariffs could protect returns; commissioning delays, idle connections and unrecovered costs could weaken them.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Information Technology conversion test",
+        "outcome": "A named exposure could improve or weaken independently of the aggregate market; no sector-wide or research-group pass follows.",
+        "trigger": "Dated original evidence establishes supplier funded orders, acceptance dates, inventory and cash collections.",
+        "invalidation": "Funded customers, efficient designs and prompt acceptance could preserve margins; cancellations and inventory accumulation could overturn demand extrapolation.",
+        "horizon": "16 December 2026 21:00 SGT editorial verification and subsequent dated issuer disclosures; no issuer release time assumed.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "name": "Communication Services conversion test",
+        "outcome": "A named exposure could improve or weaken independently of the aggregate market; no sector-wide or research-group pass follows.",
+        "trigger": "Dated original evidence establishes operator paid usage, churn, advertising receipts and network expenditure.",
+        "invalidation": "Working redundancy and richer customer mix could sustain cash; idle capacity, churn or weak advertising receipts could offset usage growth.",
+        "horizon": "16 December 2026 21:00 SGT editorial verification and subsequent dated issuer disclosures; no issuer release time assumed.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "name": "Consumer Discretionary conversion test",
+        "outcome": "A named exposure could improve or weaken independently of the aggregate market; no sector-wide or research-group pass follows.",
+        "trigger": "Dated original evidence establishes completed bookings, unit volumes, cancellations, discounts and receipts.",
+        "invalidation": "Resilient income, hedges and premium mix could cushion costs; discounts, cancellations and unpaid sales could erase nominal growth.",
+        "horizon": "16 December 2026 21:00 SGT editorial verification and subsequent dated issuer disclosures; no issuer release time assumed.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "name": "Consumer Staples conversion test",
+        "outcome": "A named exposure could improve or weaken independently of the aggregate market; no sector-wide or research-group pass follows.",
+        "trigger": "Dated original evidence establishes unit volumes, gross margins, procurement contracts and inventory days.",
+        "invalidation": "Sourcing flexibility and existing inventory could soften costs; substitution or weaker units could absorb price increases.",
+        "horizon": "16 December 2026 21:00 SGT editorial verification and subsequent dated issuer disclosures; no issuer release time assumed.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "name": "Energy conversion test",
+        "outcome": "A named exposure could improve or weaken independently of the aggregate market; no sector-wide or research-group pass follows.",
+        "trigger": "Dated original evidence establishes physical deliveries, paid offtake, realized margins and project funding.",
+        "invalidation": "Alternative supply, intact deliveries and weaker consumption could contain pressure; hedges can separate spot prices from realized receipts.",
+        "horizon": "16 December 2026 21:00 SGT editorial verification and subsequent dated issuer disclosures; no issuer release time assumed.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "name": "Financials conversion test",
+        "outcome": "A named exposure could improve or weaken independently of the aggregate market; no sector-wide or research-group pass follows.",
+        "trigger": "Dated original evidence establishes bank-specific deposit pricing, loan collections, provisions and separate insurer results.",
+        "invalidation": "Stable deposits, fixed funding and resilient borrowers could contain pressure; deposit migration or impaired loans could offset asset-yield gains.",
+        "horizon": "16 December 2026 21:00 SGT editorial verification and subsequent dated issuer disclosures; no issuer release time assumed.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "name": "Health Care conversion test",
+        "outcome": "A named exposure could improve or weaken independently of the aggregate market; no sector-wide or research-group pass follows.",
+        "trigger": "Dated original evidence establishes provider utilization, reimbursement implementation, staffing invoices and receivable aging.",
+        "invalidation": "Efficient staffing and prompt reimbursement could protect cash; reimbursement limits and slower payments could overwhelm volume growth.",
+        "horizon": "16 December 2026 21:00 SGT editorial verification and subsequent dated issuer disclosures; no issuer release time assumed.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "name": "Industrials conversion test",
+        "outcome": "A named exposure could improve or weaken independently of the aggregate market; no sector-wide or research-group pass follows.",
+        "trigger": "Dated original evidence establishes funded backlog, cancellations, milestone acceptance and cash conversion.",
+        "invalidation": "Customer advances, indexed contracts and flexible suppliers could cushion delays; cancellations or delayed acceptance could weaken backlog quality.",
+        "horizon": "16 December 2026 21:00 SGT editorial verification and subsequent dated issuer disclosures; no issuer release time assumed.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "name": "Materials conversion test",
+        "outcome": "A named exposure could improve or weaken independently of the aggregate market; no sector-wide or research-group pass follows.",
+        "trigger": "Dated original evidence establishes physical output, inventory, actual purchases and realized spreads.",
+        "invalidation": "Substitution, spare supply and destocking could ease costs or weaken nominal demand; larger sales values alone need not imply stronger tonnage.",
+        "horizon": "16 December 2026 21:00 SGT editorial verification and subsequent dated issuer disclosures; no issuer release time assumed.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "name": "Real Estate conversion test",
+        "outcome": "A named exposure could improve or weaken independently of the aggregate market; no sector-wide or research-group pass follows.",
+        "trigger": "Dated original evidence establishes trust-specific tenant receipts, debt maturities, hedge expiry and distribution coverage.",
+        "invalidation": "Fixed debt, funded maturities and resilient tenants could contain stress; vacancies, arrears and capital expenditure could offset nominal rent growth.",
+        "horizon": "16 December 2026 21:00 SGT editorial verification and subsequent dated issuer disclosures; no issuer release time assumed.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      {
+        "name": "Utilities conversion test",
+        "outcome": "A named exposure could improve or weaken independently of the aggregate market; no sector-wide or research-group pass follows.",
+        "trigger": "Dated original evidence establishes commissioned capacity, energized paid load, grid access and tariff recovery.",
+        "invalidation": "Staged funding and enforceable tariffs could protect returns; commissioning delays, idle connections and unrecovered costs could weaken them.",
+        "horizon": "16 December 2026 21:00 SGT editorial verification and subsequent dated issuer disclosures; no issuer release time assumed.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "16 December 2026 21:00 SGT next editorial verification, not a release: reconcile official index files, comparable sector evidence and issuer exposures. See the companion evening global watch for dated weekly catalysts.",
+        "due_at": "2026-12-16T13:00:00Z",
+        "confirms": "Dated official files identify session, final-price methodology and units; issuer originals match periods and exposure.",
+        "contradicts": "Automated snapshots, overlapping sector proxies, unmatched periods or missing originals leave the comparison incomplete.",
+        "source_ids": [
+          "nse-hours",
+          "nse-cas",
+          "india-reuters",
+          "rthk"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-16T12:15:21Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "asia",
+      "session_date": "2026-12-16",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NSE normal scheduled continuous cash anchor only; other Asian calendars and exceptional notices not exhaustively certified",
+          "status": "verified-session",
+          "source_ids": [
+            "nse-hours",
+            "nse-calendar",
+            "nse-cas"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Original DEDL inference: uneven regional closing evidence with Indian weakness; broad sentiment remains DATA INCOMPLETE.",
+        "indicators": "Attributed observations are recorded once in claims. Non-synchronous exchange closes, limited sector evidence and unverified exchange-wide turnover prevent a complete regional comparison.",
+        "source_ids": [
+          "india-reuters",
+          "rthk"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "India IT -2.7%; broader sector comparison incomplete. Accepted orders, inventory and collections across Asian hardware, semiconductor and software suppliers remain unmatched.",
+          "implication": "Original conditional DEDL analysis: Funded customer orders would need manufactured systems, delivery acceptance and collected invoices before supplier cash improves. Packaging, power and customer finance can postpone that conversion. Countercase: Funded customers, efficient designs and prompt acceptance could preserve margins; cancellations and inventory accumulation could overturn demand extrapolation.",
+          "watchpoint": "16 December 2026 21:00 SGT editorial verification, not an economic release: review supplier funded orders, acceptance dates, inventory and cash collections; unsupported or unmatched originals leave this row incomplete.",
+          "source_ids": [
+            "india-reuters"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable paid subscriptions, advertising yield, network utilization and service receipts are unavailable.",
+          "implication": "Original conditional DEDL analysis: Network resilience and compute expenditure consume cash before paid traffic and advertising monetize. Customer retention and utilization would need to cover service and financing costs. Countercase: Working redundancy and richer customer mix could sustain cash; idle capacity, churn or weak advertising receipts could offset usage growth.",
+          "watchpoint": "16 December 2026 21:00 SGT editorial verification, not an economic release: review operator paid usage, churn, advertising receipts and network expenditure; unsupported or unmatched originals leave this row incomplete.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable retail units, travel completion, cancellations and collected margins remain unavailable.",
+          "implication": "Original conditional DEDL analysis: Household income, credit and transport invoices would affect discretionary demand; bookings need profitable fulfillment and collection before they strengthen cash. Countercase: Resilient income, hedges and premium mix could cushion costs; discounts, cancellations and unpaid sales could erase nominal growth.",
+          "watchpoint": "16 December 2026 21:00 SGT editorial verification, not an economic release: review completed bookings, unit volumes, cancellations, discounts and receipts; unsupported or unmatched originals leave this row incomplete.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable procurement invoices, unit sales, pricing mix and working capital remain unavailable.",
+          "implication": "Original conditional DEDL analysis: Input invoices and inventory funding can pressure margins before shelf prices reset. Price increases would support cash only if repeat purchases and collections hold. Countercase: Sourcing flexibility and existing inventory could soften costs; substitution or weaker units could absorb price increases.",
+          "watchpoint": "16 December 2026 21:00 SGT editorial verification, not an economic release: review unit volumes, gross margins, procurement contracts and inventory days; unsupported or unmatched originals leave this row incomplete.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable physical deliveries, realized contract prices, inventories and funded projects remain unavailable.",
+          "implication": "Original conditional DEDL analysis: Actual consumption and paid offtake would determine realization while shipping, insurance and development costs affect contract margins. A headline alone cannot establish lost supply. Countercase: Alternative supply, intact deliveries and weaker consumption could contain pressure; hedges can separate spot prices from realized receipts.",
+          "watchpoint": "16 December 2026 21:00 SGT editorial verification, not an economic release: review physical deliveries, paid offtake, realized margins and project funding; unsupported or unmatched originals leave this row incomplete.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "India financials -1%; overlapping PSU banks -3.8%; broader comparison incomplete. Comparable deposit mix, loan repricing, credit losses, underwriting and capital remain unavailable.",
+          "implication": "Original conditional DEDL analysis: Asset yields would need to exceed deposit and wholesale-funding costs after credit losses. Loan growth requires sound collections; public-sector-bank observations cannot establish an entire financial system outcome. Countercase: Stable deposits, fixed funding and resilient borrowers could contain pressure; deposit migration or impaired loans could offset asset-yield gains.",
+          "watchpoint": "16 December 2026 21:00 SGT editorial verification, not an economic release: review bank-specific deposit pricing, loan collections, provisions and separate insurer results; unsupported or unmatched originals leave this row incomplete.",
+          "source_ids": [
+            "india-reuters"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable utilization, reimbursement, staffing costs and payment timing remain unavailable.",
+          "implication": "Original conditional DEDL analysis: Treatment volumes would need reimbursable procedures and timely receipts to cover staffing, equipment and receivable finance. Authorization alone would not establish paid utilization. Countercase: Efficient staffing and prompt reimbursement could protect cash; reimbursement limits and slower payments could overwhelm volume growth.",
+          "watchpoint": "16 December 2026 21:00 SGT editorial verification, not an economic release: review provider utilization, reimbursement implementation, staffing invoices and receivable aging; unsupported or unmatched originals leave this row incomplete.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable funded backlog, delivery acceptance, logistics costs and milestone receipts remain unavailable.",
+          "implication": "Original conditional DEDL analysis: Orders would need funded production, accepted delivery and collected milestones. Freight, materials and project finance can consume working capital before revenue becomes cash. Countercase: Customer advances, indexed contracts and flexible suppliers could cushion delays; cancellations or delayed acceptance could weaken backlog quality.",
+          "watchpoint": "16 December 2026 21:00 SGT editorial verification, not an economic release: review funded backlog, cancellations, milestone acceptance and cash conversion; unsupported or unmatched originals leave this row incomplete.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable quantities, inventories, procurement costs and realized conversion spreads remain unavailable.",
+          "implication": "Original conditional DEDL analysis: Customer construction and manufacturing plans would need actual purchases and collection; energy, feedstock, transport and stock finance determine realized spreads. Countercase: Substitution, spare supply and destocking could ease costs or weaken nominal demand; larger sales values alone need not imply stronger tonnage.",
+          "watchpoint": "16 December 2026 21:00 SGT editorial verification, not an economic release: review physical output, inventory, actual purchases and realized spreads; unsupported or unmatched originals leave this row incomplete.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable occupancy, tenant receipts, arrears, maturities, hedges and distribution coverage remain unavailable.",
+          "implication": "Original conditional DEDL analysis: Signed leases would need occupied space and collected rent; refinancing and property costs can reduce distributable cash before rent resets. Direct trusts require separate evidence from funds holding them. Countercase: Fixed debt, funded maturities and resilient tenants could contain stress; vacancies, arrears and capital expenditure could offset nominal rent growth.",
+          "watchpoint": "16 December 2026 21:00 SGT editorial verification, not an economic release: review trust-specific tenant receipts, debt maturities, hedge expiry and distribution coverage; unsupported or unmatched originals leave this row incomplete.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable funded connections, commissioned capacity, tariffs, paid load and cost recovery remain unavailable.",
+          "implication": "Original conditional DEDL analysis: Grid, generation and cooling expenditure would precede recoverable receipts. Proposed load needs usable connections, actual utilization and economic payment. Countercase: Staged funding and enforceable tariffs could protect returns; commissioning delays, idle connections and unrecovered costs could weaken them.",
+          "watchpoint": "16 December 2026 21:00 SGT editorial verification, not an economic release: review commissioned capacity, energized paid load, grid access and tariff recovery; unsupported or unmatched originals leave this row incomplete.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "singapore",
+          "scenario": "Original conditional DEDL analysis: Exposed Singapore suppliers, ports and lenders could experience Asian demand or funding effects through orders, landed costs and working capital. The separate historical SG catch-up retains its 18:11 SGT cutoff.",
+          "trigger": "Named original disclosures establish material Asian customers, changed paid demand or refinancing and subsequent collections.",
+          "invalidation": "Diversified customers, inventories, fixed funding and intact collections could contain transmission; no STI cause follows from regional co-movement.",
+          "source_ids": [
+            "india-reuters",
+            "rthk"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Original conditional DEDL analysis: European exporters and equipment suppliers could encounter changing Asian demand through funded contracts, delivery acceptance and receipts.",
+          "trigger": "Issuer geographic exposure and contract evidence connect Asian orders to realized European margins and cash.",
+          "invalidation": "Small Asian exposure, fixed contracts, currency hedges or independent European demand could dominate; a regional close supplies no current European quote.",
+          "source_ids": [
+            "india-reuters",
+            "rthk"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Original conditional DEDL analysis: US technology, consumer and financial issuers could face Asian paid-demand or financing effects in a subsequent session.",
+          "trigger": "Original issuer exposure identifies material Asian customers, funded infrastructure or financing dependency.",
+          "invalidation": "Diversified revenue, redundancy, hedges and strong collections could contain effects; the next US cash response is unknown.",
+          "source_ids": [
+            "india-reuters",
+            "rthk"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-evening-global-watch",
+    "title": "Evening global watch 16 December: late web catch-up and the week’s verification tests",
+    "summary": "Late WEB ONLY catch-up prepared after 20:00 SGT; intake cutoff 20:06:03 SGT. Earlier European intraday context is historical, and Asia’s detailed close figures remain in the companion report. Four exact REDL filers retain separate metadata boundaries. Five independent statuses: US issuers—DATA INCOMPLETE (fundamentals, cash and valuation); Singapore issuers—DATA INCOMPLETE (operating cash, funding and valuation); global ex-US/ex-Singapore issuers—DATA INCOMPLETE (comparable results and exposure); direct listed REITs/property trusts—DATA INCOMPLETE (tenant receipts, maturities and distribution coverage); funds/ETFs—DATA INCOMPLETE (holdings, NAV, spreads, fees and liquidity). None is a completed screen. Prior completed US session: https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-15-us-close/ . No 16 December US cash outcome is established. Intake cutoff bounds supplied evidence review, not individual market observation times. Source access fields explicitly identify review-completion bounds; original publication clocks and unknown-clock proxies remain distinct. Asian detail: https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-16-asia-close/ . Shared evidence is not independent corroboration.",
+    "channel": "markets",
+    "regions": [
+      "global"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "evening-brief",
+    "published_at": "2026-12-16T12:15:21Z",
+    "updated_at": "2026-12-16T12:15:21Z",
+    "cutoff_at": "2026-12-16T12:06:03Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "europe-reuters",
+        "title": "Published 05:18 EST = 10:18 UTC; supplied body review completed by 12:05:53 UTC, not retrieval seconds; parent reader failed.",
+        "publisher": "Reuters via StreetInsider",
+        "url": "https://www.streetinsider.com/Reuters/European%2Bshares%2Bat%2Bthree-week%2Blow%2Bas%2Bbusiness%2Bactivity%2Bdata%2C%2Brate%2Boutlook%2Bweigh%C2%A0/27481107.html",
+        "type": "secondary",
+        "published_at": "2026-12-16T10:18:00Z",
+        "accessed_at": "2026-12-16T12:05:53Z"
+      },
+      {
+        "id": "bls",
+        "title": "Calendar modified 7 December; parent body review completed by 12:04:38 UTC, not retrieval seconds.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "type": "primary",
+        "published_at": "2026-12-07",
+        "accessed_at": "2026-12-16T12:04:38Z"
+      },
+      {
+        "id": "bls-import-export",
+        "title": "Update date unknown; review-date proxy. Targeted body review supplied; parent packet-review bound 12:05:11 UTC, not retrieval seconds.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/news_release/ximpim.htm",
+        "type": "primary",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-16T12:05:11Z"
+      },
+      {
+        "id": "boj",
+        "title": "Update date unknown; review-date proxy. Parent body review completed by 12:04:38 UTC, not retrieval seconds.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+        "type": "primary",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-16T12:04:38Z"
+      },
+      {
+        "id": "sec-1541617",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://www.sec.gov/Archives/edgar/data/1541617/000154161726000010/0001541617-26-000010-index.html",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-15T00:09:50Z",
+        "type": "primary",
+        "title": "Retained filing identity; access 15 December 00:09:50 UTC unchanged. Current comparison denied; last successful current check 12 December 00:09 UTC, minute precision."
+      },
+      {
+        "id": "sec-1709323",
+        "title": "Filing date, not reporting period. Fresh RECENT metadata only; supplied packet reviewed by 12:03:47 UTC, not retrieval seconds.",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-16T12:03:47Z"
+      },
+      {
+        "id": "sec-1647251",
+        "title": "Filing date, not reporting period. Fresh RECENT metadata only; supplied packet reviewed by 12:03:47 UTC, not retrieval seconds.",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+        "type": "primary",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-16T12:03:47Z"
+      },
+      {
+        "id": "sec-1697868",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697868/000169786826000007/0001697868-26-000007-index.htm",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-15T00:09:50Z",
+        "type": "primary",
+        "title": "Retained filing identity; access 15 December 00:09:50 UTC unchanged. Current comparison denied; last successful current check 12 December 00:09 UTC, minute precision."
+      }
+    ],
+    "claims": [
+      {
+        "text": "Reuters via StreetInsider: STOXX 600 631.20 (-0.55%) at 09:35 UTC on 16 December; historical intraday observation, not the European close or a current evening quote. Reuters reports December flash composite PMI 51.3; no original S&P Global body verified. Above 50 indicates expansion.",
+        "kind": "fact",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Original conditional DEDL analysis — Information Technology; a survey or index observation does not demonstrate a price driver.",
+        "transmission": "Funded customer orders would need manufactured systems, delivery acceptance and collected invoices before supplier cash improves. Packaging, power and customer finance can postpone that conversion.",
+        "confidence": "inference",
+        "alternatives": "Funded customers, efficient designs and prompt acceptance could preserve margins; cancellations and inventory accumulation could overturn demand extrapolation.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Communication Services; a survey or index observation does not demonstrate a price driver.",
+        "transmission": "Network resilience and compute expenditure consume cash before paid traffic and advertising monetize. Customer retention and utilization would need to cover service and financing costs.",
+        "confidence": "inference",
+        "alternatives": "Working redundancy and richer customer mix could sustain cash; idle capacity, churn or weak advertising receipts could offset usage growth.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Consumer Discretionary; a survey or index observation does not demonstrate a price driver.",
+        "transmission": "Household income, credit and transport invoices would affect discretionary demand; bookings need profitable fulfillment and collection before they strengthen cash.",
+        "confidence": "inference",
+        "alternatives": "Resilient income, hedges and premium mix could cushion costs; discounts, cancellations and unpaid sales could erase nominal growth.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Consumer Staples; a survey or index observation does not demonstrate a price driver.",
+        "transmission": "Input invoices and inventory funding can pressure margins before shelf prices reset. Price increases would support cash only if repeat purchases and collections hold.",
+        "confidence": "inference",
+        "alternatives": "Sourcing flexibility and existing inventory could soften costs; substitution or weaker units could absorb price increases.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Energy; a survey or index observation does not demonstrate a price driver.",
+        "transmission": "Actual consumption and paid offtake would determine realization while shipping, insurance and development costs affect contract margins. A headline alone cannot establish lost supply.",
+        "confidence": "inference",
+        "alternatives": "Alternative supply, intact deliveries and weaker consumption could contain pressure; hedges can separate spot prices from realized receipts.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Financials; a survey or index observation does not demonstrate a price driver.",
+        "transmission": "Asset yields would need to exceed deposit and wholesale-funding costs after credit losses. Loan growth requires sound collections; public-sector-bank observations cannot establish an entire financial system outcome.",
+        "confidence": "inference",
+        "alternatives": "Stable deposits, fixed funding and resilient borrowers could contain pressure; deposit migration or impaired loans could offset asset-yield gains.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Health Care; a survey or index observation does not demonstrate a price driver.",
+        "transmission": "Treatment volumes would need reimbursable procedures and timely receipts to cover staffing, equipment and receivable finance. Authorization alone would not establish paid utilization.",
+        "confidence": "inference",
+        "alternatives": "Efficient staffing and prompt reimbursement could protect cash; reimbursement limits and slower payments could overwhelm volume growth.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Industrials; a survey or index observation does not demonstrate a price driver.",
+        "transmission": "Orders would need funded production, accepted delivery and collected milestones. Freight, materials and project finance can consume working capital before revenue becomes cash.",
+        "confidence": "inference",
+        "alternatives": "Customer advances, indexed contracts and flexible suppliers could cushion delays; cancellations or delayed acceptance could weaken backlog quality.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Materials; a survey or index observation does not demonstrate a price driver.",
+        "transmission": "Customer construction and manufacturing plans would need actual purchases and collection; energy, feedstock, transport and stock finance determine realized spreads.",
+        "confidence": "inference",
+        "alternatives": "Substitution, spare supply and destocking could ease costs or weaken nominal demand; larger sales values alone need not imply stronger tonnage.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Real Estate; a survey or index observation does not demonstrate a price driver.",
+        "transmission": "Signed leases would need occupied space and collected rent; refinancing and property costs can reduce distributable cash before rent resets. Direct trusts require separate evidence from funds holding them.",
+        "confidence": "inference",
+        "alternatives": "Fixed debt, funded maturities and resilient tenants could contain stress; vacancies, arrears and capital expenditure could offset nominal rent growth.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL analysis — Utilities; a survey or index observation does not demonstrate a price driver.",
+        "transmission": "Grid, generation and cooling expenditure would precede recoverable receipts. Proposed load needs usable connections, actual utilization and economic payment.",
+        "confidence": "inference",
+        "alternatives": "Staged funding and enforceable tariffs could protect returns; commissioning delays, idle connections and unrecovered costs could weaken them.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "explanation": "Original conditional DEDL inference: a softer activity survey could affect exporters through paid demand; a survey is not realized trade or demonstrated price causation.",
+        "transmission": "A named exporter would need material European customers and changed funded orders, accepted delivery and collections before an earnings effect follows.",
+        "confidence": "inference",
+        "alternatives": "Continuing expansion, geographic diversification, funded orders and strong collections could sustain cash; the earlier index observation does not identify a Singapore driver.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Information Technology weekly evidence test",
+        "outcome": "Reassess only a named business exposure once matched operating evidence establishes material cash effects; no group-wide conclusion.",
+        "trigger": "Dated originals establish supplier funded orders, acceptance dates, inventory and cash collections.",
+        "invalidation": "Funded customers, efficient designs and prompt acceptance could preserve margins; cancellations and inventory accumulation could overturn demand extrapolation.",
+        "horizon": "16–18 December 2026 editorial reviews around the scheduled weekly catalysts; no issuer reporting date assumed.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "name": "Communication Services weekly evidence test",
+        "outcome": "Reassess only a named business exposure once matched operating evidence establishes material cash effects; no group-wide conclusion.",
+        "trigger": "Dated originals establish operator paid usage, churn, advertising receipts and network expenditure.",
+        "invalidation": "Working redundancy and richer customer mix could sustain cash; idle capacity, churn or weak advertising receipts could offset usage growth.",
+        "horizon": "16–18 December 2026 editorial reviews around the scheduled weekly catalysts; no issuer reporting date assumed.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "name": "Consumer Discretionary weekly evidence test",
+        "outcome": "Reassess only a named business exposure once matched operating evidence establishes material cash effects; no group-wide conclusion.",
+        "trigger": "Dated originals establish completed bookings, unit volumes, cancellations, discounts and receipts.",
+        "invalidation": "Resilient income, hedges and premium mix could cushion costs; discounts, cancellations and unpaid sales could erase nominal growth.",
+        "horizon": "16–18 December 2026 editorial reviews around the scheduled weekly catalysts; no issuer reporting date assumed.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "name": "Consumer Staples weekly evidence test",
+        "outcome": "Reassess only a named business exposure once matched operating evidence establishes material cash effects; no group-wide conclusion.",
+        "trigger": "Dated originals establish unit volumes, gross margins, procurement contracts and inventory days.",
+        "invalidation": "Sourcing flexibility and existing inventory could soften costs; substitution or weaker units could absorb price increases.",
+        "horizon": "16–18 December 2026 editorial reviews around the scheduled weekly catalysts; no issuer reporting date assumed.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "name": "Energy weekly evidence test",
+        "outcome": "Reassess only a named business exposure once matched operating evidence establishes material cash effects; no group-wide conclusion.",
+        "trigger": "Dated originals establish physical deliveries, paid offtake, realized margins and project funding.",
+        "invalidation": "Alternative supply, intact deliveries and weaker consumption could contain pressure; hedges can separate spot prices from realized receipts.",
+        "horizon": "16–18 December 2026 editorial reviews around the scheduled weekly catalysts; no issuer reporting date assumed.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "name": "Financials weekly evidence test",
+        "outcome": "Reassess only a named business exposure once matched operating evidence establishes material cash effects; no group-wide conclusion.",
+        "trigger": "Dated originals establish bank-specific deposit pricing, loan collections, provisions and separate insurer results.",
+        "invalidation": "Stable deposits, fixed funding and resilient borrowers could contain pressure; deposit migration or impaired loans could offset asset-yield gains.",
+        "horizon": "16–18 December 2026 editorial reviews around the scheduled weekly catalysts; no issuer reporting date assumed.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "name": "Health Care weekly evidence test",
+        "outcome": "Reassess only a named business exposure once matched operating evidence establishes material cash effects; no group-wide conclusion.",
+        "trigger": "Dated originals establish provider utilization, reimbursement implementation, staffing invoices and receivable aging.",
+        "invalidation": "Efficient staffing and prompt reimbursement could protect cash; reimbursement limits and slower payments could overwhelm volume growth.",
+        "horizon": "16–18 December 2026 editorial reviews around the scheduled weekly catalysts; no issuer reporting date assumed.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "name": "Industrials weekly evidence test",
+        "outcome": "Reassess only a named business exposure once matched operating evidence establishes material cash effects; no group-wide conclusion.",
+        "trigger": "Dated originals establish funded backlog, cancellations, milestone acceptance and cash conversion.",
+        "invalidation": "Customer advances, indexed contracts and flexible suppliers could cushion delays; cancellations or delayed acceptance could weaken backlog quality.",
+        "horizon": "16–18 December 2026 editorial reviews around the scheduled weekly catalysts; no issuer reporting date assumed.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "name": "Materials weekly evidence test",
+        "outcome": "Reassess only a named business exposure once matched operating evidence establishes material cash effects; no group-wide conclusion.",
+        "trigger": "Dated originals establish physical output, inventory, actual purchases and realized spreads.",
+        "invalidation": "Substitution, spare supply and destocking could ease costs or weaken nominal demand; larger sales values alone need not imply stronger tonnage.",
+        "horizon": "16–18 December 2026 editorial reviews around the scheduled weekly catalysts; no issuer reporting date assumed.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "name": "Real Estate weekly evidence test",
+        "outcome": "Reassess only a named business exposure once matched operating evidence establishes material cash effects; no group-wide conclusion.",
+        "trigger": "Dated originals establish trust-specific tenant receipts, debt maturities, hedge expiry and distribution coverage.",
+        "invalidation": "Fixed debt, funded maturities and resilient tenants could contain stress; vacancies, arrears and capital expenditure could offset nominal rent growth.",
+        "horizon": "16–18 December 2026 editorial reviews around the scheduled weekly catalysts; no issuer reporting date assumed.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "name": "Utilities weekly evidence test",
+        "outcome": "Reassess only a named business exposure once matched operating evidence establishes material cash effects; no group-wide conclusion.",
+        "trigger": "Dated originals establish commissioned capacity, energized paid load, grid access and tariff recovery.",
+        "invalidation": "Staged funding and enforceable tariffs could protect returns; commissioning delays, idle connections and unrecovered costs could weaken them.",
+        "horizon": "16–18 December 2026 editorial reviews around the scheduled weekly catalysts; no issuer reporting date assumed.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "name": "Asia spillover",
+        "outcome": "Original conditional DEDL analysis: European customer demand could affect Asian exporters through funded orders, delivery acceptance and collections.",
+        "trigger": "Named geographic exposure and original orders show a material change in paid external demand.",
+        "invalidation": "Diversified customers, local demand and existing funded orders could sustain cash; a survey is not realized trade.",
+        "horizon": "16–18 December 2026 editorial verification and subsequent dated issuer disclosures; no session response assumed.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "name": "Singapore spillover",
+        "outcome": "Original conditional DEDL analysis: Singapore suppliers, lenders and property tenants could face external-demand or financing effects only where contracts and dependencies are material.",
+        "trigger": "Original issuer or trust evidence identifies customer exposure, effective funding changes and subsequent receipts.",
+        "invalidation": "Fixed contracts, hedges, funded maturities and resilient tenants could contain effects; the historical SG proxy does not establish causation.",
+        "horizon": "16–18 December 2026 editorial verification and subsequent dated issuer disclosures; no session response assumed.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "name": "US spillover",
+        "outcome": "Original conditional DEDL analysis: US businesses could experience Asian or European demand effects through accepted infrastructure, export orders and collected service revenue in a subsequent cash session.",
+        "trigger": "Original issuer disclosures identify material regional customers, funded delivery and realized cash conversion.",
+        "invalidation": "Small regional exposure, working redundancy and strong collections could contain effects; the next US cash outcome remains unknown.",
+        "horizon": "16–18 December 2026 editorial verification and subsequent dated issuer disclosures; no session response assumed.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "16 December 2026 21:00 SGT next editorial verification, not an economic release: review comparable issuer evidence and maintain each of the five independent research statuses.",
+        "due_at": "2026-12-16T13:00:00Z",
+        "confirms": "Dated originals establish exposure, funding, delivery, accepted utilization and collections for the relevant group.",
+        "contradicts": "A survey, aggregate index or one filing cannot certify another issuer, sector, trust or fund.",
+        "source_ids": [
+          "europe-reuters"
+        ]
+      },
+      {
+        "signal": "16 December 2026 Employer Costs for Employee Compensation, September 2026: scheduled 10:00 Eastern / 15:00 UTC / 23:00 SGT. ECEC, not Employment Cost Index; schedule only.",
+        "due_at": "2026-12-16T15:00:00Z",
+        "confirms": "Original historical-period components and named staffing exposure support assessment of employer-cost transmission.",
+        "contradicts": "Calendar availability is not an outcome; staffing mix, productivity, reimbursement and contract lags can offset aggregate costs.",
+        "source_ids": [
+          "bls"
+        ]
+      },
+      {
+        "signal": "17 December 2026 US Import and Export Price Indexes, November 2026: scheduled 08:30 Eastern / 13:30 UTC / 21:30 SGT. List and release-specific row agree; flattened-grid 10:00 belongs to 16 December ECEC.",
+        "due_at": "2026-12-17T13:30:00Z",
+        "confirms": "Original components, currencies and actual procurement contracts establish an issuer-relevant cost channel.",
+        "contradicts": "Unmatched periods, hedged invoices, substitution or missing exposure would weaken pass-through; no result is inferred from the schedule.",
+        "source_ids": [
+          "bls",
+          "bls-import-export"
+        ]
+      },
+      {
+        "signal": "18 December 2026 19:00 SGT editorial verification of the BOJ’s 17–18 December meeting. This is a review checkpoint, not a certified statement date or release hour; statement follows meeting conditionally.",
+        "due_at": "2026-12-18T11:00:00Z",
+        "confirms": "An actual official statement, financing terms, currency exposure and maturity schedules establish a relevant funding channel.",
+        "contradicts": "Calendar dates alone do not establish a decision, release hour, exchange-rate move or changed borrowing cost.",
+        "source_ids": [
+          "boj"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-16T12:15:21Z"
+    },
+    "material_reason": null,
+    "evening_brief": {
+      "date": "2026-12-16",
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Accepted orders, inventory and collections across Asian hardware, semiconductor and software suppliers remain unmatched. Original conditional DEDL analysis: Funded customer orders would need manufactured systems, delivery acceptance and collected invoices before supplier cash improves. Packaging, power and customer finance can postpone that conversion. Countercase: Funded customers, efficient designs and prompt acceptance could preserve margins; cancellations and inventory accumulation could overturn demand extrapolation. At 16 December 21:00 SGT editorial verification, inspect supplier funded orders, acceptance dates, inventory and cash collections; this is not a release time. Limited India-only proxies are documented in the companion Asia report; they do not provide a global GICS comparison.",
+          "source_ids": []
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable paid subscriptions, advertising yield, network utilization and service receipts are unavailable. Original conditional DEDL analysis: Network resilience and compute expenditure consume cash before paid traffic and advertising monetize. Customer retention and utilization would need to cover service and financing costs. Countercase: Working redundancy and richer customer mix could sustain cash; idle capacity, churn or weak advertising receipts could offset usage growth. At 16 December 21:00 SGT editorial verification, inspect operator paid usage, churn, advertising receipts and network expenditure; this is not a release time.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable retail units, travel completion, cancellations and collected margins remain unavailable. Original conditional DEDL analysis: Household income, credit and transport invoices would affect discretionary demand; bookings need profitable fulfillment and collection before they strengthen cash. Countercase: Resilient income, hedges and premium mix could cushion costs; discounts, cancellations and unpaid sales could erase nominal growth. At 16 December 21:00 SGT editorial verification, inspect completed bookings, unit volumes, cancellations, discounts and receipts; this is not a release time.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable procurement invoices, unit sales, pricing mix and working capital remain unavailable. Original conditional DEDL analysis: Input invoices and inventory funding can pressure margins before shelf prices reset. Price increases would support cash only if repeat purchases and collections hold. Countercase: Sourcing flexibility and existing inventory could soften costs; substitution or weaker units could absorb price increases. At 16 December 21:00 SGT editorial verification, inspect unit volumes, gross margins, procurement contracts and inventory days; this is not a release time.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable physical deliveries, realized contract prices, inventories and funded projects remain unavailable. Original conditional DEDL analysis: Actual consumption and paid offtake would determine realization while shipping, insurance and development costs affect contract margins. A headline alone cannot establish lost supply. Countercase: Alternative supply, intact deliveries and weaker consumption could contain pressure; hedges can separate spot prices from realized receipts. At 16 December 21:00 SGT editorial verification, inspect physical deliveries, paid offtake, realized margins and project funding; this is not a release time.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable deposit mix, loan repricing, credit losses, underwriting and capital remain unavailable. Original conditional DEDL analysis: Asset yields would need to exceed deposit and wholesale-funding costs after credit losses. Loan growth requires sound collections; public-sector-bank observations cannot establish an entire financial system outcome. Countercase: Stable deposits, fixed funding and resilient borrowers could contain pressure; deposit migration or impaired loans could offset asset-yield gains. At 16 December 21:00 SGT editorial verification, inspect bank-specific deposit pricing, loan collections, provisions and separate insurer results; this is not a release time. Limited India-only proxies are documented in the companion Asia report; they do not provide a global GICS comparison.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable utilization, reimbursement, staffing costs and payment timing remain unavailable. Original conditional DEDL analysis: Treatment volumes would need reimbursable procedures and timely receipts to cover staffing, equipment and receivable finance. Authorization alone would not establish paid utilization. Countercase: Efficient staffing and prompt reimbursement could protect cash; reimbursement limits and slower payments could overwhelm volume growth. At 16 December 21:00 SGT editorial verification, inspect provider utilization, reimbursement implementation, staffing invoices and receivable aging; this is not a release time.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable funded backlog, delivery acceptance, logistics costs and milestone receipts remain unavailable. Original conditional DEDL analysis: Orders would need funded production, accepted delivery and collected milestones. Freight, materials and project finance can consume working capital before revenue becomes cash. Countercase: Customer advances, indexed contracts and flexible suppliers could cushion delays; cancellations or delayed acceptance could weaken backlog quality. At 16 December 21:00 SGT editorial verification, inspect funded backlog, cancellations, milestone acceptance and cash conversion; this is not a release time.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable quantities, inventories, procurement costs and realized conversion spreads remain unavailable. Original conditional DEDL analysis: Customer construction and manufacturing plans would need actual purchases and collection; energy, feedstock, transport and stock finance determine realized spreads. Countercase: Substitution, spare supply and destocking could ease costs or weaken nominal demand; larger sales values alone need not imply stronger tonnage. At 16 December 21:00 SGT editorial verification, inspect physical output, inventory, actual purchases and realized spreads; this is not a release time.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable occupancy, tenant receipts, arrears, maturities, hedges and distribution coverage remain unavailable. Original conditional DEDL analysis: Signed leases would need occupied space and collected rent; refinancing and property costs can reduce distributable cash before rent resets. Direct trusts require separate evidence from funds holding them. Countercase: Fixed debt, funded maturities and resilient tenants could contain stress; vacancies, arrears and capital expenditure could offset nominal rent growth. At 16 December 21:00 SGT editorial verification, inspect trust-specific tenant receipts, debt maturities, hedge expiry and distribution coverage; this is not a release time.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Comparable funded connections, commissioned capacity, tariffs, paid load and cost recovery remain unavailable. Original conditional DEDL analysis: Grid, generation and cooling expenditure would precede recoverable receipts. Proposed load needs usable connections, actual utilization and economic payment. Countercase: Staged funding and enforceable tariffs could protect returns; commissioning delays, idle connections and unrecovered costs could weaken them. At 16 December 21:00 SGT editorial verification, inspect commissioned capacity, energized paid load, grid access and tariff recovery; this is not a release time.",
+          "source_ids": []
+        }
+      ],
+      "redl": [
+        {
+          "cik": "1541617",
+          "outcome": "Altimeter Capital Management, LP: retained 13F-HR filed 16 November 2026; reporting period 30 September 2026; accession 0001541617-26-000010. Current comparison DATA INCOMPLETE: prior access denied; no retry or alternative feed. Baseline access remains 15 December 00:09:50 UTC; last successful current comparison 12 December 00:09 UTC, minute precision. Archive reconciliation and holdings-line comparison are separate and neither is completed. No absence of transactions, present holding or manager intent is established.",
+          "source_ids": [
+            "sec-1541617"
+          ]
+        },
+        {
+          "cik": "1709323",
+          "outcome": "Himalaya Capital Management LLC: 13F-HR filed 16 November 2026; reporting period 30 September 2026; accession 0002043585-26-000030; accepted 2026-11-16T21:14:27Z. Fresh permitted RECENT-array metadata: no later 13F identified within that array. This says nothing about other forms. Archive reconciliation and holdings-line comparison are separate and neither is completed. Filing lag prevents a current-holdings conclusion; no transaction or intent is established.",
+          "source_ids": [
+            "sec-1709323"
+          ]
+        },
+        {
+          "cik": "1647251",
+          "outcome": "TCI Fund Management Ltd: 13F-HR filed 16 November 2026; reporting period 30 September 2026; accession 0001647251-26-000011; accepted 2026-11-16T14:41:35Z. Fresh permitted RECENT-array metadata: no later 13F identified within that array. This says nothing about other forms. Archive reconciliation and holdings-line comparison are separate and neither is completed. Filing lag prevents a current-holdings conclusion; no transaction or intent is established.",
+          "source_ids": [
+            "sec-1647251"
+          ]
+        },
+        {
+          "cik": "1697868",
+          "outcome": "Valley Forge Capital Management, LP: retained 13F-HR filed 16 November 2026; reporting period 30 September 2026; accession 0001697868-26-000007. Current comparison DATA INCOMPLETE: prior access denied; no retry or alternative feed. Baseline access remains 15 December 00:09:50 UTC; last successful current comparison 12 December 00:09 UTC, minute precision. Archive reconciliation and holdings-line comparison are separate and neither is completed. No absence of transactions, present holding or manager intent is established.",
+          "source_ids": [
+            "sec-1697868"
+          ]
+        }
+      ]
+    }
   }
 ]
