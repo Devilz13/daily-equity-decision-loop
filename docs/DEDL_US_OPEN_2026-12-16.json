@@ -1,0 +1,100 @@
+{
+  "checkpoint": "16December2026 USpreopen",
+  "expected_main": "75eaafc8b103b8a3a9b0d1f6f58f205734d0edb1",
+  "base_tree": "8cb6732dec2dc23593fc8dda167d16e7230a06a8",
+  "local_immutable_base": "752cc06b297af15978488fa76e86451f4893c35c",
+  "snapshot": "Fresh195officialblob/exacttreematched",
+  "key": "us/2026-12-16/open",
+  "report_id": "2026-12-16-us-open",
+  "precheck": {
+    "report_and_pending_accepted_refs": "absent",
+    "latest": "Issue089216/London217accepted; SGAsiaeveningwebcatchupsverifiednotalerts, no resend",
+    "latest_maintenance_run": 49794944693,
+    "maintenance_jobs": "153411845630/153412221230bothsuccess/quiet",
+    "audit": "45weekdaywindows22missingmetadata;oldUS15open/London15close/27oldergapsUNKNOWNretained; helperfuture/quietnotowner13:30targetproof"
+  },
+  "calendar_parent": {
+    "completed_by": "2026-12-16T12:59:36Z",
+    "clock_scope": "Actualobservedreviewcompletionboundnotindividualretrieval",
+    "NYSE": "Regularscheduled16Dec09:30\u201316Eastern/noholidayorhalfdaylisted, notallsecurityhalts",
+    "NIST": "DST2026ended1November; ESTUTCminus5 independentfromLondonGMT/IANA",
+    "sources": [
+      "https://www.nyse.com/trade/hours-calendars",
+      "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst"
+    ]
+  },
+  "due_clock": {
+    "date_NewYork": "2026-12-16",
+    "target": "2026-12-16T13:30:00Z",
+    "earliest_evidence": "2026-12-16T12:30:00Z",
+    "cash_deadline": "2026-12-16T14:30:00Z",
+    "guard": "Existingnativeworkflowwaitstarget,nomanualearlysend,no postcashalert"
+  },
+  "routing": {
+    "research": "gpt-6-luna",
+    "compile": "gpt-6.1-sol",
+    "loop": "ReturnfactualquestionsLuna andsourceanswersSolbeforefinal;no guesses/modelswap",
+    "verification_loop": "Reportcutoffvsnewspubwindowcorrected; ReutersbodyvsBarronsindex/excludedaggregators; Jabilcallvsrelease/linkbody/GAAPcoreperiodforecast verified; clinicalPraxissearch-onlyomitted; actualheatmapclockcorrected; answersfedSolbeforefinal."
+  },
+  "repair_followup": {
+    "current": "Firstnextduefutureoutputafter20recovery, exactlive/receiptstillpending",
+    "next": "europe/2026-12-16/close"
+  },
+  "heatmap": {
+    "attempts": 21,
+    "completed_checked_dates": 10,
+    "reproducible_observations": 0,
+    "status": "DATA UNAVAILABLE/untestable",
+    "checked_at": "2026-12-16T13:01:24Z",
+    "prior_session_only": "US15/overnightnotverified, nocurrentflow/identity/direction",
+    "public_paragraph": "OMIT",
+    "extra_delivery": false,
+    "log": "docs/US_DARK_POOL_EVALUATION.json"
+  },
+  "publication": {
+    "status": "Fullvalidationpassed;checkedatomicconnectorreleasepending",
+    "commit": null,
+    "Pages": null,
+    "Telegram": null
+  },
+  "next_action": "ReviewfreshboundedUSpreopen, fullvalidation/factualprivacy/expectedheadatomicconnector/Pages/exactlive/guardedacceptance beforecash. Recurrence/schedule/permissionsunchanged.",
+  "source_review": {
+    "Reuters": "LunaopenedInvestingsyndicatedbody; asof07:03ET/12:03UTC ES+0.51/NQ+1.04/Dow+0.02EARLIERpremarketnotcurrentquote. OriginalreaderandparentInvestingreadererroronce/no retry; notindependentparentbodyconfirmation. Originalsearchpub11:03:25notcertifiedupdatedbody; syndication06:03/07:37timezoneunstated, useDATEONLYqualifier.",
+    "Jabil": "Parenteventbody13:02:39bound verifies16Dec08:30ETwebcast, notfinancialreleaseinstant. ActualseparatePressReleaselinkcheckingbyLuna beforefinal, no guessedearningsoutcome.",
+    "Praxis": "Issuerindexconfirmstitle/date; issuer/Globe/syndicationbodyreaderinaccessible/no retry. ClinicalCRL/trialdetailssearch-only/FDAletternotread\u2014omittedassubstantiveFDAfact.",
+    "excluded": "Barronsnoquoteasof/search-only; unfamiliarcrossassetaggregatornumbersomitted; nocurrentrates/FX/commodity/volatilitypanel verified.",
+    "clock_scope": "Actualobservedreviewcompletionbounds, no individualretrievalsecond/sourcepublicationtimeinvented.",
+    "Jabil_results": "LunaactualprimaryreleasebodyreadBY13:03:12UTC, observedparentpacketreviewBY13:03:27. Parentprimaryreadererroronce/no retry; notindependentparentbodyconfirmation. Sourcepub16Decdateonly/hourunknown. Q1FY2027three monthsended30NovpreliminaryUNAUDITED revenueUSD12,546M, GAAPEPS3.88/coreNON-GAAPEPS4.96 separatebasis;FY2027revenue50.4BFORECASTnotquarterbookedrevenue/no consensus surprise.",
+    "release_url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx",
+    "causal_time": "Reutersearlierfutures07:03ET/12:03UTC; Jabilreleasehourunknown/laterfirstverified13:03; no causalbridgeestablished.",
+    "clock_update": "Agentarbitrary12:30cutoffrejected;actualparentintake13:03:52. Sourceaccesscompletionboundsqualified, notsourcepublicationhours.",
+    "five_boundaries": "US/SG/globalex/directREIT/funds individuallyDATAINCOMPLETE;1issuernotsector/fullscreenpass."
+  },
+  "cutoff_at": "2026-12-16T13:03:52Z",
+  "prepared_and_reviewed_at": "2026-12-16T13:07:38Z",
+  "publication_timestamp_scope": "Reviewedreleasepreparationmetadata only; actualacceptedcommit/Pages/firstlive/targetguardedTelegram separatelypending, notclaimedatpreparation.",
+  "factual_privacy_review": {
+    "completed_at": "2026-12-16T13:07:38Z",
+    "scope": "FullSolreportread, finalsource-clock/Issue089/copyrightchangeschecked. US15priorcashnot16cash; Reuters12:03UTCearlierfuturesnotcurrent/reaction; exactJabilpublicationhourunknown, Q1unauditedUSDrevenue/GAAPcoreEPSseparate/fullyearforecastnotquarterbookings; call13:30UTCnotrelease. No clinicalsearch-onlyFDAclaim/newissuerdriverguessed. All11sectorrows/5independentstatuses/scenarios/countercases/datedwatchpoints/other3deskspillovers preserved.",
+    "privacy": "No privatepositions/identifiers/methods/scores/riskinputs/credentials/debate/tacticaldata/trades/copiedassets/rawfeeds.",
+    "copyright": "SolcombinedJabilfactualbudget199words; parentbriefsourceclaim/metadata check, originalanalysislabelled.",
+    "heatmap": "AuditonlyDATAUNAVAILABLE, 21untestableattempts/10completedcheckeddates/0observations, no publicparagraph/key or historicalbackfill."
+  },
+  "validation": {
+    "tests": "53passed0failed",
+    "daily_dry_run": "passed/currentIssue089unchanged",
+    "context": "boundedmetadata completed",
+    "build": "89editions311reviewedreports",
+    "links": "436pagespass",
+    "editorial": "read-onlycompleted",
+    "history": "310priorarticles/89issues/promos/requestunchanged;20oldheatmaprecords exact;10completedkeysunchanged",
+    "diff": "passed",
+    "separate_factual_privacy": "13:07:38UTC fullreportreadplusfinalsourceclockcorrections",
+    "selector": "exactlyus/2026-12-16/open;nativewait13:30target/noearlysend"
+  },
+  "expected_live": {
+    "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-16-us-open/",
+    "sha256": "78085bdb74416e43bfded43fff223973a87fa2c7bf5d14a5142a24bee5f5a301",
+    "marker": "acf4486422bb889c84ab0ec91ca4cf8f2d7019906d202660022b0daa134d26c3"
+  }
+}
