@@ -41,7 +41,7 @@
     "crosschecks": "unresolved toLuna then sourcedanswers toSol",
     "model_gap": null
   },
-  "repair_followup": "US16preopen exactlive+218 firstverified; this London16close is secondnextdue and mustverify",
+  "repair_followup": "Both nextdueoutputs after20SGT16Dec recovery verified: US16preopen exactlive+218; Europe16close exactlive+acceptedreceipt. This doesnotresolveoldermissed/expiredwindows.",
   "preserved_gaps": [
     "us/2026-12-15/open",
     "europe/2026-12-15/close",
@@ -49,9 +49,51 @@
     "16DecSG/Asia/eveningwebcatchupnotTelegram"
   ],
   "publication": {
-    "status": "Reviewedvalidatedpreparedrelease; commit/Pages/live/Telegram notyetaccepted"
+    "status": "Acceptedcommit/Pages/exactlive/nativeTelegramacceptance/durabletagverified",
+    "commit": "6ddcd5e596f3293095c27608f7d22223ae2b8c9e",
+    "tree": "e484af0b71c3fa22defbb3ee98fd94763e1a2c6a",
+    "ref_update_confirmed_by": "2026-12-16T17:13:50Z",
+    "workflow_run": 49856349269,
+    "deploy_job": 153629007436,
+    "session_job": 153629432658,
+    "Pages": "success2026-12-16T17:14:21.9856260Z",
+    "daily_guard": "2026-12-16T17:14:22.0620332Z unchangedissue/revision/noTelegram",
+    "live": {
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-16-europe-close/",
+      "sha256": "88ce2be50401d4dc279cf1ffa38031d7bfa5963fc8b489ac4b84e1c8dda68c8d",
+      "marker": "91879a259b275c09e66c62f41add076e2b53085b711f47c56b908245faf4c01f",
+      "http": 200,
+      "checked_at": "2026-12-16T17:15:03.979993+00:00",
+      "actual_sha256": "88ce2be50401d4dc279cf1ffa38031d7bfa5963fc8b489ac4b84e1c8dda68c8d",
+      "marker_match": true
+    },
+    "Telegram": {
+      "status": "accepted",
+      "key": "europe/2026-12-16/close",
+      "report": "2026-12-16-europe-close",
+      "message_id": 219,
+      "accepted_log_at": "2026-12-16T17:30:02.2466872Z",
+      "durable_log_at": "2026-12-16T17:30:03.7024816Z",
+      "accepted_tag": "9b2b19ca0f467b4bb59eff99dc4a09d8b2e1d719",
+      "tag_independently_read_and_matched": true,
+      "release_commit": "6ddcd5e596f3293095c27608f7d22223ae2b8c9e",
+      "no_early_send": true,
+      "before_deadline": true,
+      "subscriber_read_proof": false
+    },
+    "transfer_integrity": "Initialshellcapturetruncated; hashguardstoppedbeforetree/commit/refupdate. Exactbase64chunks subsequentlymatchedall3blobshashes andtestedtree. No authorizationdenial/retry/alternatewrite route.",
+    "live_after_receipt": {
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-16-europe-close/",
+      "sha256": "88ce2be50401d4dc279cf1ffa38031d7bfa5963fc8b489ac4b84e1c8dda68c8d",
+      "marker": "91879a259b275c09e66c62f41add076e2b53085b711f47c56b908245faf4c01f",
+      "http": 200,
+      "checked_at": "2026-12-16T17:30:24.147179+00:00",
+      "actual_sha256": "88ce2be50401d4dc279cf1ffa38031d7bfa5963fc8b489ac4b84e1c8dda68c8d",
+      "marker_match": true
+    },
+    "jobs": "bothcompleted/success"
   },
-  "next_action": "finishLuna/Solloop,separatefactualprivacyreview/fullrepo validation,expected-headatomicpublication,exactlive+acceptedreceipt",
+  "next_action": "Reuse accepted receipts; nextdueUS16postclose17Dec06SGT andcurrent17Dec08edition. Keeporiginalclocks/gaps, no expiredbacksend or uncertainretry. Maintenance selectsnone and changesnoarticle/issue/key.",
   "calendar_parent": {
     "review_completed_by": "2026-12-16T17:05:00Z",
     "clock_scope": "Observed parent canonical-reader completion bound, individual fetch seconds uncaptured",
