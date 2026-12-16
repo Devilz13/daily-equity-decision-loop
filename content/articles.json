@@ -108113,5 +108113,381 @@
       "reviewed_at": "2026-12-16T06:22:08Z"
     },
     "material_reason": null
+  },
+  {
+    "id": "2026-12-16-europe-open",
+    "title": "London pre-open: inflation verification gap ahead of cash open",
+    "summary": "London’s scheduled cash open is 08:00 GMT. November UK inflation actuals remain unverified: the ONS index view still said unpublished and the bulletin route was inaccessible. Current market direction and all eleven sector panels are DATA INCOMPLETE; purchasing-power, margin and funding scenarios remain conditional.",
+    "channel": "markets",
+    "regions": [
+      "europe"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-16T07:09:58Z",
+    "updated_at": "2026-12-16T07:09:58Z",
+    "cutoff_at": "2026-12-16T07:02:09Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "lse-calendar",
+        "title": "Business days — undated; 16-Dec review-date proxy, NOT publication; access=review-completion-bound",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days?language=en",
+        "type": "primary",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-16T07:00:35Z"
+      },
+      {
+        "id": "lse-hours",
+        "title": "Hours FAQ — undated; 16-Dec review-date proxy, NOT publication; access=review-completion-bound",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing",
+        "type": "primary",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-16T07:00:35Z"
+      },
+      {
+        "id": "uk-clock",
+        "title": "Winter clock rules — updated 24-Nov-2025; access=review-completion-bound",
+        "publisher": "GOV.UK",
+        "url": "https://www.gov.uk/when-do-the-clocks-change",
+        "type": "primary",
+        "published_at": "2025-11-24",
+        "accessed_at": "2026-12-16T07:01:07Z"
+      },
+      {
+        "id": "ons-index",
+        "title": "CPI index — date=scheduled-date proxy, NOT publication; access=review-completion-bound",
+        "publisher": "ONS",
+        "url": "https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026",
+        "type": "primary",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-16T07:02:09Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "LSE supports regular 16 December cash hours: 08:00–16:30 London; instrument-specific/continental halts unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours"
+        ]
+      },
+      {
+        "text": "GOV.UK: winter GMT. Calculated: London 08:00 = UTC 08:00 = SGT 16:00.",
+        "kind": "fact",
+        "source_ids": [
+          "uk-clock",
+          "lse-hours"
+        ]
+      },
+      {
+        "text": "ONS index: scheduled 16 December, 7am, timezone unstated; 07:00 UTC is a GMT-conversion inference. Index still said not yet published at 07:00:08Z and by 07:02:09Z. Distinct bulletin route was tool-inaccessible by 07:00:55Z; no retry. These are not proof of publication delay: stale views remain possible. Actuals, units, components, revisions and publication time remain unverified. Later clocks are review-completion upper bounds, not retrieval seconds. Footer: OGL v3 except otherwise stated.",
+        "kind": "fact",
+        "source_ids": [
+          "ons-index",
+          "uk-clock"
+        ]
+      },
+      {
+        "text": "Coverage: US — DATA INCOMPLETE; no screen pass.",
+        "kind": "fact",
+        "source_ids": [
+          "ons-index"
+        ]
+      },
+      {
+        "text": "Coverage: Singapore — DATA INCOMPLETE; no screen pass.",
+        "kind": "fact",
+        "source_ids": [
+          "ons-index"
+        ]
+      },
+      {
+        "text": "Coverage: global ex-US/ex-Singapore — DATA INCOMPLETE; no screen pass.",
+        "kind": "fact",
+        "source_ids": [
+          "ons-index"
+        ]
+      },
+      {
+        "text": "Coverage: direct REITs/property trusts — DATA INCOMPLETE; no screen pass.",
+        "kind": "fact",
+        "source_ids": [
+          "ons-index"
+        ]
+      },
+      {
+        "text": "Coverage: funds/ETFs — DATA INCOMPLETE; no screen pass.",
+        "kind": "fact",
+        "source_ids": [
+          "ons-index"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL original analysis — inference: If subsequently verified consumer-price evidence changes real purchasing-power assumptions, household-facing demand could change; no inflation surprise or actual demand response is established.",
+        "transmission": "Prices relative to income → disposable purchasing power → quantities and product mix → issuer revenue and collected cash. Require comparable periods and issuer customer exposure before applying the channel.",
+        "confidence": "inference",
+        "alternatives": "DEDL countercase: Savings, credit availability, income distribution and overseas sales could outweigh the price channel; an annual rate can change through base effects without a matching change in current spending.",
+        "source_ids": [
+          "ons-index"
+        ]
+      },
+      {
+        "explanation": "DEDL original analysis — inference: If verified inflation components overlap an issuer's procurement or pricing contracts, margins could change; aggregate consumer prices do not measure that issuer's cost base.",
+        "transmission": "Relevant components → contract reset and inventory timing → realized selling prices versus unit costs → operating margin and working capital. Confirm volumes and cash conversion before inferring earnings effects.",
+        "confidence": "inference",
+        "alternatives": "DEDL countercase: Hedging, supplier terms, currency movements and regulated or fixed tariffs could absorb or reverse the channel; lower selling-price growth could compress margins even when some costs ease.",
+        "source_ids": [
+          "ons-index"
+        ]
+      },
+      {
+        "explanation": "DEDL original analysis — inference: If verified inflation evidence changes financing expectations and observable funding terms, valuation and refinancing assumptions could change. No policy outcome, yield move or causal price response is established.",
+        "transmission": "Verified evidence relative to documented expectations → observable rate and credit repricing → issuer-specific debt resets or discount rates → debt service, project viability and valuation sensitivity.",
+        "confidence": "inference",
+        "alternatives": "DEDL countercase: Expectations may already incorporate the evidence; fixed debt, hedges, wider credit spreads or weaker cash flows could offset a lower reference rate. A schedule or inaccessible page cannot establish any link.",
+        "source_ids": [
+          "ons-index"
+        ]
+      },
+      {
+        "explanation": "DEDL original analysis — inference: Any currency transmission requires a measured exchange-rate response and disclosed net exposure; no sterling direction is adopted.",
+        "transmission": "Verified exchange-rate change → translation and transaction exposure → import costs or translated overseas receipts → margin and collected cash, subject to hedge timing.",
+        "confidence": "inference",
+        "alternatives": "DEDL countercase: Natural hedges, foreign-currency borrowing, local pricing and supply-chain shifts could neutralize or reverse the apparent translation effect.",
+        "source_ids": [
+          "ons-index"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "DEDL original analysis: purchasing-power support",
+        "outcome": "If verified evidence supports stronger real spending capacity and issuers confirm volumes, selected household-facing revenues could improve; no sector return is predicted.",
+        "trigger": "Verified price measures and periods, suitable income evidence, and issuer volumes or collections corroborate the proposed demand channel.",
+        "invalidation": "Weak quantities, adverse customer mix, tighter credit or rising essential outlays contradict the proposed support.",
+        "horizon": "16 December cash session and subsequent verified issuer evidence",
+        "source_ids": [
+          "ons-index",
+          "lse-hours"
+        ]
+      },
+      {
+        "name": "DEDL original analysis: persistent costs or funding pressure",
+        "outcome": "If relevant costs remain persistent and actual funding terms tighten, exposed issuers could face weaker cash coverage; effects depend on pricing and debt structure.",
+        "trigger": "Verified component evidence aligns with procurement exposure, while contract resets, funding terms and issuer cash disclosures confirm transmission.",
+        "invalidation": "Hedges, productivity, pricing recovery or stable financing prevent the proposed pressure reaching margins and cash.",
+        "horizon": "16 December cash session through subsequent contract and funding disclosures",
+        "source_ids": [
+          "ons-index",
+          "lse-hours"
+        ]
+      },
+      {
+        "name": "DEDL original analysis: financing relief with weak demand",
+        "outcome": "Even if financing terms ease, weaker quantities or collections could leave earnings and property cash coverage under pressure.",
+        "trigger": "Observable funding relief coincides with verified deterioration in customer volumes, tenant receipts or issuer collections.",
+        "invalidation": "Resilient demand, improving cash conversion and limited refinancing exposure defeat the proposed divergence.",
+        "horizon": "16 December session and subsequent issuer reporting",
+        "source_ids": [
+          "ons-index",
+          "lse-hours"
+        ]
+      },
+      {
+        "name": "DEDL original analysis: evidence remains unresolved",
+        "outcome": "Retain DATA INCOMPLETE sentiment and sector assessments; do not substitute a schedule, stale index view or access failure for an outcome.",
+        "trigger": "Comparable CPI body evidence, permitted market observations or issuer exposure remain unavailable at the editorial checkpoint.",
+        "invalidation": "Verified body text, compatible observation clocks and corroborating issuer evidence resolve the specified gaps.",
+        "horizon": "16 December opening and 11:00 UTC editorial checkpoint",
+        "source_ids": [
+          "ons-index",
+          "lse-hours"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "16 December LSE cash anchor: distinguish actual opening observations from prior cash closes and futures indications.",
+        "due_at": "2026-12-16T08:00:00Z",
+        "confirms": "DEDL original analysis: Verified instrument definitions, timestamps, comparable reference closes, breadth and sector evidence allow an observed opening assessment; issuer evidence is still needed for causal attribution.",
+        "contradicts": "Missing or incompatible observations, exceptional venue conditions, or divergent breadth prevent a defensible aggregate direction or causal conclusion.",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours"
+        ]
+      },
+      {
+        "signal": "16 December 11:00 UTC EDITORIAL freshness/evidence checkpoint; not a certified economic-release time.",
+        "due_at": "2026-12-16T11:00:00Z",
+        "confirms": "DEDL original analysis: Verified bulletin text, statistical caveats, observation periods and source clocks resolve inflation gaps; independently verified issuer exposure then permits testing the conditional channels.",
+        "contradicts": "An unchanged index view, inaccessible body, missing expectations or absent issuer evidence leaves actuals, surprise and transmission unresolved; no previously inaccessible route is presumed available.",
+        "source_ids": [
+          "ons-index",
+          "lse-hours"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-16T07:09:58Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-12-16",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "London Stock Exchange cash anchor; instrument and continental exceptions unverified",
+          "status": "verified-session",
+          "source_ids": [
+            "lse-calendar",
+            "lse-hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "DATA INCOMPLETE: current European direction is unverified.",
+        "indicators": "Coverage audit: prior London cash, futures and current prices/breadth/turnover/volatility/credit/rates/FX/commodities/sector returns unverified; prior US/Asia observations are not London readings. Initial research: 06:59–07:00:55 UTC; final index completion bound: 07:02:09 UTC. Bounded coverage cannot establish an overnight all-clear. Five coverage boundaries are gaps, not screening outcomes.",
+        "source_ids": [
+          "ons-index",
+          "lse-hours"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Enterprise budgets, software renewals, semiconductor deliveries and comparable sector returns are unverified.",
+          "implication": "DEDL original analysis — inference: If financing terms ease and customers retain budgets, project economics could improve; countercase: weak bookings, obsolescence or foreign revenue mix could dominate.",
+          "watchpoint": "DEDL conditional watchpoint: Require public bookings, renewal retention, customer geography, debt resets and collected cash; distinguish demand evidence from discount-rate sensitivity.",
+          "source_ids": []
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Advertising volumes, subscriber churn, tariff resets, network spending and comparable sector returns are unverified.",
+          "implication": "DEDL original analysis — inference: If customer spending improves, advertising or subscriber receipts could benefit; countercase: platform mix, churn and fixed tariffs could prevent revenue recovery while network costs persist.",
+          "watchpoint": "DEDL conditional watchpoint: Require public advertising volumes, subscriber additions, churn, realized tariffs and funded network commitments before connecting prices to cash flow.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Retail, vehicle and travel quantities, financing affordability, inventories and comparable sector returns are unverified.",
+          "implication": "DEDL original analysis — inference: If real purchasing power improves, discretionary volumes could recover; countercase: expensive credit, inventory discounting or uneven household exposure could weaken margins despite higher nominal receipts.",
+          "watchpoint": "DEDL conditional watchpoint: Require comparable issuer quantities, ticket mix, inventory clearance, financing terms and collections; test whether revenue growth reflects prices or units.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Essential-goods volumes, product mix, supplier resets and comparable sector returns are unverified.",
+          "implication": "DEDL original analysis — inference: If relevant input costs ease faster than selling prices, margins could improve; countercase: private-label substitution, promotion intensity or delayed procurement resets could absorb the benefit.",
+          "watchpoint": "DEDL conditional watchpoint: Require public volume/mix, realized pricing, procurement exposure and working-capital evidence; test cash conversion alongside reported margins.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Physical production, fuel prices, inventories, refining spreads and comparable sector returns are unverified.",
+          "implication": "DEDL original analysis — inference: A verified household-price component would not by itself establish producer receipts; countercase: global supply, refining spreads and hedged realizations could dominate domestic consumption effects.",
+          "watchpoint": "DEDL conditional watchpoint: Require timestamped commodity definitions and public production, realized prices, hedges and operating costs before assessing margins or cash coverage.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Deposit pricing, lending margins, credit losses, capital and comparable sector returns are unverified.",
+          "implication": "DEDL original analysis — inference: If funding terms ease, borrowers could gain debt-service capacity; countercase: asset yields could reset faster than deposits, while credit losses or insurance liabilities offset relief.",
+          "watchpoint": "DEDL conditional watchpoint: Require public deposit beta, loan resets, arrears, asset duration and capital disclosures; distinguish borrower relief from intermediary profitability.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Regulatory decisions, clinical results, reimbursement, utilization and comparable sector returns are unverified.",
+          "implication": "DEDL original analysis — inference: If financing or relevant procurement costs ease, some cash demands could fall; countercase: reimbursement constraints, trial outcomes or foreign-currency receipts could dominate.",
+          "watchpoint": "DEDL conditional watchpoint: Require original regulator or trial evidence and public utilization, reimbursement, pipeline funding and collected cash; do not infer clinical outcomes from inflation.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Funded orders, backlog conversion, deliveries, contract escalation and comparable sector returns are unverified.",
+          "implication": "DEDL original analysis — inference: If relevant costs ease without weaker demand, contract margins could improve; countercase: fixed-price backlogs, delayed deliveries and customer cancellations could prevent conversion into cash.",
+          "watchpoint": "DEDL conditional watchpoint: Require public order funding, customer geography, escalation clauses, delivery milestones and collections; separate backlog size from executable revenue.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Physical demand, inventories, realized commodity prices, production costs and comparable sector returns are unverified.",
+          "implication": "DEDL original analysis — inference: If customer activity strengthens, material volumes could improve; countercase: overseas construction cycles, inventory liquidation or energy costs could overwhelm UK household-price transmission.",
+          "watchpoint": "DEDL conditional watchpoint: Require public shipment quantities, inventory changes, geographic demand, energy exposure and realized margins; avoid treating consumer prices as a commodity-price proxy.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Lease resets, occupancy, tenant receipts, debt maturities, distributions and comparable sector returns are unverified.",
+          "implication": "DEDL original analysis — inference: If actual refinancing terms ease, interest coverage could improve; countercase: vacancy, tenant arrears, valuation changes or hedged fixed debt could outweigh or defer relief.",
+          "watchpoint": "DEDL conditional watchpoint: Require direct property cash, lease indexation, hedges, maturity schedules and distribution coverage; assess listed REITs separately from funds holding property securities.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: Tariff decisions, demand/load, funded capital spending, connections and comparable sector returns are unverified.",
+          "implication": "DEDL original analysis — inference: If allowed returns or indexed revenues adjust with costs, cash recovery could change; countercase: regulatory lags, cost disallowances and construction overruns could prevent recovery.",
+          "watchpoint": "DEDL conditional watchpoint: Require original tariff determinations and public load, delivered connections, capex funding and debt-indexation evidence; distinguish authorized allowances from collected revenue.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "DEDL original analysis — inference: A verified change in European purchasing power or importer costs could affect Asian suppliers through customer orders, pricing and collections; no current Asian direction is established.",
+          "trigger": "Comparable European demand evidence and public Asian issuer disclosures confirm European customer exposure, order conversion and currency sensitivity.",
+          "invalidation": "Local demand, other export markets, substitution, inventories or hedges dominate European transmission; price reactions alone do not verify the earnings channel.",
+          "source_ids": [
+            "ons-index"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "DEDL original analysis — inference: European demand or funding changes could reach Singapore through disclosed bank exposures, logistics receipts and direct property refinancing; a UK inflation reading alone cannot establish SGX or REIT direction.",
+          "trigger": "Verified funding terms and public Singapore issuer disclosures connect European borrowers, tenants, shipments or debt resets to cash receipts and coverage.",
+          "invalidation": "Fixed-rate debt, currency hedges, unrelated regional demand or resilient tenant collections offset the proposed channel; fund holdings do not substitute for direct-property evidence.",
+          "source_ids": [
+            "ons-index"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "DEDL original analysis — inference: European purchasing power and measured currency changes could affect US multinationals through European sales, sourcing and translated cash; no US cash or futures direction is established.",
+          "trigger": "Verified European outcomes, measured currency observations and US issuer geographic exposure corroborate a change in volumes, margins or cash conversion.",
+          "invalidation": "Independent US developments, natural hedges, local pricing or limited European revenue exposure dominate; prior US cash closes cannot establish a current response.",
+          "source_ids": [
+            "ons-index"
+          ]
+        }
+      ]
+    }
   }
 ]
