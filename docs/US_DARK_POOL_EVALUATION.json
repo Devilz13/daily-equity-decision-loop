@@ -13,9 +13,10 @@
     "2026-12-04",
     "2026-12-07",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
-  "completed_sessions_checked": 10,
+  "completed_sessions_checked": 11,
   "sessions_with_reproducible_observations": 0,
   "status": "observational-in-progress",
   "counting_rule": "Count each completed New York cash-session date once across pre/post records. Access failures remain untestable attempts, not observed signals or performance samples. Never backfill unobserved pre-open history.",
@@ -24,7 +25,7 @@
     "useful": 0,
     "misleading": 0,
     "redundant": 0,
-    "untestable": 21
+    "untestable": 22
   },
   "records": [
     {
@@ -667,6 +668,35 @@
       "outcome": "untestable",
       "telegram_context_published": false,
       "baseline_comparison": "No incrementalconclusion vsnormalmarket-price/newsbaseline. No inventedratio,snapshot,causation,predictiveperformance orinstrumentsignal."
+    },
+    {
+      "checked_at": "2026-12-16T22:05:48Z",
+      "market_session_date": "2026-12-16",
+      "period": "post",
+      "source_url": "https://darkpoolheatmap.com/heatmap",
+      "source_health": "observable",
+      "data_status": "DATA UNAVAILABLE",
+      "access_observations": [
+        "One due-window attempt: Luna reported controls only; parent independent canonical public reader completed by 22:05:48 UTC, with a 23-line controls-only body. Completion bound, not exact request second. No HTTP status exposed. Previously denied direct HTTP route not retried; no workaround or raw data copy."
+      ],
+      "displayed_observation_timestamps": [],
+      "release_lag": {
+        "provider_described_minutes": 15,
+        "independently_verified": false,
+        "scope": "Retained provider description; no observation clock to measure delay."
+      },
+      "data_coverage_rights": "No reproducible dated post-close rows, licensed inputs, historical baseline or redistribution permission verified. Shell visibility does not confer data rights.",
+      "sector_or_ticker": null,
+      "normalized_activity_ratio": null,
+      "price_volume_context": "Independent market-price and issuer-news evidence belongs to the normal 16 December post-close brief. No verified matching off-exchange ticker price/volume series or valid baseline.",
+      "print_condition_review": "No prints available to classify lag, average-price or closing crosses, Form T or corrections; completeness unknown. Off-exchange aggregates do not identify institutions or trade direction.",
+      "alternative_explanation": "Rendering may omit analytical rows. Any future apparent concentration could arise from reporting lag, corrections, isolated prints, ETF mechanical crosses or routine rebalancing.",
+      "subsequent_test_horizon": "At the next already due US pre-open window, seek a reproducible, explicitly dated prior-session or overnight observation; no retrospective reconstruction.",
+      "independent_checks_beyond_heatmap": [],
+      "independently_changed_conclusion": false,
+      "outcome": "untestable",
+      "telegram_context_published": false,
+      "baseline_comparison": "Untestable against normal price/news baseline; no incremental claim, ratio, causal or predictive result."
     }
   ],
   "method_limits": [
@@ -675,5 +705,5 @@
     "Retain useful,misleading,redundant anduntestable comparisons; assess precision/usefulness,noise,false positives,lag andaccess stability after20completed sessions, without treating missing inputs as zeros.",
     "No separate Telegram delivery key, scheduler, message, revision or rerun for this evaluation."
   ],
-  "unobserved_windows_note": "25 November pre/post remain unobserved; 26 November NYSE holiday excluded. Eight unique completed dates checked: 24,27,30 November and 1,2,3,4,7 December. Fifteen pre/post checks are untestable, with zero reproducible observations. Completed-date checks are not observed signals or performance samples; no missing history backfilled. 8/9December pre/post windows remain unobserved and are not backfilled. The10December pre-open attempt is untestable; its cash session has not completed, so the completed-date count stays eight pending a later completed-session check. 14December pre-open check is untestable and cash session is not complete; completed-date count remains eight. No missing10December post-close or11December pre/post observations were backfilled. 14December post-close completed-session check at22:02:16UTC adds the ninth checked completed date and18th untestable record; page observable but dated analytical inputs unavailable. No8/9/10December post-close or11December observations backfilled; pending10December pre-only historical count is not silently advanced. Nine completed-date checks remain zero performance samples. 15December pre-open controls-only check at13:07:07UTC is the19th untestable record; currentcashsessionnotcomplete so completed-session counterstaysnine. Completed-date keyindex aligned byadding14Decemberalreadyverifiedpost record (counteralready nine); no new observation, backfill or performance sample. Earlierrecordstextunchanged; no missedwindowsinvented. 15 December post-close shell-only review21:56:39UTC adds one untestable attempt and completed checked date15December (10 dates/20 attempts, zero reproducible observations). Twenty attempts do not complete the20-session evaluation; no missing historical window backfilled. 16 December pre-open controls-only check completed by13:01:24UTC adds21stuntestableattempt. CurrentUS16cashsessionnotcompleted, so10completedcheckeddates/zero reproducibleobservationsunchanged. Twentyattemptsarenottwentycompleted-sessions evaluation; no missinghistoricalwindowbackfilled."
+  "unobserved_windows_note": "25 November pre/post remain unobserved; 26 November NYSE holiday excluded. Eight unique completed dates checked: 24,27,30 November and 1,2,3,4,7 December. Fifteen pre/post checks are untestable, with zero reproducible observations. Completed-date checks are not observed signals or performance samples; no missing history backfilled. 8/9December pre/post windows remain unobserved and are not backfilled. The10December pre-open attempt is untestable; its cash session has not completed, so the completed-date count stays eight pending a later completed-session check. 14December pre-open check is untestable and cash session is not complete; completed-date count remains eight. No missing10December post-close or11December pre/post observations were backfilled. 14December post-close completed-session check at22:02:16UTC adds the ninth checked completed date and18th untestable record; page observable but dated analytical inputs unavailable. No8/9/10December post-close or11December observations backfilled; pending10December pre-only historical count is not silently advanced. Nine completed-date checks remain zero performance samples. 15December pre-open controls-only check at13:07:07UTC is the19th untestable record; currentcashsessionnotcomplete so completed-session counterstaysnine. Completed-date keyindex aligned byadding14Decemberalreadyverifiedpost record (counteralready nine); no new observation, backfill or performance sample. Earlierrecordstextunchanged; no missedwindowsinvented. 15 December post-close shell-only review21:56:39UTC adds one untestable attempt and completed checked date15December (10 dates/20 attempts, zero reproducible observations). Twenty attempts do not complete the20-session evaluation; no missing historical window backfilled. 16 December pre-open controls-only check completed by13:01:24UTC adds21stuntestableattempt. CurrentUS16cashsessionnotcompleted, so10completedcheckeddates/zero reproducibleobservationsunchanged. Twentyattemptsarenottwentycompleted-sessions evaluation; no missinghistoricalwindowbackfilled. 16 December post-close controls-only review completed by 22:05:48 UTC adds the eleventh completed New York date and the 22nd untestable attempt. Ten prior completed-date keys and all 21 prior records preserved; no reproducible observation or backfill."
 }

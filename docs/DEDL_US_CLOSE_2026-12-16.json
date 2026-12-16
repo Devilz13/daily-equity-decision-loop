@@ -1,0 +1,64 @@
+{
+  "checkpoint": "17 December 2026 06:00 SGT US post-close",
+  "expected_main": "39aadef8fdb65c689f631e71a82f31ce518bc446",
+  "base_tree": "54fee59373b4dc49450e2a8663350aafd502256e",
+  "local_immutable_base": "8a26aaa1a7d80e0198f477a17c282f27150860b9",
+  "snapshot": "Fresh detached worktree, all 197 remote blob hashes matched. Prior London219 and USpre218 reused; Issue089 undisturbed. Exact US16close report and receipt refs absent at initial check.",
+  "key": "us/2026-12-16/close",
+  "report_id": "2026-12-16-us-close",
+  "cutoff_at": "2026-12-16T22:07:26Z",
+  "prepared_and_reviewed_at": "2026-12-16T22:09:52Z",
+  "clock": {
+    "market_session_date": "2026-12-16",
+    "cash_close": "2026-12-16T21:00:00Z",
+    "target": "2026-12-16T22:00:00Z",
+    "deadline": "2026-12-16T23:00:00Z",
+    "calendar_evidence": "Retains same-day checked NYSE regular cash hours and NIST independent US DST check in docs/DEDL_US_OPEN_2026-12-16.json; not proof of individual security halts."
+  },
+  "routing": {
+    "research": "gpt-6-luna",
+    "compile": "gpt-6.1-sol",
+    "targeted_crosschecks_returned_to_compiler": true
+  },
+  "factual_privacy_review": "Parent read final article against verified source packet and corrected clocks, lineage and fact/inference scope. Public only; no private positions, unpublished owner work, methods, credentials, or tactical content. Tests do not certify source content.",
+  "heatmap": {
+    "checked_by": "2026-12-16T22:05:48Z",
+    "status": "DATA UNAVAILABLE / untestable",
+    "completed_US_dates": 11,
+    "attempts": 22,
+    "reproducible_observations": 0,
+    "public_paragraph": false
+  },
+  "retained_gaps": [
+    "us/2026-12-15/open",
+    "europe/2026-12-15/close",
+    "27 older unknown windows",
+    "3 expired 16 December SG/Asia/evening alert gaps"
+  ],
+  "publication": {
+    "status": "Validated exact release pending connector commit/Pages/receipt"
+  },
+  "next_action": "Validate, publish exact checked tree against expected head and reconcile original guarded Telegram key. Do not retry unknown acceptance.",
+  "expected_live": {
+    "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-16-us-close/",
+    "sha256": "86c5e94f7d6ef67343685266a9b3832b0ceb5bf5853ea55f168bf094e28d1d84",
+    "marker": "52c4dc76a565ca8f012606f3feafe8e2dc8dbd7b993e1d5785104239cc238a69"
+  },
+  "validation": {
+    "tests": "53 passed",
+    "dry_run": "passed; Issue089 unchanged",
+    "context": "passed",
+    "build": "89 editions,313 reports",
+    "links": "438 pages",
+    "editorial": "passed",
+    "history": "312 prior articles,21 prior audit records exact; issues/promotions/request unchanged",
+    "diff": "passed",
+    "selector": "exactly us/2026-12-16/close; delayed label, no heatmap paragraph"
+  },
+  "source_review": {
+    "AP_body_verified_by": "2026-12-16T22:06:56Z",
+    "SEC_exhibit_verified_by": "2026-12-16T22:07:05Z",
+    "Jabil_prior_IR_verified_by": "2026-12-16T22:07:53Z",
+    "scope": "Parent review bounds, not request seconds. Yahoo/PortfolioTerminal direct reader errors; no independent underlying feed. SEC exhibit available in Luna-supplied reader result; unverified acceptance time. AP index data distinct from positional inference; no closing breadth, volume or matched sector series claimed. Prior calendar clocks unchanged. Micron 16-Dec results not verified, omitted."
+  }
+}
