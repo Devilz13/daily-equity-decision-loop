@@ -29,9 +29,40 @@
     "3 expired SG/Asia/evening 16 Dec alerts"
   ],
   "publication": {
-    "status": "Validated; accepted commit, Pages/live marker and guarded receipt pending"
+    "status": "Verified live and Telegram accepted before JPX cash open",
+    "commit": "6755e7ce5712972eab29b0a9f8cfceb89fbd8924",
+    "tree": "daac37ca3d15305c4361d45ce2cea8e255eb8c67",
+    "ref_update_confirmed_by": "2026-12-16T23:08:22Z",
+    "workflow_run": 49928317222,
+    "deploy_job": 153884889921,
+    "session_job": 153885125298,
+    "Pages": "2026-12-16T23:08:46.1273198Z Reported success!",
+    "daily_guard": "2026-12-16T23:08:46.1831986Z Issue and delivery revision unchanged; no Telegram message sent.",
+    "live": {
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-17-asia-open/",
+      "sha256": "0d5c8295cb57317450f3d4fba50d801f061e8a8dec8356673c6519c042da7b59",
+      "marker": "67f1475c17328d0bf6ac807314b449c6e044deba1ef0d02464a1ea8c944efed9",
+      "http": 200,
+      "checked_at": "2026-12-16T23:09:08.779875+00:00",
+      "actual_sha256": "0d5c8295cb57317450f3d4fba50d801f061e8a8dec8356673c6519c042da7b59",
+      "marker_match": true
+    },
+    "Telegram": {
+      "status": "accepted",
+      "key": "asia/2026-12-17/open",
+      "report": "2026-12-17-asia-open",
+      "message_id": 221,
+      "accepted_log_at": "2026-12-16T23:08:58.8153451Z",
+      "durable_log_at": "2026-12-16T23:09:00.0176107Z",
+      "accepted_tag": "70854560d3124978ca658b6ab34d1215d1e06b27",
+      "tag_independently_read_and_matched": true,
+      "release_commit": "6755e7ce5712972eab29b0a9f8cfceb89fbd8924",
+      "before_cash": true,
+      "subscriber_read_proof": false
+    },
+    "jobs": "both completed/success"
   },
-  "next_action": "Publish only the checked tree via expected-head connector. Verify exact live marker and original receipt; never send after JPX cash opens.",
+  "next_action": "Reuse accepted Asia pre-open receipt. Next due 17 December 08:00 SGT canonical daily with SGX opening context, no separate SGX pre-open Telegram. Preserve unresolved older gaps and last successful access clocks.",
   "expected_live": {
     "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-17-asia-open/",
     "sha256": "0d5c8295cb57317450f3d4fba50d801f061e8a8dec8356673c6519c042da7b59",
