@@ -1,0 +1,120 @@
+{
+  "checkpoint": "2026-12-17T01:00:00+08:00",
+  "expected_main": "69917dde3db421d4cf0f1934300c6bb03236deac",
+  "base_tree": "5e8bcfde11df2422ce8e737f3f63727a79c4f482",
+  "local_immutable_base": "36fa3e1235f7bfa01e4db8b67a65b92c4b9554de",
+  "snapshot": "fresh detached snapshot; all196officialremote blobhashes matched",
+  "key": "europe/2026-12-16/close",
+  "report_id": "2026-12-16-europe-close",
+  "precheck": {
+    "checked_at": "2026-12-16T17:01:26Z",
+    "report": "absent; Europe16preopen present",
+    "pending_and_accepted_refs": "empty officialmatchingrefs",
+    "prior_us_live": {
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-16-us-open/",
+      "http": 200,
+      "checked_at": "2026-12-16T17:02:24.771613+00:00",
+      "sha256": "78085bdb74416e43bfded43fff223973a87fa2c7bf5d14a5142a24bee5f5a301",
+      "marker_match": true
+    },
+    "prior_us_accepted": {
+      "key": "us/2026-12-16/open",
+      "message_id": 218,
+      "tag": "7991e30696da5d41fdcff6ab76e593735cd2a7f9",
+      "release": "666a8f9f5375795c9cf6b4a5fd46dc74450f7678",
+      "read_again": true
+    },
+    "current_maintenance_run": 49808624278,
+    "jobs": "deploy153459392906/session153459673232 bothsuccess",
+    "clock_scope": "Observed parent review-completion bound; individual receipt/ref retrieval seconds uncaptured, not fabricated."
+  },
+  "due_clock": {
+    "cash": "2026-12-16T16:30:00Z",
+    "target": "2026-12-16T17:30:00Z",
+    "earliest_evidence": "2026-12-16T16:30:00Z",
+    "deadline": "2026-12-16T18:30:00Z",
+    "native_guard": "existingPages/sessionworkflow waits target; no manualpost/newkey"
+  },
+  "routing": {
+    "research": "gpt-6-luna",
+    "compiler": "gpt-6.1-sol",
+    "crosschecks": "unresolved toLuna then sourcedanswers toSol",
+    "model_gap": null
+  },
+  "repair_followup": "US16preopen exactlive+218 firstverified; this London16close is secondnextdue and mustverify",
+  "preserved_gaps": [
+    "us/2026-12-15/open",
+    "europe/2026-12-15/close",
+    "27olderretainedUNKNOWN",
+    "16DecSG/Asia/eveningwebcatchupnotTelegram"
+  ],
+  "publication": {
+    "status": "Reviewedvalidatedpreparedrelease; commit/Pages/live/Telegram notyetaccepted"
+  },
+  "next_action": "finishLuna/Solloop,separatefactualprivacyreview/fullrepo validation,expected-headatomicpublication,exactlive+acceptedreceipt",
+  "calendar_parent": {
+    "review_completed_by": "2026-12-16T17:05:00Z",
+    "clock_scope": "Observed parent canonical-reader completion bound, individual fetch seconds uncaptured",
+    "sources": [
+      "https://www.londonstockexchange.com/en/resources/markets-products/business-days?language=en",
+      "https://www.londonstockexchange.com/en/resources/faqs/personal-investing"
+    ],
+    "finding": "weekday08–16:30 normalcalendar/no16holiday; scheduledanchor notindexprint or exhaustivehaltcertification"
+  },
+  "source_review": {
+    "parent_primary_body_review_completed_by": "2026-12-16T17:05:00Z",
+    "verified": [
+      "ONSNovemberCPI3.6unchanged;CPIH3.6from3.7; no CPIdeclineclaim",
+      "ECB17Dec14:15CETdecision/14:45CETpress; projectionsrowzoneunstated",
+      "BLSactual16Dec10ET SeptemberECECcivilian50.10USD/hour,notECI"
+    ],
+    "parent_failed_once_no_retry": [
+      "Reutersoil",
+      "ReutersviaEuronextFX",
+      "STissuerannouncement",
+      "ReutersUKmorning"
+    ],
+    "scope": "Lunabodies notindependentparentconfirmation onfailedsources; no alternateblockedroute",
+    "research_completed_at": "2026-12-16T17:06:27Z",
+    "compiler_questions_resolved": [
+      "Finalindexpriceslackvalidcloseasof;omitdisputednumbers",
+      "ReutersEU/PMIsearch-onlyclaimsremoved",
+      "BoEnoonLondonGMTinterpretationexplicitinference;futuremetadataisscheduleplaceholder",
+      "BLSactualECECbodyverified/notECI",
+      "STissuerclaimnotrecognizedrevenue/guaranteedorders;warrantquantitiesomitted",
+      "FXquotedtimeunknown/Brent16:12GMTcontractunspecified;bothintradaynotclose"
+    ],
+    "publication_basis": "Dateonlywhenpubzoneorupdateunverified;undatedcalendarreviewdateexplicitplaceholdernotreleaseinstant"
+  },
+  "cutoff_at": "2026-12-16T17:06:27Z",
+  "prepared_and_reviewed_at": "2026-12-16T17:11:27Z",
+  "publication_timestamp_scope": "Prepared reviewed release timestamp; actual acceptedcommit/Pages/live/Telegram measured separately",
+  "factual_privacy_review": {
+    "completed_at": "2026-12-16T17:11:27Z",
+    "result": "Fullarticle independently read; sourcebasis/asof/rights/lineage/clock distinctions and conditionalanalysis reviewed. No privateholdings/methods/credentials/tacticaldetail/orders. Sourcequotesbrief; no protectedassets/rawfeeds/fullsourcebodies. Separatefromtests.",
+    "compiler_final": "gpt-6.1-sol incorporated targetedgpt-6-luna answers; no unresolvedfactualquestions; finalpricegaps explicit",
+    "editorial_fixes": [
+      "removedinternalguarddeadlinesfromarticle",
+      "ONSpublicationdateonly",
+      "retained5statusesreferencecanonicalcontextnotnewscreenpass",
+      "standingNVIDIAchainconditionalnotfreshdisclosure"
+    ]
+  },
+  "expected_live": {
+    "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-16-europe-close/",
+    "sha256": "88ce2be50401d4dc279cf1ffa38031d7bfa5963fc8b489ac4b84e1c8dda68c8d",
+    "marker": "91879a259b275c09e66c62f41add076e2b53085b711f47c56b908245faf4c01f"
+  },
+  "validation": {
+    "tests": "53passed0failed",
+    "daily_dry_run": "passed/currentIssue089unchanged",
+    "context": "boundedmetadata completed; todaynotindexed17Decnotdueuntil08SGT",
+    "build": "89editions312reviewedreports",
+    "links": "437pagespass",
+    "editorial": "read-onlycompleted",
+    "history": "311priorarticles/89issues/promos/request/heatmapevaluationunchanged",
+    "diff": "passed",
+    "separate_factual_privacy": "17:11:27UTC fullreadplusfinalcompileredits",
+    "selector": "exactlyeurope/2026-12-16/close;557characters/nativewait17:30target"
+  }
+}
