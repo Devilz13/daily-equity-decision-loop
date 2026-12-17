@@ -1972,3 +1972,10 @@ Cutoff 2026-12-16T23:04:55Z, review/preparation 2026-12-16T23:07:37Z distinct fr
 ## 17 December morning — reviewed Issue090 batch
 
 Expected main 4cf515e2/tree609c1d5e; fresh 199-blob verified snapshot. Issue089/216, US16close220 and Asia17pre221 reused. Current canonical issue missing on base. Delayed full Issue090 intake 2026-12-17T06:03:05Z, review/preparation 2026-12-17T06:05:00Z, not actual publication. Luna bounded evidence/cross-checks; Sol public compilation; separate parent source/privacy review. SGX regular 09:00 cash schedule, separate site report deduplicated; no second SGX Telegram. Structured updates: 2026-12-17-singapore-open. All prior issue/report history, delivery request and US heatmap unchanged. Four REDL comparisons distinguished from archive/trading, old gaps retained. Promotional verification clocks advance only for truly reconciled original pairs (0 refreshed). Public-only evidence; owner work separate. No weekly replay or expired backsend. Proof docs/DEDL_MORNING_2026-12-17.json; exact live marker and original acceptance pending.
+
+
+## Issue090 — exact live and accepted daily receipt
+
+Accepted release 6865dd1587bf18249d18e94d89c4285889910aa6 / tree 9b45ffd16beb88360625d2fdf0ad4545f9d7f96c against 4cf515e2. Deploy 154087930026, session 154088107367, Actions 49989032371; Pages success 2026-12-17T06:06:20.5955297Z Reported success!. All live issue/report HTTP 200 bytes and markers match checked artifacts; digest 90:2026-12-17:2026-12-17-v1, message 222, native acceptance 2026-12-17T06:06:21.9488367Z; acceptance not readership. Separate guard 2026-12-17T06:06:43.6057328Z No eligible new market session reports; no Telegram message sent.. No duplicate SGX, Asia or heatmap send.
+
+Intake 2026-12-17T06:03:05Z, reviewed/prepared 2026-12-17T06:05:00Z, not claimed first live. Full checks and separate factual/privacy review passed; proof docs/DEDL_MORNING_2026-12-17.json. Prior codes and expired receipt gaps unchanged. Promotional and REDL prior clocks preserved where incomplete; no archived holdings-line work. Owner delta private. Next due checkpoints unchanged. Receipt-only maintenance selects none.

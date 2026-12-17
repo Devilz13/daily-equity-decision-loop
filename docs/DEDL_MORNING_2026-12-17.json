@@ -25,9 +25,46 @@
   "factual_privacy_review": "Parent reviewed source claims, rights, timing, alternatives, exact four CIKs, separate old and new sources, eleven sector and five research lanes, daily cyber and strategic-only account, owner/privacy boundary. Separate from tests.",
   "heatmap": "Outside US pre/post check; prior 22 attempts, 11 completed sessions, zero reproducible samples retained. Audit unchanged.",
   "publication": {
-    "status": "Validated exact Issue090 and SGX web-only candidate; remote publication and guarded receipt pending"
+    "status": "Accepted commit, exact live issue and SGX web companion, original daily Telegram acceptance verified",
+    "commit": "6865dd1587bf18249d18e94d89c4285889910aa6",
+    "tree": "9b45ffd16beb88360625d2fdf0ad4545f9d7f96c",
+    "ref_update_confirmed_by": "2026-12-17T06:05:57Z",
+    "workflow_run": 49989032371,
+    "deploy_job": 154087930026,
+    "session_job": 154088107367,
+    "Pages": "2026-12-17T06:06:20.5955297Z Reported success!",
+    "live": [
+      {
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/17/",
+        "sha256": "50282252da184e7f0a595250962aa8d85713863636d9383b2bd36f9366c0a724",
+        "marker": "<meta name=\"dedl-delivery-key\" content=\"90:2026-12-17:2026-12-17-v1\">",
+        "actual_sha256": "50282252da184e7f0a595250962aa8d85713863636d9383b2bd36f9366c0a724",
+        "http": 200,
+        "marker_match": true,
+        "checked_at": "2026-12-17T06:06:44.248993+00:00"
+      },
+      {
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-17-singapore-open/",
+        "sha256": "1d58f4c7257cf46ca7408d1251af560942c07c924c418a972f65c8d2cad0559c",
+        "marker": "<meta name=\"dedl-session-report\" content=\"9ce81ff5417efca25156d931b41946b41d3164416bedfa737e1c394a2847990f\">",
+        "actual_sha256": "1d58f4c7257cf46ca7408d1251af560942c07c924c418a972f65c8d2cad0559c",
+        "http": 200,
+        "marker_match": true,
+        "checked_at": "2026-12-17T06:06:44.291446+00:00"
+      }
+    ],
+    "Telegram": {
+      "issue": 90,
+      "revision": "90:2026-12-17:2026-12-17-v1",
+      "message_id": 222,
+      "status": "accepted",
+      "accepted_log_at": "2026-12-17T06:06:21.9488367Z",
+      "receipt_source": "Original deploy job send acceptance log",
+      "separate_session_outcome": "2026-12-17T06:06:43.6057328Z No eligible new market session reports; no Telegram message sent.",
+      "subscriber_read_proof": false
+    }
   },
-  "next_action": "Validate coherent release, read expected head/deduplicate, push exact tree non-force through connector, verify exact public issue/report markers and guarded daily acceptance.",
+  "next_action": "Reuse the accepted Issue090 daily receipt without resend and advance to later due markets. Preserve unresolved desk/source and expired-window gaps; SGX pre-open already in this daily digest.",
   "expected_live": [
     {
       "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/17/",
