@@ -2008,3 +2008,8 @@ Cutoff 2026-12-17T10:08:09Z, review/preparation 2026-12-17T10:10:33Z distinct fr
 ## 17 December Asia close and evening watch — reviewed batch
 
 Base 05204e57, all 203 blobs verified; Issue090 and SGX close 224 reused. Reviewed at 2026-12-17T12:00:34Z; supports asia/2026-12-17/close cutoff 2026-12-17T11:57:00Z, evening/2026-12-17/brief cutoff 2026-12-17T11:57:54Z. web-only delayed; older unresolved alerts remain untouched. Proof docs/DEDL_ASIA_EVENING_2026-12-17.json.
+
+
+## 17 December Asia close and evening watch — live web-only
+
+Checked release 83243f4a689c8ba64af96d5433a6b900d1228230/tree f130aeafa13ace1e378cae75a03902d6d4fdc2f8 accepted against 05204e57c8e83bb147c0fd915cfa3ad92465d4d0. Actions 50047903966 deployed both pages; each HTTP 200 full SHA256 and exact report marker verified. Original keys asia/2026-12-17/close and evening/2026-12-17/brief expired at 12:00 UTC before sign-off; receipt refs absent and both Telegram guards recorded no send. Issue090 and prior receipts retained. Earlier data gaps unchanged; evening disclosure comparison bounded for each exact CIK, no holdings. Next due US 17 December pre-open; use fresh source and exact delivery guards. Proof docs/DEDL_ASIA_EVENING_2026-12-17.json.
