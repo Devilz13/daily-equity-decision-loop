@@ -112057,5 +112057,410 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-17-singapore-open",
+    "title": "Delayed Singapore morning context: 17 December SGX web companion",
+    "summary": "Delayed web-only companion for the 17 December SGX session. The scheduled 09:00 SGT cash open has passed. This report retains only the original 08:09:06 SGT morning evidence, before the scheduled 08:30 pre-open and 09:00 cash session. It documents the schedule and prior-day display; no 17 December execution, breadth or turnover was verified in that intake. No separate Telegram alert.",
+    "channel": "markets",
+    "regions": [
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-17T06:05:00Z",
+    "updated_at": "2026-12-17T06:05:00Z",
+    "cutoff_at": "2026-12-17T00:09:06Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgx",
+        "title": "Practice Note 8.2.1 — standard trading phases. Undated; schema date records date reviewed, not publication.",
+        "publisher": "Singapore Exchange",
+        "url": "https://rulebook.sgx.com/rulebook/practice-note-821-application-market-phases-and-algorithm",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T00:07:11Z",
+        "type": "primary"
+      },
+      {
+        "id": "mom",
+        "title": "Official 2026 holiday list. Undated page; schema date records date reviewed, not publication.",
+        "publisher": "Ministry of Manpower",
+        "url": "https://www.mom.gov.sg/employment-practices/public-holidays",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T00:07:11Z",
+        "type": "primary"
+      },
+      {
+        "id": "ecb-fx",
+        "title": "ECB euro reference rates for 16 December. Access is parent body review completion; exact publication second not known.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-17T00:07:42Z",
+        "type": "primary"
+      },
+      {
+        "id": "sgx-display",
+        "title": "16 December 17:20 display; time is display observation, not posting time or proof of final auction phase. Access is market packet review bound rounded upward to the next second.",
+        "publisher": "Singapore Exchange",
+        "url": "https://www.sgx.com/",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-17T00:08:00Z",
+        "type": "primary"
+      },
+      {
+        "id": "ap-close",
+        "title": "16 December cash close. Date only: 21:20:30 UTC is an indexed time, not verified body publication; update time unknown. Independent parent AP body review completed by accessed_at, not an exact fetch second. Yahoo was search-only; Portfolio Terminal uses Yahoo closes and is not an independent feed. No primary closing feed corroboration. Retained original clock; no fresh underlying access claimed.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-06c2cab741b294aee574c10ebe5e6073",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-16T22:06:56Z",
+        "type": "secondary"
+      },
+      {
+        "id": "boj",
+        "title": "Policy meeting schedule: 17–18 December JST; later opinions and minutes dates are separate. Undated page; published_at records the review date. Parent body review completed by accessed_at, rather than at an exact fetch second. Retained original clock; no fresh underlying access claimed.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-16T23:04:20Z",
+        "type": "primary"
+      },
+      {
+        "id": "ecb",
+        "title": "Weekly calendar modified 15 December 14:50 CET; decision and press-conference zones explicit. Projections clock omitted because its row has no zone. Parent canonical body verification completed by accessed_at; exact fetch second uncaptured. Retained original clock; no fresh underlying access claimed.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.uk.html",
+        "type": "primary",
+        "published_at": "2026-12-15T13:50:00Z",
+        "accessed_at": "2026-12-16T17:05:00Z"
+      },
+      {
+        "id": "enterprise",
+        "title": "General external trade release rule; not the November result. Undated; schema date records date reviewed, not publication. Access is market packet bound rounded upward to the next second.",
+        "publisher": "Enterprise Singapore",
+        "url": "https://statlink.enterprisesg.gov.sg/pages/Misc/FAQ.aspx",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T00:08:00Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "SGX standard pre-open begins at 08:30 SGT and continuous cash trading at 09:00 SGT; 17 December is not listed as a Singapore public holiday. This supports the scheduled regular session, without clearing extraordinary halts or observing actual trading. The opening processes and subsequent continuous prints are distinct.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "mom"
+        ]
+      },
+      {
+        "text": "The SGX homepage displayed 16 December STI 4,754.80, down 4.72 (approximately 0.1%), at 17:20 as displayed. This is prior-day context. Final-print authority and phase were not independently certified. The reviewed packet supplies no 17 December SGX execution or opening print, market breadth, turnover or sector returns.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-display",
+          "sgx"
+        ]
+      },
+      {
+        "text": "ECB reference observations for 16 December imply USD/SGD of approximately 1.30269 by division of two EUR reference legs. There is no verified 17 December live quote or trade at that rate.",
+        "kind": "fact",
+        "source_ids": [
+          "ecb-fx"
+        ]
+      },
+      {
+        "text": "The four tracked US cash benchmarks rose in the completed 16 December session as reported by AP. That observation is not a Singapore open reading.",
+        "kind": "fact",
+        "source_ids": [
+          "ap-close"
+        ]
+      },
+      {
+        "text": "Singapore external trade generally releases on the 17th or nearest working day. No official November result or exact release time was verified.",
+        "kind": "fact",
+        "source_ids": [
+          "enterprise"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE. Four prior cash index closes do not fill comparable issuer fundamentals, valuation, cash conversion, breadth, turnover or sector returns.",
+        "kind": "fact",
+        "source_ids": [
+          "ap-close"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE. No verified 17 December STI cash, breadth or turnover in the reviewed evidence; issuer receipts and funding exposures remain incomplete.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "sgx-display"
+        ]
+      },
+      {
+        "text": "Global ex-US / ex-Singapore — DATA INCOMPLETE. Uneven venue clocks and incomplete European closing prints; synchronized regional observations, issuer economics and FX-adjusted comparisons missing.",
+        "kind": "fact",
+        "source_ids": [
+          "ecb",
+          "boj"
+        ]
+      },
+      {
+        "text": "Direct REITs / property trusts — DATA INCOMPLETE. Trust-level occupancy, tenant receipts, maturity and hedge ladders, refinancing and distributions missing.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE. Current holdings, NAV, spreads, fees, tracking, liquidity and fund-level flows missing. An index return is not a fund result.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Prior US gains may support regional demand for equities; no actual SGX reaction was observed at the evidence cutoff.",
+        "transmission": "If risk appetite carries through, actual cash participation may broaden and financing sentiment improve.",
+        "confidence": "inference",
+        "alternatives": "Domestic demand, currency exposure, concentrated index weights and rates can dominate. A prior display cannot establish this session’s direction.",
+        "source_ids": [
+          "ap-close",
+          "sgx-display",
+          "sgx"
+        ]
+      },
+      {
+        "explanation": "The size and direction of FX transmission depend on exposure and funding, not a reference cross alone.",
+        "transmission": "USD funding changes can alter trade credit or refinancing costs; hedging can mute or delay settlement effects.",
+        "confidence": "inference",
+        "alternatives": "Matched current FX, hedge dates and issuer funding data could contradict the apparent response.",
+        "source_ids": [
+          "ecb-fx",
+          "enterprise"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Broad participation after cash starts",
+        "outcome": "Risk appetite may extend beyond index leaders.",
+        "trigger": "Timestamped SGX cash prints show broader participation with commensurate turnover.",
+        "invalidation": "Only a few heavyweights rise, or matched breadth weakens.",
+        "horizon": "17 December SGX cash session",
+        "source_ids": [
+          "sgx",
+          "ap-close"
+        ]
+      },
+      {
+        "name": "Funding offsets external demand",
+        "outcome": "Stronger USD funding or local hedging needs could mute equity spillover.",
+        "trigger": "Current FX and yield observations move together and affected issuers corroborate exposure.",
+        "invalidation": "Currency or funding movement reverses, or issuer disclosures show effective offsets.",
+        "horizon": "17 December, through the evening editorial review",
+        "source_ids": [
+          "ecb-fx",
+          "ecb"
+        ]
+      },
+      {
+        "name": "Trade-sensitive divergence",
+        "outcome": "Export-sensitive companies could diverge from locally focused stocks if realized trade differs from expectations.",
+        "trigger": "An official November release verifies relevant composition and dated cash data show participation.",
+        "invalidation": "Result remains unavailable, is concentrated or is offset by currency and funding.",
+        "horizon": "17 December editorial check",
+        "source_ids": [
+          "enterprise",
+          "sgx"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Verify separately timed SGX session phases and first tradable cash data",
+        "due_at": "2026-12-17T09:00:00+08:00",
+        "confirms": "Exchange or comparably attributed executed prints, plus comparable breadth and turnover when available.",
+        "contradicts": "Orders or untimestamped snapshots cannot establish trading; official session changes supersede the schedule.",
+        "source_ids": [
+          "sgx",
+          "mom"
+        ]
+      },
+      {
+        "signal": "Compare official November trade and synchronized cash, FX and rates at the editorial check",
+        "due_at": "2026-12-17T19:00:00+08:00",
+        "confirms": "The original government release and consistent venue timestamps support the proposed channel.",
+        "contradicts": "Missing data, inconsistent basis or a contrary pattern prevents confirmation.",
+        "source_ids": [
+          "enterprise",
+          "ecb-fx",
+          "sgx"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-17T06:05:00Z"
+    },
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-12-17",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX",
+          "status": "verified-session",
+          "source_ids": [
+            "sgx",
+            "mom"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "No current SGX direction established. Prior US index gains are a possible risk proxy, and the prior STI display was slightly lower.",
+        "indicators": "AP prior cash indices and the attributed 16 December STI display; neither is a 17 December SGX opening observation.",
+        "source_ids": [
+          "ap-close",
+          "sgx-display"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No verified 17 December SGX sector observation. Semiconductors, software renewals, paid orders, accepted systems and collections.",
+          "implication": "Paid orders can become recognized revenue and cash if systems are delivered, accepted and collected.",
+          "watchpoint": "Capex or capacity announcements can precede orders; 17 Dec 19:00 SGT: compare any delivery and collection evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No verified 17 December SGX sector observation. Subscribers, advertising yield, platform capacity, service dependencies and receipts.",
+          "implication": "Advertising or subscription recovery could improve cash yield if traffic actually monetizes.",
+          "watchpoint": "More traffic can lift network costs; 17 Dec 19:00 SGT: look for realized yields and collections.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No verified 17 December SGX sector observation. Retail units, travel bookings, financing costs, cancellations and collected margins.",
+          "implication": "Easier credit and steadier confidence may support bookings or unit demand.",
+          "watchpoint": "Promotions and cancellations may erase margin; 17 Dec 19:00 SGT: look for paid volumes and margins.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No verified 17 December SGX sector observation. Unit volumes, procurement contracts, price mix, inventory and customer receipts.",
+          "implication": "Lower input costs may help margins if contract resets pass through faster than retail discounts.",
+          "watchpoint": "Weak volumes or price competition can offset savings; 17 Dec 19:00 SGT: check volume and inventory disclosures.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No verified 17 December SGX sector observation. Physical deliveries, inventories, realized prices, project funding and operator continuity.",
+          "implication": "Tighter physical supply could lift realized prices for some producers and raise costs for importers.",
+          "watchpoint": "Inventories, hedges and weak demand can absorb shocks; 17 Dec 19:00 SGT: seek confirmed deliveries and dated prices.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "No verified 17 December SGX sector observation. Deposit mix, loan repricing, credit losses, insurance exposure, liquidity and capital.",
+          "implication": "Relative rates may help asset yields while raising deposit costs, credit risk or FX funding costs.",
+          "watchpoint": "Hedges and liability mix can reverse the earnings effect; 17 Dec 19:00 SGT: check deposit and funding disclosures.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No verified 17 December SGX sector observation. Utilization, reimbursement, provider participation, staffing and payment timing.",
+          "implication": "Higher utilization could support revenue if reimbursement and staffing permit cash conversion.",
+          "watchpoint": "Cost inflation and collection lags can offset activity; 17 Dec 19:00 SGT: seek utilization and reimbursement evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "No verified 17 December SGX sector observation. Financed backlog, shipment acceptance, logistics, labor and working-capital recovery.",
+          "implication": "Funded projects and stable logistics could turn backlog into accepted shipments and cash.",
+          "watchpoint": "Delays, cancellation or working capital can offset orders; 17 Dec 19:00 SGT: look for accepted deliveries and cash milestones.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No verified 17 December SGX sector observation. Production, inventories, procurement, realized spreads and cash collection.",
+          "implication": "Restocking could help capacity use and realized spreads if orders persist.",
+          "watchpoint": "Faster supply or temporary inventory transfers could dilute pricing; 17 Dec 19:00 SGT: seek physical inventories and payable orders.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "No verified 17 December SGX sector observation. Property-level occupancy, tenant receipts, debt maturities, hedges and distributions.",
+          "implication": "Financing relief may help debt service, leasing and distributions after refinancing resets.",
+          "watchpoint": "Hedge expiry, weak rent and occupancy can dominate; 17 Dec 19:00 SGT: check trust receipts and maturity ladders.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No verified 17 December SGX sector observation. Funded connections, commissioned capacity, grid access, tariffs and cost recovery.",
+          "implication": "Firm grid connections may convert data centre demand into delivered load and regulated revenue.",
+          "watchpoint": "Funding, grid queues, equipment and tariff approvals can delay recovery; 17 Dec 19:00 SGT: check energized capacity and tariffs.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Regional tech appetite and SGD/JPY hedging may interact if Singapore breadth and other venues agree.",
+          "trigger": "Match realized cash participation and yen changes around actual BOJ news.",
+          "invalidation": "Other venue moves diverge or no policy result is available.",
+          "source_ids": [
+            "sgx",
+            "boj",
+            "ecb-fx"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "ECB policy surprises may alter SGD funding and the relative cost of European inputs.",
+          "trigger": "Match post-decision FX, yields and relevant issuer exposures.",
+          "invalidation": "A priced-in decision or effective hedges leave little transmission.",
+          "source_ids": [
+            "ecb",
+            "ecb-fx"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Broad Singapore cash participation might be consistent with persistence in global risk appetite.",
+          "trigger": "Compare the next US cash session and same-basis sector breadth after it is observed.",
+          "invalidation": "Defensive US futures or later cash divergence would weaken that hypothesis; futures alone are not cash.",
+          "source_ids": [
+            "ap-close",
+            "sgx"
+          ]
+        }
+      ]
+    }
   }
 ]
