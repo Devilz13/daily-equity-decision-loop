@@ -2013,3 +2013,8 @@ Base 05204e57, all 203 blobs verified; Issue090 and SGX close 224 reused. Review
 ## 17 December Asia close and evening watch — live web-only
 
 Checked release 83243f4a689c8ba64af96d5433a6b900d1228230/tree f130aeafa13ace1e378cae75a03902d6d4fdc2f8 accepted against 05204e57c8e83bb147c0fd915cfa3ad92465d4d0. Actions 50047903966 deployed both pages; each HTTP 200 full SHA256 and exact report marker verified. Original keys asia/2026-12-17/close and evening/2026-12-17/brief expired at 12:00 UTC before sign-off; receipt refs absent and both Telegram guards recorded no send. Issue090 and prior receipts retained. Earlier data gaps unchanged; evening disclosure comparison bounded for each exact CIK, no holdings. Next due US 17 December pre-open; use fresh source and exact delivery guards. Proof docs/DEDL_ASIA_EVENING_2026-12-17.json.
+
+
+## US 17 December pre-open — reviewed batch
+
+Live base 46dfa6bd, 204 blob hashes matched. Issue090 and SGX close 224 retained; 17-Dec Asia close and evening existing web-only, no resend. Data cutoff 2026-12-17T13:30:31Z; parent review 2026-12-17T13:32:20Z. Regular NYSE opens 09:30 EST. Luna sourced and cross-checked bounded evidence; Sol compiled. 11 sector rows, five independent statuses and no copied market image. Heatmap checked 2026-12-17T13:06:08Z: DATA UNAVAILABLE; 23 untestable attempts, 11 completed dates, zero reproducible observations, no public paragraph. Original release and exact receipt pending. Proof docs/DEDL_US_OPEN_2026-12-17.json.
