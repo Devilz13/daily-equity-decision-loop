@@ -1996,3 +1996,10 @@ Cutoff 2026-12-17T07:07:03Z, review/preparation 2026-12-17T07:10:38Z distinct fr
 ## Singapore 17 December close — reviewed batch
 
 Live base 6f8a121b/tree c687b3ff; all 202 blobs matched. Issue090/222 and London17/223 unchanged, no SGX close article or receipt on base. Prior unresolved and expired keys retained without backsend. Normal SGX Trade at Close end 17:06 SGT; target 18:16 SGT. Evidence cutoff 2026-12-17T10:08:09Z, parent review 2026-12-17T10:10:33Z. Luna changed evidence and follow-up checks; Sol compilation. Eleven sector rows, five separate statuses, conditional spillovers and image gap; no other desk, daily or heatmap content changed. Exact Pages and receipt pending; proof docs/DEDL_SINGAPORE_CLOSE_2026-12-17.json.
+
+
+## Singapore 17 December close — exact live and accepted receipt
+
+Checked release 79b0352c362c85bad813db05b10cae507ef4626d/tree aeb89d4a81c0c19d72869707e85a73b225683672 accepted non-force against 6f8a121b. Actions 50028493481, deploy 154219831873 and session 154220128994 successful. Pages 2026-12-17T10:11:20.1984417Z Reported success!; exact HTTP200 full hash and marker matched 2026-12-17T10:16:13.070024+00:00, after original receipt. Daily guard 2026-12-17T10:11:20.2504094Z Issue and delivery revision unchanged; no Telegram message sent.. Original key singapore/2026-12-17/close, report 2026-12-17-singapore-close, Telegram 224 accepted 2026-12-17T10:16:01.9534425Z, within the SGX close freshness window; durable 2026-12-17T10:16:03.2684707Z; annotated tag ee9fa4ea368f0c28249848a09ffb8ab91f58b2de independently matched. No resend; API acceptance is not readership.
+
+Cutoff 2026-12-17T10:08:09Z, review/preparation 2026-12-17T10:10:33Z distinct from actual publication/send. 53 tests and required repository/factual/privacy checks passed. Issue090 and all prior reports, requests and US heatmap audit unchanged. Prior cash marks separated from current indications; scheduled decisions remain separate from outcomes. Proof docs/DEDL_SINGAPORE_CLOSE_2026-12-17.json. Next due 17 Dec canonical 08:00 edition; share this evidence without repeating research. Recurrence unchanged.
