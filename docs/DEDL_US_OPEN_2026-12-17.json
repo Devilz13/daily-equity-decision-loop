@@ -30,11 +30,39 @@
     "public_paragraph": false
   },
   "publication": {
-    "status": "Original release, live marker and receipt pending."
+    "status": "Exact checked Pages and original Telegram acceptance verified",
+    "commit": "461bd83e5335970d842932e5a41733695969df32",
+    "tree": "e720bc483183122d77df66a90e1cb58e75d96198",
+    "parent": "46dfa6bd46cebd11c8b1ed71facaf74424dbe14d",
+    "workflow_run": 50064829483,
+    "deploy_job": 154344720006,
+    "session_job": 154345062734,
+    "Pages": "2026-12-17T13:33:18.2539117Z Reported success!",
+    "daily_guard": "2026-12-17T13:33:18.3023114Z Issue and delivery revision unchanged; no Telegram message sent.",
+    "live": {
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-17-us-open/",
+      "http": 200,
+      "checked_at": "2026-12-17T13:33:50.571694+00:00",
+      "actual_sha256": "1abae9027a20bca1a09c05bc4c1aabe4cad659e35eb0597d0117db0723bd03f9",
+      "marker": "7330debcb18e31d0daaa14921cc944d20aae6b617a914539ff678db8acbc3303",
+      "marker_match": true,
+      "hash_match": true
+    },
+    "Telegram": {
+      "key": "us/2026-12-17/open",
+      "report": "2026-12-17-us-open",
+      "message_id": 225,
+      "accepted_log_at": "2026-12-17T13:33:33.6812606Z",
+      "durable_log_at": "2026-12-17T13:33:35.2977754Z",
+      "accepted_tag": "7e70204a4880786c8bbc7a819bc3b2751faa3157",
+      "release_commit": "461bd83e5335970d842932e5a41733695969df32",
+      "tag_independently_read_and_matched": true
+    }
   },
   "expected_live": {
     "sha256": "1abae9027a20bca1a09c05bc4c1aabe4cad659e35eb0597d0117db0723bd03f9",
     "marker": "7330debcb18e31d0daaa14921cc944d20aae6b617a914539ff678db8acbc3303",
     "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-17-us-open/"
-  }
+  },
+  "next_action": "Reuse accepted US pre-open receipt. Next due London close then US close. Preserve unresolved older gaps and last successful access clocks."
 }

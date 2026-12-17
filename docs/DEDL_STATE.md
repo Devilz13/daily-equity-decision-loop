@@ -2018,3 +2018,10 @@ Checked release 83243f4a689c8ba64af96d5433a6b900d1228230/tree f130aeafa13ace1e37
 ## US 17 December pre-open — reviewed batch
 
 Live base 46dfa6bd, 204 blob hashes matched. Issue090 and SGX close 224 retained; 17-Dec Asia close and evening existing web-only, no resend. Data cutoff 2026-12-17T13:30:31Z; parent review 2026-12-17T13:32:20Z. Regular NYSE opens 09:30 EST. Luna sourced and cross-checked bounded evidence; Sol compiled. 11 sector rows, five independent statuses and no copied market image. Heatmap checked 2026-12-17T13:06:08Z: DATA UNAVAILABLE; 23 untestable attempts, 11 completed dates, zero reproducible observations, no public paragraph. Original release and exact receipt pending. Proof docs/DEDL_US_OPEN_2026-12-17.json.
+
+
+## US 17 December pre-open — exact live and accepted receipt
+
+Checked release 461bd83e5335970d842932e5a41733695969df32/tree e720bc483183122d77df66a90e1cb58e75d96198 accepted non-force against 46dfa6bd. Actions 50064829483, deploy 154344720006 and session 154345062734 successful. Pages 2026-12-17T13:33:18.2539117Z Reported success!; exact HTTP200 full hash and marker matched 2026-12-17T13:33:50.571694+00:00, after original receipt. Daily guard 2026-12-17T13:33:18.3023114Z Issue and delivery revision unchanged; no Telegram message sent.. Original key us/2026-12-17/open, report 2026-12-17-us-open, Telegram 225 accepted 2026-12-17T13:33:33.6812606Z, before NYSE cash opened; durable 2026-12-17T13:33:35.2977754Z; annotated tag 7e70204a4880786c8bbc7a819bc3b2751faa3157 independently matched. No resend; API acceptance is not readership.
+
+Cutoff 2026-12-17T13:30:31Z, review/preparation 2026-12-17T13:32:20Z distinct from actual publication/send. 53 tests and required repository/factual/privacy checks passed. Issue090, prior reports, delivery request and historical audit entries unchanged; one new pre-open audit entry, no completed-date increment. Prior cash marks separated from current indications; outcomes are separate from still-scheduled events. Proof docs/DEDL_US_OPEN_2026-12-17.json. Next due London close then US close. Recurrence unchanged.
