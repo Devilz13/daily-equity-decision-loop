@@ -1,0 +1,49 @@
+{
+  "checkpoint": "17 December 2026 15:00 SGT London pre-open",
+  "expected_main": "22e9dad3ce03fc7690bb21416b76d62de7595c5d",
+  "base_tree": "4e227d7a3fa164e8a7ce4fecb2af40ff3aa70504",
+  "local_immutable_base": "c1ecc93b9f787199567bde27cbcb32f2988a8a43",
+  "snapshot": "Fresh detached checkout matched all 201 official remote blobs. Issue090 digest receipt 222 retained; Asia17 pre-open 221, US16 close 220 and London16 close 219 reused; no London17 open report or receipt.",
+  "report_id": "2026-12-17-europe-open",
+  "key": "europe/2026-12-17/open",
+  "cutoff_at": "2026-12-17T07:07:03Z",
+  "prepared_and_reviewed_at": "2026-12-17T07:10:38Z",
+  "clock": {
+    "desk_local_date": "2026-12-17",
+    "cash_at": "2026-12-17T08:00:00Z",
+    "target": "2026-12-17T07:00:00Z",
+    "deadline": "2026-12-17T08:00:00Z",
+    "verified_calendar_hours_by": "2026-12-17T07:07:03Z",
+    "scope": "Official LSE calendar and regular 08:00 GMT (16:00 SGT) cash open; no exhaustive security halt or Europe-wide calendar claim."
+  },
+  "routing": {
+    "research": "gpt-6-luna",
+    "compile": "gpt-6.1-sol",
+    "targeted_answers_returned": true
+  },
+  "factual_privacy_review": "Parent reviewed article against permitted evidence and retained source clocks, separate from code checks. Market facts vs inference, session dates, conditional links and gaps reviewed. No unpublished owner work, methods, positions, credentials or tactical details.",
+  "retained_unresolved": [
+    "US15 open",
+    "London15 close",
+    "27 older unknown windows",
+    "3 expired SG/Asia/evening 16 Dec alerts"
+  ],
+  "source_scope": "Calendar sources establish schedules only. The prior dated UK benchmark figures are Alliance News reporting with secondary historical checks and possible shared data lineage. AP original reporting, with one editorial lineage, is qualitative Asia context with a publication time and no synchronized observation time. No current London cash, issuer item, regional sector return, pricing feed, or protected image used. Prior evidence keeps its original review times.",
+  "reused_receipts": {
+    "issue_064": 69,
+    "2026-11-16-europe-open": 70,
+    "2026-12-16-europe-close": 219,
+    "2026-12-16-us-close": 220,
+    "2026-12-17-asia-open": 221,
+    "issue_090": 222
+  },
+  "publication": {
+    "status": "Reviewed local draft; no accepted commit/Pages/receipt yet."
+  },
+  "next_action": "Publish only the checked tree via expected-head connector. Verify exact live marker and original receipt; never send after LSE cash opens.",
+  "expected_live": {
+    "sha256": "4bb9e719e7332935937a7ce3673e7d5544fa2a5ca8a4ca814b5ba88fa783ff5d",
+    "marker": "3828feec4c4b74a177652f5136843b4d30d352ac236a0241f930624cd12b3cee",
+    "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-17-europe-open/"
+  }
+}

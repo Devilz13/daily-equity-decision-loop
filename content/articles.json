@@ -112462,5 +112462,576 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-17-europe-open",
+    "title": "London pre-open: weaker UK closes and uneven overseas cues ahead of policy decisions",
+    "summary": "The Dec 16 FTSE 100 and FTSE 250 closed lower, according to Alliance News. AP described mostly higher Asian shares with technology leading, without timed quotes. Carry-through to London is uncertain ahead of scheduled policy and data releases. No Dec 17 London cash print is verified.",
+    "channel": "markets",
+    "regions": [
+      "europe",
+      "asia",
+      "us",
+      "singapore",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-17T07:10:38Z",
+    "updated_at": "2026-12-17T07:10:38Z",
+    "cutoff_at": "2026-12-17T07:07:03Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "lse-calendar",
+        "title": "Business days; As of: 2026-12-17 calendar entry; Undated: published_at is an access-day proxy, not actual publication; Access timestamp is the intake review-completion bound, not an individual fetch time; No holiday listed for 17 December; no exhaustive instrument or continental venue clearance.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T07:07:03Z",
+        "type": "primary"
+      },
+      {
+        "id": "lse-hours",
+        "title": "Personal investing FAQ; As of: Standing cash hours applied to 2026-12-17; Undated: published_at is an access-day proxy, not actual publication; Access timestamp is the intake review-completion bound, not an individual fetch time; Regular schedule only.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T07:07:03Z",
+        "type": "primary"
+      },
+      {
+        "id": "uk-clock",
+        "title": "UK clock changes; As of: Winter GMT convention; published_at records the documented update date; Access timestamp is the intake review-completion bound, not an individual fetch time; Known date is the page update, not first publication. UK offset rule and arithmetic; no independent live clock read.",
+        "publisher": "GOV.UK",
+        "url": "https://www.gov.uk/when-do-the-clocks-change",
+        "published_at": "2025-11-24",
+        "accessed_at": "2026-12-17T07:07:03Z",
+        "type": "primary"
+      },
+      {
+        "id": "alliance-ftse",
+        "title": "London market close; As of: 2026-12-16 London cash close; Access timestamp is the intake review-completion bound, not an individual fetch time; Attributed close dispatch, not official exchange site; displayed publication minute taken as London GMT in Luna evidence. Level checks are separate from reported rounded percentages.",
+        "publisher": "Alliance News via lse.co.uk",
+        "url": "https://www.lse.co.uk/news/london-market-close-stocks-hit-by-growth-worry-ahead-of-boe-rate-call-gknywwhpt79sqfl.html",
+        "published_at": "2026-12-16T17:15:00Z",
+        "accessed_at": "2026-12-17T07:07:03Z",
+        "type": "secondary"
+      },
+      {
+        "id": "ic-ftse100",
+        "title": "FTSE 100 historical series; As of: 2026-12-16 historical close row; Undated: published_at is an access-day proxy, not actual publication; Access timestamp is the intake review-completion bound, not an individual fetch time; Retrospective close-level crosscheck; distinct from the earlier intraday snapshot. Underlying feed independence not established.",
+        "publisher": "Investors’ Chronicle",
+        "url": "https://markets.investorschronicle.co.uk/data/indices/tearsheet/historical?s=FTSE%3AFSI",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T07:07:03Z",
+        "type": "secondary"
+      },
+      {
+        "id": "investing-ftse250",
+        "title": "FTSE 250 historical series; As of: 2026-12-16 historical close row; Undated: published_at is an access-day proxy, not actual publication; Access timestamp is the intake review-completion bound, not an individual fetch time; Corroborates level and reports a more precise percentage consistent with Alliance News rounding; feed independence not established.",
+        "publisher": "Investing.com",
+        "url": "https://ca.investing.com/indices/uk-250-historical-data",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T07:07:03Z",
+        "type": "secondary"
+      },
+      {
+        "id": "ap-asia",
+        "title": "Asian trading dispatch; Access timestamp is the intake review-completion bound, not an individual fetch time; Publication time only. Venue quote observation times absent. One AP chain; original body confirmed in review without refreshing the intake clock. Qualitative paraphrase only.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab",
+        "published_at": "2026-12-17T05:06:24Z",
+        "accessed_at": "2026-12-17T07:07:03Z",
+        "type": "secondary"
+      },
+      {
+        "id": "boe",
+        "title": "December MPC summary and minutes placeholder; As of: 2026-12-17 12:00 UTC scheduled; Undated: published_at is an access-day proxy, not actual publication; Access timestamp is the intake review-completion bound, not an individual fetch time; Pre-release placeholder; scheduled date/time is not actual publication metadata or a policy outcome.",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T07:07:03Z",
+        "type": "primary"
+      },
+      {
+        "id": "bls-calendar",
+        "title": "Economic news release calendar; As of: 2026-12-17 08:30 US Eastern scheduled; Undated: published_at is an access-day proxy, not actual publication; Access timestamp is the intake review-completion bound, not an individual fetch time; November import and export price indexes; sole 17 December entry in checked calendar. No actuals.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T07:07:03Z",
+        "type": "primary"
+      },
+      {
+        "id": "ons-calendar",
+        "title": "Upcoming releases; As of: 2026-12-17 09:30 as listed; Undated: published_at is an access-day proxy, not actual publication; Access timestamp is the intake review-completion bound, not an individual fetch time; Business insights and real-time indicators; London/GMT rendering uses UK clock convention. No 07:00 result verified in the inspected calendar; scope is bounded.",
+        "publisher": "Office for National Statistics",
+        "url": "https://www.ons.gov.uk/releasecalendar?release-type=type-upcoming&sort=date-newest",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T07:07:03Z",
+        "type": "primary"
+      },
+      {
+        "id": "ons",
+        "title": "November UK consumer price inflation; As of: November 2026 UK CPI and CPIH; Publication date only; Original recorded access or review bound retained; Historical bulletin. Publication date known; exact release time unverified.",
+        "publisher": "Office for National Statistics",
+        "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-16T17:05:00Z",
+        "type": "primary"
+      },
+      {
+        "id": "ecb",
+        "title": "Weekly calendar; As of: 2026-12-17 policy decision and press conference schedule; published_at records the calendar modification, not the decision release; Original recorded access or review bound retained; 15 December calendar modification, not a decision publication; also present in preliminary intake.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.uk.html",
+        "published_at": "2026-12-15T13:50:00Z",
+        "accessed_at": "2026-12-16T17:05:00Z",
+        "type": "primary"
+      },
+      {
+        "id": "boj",
+        "title": "Monetary Policy Meeting schedule; As of: 2026-12-17 to 2026-12-18 JST meeting; Undated: published_at is an access-day proxy, not actual publication; Original recorded access or review bound retained; Undated schedule; do not substitute prior review date for publication. No fixed decision hour in reviewed evidence.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-16T17:06:27Z",
+        "type": "primary"
+      },
+      {
+        "id": "ap-close",
+        "title": "16 December US cash close; As of: 2026-12-16 US cash close; Publication date only; Original recorded access or review bound retained; Prior Issue 090 context. Publication hour unverified. Not a Dec 17 US futures or cash reading.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-06c2cab741b294aee574c10ebe5e6073",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-16T22:06:56Z",
+        "type": "secondary"
+      },
+      {
+        "id": "ecb-fx",
+        "title": "Euro foreign exchange reference rates; As of: 2026-12-16 reference observations; Undated: published_at is an access-day proxy, not actual publication; Original recorded access or review bound retained; Date identifies the reference panel, not a verified publication instant. Reference rates are not executable; any cross is calculated.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T00:07:42Z",
+        "type": "primary"
+      },
+      {
+        "id": "sg-trade",
+        "title": "StatLink trade data; As of: November 2026; Undated: published_at is an access-day proxy, not actual publication; Original recorded access or review bound retained; Prior Issue 090 later update; rendered data, not a verified separate bulletin or exact release time.",
+        "publisher": "Enterprise Singapore",
+        "url": "https://statlink.enterprisesg.gov.sg/",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T06:02:53Z",
+        "type": "primary"
+      },
+      {
+        "id": "jp-flows",
+        "title": "Weekly International Transactions in Securities; As of: 2026-12-06 to 2026-12-12; Publication date only; Original recorded access or review bound retained; Prior Issue 090 later update; designated major investors only. Release date known; exact publication time unverified.",
+        "publisher": "Japan Ministry of Finance",
+        "url": "https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T06:02:53Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "The LSE calendar lists no holiday on Dec 17 and its FAQ gives a regular cash open of 08:00 London, which is 08:00 UTC / 16:00 SGT in December. Those are scheduled hours. The 07:00 UTC / 15:00 SGT briefing target is a separate dispatcher clock.",
+        "kind": "fact",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours",
+          "uk-clock"
+        ]
+      },
+      {
+        "text": "Alliance News reported the Dec 16 FTSE 100 close at 10,496.61, down 108.25 points (1.0%), and the FTSE 250 at 23,940.83, down 70.37 points (0.3%). Historical rows corroborate the levels. This closes two benchmark gaps in the prior handoff; it says nothing about Dec 17 London prices or sector breadth.",
+        "kind": "fact",
+        "source_ids": [
+          "alliance-ftse",
+          "ic-ftse100",
+          "investing-ftse250"
+        ]
+      },
+      {
+        "text": "AP reported that Asian shares mostly advanced, with technology leading. Its dispatch was published at 05:06:24 UTC, but the underlying quotes have no verified observation times here. The byline and contributor credit are one reporting chain, so this is qualitative regional context.",
+        "kind": "fact",
+        "source_ids": [
+          "ap-asia"
+        ]
+      },
+      {
+        "text": "The BoE, ECB, BLS and ONS entries are scheduled events. No result is claimed. The inspected ONS calendar did not establish a 07:00 release or values, and no significance is assigned to that gap.",
+        "kind": "fact",
+        "source_ids": [
+          "boe",
+          "ecb",
+          "bls-calendar",
+          "ons-calendar"
+        ]
+      },
+      {
+        "text": "The Dec 16 London pre-open could not verify the November CPI bulletin. The later close review verified annual CPI at 3.6%, unchanged from October; CPIH slipped from 3.7% to 3.6%. The two measures tell different stories.",
+        "kind": "fact",
+        "source_ids": [
+          "ons"
+        ]
+      },
+      {
+        "text": "The four US cash benchmarks tracked by Issue 090 rose on Dec 16, according to AP. This is a completed-session comparator.",
+        "kind": "fact",
+        "source_ids": [
+          "ap-close"
+        ]
+      },
+      {
+        "text": "Issue 090 reported November Singapore non-oil domestic exports up 28.3% year on year versus 79.8% in October, with November total trade up 50.3%.",
+        "kind": "fact",
+        "source_ids": [
+          "sg-trade"
+        ]
+      },
+      {
+        "text": "For Dec 6–12, Japan MOF reported net foreign-security purchases of ¥808.8 billion by residents and net Japanese-security purchases of ¥99.3 billion by nonresidents among designated major investors. The latter included net selling of stocks and fund shares alongside net buying of long-term debt. This lagged mix gives no live market or FX reading.",
+        "kind": "fact",
+        "source_ids": [
+          "jp-flows"
+        ]
+      },
+      {
+        "text": "The Dec 16 ECB reference legs imply approximately 1.30269 SGD per USD; that arithmetic cross is a dated reference, not a Dec 17 executable quote.",
+        "kind": "fact",
+        "source_ids": [
+          "ecb-fx"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Europe: London starts with two weaker prior benchmarks. Policy sensitivity is a hypothesis; neither closing move establishes its cause.",
+        "transmission": "If released UK or euro-area policy surprises measured expectations and gilt/swap or credit terms move, refinancing and discount rates could change for firms exposed to near-term resets.",
+        "confidence": "inference",
+        "alternatives": "The news may already be priced. Weak demand, currency translation or a wider credit spread can offset a lower reference rate; large-cap and mid-cap composition also differs. The different FTSE 100 and FTSE 250 moves may not persist, and AP’s description of Asian technology leadership may not carry to London.",
+        "source_ids": [
+          "alliance-ftse",
+          "ons",
+          "boe",
+          "ecb"
+        ]
+      },
+      {
+        "explanation": "Asia: the reported technology lead is a test for shared exposure, not a verified regional return panel.",
+        "transmission": "Matched Asian and European supplier moves plus disclosed customer orders could connect technology demand to deliveries and cash receipts.",
+        "confidence": "inference",
+        "alternatives": "Local flows, currency, narrow leadership or an Asia-only catalyst could explain the move; Japan’s reported debt/equity mix does not settle that question.",
+        "source_ids": [
+          "ap-asia",
+          "jp-flows",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "US: the prior cash advance supplies a comparison point, not a US futures signal for London.",
+        "transmission": "Comparable market marks and the actual BLS trade-price components could test whether dollar and import-cost moves reach firms with relevant sourcing or sales.",
+        "confidence": "inference",
+        "alternatives": "US-specific earnings, hedges, fixed procurement terms or thin pre-open prices could break the link.",
+        "source_ids": [
+          "ap-close",
+          "bls-calendar",
+          "ecb"
+        ]
+      },
+      {
+        "explanation": "Singapore: the trade release provides a dated demand and exposure question, not an SGX price signal.",
+        "transmission": "Named trade routes, orders and collections could link European demand to Singapore logistics or suppliers; funding and FX channels require borrower, tenant or invoice-currency evidence.",
+        "confidence": "inference",
+        "alternatives": "Base effects, nominal pricing, regional demand, fixed debt or currency hedges could dominate; an ECB-derived reference cross cannot verify live SGD demand.",
+        "source_ids": [
+          "sg-trade",
+          "ecb-fx",
+          "boe",
+          "ecb"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Overnight leadership carries into Europe",
+        "outcome": "A broader London advance would support a cross-session risk appetite interpretation.",
+        "trigger": "Verified London cash and sector breadth move with matched tech leadership.",
+        "invalidation": "A handful of large names lead while participation stays weak, or local exposures diverge.",
+        "horizon": "17 Dec cash open and later synchronized checks",
+        "source_ids": [
+          "ap-asia",
+          "alliance-ftse",
+          "lse-hours"
+        ]
+      },
+      {
+        "name": "Domestic and overseas exposures split",
+        "outcome": "UK and continental assets can respond differently even if broad US or Asia cues persist.",
+        "trigger": "Released decisions and comparable UK and euro-area rates, FX and credit show different repricing.",
+        "invalidation": "Currency and funding spreads barely move, or independent company news explains the split.",
+        "horizon": "17 Dec BoE and ECB decision windows",
+        "source_ids": [
+          "boe",
+          "ecb",
+          "alliance-ftse"
+        ]
+      },
+      {
+        "name": "Cross-session read remains unresolved",
+        "outcome": "Keep the London direction, eleven sector panels and five research lanes open.",
+        "trigger": "Quotes lack valid observation clocks or sector comparability, and regional evidence remains mixed.",
+        "invalidation": "Comparable market observations resolve the price gaps; lane-level research still requires its own evidence.",
+        "horizon": "17 Dec cash session review",
+        "source_ids": [
+          "lse-hours",
+          "alliance-ftse",
+          "ap-asia"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "17 Dec LSE scheduled cash open",
+        "due_at": "2026-12-17T08:00:00Z",
+        "confirms": "Fresh cash prints, matched prior closes and broad participation show whether earlier relative moves carry across.",
+        "contradicts": "Missing timestamps, a venue exception or narrow leadership leaves direction or continuity unconfirmed.",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours",
+          "alliance-ftse",
+          "ap-asia"
+        ]
+      },
+      {
+        "signal": "17 Dec ONS business insights and real-time indicators, scheduled 09:30 London",
+        "due_at": "2026-12-17T09:30:00Z",
+        "confirms": "Released body and comparable reference periods establish any useful UK demand or activity evidence.",
+        "contradicts": "A calendar entry, an inaccessible body or incomparable indicators cannot establish a change.",
+        "source_ids": [
+          "ons-calendar",
+          "uk-clock"
+        ]
+      },
+      {
+        "signal": "17 Dec BoE MPC summary and minutes",
+        "due_at": "2026-12-17T12:00:00Z",
+        "confirms": "Released decision and minutes, then matched gilt, sterling and credit quotes, clarify repricing.",
+        "contradicts": "A placeholder or a lack of matched repricing leaves the market channel untested.",
+        "source_ids": [
+          "boe"
+        ]
+      },
+      {
+        "signal": "17 Dec ECB decision (14:15 CET)",
+        "due_at": "2026-12-17T13:15:00Z",
+        "confirms": "Published decision and matched rates or credit moves show what changed.",
+        "contradicts": "Little repricing or wider credit spreads weaken a simple financing-relief reading.",
+        "source_ids": [
+          "ecb"
+        ]
+      },
+      {
+        "signal": "17 Dec BLS November import/export prices (08:30 EST)",
+        "due_at": "2026-12-17T13:30:00Z",
+        "confirms": "Released components and reference periods match the relevant sourcing and FX exposures.",
+        "contradicts": "Mixed components or divergent invoice costs weaken aggregate margin inferences.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "17 Dec ECB press conference (14:45 CET)",
+        "due_at": "2026-12-17T13:45:00Z",
+        "confirms": "Published remarks or transcript clarify policy guidance and its conditions.",
+        "contradicts": "Ambiguous guidance or flat/reversed matched market moves weakens a directional reading.",
+        "source_ids": [
+          "ecb"
+        ]
+      },
+      {
+        "signal": "BOJ meeting 17–18 Dec JST; 18 Dec 11:00 UTC is an editorial review clock. No official decision hour is verified.",
+        "due_at": "2026-12-18T11:00:00Z",
+        "confirms": "An actual statement with verified publication time and synchronized yen and yield observations test the funding channel.",
+        "contradicts": "Meeting dates or lagged securities flows do not establish any result.",
+        "source_ids": [
+          "boj",
+          "jp-flows"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-17T07:10:38Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-12-17",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "London Stock Exchange cash anchor (scheduled)",
+          "status": "verified-session",
+          "source_ids": [
+            "lse-calendar",
+            "lse-hours",
+            "uk-clock"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Mixed reference points; pre-open London direction is DATA INCOMPLETE.",
+        "indicators": "Prior UK cash closes and reported prior US gains use completed sessions. AP’s Asia dispatch is qualitative and lacks a quote observation clock. No matched London futures, breadth, turnover, volatility, credit, rates, FX or commodities panel was adopted. US — DATA INCOMPLETE: Prior cash direction does not supply current breadth, issuer fundamentals, valuation or cash conversion. Singapore — DATA INCOMPLETE: Prior trade values do not establish STI breadth, issuer receipts or funding exposure. Global ex-US / ex-Singapore — DATA INCOMPLETE: Two prior UK closes and an untimed qualitative Asia account do not fill synchronized market data or comparable issuer economics. Direct listed REITs / property trusts — DATA INCOMPLETE: Trust-level rents, occupancy, maturities, hedges, refinancing and distributions are not verified. Funds / ETFs — DATA INCOMPLETE: Current portfolio composition, NAV, spreads, tracking, fees, liquidity and fund-level flows are not verified. Market image unavailable: no timestamped, comparable and rights-cleared current panel was supplied.",
+        "source_ids": [
+          "alliance-ftse",
+          "ap-close",
+          "ap-asia",
+          "sg-trade",
+          "ecb-fx"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No comparable 17 December European sector panel verified. AP’s qualitative Asia technology account is a different universe.",
+          "implication": "Sector direction and breadth remain unassigned.",
+          "watchpoint": "Require comparable European technology breadth, accepted deliveries and customer payments before treating Asian leadership as local sector strength.",
+          "source_ids": [
+            "ap-asia"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No comparable 17 December European sector panel verified. The two UK index closes do not establish this sector’s performance.",
+          "implication": "Sector direction and breadth remain unassigned.",
+          "watchpoint": "Check telecom retention, advertising receipts and network investment; the reported Asia move supplies none of these.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No comparable 17 December European sector panel verified. The two UK index closes do not establish this sector’s performance.",
+          "implication": "Sector direction and breadth remain unassigned.",
+          "watchpoint": "Compare retail volumes, financing terms and collections after fresh data; an inflation reading or index decline cannot resolve demand.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No comparable 17 December European sector panel verified. The two UK index closes do not establish this sector’s performance.",
+          "implication": "Sector direction and breadth remain unassigned.",
+          "watchpoint": "Separate unit sales and realized prices from input costs; nominal turnover alone cannot fill this row.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No comparable 17 December European sector panel verified. The two UK index closes do not establish this sector’s performance.",
+          "implication": "Sector direction and breadth remain unassigned.",
+          "watchpoint": "Match a named energy contract and timestamp with physical supply or company exposure before inferring margin effects.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "No comparable 17 December European sector panel verified. The two UK index closes do not establish this sector’s performance.",
+          "implication": "Sector direction and breadth remain unassigned.",
+          "watchpoint": "Compare the rate curve, lending spreads, deposits and credit losses. Policy calendar entries do not establish repricing.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No comparable 17 December European sector panel verified. The two UK index closes do not establish this sector’s performance.",
+          "implication": "Sector direction and breadth remain unassigned.",
+          "watchpoint": "Seek dated reimbursement, regulatory or issuer evidence and a properly timestamped sector measure.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "No comparable 17 December European sector panel verified. The two UK index closes do not establish this sector’s performance.",
+          "implication": "Sector direction and breadth remain unassigned.",
+          "watchpoint": "Look for orders that converted to shipments and collections; overseas trade values do not proxy an industrials panel.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No comparable 17 December European sector panel verified. The two UK index closes do not establish this sector’s performance.",
+          "implication": "Sector direction and breadth remain unassigned.",
+          "watchpoint": "Require commodity grades, delivery terms and realized prices before connecting trade values to producer receipts.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "No comparable 17 December European sector panel verified. The two UK index closes do not establish this sector’s performance.",
+          "implication": "Sector direction and breadth remain unassigned.",
+          "watchpoint": "Check trust-level rents, occupancy and debt resets separately from a sector quote or anticipated rate move.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No comparable 17 December European sector panel verified. The two UK index closes do not establish this sector’s performance.",
+          "implication": "Sector direction and breadth remain unassigned.",
+          "watchpoint": "Test tariff recovery, realized input costs and debt structure before drawing a cash-flow conclusion.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Matched Asian and European supplier moves plus disclosed customer orders could connect technology demand to deliveries and cash receipts.",
+          "trigger": "Matched regional marks and public supplier evidence identify overlap with European orders.",
+          "invalidation": "Domestic flows, currency or inventory account for the move without European demand.",
+          "source_ids": [
+            "ap-asia",
+            "jp-flows",
+            "boj"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Comparable market marks and the actual BLS trade-price components could test whether dollar and import-cost moves reach firms with relevant sourcing or sales.",
+          "trigger": "The BLS release and verified FX moves line up with documented import or sales exposure.",
+          "invalidation": "US-specific catalysts or hedged cash receipts dominate.",
+          "source_ids": [
+            "ap-close",
+            "bls-calendar",
+            "ecb"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Named trade routes, orders and collections could link European demand to Singapore logistics or suppliers; funding and FX channels require borrower, tenant or invoice-currency evidence.",
+          "trigger": "Bank, tenant or importer disclosures identify repricing, invoice currency or delivered shipments.",
+          "invalidation": "Fixed funding, hedges or non-European trade routes absorb the change.",
+          "source_ids": [
+            "sg-trade",
+            "ecb-fx",
+            "boe",
+            "ecb"
+          ]
+        }
+      ]
+    }
   }
 ]
