@@ -113033,5 +113033,363 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-17-singapore-close",
+    "title": "Singapore close, 17 December: final STI and breadth unverified",
+    "summary": "The 17 December STI close, market breadth and turnover could not be verified. The Business Times reported the previous session closed at 4,754.80, down 0.1%. Singapore’s November export growth slowed to 28.3% year on year in nominal terms; the reading does not explain today’s market. The evidence cutoff was 18:08:09 SGT. Market image gap: no verified breadth and sector return data for a closing chart. Five separate coverage statuses: US issuers — DATA INCOMPLETE (comparable earnings and cash flow); Singapore issuers — DATA INCOMPLETE (operating cash, funding and valuation); global ex-US/ex-Singapore — DATA INCOMPLETE (matched issuer and FX comparisons); direct listed REITs/property trusts — DATA INCOMPLETE (tenant collections and maturities); funds/ETFs — DATA INCOMPLETE (NAV, spreads and fund flows).",
+    "channel": "markets",
+    "regions": [
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-17T10:10:33Z",
+    "updated_at": "2026-12-17T10:10:33Z",
+    "cutoff_at": "2026-12-17T10:08:09Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgx-rule",
+        "title": "Trading phases, §§ 3.1 and 3.6. Undated; published_at is an access-day proxy. accessed_at is the follow-up completion bound, not the individual fetch time.",
+        "publisher": "SGX Rulebook",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+        "type": "primary",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T10:08:09Z"
+      },
+      {
+        "id": "mom-holidays",
+        "title": "2026 public holidays. accessed_at is the follow-up completion bound, not the individual fetch time.",
+        "publisher": "Ministry of Manpower",
+        "url": "https://www.mom.gov.sg/newsroom/press-releases/2025/0616-public-holidays-for-2026",
+        "type": "primary",
+        "published_at": "2025-06-16",
+        "accessed_at": "2026-12-17T10:08:09Z"
+      },
+      {
+        "id": "bt-prior",
+        "title": "16 December Singapore cash close; published 18:35 SGT; access time records Luna’s evidence review bound, not the individual retrieval second.",
+        "publisher": "The Business Times",
+        "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-dip-dfi-retail-drops-sti-down-0-1",
+        "type": "secondary",
+        "published_at": "2026-12-16T10:35:00Z",
+        "accessed_at": "2026-12-17T10:08:09Z"
+      },
+      {
+        "id": "sg-trade",
+        "title": "StatLink November trade table. Undated; published_at is an access-day proxy. Original Issue 090 review bound retained; exact release time unverified.",
+        "publisher": "Enterprise Singapore",
+        "url": "https://statlink.enterprisesg.gov.sg/",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T06:02:53Z",
+        "type": "primary"
+      },
+      {
+        "id": "boe",
+        "title": "December MPC schedule. Undated at review; published_at is an access-day proxy. Original London review bound retained; 12:00 GMT is the scheduled release time.",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T07:07:03Z",
+        "type": "primary"
+      },
+      {
+        "id": "ecb",
+        "title": "Weekly calendar modified 15 Dec at 14:50 CET. The modification is separate from the scheduled decision. Original review bound retained.",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.uk.html",
+        "published_at": "2026-12-15T13:50:00Z",
+        "accessed_at": "2026-12-16T17:05:00Z",
+        "type": "primary"
+      },
+      {
+        "id": "bls-calendar",
+        "title": "Economic release calendar. Undated; published_at is an access-day proxy. Original London review bound retained; the 08:30 EST entry is scheduled.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T07:07:03Z",
+        "type": "primary"
+      },
+      {
+        "id": "boj",
+        "title": "Monetary policy meeting calendar. Undated; published_at is an access-day proxy. Original review bound retained; no fixed decision hour verified.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+        "published_at": "2026-12-16",
+        "accessed_at": "2026-12-16T17:06:27Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "On the normal SGX schedule, continuous trading ends at 17:00 SGT; Trade at Close for eligible securities begins at 17:06 and ends at 17:16. The holiday list does not list 17 December. Individual halts were not exhaustively checked. The 18:16 SGT delivery target is separate from the trading schedule and does not record delivery.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-rule",
+          "mom-holidays"
+        ]
+      },
+      {
+        "text": "The Business Times reported the 16 December STI cash close at 4,754.80, down 4.72 points (0.1%, rounded); its report was published 18:35 SGT that day. This is the prior session only. Conflicting vendor displays lack sufficiently clear timestamps or final-close basis for the 17 December session and were omitted.",
+        "kind": "fact",
+        "source_ids": [
+          "bt-prior",
+          "sgx-rule"
+        ]
+      },
+      {
+        "text": "Enterprise Singapore’s November table showed nominal non-oil domestic exports 28.3% above a year earlier, after 79.8% in October. These are trade values; the exact release time and any effect on SGX prices are unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "sg-trade"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "The export figures offer a demand hypothesis for Singapore suppliers.",
+        "transmission": "If higher export values reflect more units shipped, operators can benefit as orders turn into deliveries and customers pay.",
+        "confidence": "inference",
+        "alternatives": "Price, product mix or a weak year-earlier base can lift nominal exports with little change in volumes or margins. There is no verified closing tape to test attribution.",
+        "source_ids": [
+          "sg-trade",
+          "sgx-rule"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Export demand broadens",
+        "outcome": "Exposed suppliers could collect more cash on higher shipment volumes.",
+        "trigger": "Volume and order disclosures improve alongside collections.",
+        "invalidation": "Growth is concentrated in product prices or a few shipments, or receivables absorb the sales gains.",
+        "horizon": "Next dated trade and issuer disclosures after 17 December.",
+        "source_ids": [
+          "sg-trade"
+        ]
+      },
+      {
+        "name": "External funding costs rise",
+        "outcome": "Borrowers nearing refinancing could face lower cash coverage, even if exports hold up.",
+        "trigger": "Verified policy releases are followed by higher relevant yields or hedging costs and costlier SGD funding quotes.",
+        "invalidation": "SGD funding quotes hold steady, or existing hedges and fixed debt absorb the change.",
+        "horizon": "After the 17 December European decisions and into the next SGX session.",
+        "source_ids": [
+          "boe",
+          "ecb"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Next SGX cash open, 18 December 09:00 SGT on the normal schedule: reconcile the 17 December close.",
+        "due_at": "2026-12-18T09:00:00+08:00",
+        "confirms": "Dated end-of-session records identify the STI basis, advancing and declining counters, and exchange-wide value and volume in stated units.",
+        "contradicts": "Untimed vendor rows, intraday quotes or index volume leave the respective gaps open.",
+        "source_ids": [
+          "sgx-rule",
+          "mom-holidays"
+        ]
+      },
+      {
+        "signal": "BoE decision and minutes scheduled for 17 December 12:00 GMT / 20:00 SGT.",
+        "due_at": "2026-12-17T12:00:00Z",
+        "confirms": "Published outcome and a matching move in yields and sterling support the proposed funding channel.",
+        "contradicts": "A calendar entry alone or a reversal in yields leaves the channel unconfirmed.",
+        "source_ids": [
+          "boe"
+        ]
+      },
+      {
+        "signal": "ECB policy decision scheduled for 17 December 14:15 CET / 21:15 SGT.",
+        "due_at": "2026-12-17T14:15:00+01:00",
+        "confirms": "The published decision and matched euro rates and FX show a material change for exposed borrowers.",
+        "contradicts": "Little change in borrowing or hedging costs weakens the inference.",
+        "source_ids": [
+          "ecb"
+        ]
+      },
+      {
+        "signal": "US November import and export prices scheduled for 17 December 08:30 EST / 21:30 SGT.",
+        "due_at": "2026-12-17T08:30:00-05:00",
+        "confirms": "The published indexes and a sustained move in the dollar test the import-cost channel.",
+        "contradicts": "A brief currency move or unchanged landed costs weakens it.",
+        "source_ids": [
+          "bls-calendar"
+        ]
+      },
+      {
+        "signal": "BOJ meeting scheduled for 17–18 December JST; 18 December 19:00 SGT is a review time, with no official decision hour verified.",
+        "due_at": "2026-12-18T19:00:00+08:00",
+        "confirms": "The actual statement and timed yen and yield readings establish whether financing conditions changed.",
+        "contradicts": "The meeting dates alone establish no decision or market move.",
+        "source_ids": [
+          "boj"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-17T10:10:33Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-12-17",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX (regular schedule verified)",
+          "status": "verified-session",
+          "source_ids": [
+            "sgx-rule",
+            "mom-holidays"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Closing sentiment is unresolved.",
+        "indicators": "The previous session’s STI close is dated context. No verified 17 December closing print, advance/decline count, exchange turnover or comparable closing sector panel was available at the evidence cutoff.",
+        "source_ids": [
+          "bt-prior",
+          "sgx-rule"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "Closing sector returns and matched electronics shipment and order volumes are missing.",
+          "implication": "More units could lift factory use; a richer product mix could lift export values without fuller lines.",
+          "watchpoint": "Compare physical shipments, order conversion and customer payments.",
+          "source_ids": [
+            "sg-trade"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "Closing sector returns and new subscriber, churn and network-cost data are missing.",
+          "implication": "Higher paid usage could cover network costs; discounting could absorb the extra revenue.",
+          "watchpoint": "Compare churn, service revenue per user and capital spending.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "Closing sector returns, retail volumes and travel receipts are missing.",
+          "implication": "More bookings could lift earnings if fares and margins hold; promotions or cancellations could erase the gain.",
+          "watchpoint": "Check completed trips, retail units and net receipts.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "Closing sector returns, supplier prices and basket volumes are missing.",
+          "implication": "Lower input bills could help margins; retailers may pass through the savings.",
+          "watchpoint": "Check gross margins with units sold and stock turnover.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "Closing sector returns and matched fuel, offtake and realized-price data are missing.",
+          "implication": "Higher realized prices could support sellers while raising customer costs; fixed-price contracts can delay both effects.",
+          "watchpoint": "Check delivered volumes, realized prices and contract resets.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "Bank closing marks and sector returns are unverified; comparable deposits and credit data are missing.",
+          "implication": "Improved asset yields could help margins if deposit costs and loan losses stay contained.",
+          "watchpoint": "Check deposit pricing, net interest margins and arrears.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "Closing sector returns and comparable patient volumes and payments are missing.",
+          "implication": "More procedures could cover staffing costs if claims are reimbursed promptly.",
+          "watchpoint": "Check procedure mix, staff costs and collection days.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "Closing sector returns and matched order, shipment and collections data are missing.",
+          "implication": "Export growth could lift freight or factory activity if it reflects volume; higher invoice values alone need not add work.",
+          "watchpoint": "Compare cargo volumes and customer acceptance with cash collections.",
+          "source_ids": [
+            "sg-trade"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "Closing sector returns, realized prices and order tonnage are missing.",
+          "implication": "Higher sales prices could help processors; costlier feedstocks or lighter orders could offset the gain.",
+          "watchpoint": "Check tonnage and the spread between selling prices and input costs.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "REIT closing marks and sector returns are unverified; comparable trust collections and debt resets are missing.",
+          "implication": "Near-term debt resets could trim distributions; fixed funding and steady rents could cushion them.",
+          "watchpoint": "Check maturity ladders, hedge expiry and rent collection.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "Closing sector returns, load and cost-recovery data are missing.",
+          "implication": "Higher load could help cover fixed costs; unrecovered fuel or network costs could absorb the benefit.",
+          "watchpoint": "Compare metered demand, tariff adjustments and recovery delays.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "A yen or funding repricing could change hedge costs for Singapore firms with Japanese exposure.",
+          "trigger": "The BOJ statement is followed by sustained moves in yen and relevant yields.",
+          "invalidation": "The moves reverse or matched hedge quotes show no meaningful change.",
+          "source_ids": [
+            "boj"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "A repricing of sterling or euro funding could affect Singapore issuers borrowing in those currencies.",
+          "trigger": "The BoE or ECB outcome is followed by a sustained move in relevant yields and hedge quotes.",
+          "invalidation": "Funding costs are stable or the exposed liabilities are already fixed or hedged.",
+          "source_ids": [
+            "boe",
+            "ecb"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "A sustained USD rise could raise SGD costs for importers paying unhedged dollar invoices.",
+          "trigger": "The US trade-price release is followed by sustained USD/SGD strength and higher landed costs.",
+          "invalidation": "The currency move fades, or hedges and supplier terms keep invoices stable.",
+          "source_ids": [
+            "bls-calendar"
+          ]
+        }
+      ]
+    }
   }
 ]
