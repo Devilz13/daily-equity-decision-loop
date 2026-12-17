@@ -1,0 +1,35 @@
+{
+  "checkpoint": "17 December 2026 Asia close and evening watch",
+  "expected_main": "05204e57c8e83bb147c0fd915cfa3ad92465d4d0",
+  "base_tree": "426da528671fa6afc3cc11a069f9d39a2e617695",
+  "snapshot": "203 checked blobs; Issue090 and Singapore close 224 reused; both 17 Dec keys absent; 29 older unresolved candidates retained without backsend.",
+  "reviewed_at": "2026-12-17T12:00:34Z",
+  "deadline": "2026-12-17T12:00:00Z",
+  "mode": "web-only delayed",
+  "reports": [
+    {
+      "id": "2026-12-17-asia-close",
+      "key": "asia/2026-12-17/close",
+      "cutoff_at": "2026-12-17T11:57:00Z",
+      "report_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-17-asia-close/",
+      "telegram_status": "suppressed: expired",
+      "expected_live": {
+        "marker": "85409ad86b8a74683f2d54d5f4d32d80fed33e6ade2d228d9c6b7f5b0af56420",
+        "sha256": "80fa0c03d2189fa5413310456ca1d4fbc930bb63df320f5ae7f172946dbd44ca"
+      }
+    },
+    {
+      "id": "2026-12-17-evening-global-watch",
+      "key": "evening/2026-12-17/brief",
+      "cutoff_at": "2026-12-17T11:57:54Z",
+      "report_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-17-evening-global-watch/",
+      "telegram_status": "suppressed: expired",
+      "expected_live": {
+        "marker": "d3bf93860e67efd12ce3f5463aeea7e501e0f08a39684c8b0986b6297c05b654",
+        "sha256": "5a81b8c9a209474d6a3109c8ac9bb81f03b18e1329c159eaa3399dd861133e72"
+      }
+    }
+  ],
+  "routing": "Luna 6 bounded evidence and targeted comparison; 6.1 Sol compiled. Parent factual and privacy review separate from tests.",
+  "unfinished": []
+}
