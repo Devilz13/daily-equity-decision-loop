@@ -38,9 +38,36 @@
     "issue_090": 222
   },
   "publication": {
-    "status": "Reviewed local draft; no accepted commit/Pages/receipt yet."
+    "status": "Exact site publication, original Telegram acceptance and durable receipt verified",
+    "commit": "f4b1cb8a1bb73d9e5bddbcf2834f3adff7d9d394",
+    "tree": "18fa889c1d736ad796177aaaf1f1776252174b1a",
+    "expected_main": "22e9dad3ce03fc7690bb21416b76d62de7595c5d",
+    "workflow_run": 49998382908,
+    "deploy_job": 154118450734,
+    "session_job": 154118691726,
+    "Pages": "2026-12-17T07:11:26.8464708Z Reported success!",
+    "daily_guard": "2026-12-17T07:11:26.9180727Z Issue and delivery revision unchanged; no Telegram message sent.",
+    "live": {
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-17-europe-open/",
+      "http": 200,
+      "checked_at": "2026-12-17T07:11:47.871312+00:00",
+      "actual_sha256": "4bb9e719e7332935937a7ce3673e7d5544fa2a5ca8a4ca814b5ba88fa783ff5d",
+      "marker": "3828feec4c4b74a177652f5136843b4d30d352ac236a0241f930624cd12b3cee",
+      "marker_match": true,
+      "hash_match": true
+    },
+    "Telegram": {
+      "key": "europe/2026-12-17/open",
+      "report": "2026-12-17-europe-open",
+      "message_id": 223,
+      "accepted_log_at": "2026-12-17T07:11:38.9911570Z",
+      "durable_log_at": "2026-12-17T07:11:40.0312845Z",
+      "accepted_tag": "17c73aa4765955e9b161f460e9e7d7233c0d4f9e",
+      "release_commit": "f4b1cb8a1bb73d9e5bddbcf2834f3adff7d9d394",
+      "tag_independently_read_and_matched": true
+    }
   },
-  "next_action": "Publish only the checked tree via expected-head connector. Verify exact live marker and original receipt; never send after LSE cash opens.",
+  "next_action": "Reuse accepted London pre-open receipt. Next due Singapore close then Asia close and the evening global watch. Preserve unresolved older gaps and last successful access clocks.",
   "expected_live": {
     "sha256": "4bb9e719e7332935937a7ce3673e7d5544fa2a5ca8a4ca814b5ba88fa783ff5d",
     "marker": "3828feec4c4b74a177652f5136843b4d30d352ac236a0241f930624cd12b3cee",
