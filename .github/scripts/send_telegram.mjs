@@ -25,6 +25,7 @@ export async function sendTelegram(issue,{token,channel,fetchImpl=fetch}={}) {
 }
 
 if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href) {
+  if(!process.argv.includes('--dry-run')&&Date.now()<Date.parse('2026-12-28T00:00:00+08:00')&&Date.now()>=Date.parse('2026-12-18T00:00:00+08:00')){console.log('Christmas maintenance: Telegram delivery paused until 28 December SGT.');process.exit(0);}
   const issue=JSON.parse(readFileSync('issues.json','utf8')).issues?.[0];
   if(process.argv.includes('--dry-run')) {
     process.stdout.write(buildTelegramMessage(issue)+'\n');

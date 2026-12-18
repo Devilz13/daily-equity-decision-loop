@@ -43,7 +43,7 @@ export function dashboard(html,issues,articles,promo,now) {
     'hq-sectors':table,
     'hq-evening':evening?list([article(evening),...evening.watchpoints.slice(0,3).map(w=>'<li><small>Watchpoint · review by '+esc(w.due_at)+'</small><b>'+esc(w.signal)+'</b></li>')]):empty,
     'hq-intel':intel,'hq-sg':sg,
-    'hq-research':(evening?.evening_brief?.redl?.length?'<details class="filings"><summary>Latest REDL filing watch · '+esc(cutoff(evening))+'</summary>'+list(evening.evening_brief.redl.map(r=>'<li><p>'+esc(r.outcome)+'</p></li>'))+'<p class="fine">Delayed disclosures, not live trading activity. '+anchor(href(evening),'Read source-linked filing interpretations →')+'</p></details>':'<p class="fine">No evening REDL filing watch published.</p>')+'<p class="fine">'+esc(promo.offers.length)+' offer records · '+esc(promo.cards.length)+' card comparisons. Check current validity before use.</p>',
+    'hq-research':(evening?.evening_brief?.redl?.length?'<details class="filings"><summary>Latest REDL filing watch · '+esc(cutoff(evening))+'</summary>'+list(evening.evening_brief.redl.map(r=>'<li><p>'+esc(r.outcome)+'</p></li>'))+'<p class="fine">Delayed disclosures, not live trading activity. '+anchor(href(evening),'Read source-linked filing interpretations →')+'</p></details>':'<p class="fine">No evening REDL filing watch published.</p>'),
     'hq-reports':ordered.length?list(ordered.slice(0,5).map(article)):empty
   };
   for(const [marker,value] of Object.entries(blocks)){const key='<!-- '+marker+' -->';check(html.split(key).length===2,'Expected exactly one dashboard marker: '+key);html=html.replace(key,()=>value);}

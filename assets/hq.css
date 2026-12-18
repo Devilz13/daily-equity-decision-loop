@@ -5,3 +5,5 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .filings{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}.filings summary{cursor:pointer;color:var(--accent);font-size:.85rem}.filings[open] summary{margin-bottom:8px}
+
+.dashboard{align-items:stretch}.maintenance{border:1px solid #875231;background:#2d2119;color:#f3d3b9;border-radius:12px;padding:12px 16px;margin-bottom:14px}.maintenance p{margin:3px 0 0;font-size:.86rem}.maintenance[hidden]{display:none}.wolf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}.wolf-card{border:1px solid var(--line);background:var(--panel);padding:16px;border-radius:12px}.wolf-card h2{margin:0;font-size:1.1rem}.wolf-card p{margin:8px 0}.wolf-card dl{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px}.wolf-card dt{color:var(--muted)}.wolf-card dd{margin:0;text-align:right}

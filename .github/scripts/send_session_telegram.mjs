@@ -90,6 +90,7 @@ export async function sendSession(a,{ledger,token,channel,fetchImpl=fetch,record
 }
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+  if(!process.argv.includes('--dry-run')&&Date.now()<Date.parse('2026-12-28T00:00:00+08:00')&&Date.now()>=Date.parse('2026-12-18T00:00:00+08:00')){console.log('Christmas maintenance: Telegram delivery paused until 28 December SGT.');process.exit(0);}
   const base=process.env.SESSION_BASE_SHA;
   if(!/^[a-f0-9]{40}$/.test(base||''))throw new Error('Session delivery requires the verified push base.');
   const old=(p)=>execFileSync('git',['show',`${base}:${p}`],{encoding:'utf8',maxBuffer:16*1024*1024});

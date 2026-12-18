@@ -1,8 +1,10 @@
 # DEDL Market Brief
 
+**Christmas maintenance:** publishing and Telegram delivery pause until 28 December 2026 SGT. The site and archive remain accessible. Promotions and card research are retired. See [Wolf Strategy reporting](tools/wolf-strategy/README.md) for the Python export bridge.
+
 Operating instructions: [DEDL runbook](docs/DEDL_RUNBOOK.md) and [compact handoff](docs/DEDL_STATE.md). The full edition retains **08:00 Asia/Singapore**. Market Watch uses [one hourly dispatcher](docs/MARKET_WATCH_DISPATCHER.md) for all desk open/close windows, with a daily missing-session audit. Use free permitted public information, shared source checks and unchanged extensive formats. Start with `node scripts/run-context.mjs`; it is metadata, not a live scanner. Private methodology and owner-only output must never enter this public repository.
 
-The public site now includes an [editorial overview](https://devilz13.github.io/daily-equity-decision-loop/briefing/), Markets / Military / Parliament / Conflict / Cybersecurity desks, Global / US / Europe / Asia coverage, accessible REDL and DEDL lenses, a [daily Singapore focal dashboard](https://devilz13.github.io/daily-equity-decision-loop/singapore/) and [Singapore Promotions & Cards](https://devilz13.github.io/daily-equity-decision-loop/promotions/).
+The public site now includes an [editorial overview](https://devilz13.github.io/daily-equity-decision-loop/briefing/), Markets / Military / Parliament / Conflict / Cybersecurity desks, Global / US / Europe / Asia coverage, accessible REDL and DEDL lenses, a [daily Singapore focal dashboard](https://devilz13.github.io/daily-equity-decision-loop/singapore/) and [Wolf Strategy (paper simulation)](https://devilz13.github.io/daily-equity-decision-loop/ai-trade-research/).
 
 See [the editorial workflow](docs/EDITORIAL.md) for data templates, review requirements, corrections, cadence, known content gaps and the safe daily checklist. Build with `node scripts/build.mjs`; validate with `node --test` and `node scripts/check-site.mjs`. GitHub Pages publishes the generated `dist/` artifact, never the entire checkout. The original editions and Telegram issue index remain intact.
 

@@ -7,7 +7,7 @@ export function editorialReport(articles,promotions,now=new Date()) {
   const day=sgDate(now),weekday=new Date(day+'T00:00:00Z').getUTCDay(),week=weekStart(now);
   const thisWeek=articles.filter(a=>weekStart(a.published_at)===week);
   const latest=items=>items.map(a=>a.cutoff_at).sort((a,b)=>Date.parse(b)-Date.parse(a))[0]||'Awaiting reviewed coverage';
-  const due=['08:00 SGT full overall news and events edition (all desks and regions)','Market Watch open/close coverage and missing-session audit (all 11 sector groups)','Singapore focal review','Cybersecurity daily scan (material events only)','Promotions validity / source review'];
+  const due=['08:00 SGT full overall news and events edition (all desks and regions)','Market Watch open/close coverage and missing-session audit (all 11 sector groups)','Singapore focal review','Cybersecurity daily scan (material events only)'];
   if([1,3,5].includes(weekday))due.push('Military short');
   if([2,4].includes(weekday))due.push('Parliament short');
   if(weekday===6)due.push('Optional third Parliament short if material');
@@ -25,7 +25,7 @@ export function editorialReport(articles,promotions,now=new Date()) {
   lines.push('','## Singapore focal coverage');
   for(const [k,v] of Object.entries(topics))lines.push(`- ${v}: ${latest(articles.filter(a=>a.regions.includes('singapore')&&a.topics.includes(k)))}.`);
   const conflict=thisWeek.filter(a=>a.channel==='conflict').length;
-  lines.push('',`Conflict: ${conflict}/5 weekly maximum used. No minimum; publish only material, reviewed events.`, '', '## Promotions & Cards',`${promotions.offers.length} offers; ${promotions.cards.length} card comparisons.`,`${promotions.offers.filter(o=>Date.parse(o.expires_at)<=now.getTime()).length} expired offers.`,`${[...promotions.offers,...promotions.cards].filter(o=>Date.parse(o.review_due_at)<=now.getTime()).length} records due for reverification.`,'','Legacy market editions are maintained separately through issues.json. Empty new desks are not claims of no news.');
+  lines.push('',`Conflict: ${conflict}/5 weekly maximum used. No minimum; publish only material, reviewed events.`,'','Legacy market editions are maintained separately through issues.json. Empty new desks are not claims of no news.');
   return lines.join('\n')+'\n';
 }
 if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href) {

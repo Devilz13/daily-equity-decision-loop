@@ -14,10 +14,11 @@
 <header class="topbar">
   <div class="brand"><span class="mark" aria-hidden="true">D</span><div><strong>DEDL<span class="accent"> HQ</span></strong><small>Market Brief</small></div></div>
   <nav aria-label="Dashboard sections"><a href="#brief">Briefing</a><a href="#markets">Markets</a><a href="#intelligence">Intelligence</a><a href="#archive">Archive</a></nav>
-  <div class="clock"><strong id="sg-clock">Singapore</strong><small>SGT · UTC+8</small></div>
+  <div class="clock"><strong id="device-clock">--:--:--</strong><small id="device-zone">Device time</small></div>
 </header>
 <main class="workspace" id="content">
   <div class="mast"><div><p class="eyebrow">DAILY EQUITY DECISION LOOP</p><h1>Research headquarters<span class="accent">.</span></h1><p>Daily evidence, market sessions and global intelligence in one view.</p></div><a class="button secondary" href="briefing/">Editorial overview →</a></div>
+  <aside id="maintenance-notice" class="maintenance"><strong>Christmas maintenance · research publishing paused</strong><p>The site and archive remain open while improvements are made. DEDL and Telegram resume 28 December 2026 (SGT). Merry Christmas.</p></aside>
   <!-- hq-stats -->
   <div class="dashboard">
     <section class="panel lead" id="brief"><div class="panel-head"><h2>Daily briefing</h2><span class="tag">08:00 SGT target</span></div><!-- latest-edition --><!-- hq-digest --></section>
@@ -29,8 +30,7 @@
     <section class="panel research" id="redl"><div class="panel-head"><h2>Research &amp; tools</h2></div><div class="tool-links">
       <a href="lenses/dedl/"><b>DEDL</b><span>Decision research and evidence →</span></a>
       <a href="lenses/redl/"><b>REDL</b><span>Public investor filings, not live trades →</span></a>
-      <a href="ai-trade-research/"><b>AI Trade Research</b><span>Equity research and educational options payoffs →</span></a>
-      <a href="promotions/"><b>Promotions &amp; Cards</b><span>Singapore offers and card terms →</span></a>
+      <a href="ai-trade-research/"><b>Wolf Strategy</b><span>Python paper simulation · all 13 wolves →</span></a>
     </div><!-- hq-research --><div class="region-links"><span class="fine">Browse regions</span><a href="regions/global/">Global</a><a href="regions/us/">US</a><a href="regions/europe/">Europe</a><a href="regions/asia/">Asia</a><a href="regions/singapore/">Singapore</a></div></section>
     <section class="panel latest"><div class="panel-head"><h2>Latest reports</h2><a href="briefing/">Full feed →</a></div><!-- hq-reports --></section>
     <section class="panel archive" id="archive"><div class="panel-head"><h2>Edition archive</h2><span class="fine">All published editions</span></div><label class="search-label" for="archive-search">Search by date, title or issue number</label><input type="search" id="archive-search" placeholder="Search editions…" autocomplete="off"><p id="archive-count" class="fine" aria-live="polite"></p><div class="archive-scroll"><!-- edition-archive --></div></section>
