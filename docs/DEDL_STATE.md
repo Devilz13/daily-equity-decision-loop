@@ -2040,3 +2040,8 @@ Checked release 7aa7e860fb3367628fc124ebc20407dfe9d91939/tree 0ad0c048e7efb072e8
 ## 18 December — reviewed web-only close and evening batch
 
 Expected 18fcde51d548a059a2b22fd140e0766c6ea615ce, tree cc74e3e4b11e9b380e7a5a6f5da573f49ad9aa07 after concurrent dashboard change; 211 verified blobs. Intake cutoffs singapore/2026-12-18/close 2026-12-18T12:02:16Z, asia/2026-12-18/close 2026-12-18T12:02:16Z, evening/2026-12-18/brief 2026-12-18T12:02:16Z. Reviewed 2026-12-18T12:07:17Z. Web-only because freshness windows expired; no schedule/request/revision changes. Proof docs/DEDL_CLOSE_EVENING_2026-12-18.json. Unfinished exact keys: none for this batch.
+
+
+## 18 December — exact live close and evening web-only proof
+
+Release 4ea96984c9e94af249889124dbea4c5e4dc7231e / tree 1f0d5cb98fc817293b69892db821e57c63336954; Actions 50292224425 deployed the Singapore close, Asia close and evening global watch. All three live HTML hashes and markers match. Original freshness windows expired; each exact receipt ref is absent and the daily and session guards confirmed no sends. Issue091/226 remains accepted unchanged. No later replay. Earlier unresolved and unobserved windows retained. Proof docs/DEDL_CLOSE_EVENING_2026-12-18.json. Next due US pre-open.
