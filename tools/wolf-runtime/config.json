@@ -1,0 +1,12 @@
+{
+  "generation":"FRESH-2026-12",
+  "capital_usd":2000,
+  "fee_profile":"MOOMOO-SG-PAPER-ESTIMATE-2026-12-18",
+  "fee_notes":"Eligible USD commission assumed zero; platform USD 0.99 per order, GST 9%; settlement and SEC sell reserve modeled, TAF zero per published broker notice, CAT reserve estimated. Not an invoice or eligibility confirmation. No margin/FX or SG execution.",
+  "fee_sources":["https://www.moomoo.com/sg/support/topic5_76?lang=en-us","https://www.moomoo.com/sg/support/topic5_118","https://www.sec.gov/rules-regulations/fee-rate-advisories/2026-2","https://www.moomoo.com/us/support/topic4_65"],
+  "us_symbols":{"AAPL":"XLK","MSFT":"XLK","NVDA":"XLK","AMD":"XLK","GOOGL":"XLC","AMZN":"XLY","META":"XLC","JPM":"XLF","WMT":"XLP","UBER":"XLI","SPY":"SPY","QQQ":"QQQ"},
+  "sg_symbols":["D05.SI","O39.SI","U11.SI","C38U.SI","ES3.SI"],
+  "slippage_bps":10,
+  "local_heartbeat_minutes":45,
+  "poll_minutes":30
+}

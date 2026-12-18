@@ -1,4 +1,4 @@
-import {readFileSync,writeFileSync,mkdirSync,readdirSync,rmSync,lstatSync} from 'node:fs';
+import {readFileSync,writeFileSync,mkdirSync,readdirSync,rmSync,lstatSync,existsSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {channels,regions,lenses,topics,validateArticles,validatePromotions,sgDate,check} from './model.mjs';
@@ -105,7 +105,7 @@ export function build(now=new Date()) {
   const copyFile=p=>{check(!lstatSync(path.join(root,p)).isSymbolicLink(),'Symlinks are not public inputs');write(p,read(p));};
   for(const p of ['.nojekyll','issues.json']) copyFile(p);
   write('data/wolves.json',JSON.stringify(json('content/wolves.json'),null,2)+'\n');
-  write('ai-trade-research/index.html',wolfPage(json('content/wolves.json')));
+  write('ai-trade-research/index.html',wolfPage(json('content/wolves.json'),existsSync(path.join(root,'content/wolves-runtime.json'))?json('content/wolves-runtime.json'):null));
   for(const name of readdirSync(path.join(root,'assets'))) if(/\.(css|js|svg|png|jpg|webp)$/.test(name)) {
     // Existing assets are text; binary assets must be explicitly added to the copy contract.
     check(/\.(css|js|svg)$/.test(name),'Review binary asset before adding it');copyFile('assets/'+name);

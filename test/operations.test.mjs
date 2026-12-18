@@ -86,7 +86,7 @@ test('context is bounded metadata, deduplicates sources and observes Singapore d
 
 test('daily-only operations have no repository cron or parallel Telegram push trigger',()=>{
   for(const name of readdirSync(new URL('../.github/workflows/',import.meta.url))) {
-    const value=readFileSync(new URL('../.github/workflows/'+name,import.meta.url),'utf8');assert.doesNotMatch(value,/\bcron:/);
+    const value=readFileSync(new URL('../.github/workflows/'+name,import.meta.url),'utf8');if(name==='wolves-runtime.yml'){assert.match(value,/\bcron:/);assert.doesNotMatch(value,/send_telegram|send_session_telegram/);}else assert.doesNotMatch(value,/\bcron:/);
   }
   const sender=readFileSync(new URL('../.github/workflows/telegram.yml',import.meta.url),'utf8');assert.doesNotMatch(sender,/\n  push:/);
   const validation=readFileSync(new URL('../.github/workflows/validate.yml',import.meta.url),'utf8');assert.doesNotMatch(validation,/\n  push:/);

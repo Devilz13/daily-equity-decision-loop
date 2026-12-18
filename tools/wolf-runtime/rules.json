@@ -1,0 +1,419 @@
+[
+  {
+    "wolf": "W01",
+    "name": "Bastion",
+    "strategy_version": "GEN0-V1",
+    "position_cap": 0.1,
+    "cash_reserve": 0.5,
+    "drawdown_freeze": 0.08,
+    "entry_rule": "Positive annual free cash flow in each of 3 reported years; positive EBITDA; net debt / EBITDA ≤1.",
+    "exit_rule": "Annual FCF ≤0 or net debt / EBITDA >1.5.",
+    "entry_predicate": {
+      "all": [
+        [
+          "positive_fcf_years_last_3",
+          ">=",
+          3
+        ],
+        [
+          "ebitda_positive",
+          "=",
+          true
+        ],
+        [
+          "net_debt_to_ebitda",
+          "<=",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "wolf": "W02",
+    "name": "Compounder",
+    "strategy_version": "GEN0-V1",
+    "position_cap": 0.12,
+    "cash_reserve": 0.25,
+    "drawdown_freeze": 0.12,
+    "entry_rule": "Positive annual EPS and FCF in each of 3 reports; CAGR for both ≥8%, over the 2 intervals.",
+    "exit_rule": "Two reported year-over-year FCF declines or trailing FCF ≤0.",
+    "entry_predicate": {
+      "all": [
+        [
+          "positive_eps_years_last_3",
+          ">=",
+          3
+        ],
+        [
+          "positive_fcf_years_last_3",
+          ">=",
+          3
+        ],
+        [
+          "eps_cagr_2y_pct",
+          ">=",
+          8
+        ],
+        [
+          "fcf_cagr_2y_pct",
+          ">=",
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "wolf": "W03",
+    "name": "Anchor",
+    "strategy_version": "GEN0-V1",
+    "position_cap": 0.2,
+    "cash_reserve": 0.25,
+    "drawdown_freeze": 0.12,
+    "entry_rule": "SGX-listed blue chip documented in the evidence, indicated yield ≥3%, and trailing FCF or distributable cash coverage ≥1.3×.",
+    "exit_rule": "Dividend cut or coverage <1×.",
+    "entry_predicate": {
+      "all": [
+        [
+          "sgx_blue_chip_verified",
+          "=",
+          true
+        ],
+        [
+          "dividend_yield_pct",
+          ">=",
+          3
+        ],
+        [
+          "dividend_cash_coverage",
+          ">=",
+          1.3
+        ]
+      ]
+    }
+  },
+  {
+    "wolf": "W04",
+    "name": "Explorer",
+    "strategy_version": "GEN0-V1",
+    "position_cap": 0.05,
+    "cash_reserve": 0.8,
+    "drawdown_freeze": 0.08,
+    "entry_rule": "Unfamiliar sector logged, falsifiable thesis, 2 independent permitted sources, and 1 confirming observation.",
+    "exit_rule": "Prewritten falsifier or 20 eligible sessions without confirmation.",
+    "entry_predicate": {
+      "all": [
+        [
+          "unfamiliar_sector_logged",
+          "=",
+          true
+        ],
+        [
+          "falsifiable_thesis_logged",
+          "=",
+          true
+        ],
+        [
+          "independent_permitted_sources",
+          ">=",
+          2
+        ],
+        [
+          "confirming_observations",
+          ">=",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "wolf": "W05",
+    "name": "Revisionist",
+    "strategy_version": "GEN0-V1",
+    "position_cap": 0.15,
+    "cash_reserve": 0.2,
+    "drawdown_freeze": 0.18,
+    "entry_rule": "Comparable guidance EPS midpoint up ≥5% and reported EPS growth above 0% year on year.",
+    "exit_rule": "Guidance raise reversed, reported EPS declines year on year, or 40 eligible sessions.",
+    "entry_predicate": {
+      "all": [
+        [
+          "comparable_guidance_eps_raise_pct",
+          ">=",
+          5
+        ],
+        [
+          "latest_reported_eps_yoy_pct",
+          ">",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "wolf": "W06",
+    "name": "Technician",
+    "strategy_version": "GEN0-V1",
+    "position_cap": 0.15,
+    "cash_reserve": 0.2,
+    "drawdown_freeze": 0.18,
+    "entry_rule": "Adjusted close > SMA50 > SMA200; last 3 five-session ranges shrink sequentially; close above prior 20-session high; volume ≥1.5× prior 20-session mean.",
+    "exit_rule": "Confirmed close below SMA50 or ≥8% below fill.",
+    "entry_predicate": {
+      "all": [
+        [
+          "close_above_sma50_above_sma200",
+          "=",
+          true
+        ],
+        [
+          "three_sequential_shrinking_5d_ranges",
+          "=",
+          true
+        ],
+        [
+          "close_above_prior_20d_high",
+          "=",
+          true
+        ],
+        [
+          "volume_to_prior_20d_mean",
+          ">=",
+          1.5
+        ]
+      ]
+    }
+  },
+  {
+    "wolf": "W07",
+    "name": "Engineer",
+    "strategy_version": "GEN0-V1",
+    "position_cap": 0.15,
+    "cash_reserve": 0.2,
+    "drawdown_freeze": 0.18,
+    "entry_rule": "Dated infrastructure constraint and verified supplier exposure; relevant backlog up ≥10% year on year or a signed order with disclosed scale.",
+    "exit_rule": "Constraint eases, order cancelled, or backlog falls year on year in two reports.",
+    "entry_predicate": {
+      "all": [
+        [
+          "dated_constraint_and_exposure",
+          "=",
+          true
+        ],
+        [
+          "any",
+          [
+            [
+              "relevant_backlog_yoy_pct",
+              ">=",
+              10
+            ],
+            [
+              "signed_order_scale_disclosed",
+              "=",
+              true
+            ]
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "wolf": "W08",
+    "name": "Value Diver",
+    "strategy_version": "GEN0-V1",
+    "position_cap": 0.15,
+    "cash_reserve": 0.2,
+    "drawdown_freeze": 0.18,
+    "entry_rule": "Trailing FCF >0; positive forward multiple ≤80% of its three-year median; operating margin up ≥1 percentage point year on year.",
+    "exit_rule": "Multiple reaches median, margin at or below entry baseline, or 60 sessions.",
+    "entry_predicate": {
+      "all": [
+        [
+          "trailing_fcf",
+          ">",
+          0
+        ],
+        [
+          "forward_multiple_positive",
+          "=",
+          true
+        ],
+        [
+          "forward_multiple_to_3y_median",
+          "<=",
+          0.8
+        ],
+        [
+          "operating_margin_yoy_pp",
+          ">=",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "wolf": "W09",
+    "name": "Predator",
+    "strategy_version": "GEN0-V1",
+    "position_cap": 0.3,
+    "cash_reserve": 0,
+    "drawdown_freeze": 0.3,
+    "entry_rule": "Close ≥2% above prior 55-session high; volume ≥2× prior 20-session mean; 20-session sector outperformance ≥5 percentage points.",
+    "exit_rule": "Close below breakout level or ≥10% below fill.",
+    "entry_predicate": {
+      "all": [
+        [
+          "break_above_prior_55d_high_pct",
+          ">=",
+          2
+        ],
+        [
+          "volume_to_prior_20d_mean",
+          ">=",
+          2
+        ],
+        [
+          "sector_excess_return_20d_pp",
+          ">=",
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "wolf": "W10",
+    "name": "Catalyst Hunter",
+    "strategy_version": "GEN0-V1",
+    "position_cap": 0.2,
+    "cash_reserve": 0,
+    "drawdown_freeze": 0.25,
+    "entry_rule": "Official event within 20 eligible sessions; documented outcomes, falsifier and expiry; defensible payoff/downside ≥2×.",
+    "exit_rule": "Catalyst cancelled or falsified, or first post-event cutoff; exit at next eligible open.",
+    "entry_predicate": {
+      "all": [
+        [
+          "official_event_verified",
+          "=",
+          true
+        ],
+        [
+          "sessions_to_event",
+          ">=",
+          0
+        ],
+        [
+          "sessions_to_event",
+          "<=",
+          20
+        ],
+        [
+          "scenario_falsifier_expiry_logged",
+          "=",
+          true
+        ],
+        [
+          "payoff_to_downside_ratio",
+          ">=",
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "wolf": "W11",
+    "name": "Contrarian",
+    "strategy_version": "GEN0-V1",
+    "position_cap": 0.25,
+    "cash_reserve": 0,
+    "drawdown_freeze": 0.3,
+    "entry_rule": "20-session drawdown ≥20%; documented solvency or receding loss risk; last 3 closes strictly rising.",
+    "exit_rule": "Close below panic low, 50% of decline recovered, or 20 sessions.",
+    "entry_predicate": {
+      "all": [
+        [
+          "drawdown_over_20d_pct",
+          ">=",
+          20
+        ],
+        [
+          "solvency_supported",
+          "=",
+          true
+        ],
+        [
+          "three_rising_closes",
+          "=",
+          true
+        ]
+      ]
+    }
+  },
+  {
+    "wolf": "W12",
+    "name": "Frontier Wolf",
+    "strategy_version": "GEN0-V1",
+    "position_cap": 0.15,
+    "cash_reserve": 0,
+    "drawdown_freeze": 0.3,
+    "entry_rule": "Emerging or smaller company supported by independent permitted evidence; runway ≥12 months; commercial milestone within 60 sessions.",
+    "exit_rule": "Milestone misses, runway falls below 9 months, or 60 sessions.",
+    "entry_predicate": {
+      "all": [
+        [
+          "frontier_profile_and_independent_evidence",
+          "=",
+          true
+        ],
+        [
+          "cash_runway_months",
+          ">=",
+          12
+        ],
+        [
+          "sessions_to_commercial_milestone",
+          ">=",
+          0
+        ],
+        [
+          "sessions_to_commercial_milestone",
+          "<=",
+          60
+        ]
+      ]
+    }
+  },
+  {
+    "wolf": "W13",
+    "name": "Gungho",
+    "strategy_version": "W13-V2",
+    "position_cap": 0.25,
+    "cash_reserve": 0,
+    "drawdown_freeze": 0.3,
+    "entry_rule": "W13-V2. Independent public research plus peer ideas. Require >=2/3 verified fundamental checks, >=2/3 technical checks and >=2/3 sentiment checks with settled funding. Daily Reddit sample and research log. Max stock 25%; BTC/ETH spot paper combined 10% of existing USD sleeve (5% each). Residual cash targets eligible same-currency funds. See versioned profile.",
+    "exit_rule": "Queue an exit if any factor is a verified complete 0/3, or supporting evidence has been stale for 72 hours, or the currency sleeve drawdown reaches 30%. Missing inputs alone do not certify a zero score for forced exit. Existing equity exits use the next eligible regular-session official open. Crypto uses the later-checkpoint fresh bid/ask protocol. Return settled residuals to eligible same-currency cash funds.",
+    "entry_predicate": {
+      "all": [
+        [
+          "fundamental_score",
+          ">=",
+          2
+        ],
+        [
+          "technical_score",
+          ">=",
+          2
+        ],
+        [
+          "sentiment_score",
+          ">=",
+          2
+        ],
+        [
+          "cash_or_redeemed_same_currency_funds_cover_max_debit",
+          "=",
+          true
+        ]
+      ]
+    }
+  }
+]
