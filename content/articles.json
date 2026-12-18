@@ -115315,5 +115315,1602 @@
       "strategic_only": true,
       "reviewed_at": "2026-12-18T12:05:17Z"
     }
+  },
+  {
+    "id": "2026-12-18-singapore-close",
+    "title": "Singapore close, 18 December: STI reported higher, sector breadth unverified",
+    "summary": "Zaobao reported STI 4,705.43 (+0.38%) and more advancers than decliners. Official index auction timing and comparable sector returns remain unverified. Five research statuses: US issuers — DATA INCOMPLETE (comparable cash flow and valuation); Singapore issuers — DATA INCOMPLETE (issuer accounts and valuation); global ex-US/ex-Singapore issuers — DATA INCOMPLETE (comparable accounts and valuation); direct REITs — DATA INCOMPLETE (lease cash flows, debt maturities and valuation); funds/ETFs — DATA INCOMPLETE (dated prices, tracking and fees). Web-only catch-up after the Telegram freshness window. Evidence intake completed 18 December at 20:02:16 SGT; later parent source review is recorded separately. Market image gap: no verified, rights-cleared market image or comparable sector heatmap.",
+    "channel": "markets",
+    "regions": [
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-18T12:07:17Z",
+    "updated_at": "2026-12-18T12:07:17Z",
+    "cutoff_at": "2026-12-18T12:02:16Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sg",
+        "title": "Chinese original, 17:59 SGT publication; index observation and auction clocks unverified. English translation is the same lineage. Parent full-body check after Luna intake.",
+        "publisher": "Lianhe Zaobao",
+        "url": "https://www.zaobao.com.sg/finance/singapore/story20261218-10175150",
+        "published_at": "2026-12-18T17:59:00+08:00",
+        "accessed_at": "2026-12-18T12:05:26Z",
+        "type": "secondary"
+      },
+      {
+        "id": "hk",
+        "title": "17:24 HKT report; regional closing levels as rounded by the publisher.",
+        "publisher": "RTHK",
+        "url": "https://news.rthk.hk/rthk/en/component/k2/1882050-20261218.htm?archive_date=2026-12-18",
+        "published_at": "2026-12-18T17:24:00+08:00",
+        "accessed_at": "2026-12-18T12:02:16Z",
+        "type": "secondary"
+      },
+      {
+        "id": "mu",
+        "title": "Fiscal 2027 Q1 issuer results, quarter ended 3 December; release time unverified.",
+        "publisher": "Micron Technology",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-18T12:02:16Z",
+        "type": "primary"
+      },
+      {
+        "id": "boj",
+        "title": "18 December policy decision; release time unverified; parent reviewed the original body after Luna intake.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+        "published_at": "2026-12-18",
+        "accessed_at": "2026-12-18T12:05:26Z",
+        "type": "primary"
+      },
+      {
+        "id": "boj-prior",
+        "title": "October outlook: prior overnight call rate target context.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/outlook/gor2610b.pdf",
+        "published_at": "2026-10-30",
+        "accessed_at": "2026-12-18T12:02:16Z",
+        "type": "primary"
+      },
+      {
+        "id": "sgx-rule",
+        "title": "Normal market phases and Trade at Close; undated, intake-day proxy.",
+        "publisher": "SGX Rulebook",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+        "published_at": "2026-12-18",
+        "accessed_at": "2026-12-18T12:02:16Z",
+        "type": "primary"
+      },
+      {
+        "id": "mom-holidays",
+        "title": "Gazetted public holidays for 2026; rechecked in the 18 December intake.",
+        "publisher": "Ministry of Manpower",
+        "url": "https://www.mom.gov.sg/newsroom/press-releases/2025/0616-public-holidays-for-2026",
+        "type": "primary",
+        "published_at": "2025-06-16",
+        "accessed_at": "2026-12-18T12:02:16Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Lianhe Zaobao reported the 18 December STI close at 4,705.43 (+0.38%), with 329 advancers, 225 decliners and S$2.33 billion turnover. Publication was 17:59 SGT. The index auction timestamp and official exchange index print were not independently verified.",
+        "kind": "fact",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "text": "The SGX normal timetable ends continuous trading at 17:00 SGT, runs the closing routine from 17:00 to 17:06, and Trade at Close for eligible securities from 17:06 to 17:16. The end of Trade at Close is the delivery anchor, not the time of the STI auction or reported print. 18 December is absent from the gazetted holiday list; exceptional venue notices and individual halts were not exhaustively checked.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-rule",
+          "mom-holidays"
+        ]
+      },
+      {
+        "text": "The BOJ voted 7–2 to raise its overnight call rate target from around 1.25% to around 1.50%, effective 21 December. The exact release time is unverified. The decision does not establish what drove any index or currency move.",
+        "kind": "fact",
+        "source_ids": [
+          "boj",
+          "boj-prior"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Information Technology: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Acceptance that releases milestone bills could pull cash receipts forward.",
+        "confidence": "inference",
+        "alternatives": "Orders defer or acceptance slips.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "explanation": "Communication Services: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Subscriber retention could reduce reacquisition spend and support cash margin.",
+        "confidence": "inference",
+        "alternatives": "Discounts or receivables absorb the benefit.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "explanation": "Consumer Discretionary: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Higher full-price sell-through could release inventory cash.",
+        "confidence": "inference",
+        "alternatives": "Promotions explain volume and compress margin.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "explanation": "Consumer Staples: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Lower input invoices could rebuild unit margin if price and volumes hold.",
+        "confidence": "inference",
+        "alternatives": "Retailer concessions or mix absorb savings.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "explanation": "Energy: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Higher realised prices could lift producer cash but raise buyers’ costs at contract reset.",
+        "confidence": "inference",
+        "alternatives": "Hedges, outages or regulated pass-through mute exposure.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "explanation": "Financials: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Sticky funding costs could offset loan yield gains.",
+        "confidence": "inference",
+        "alternatives": "Deposit mix stabilises and credit losses stay contained.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "explanation": "Health Care: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "More eligible treatments could increase operating cash after claims clear.",
+        "confidence": "inference",
+        "alternatives": "Payer denials or staffing expense absorb the increase.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "explanation": "Industrials: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Accepted deliveries could turn existing backlog into cash.",
+        "confidence": "inference",
+        "alternatives": "Cancellations or delayed collections weaken conversion.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "explanation": "Materials: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "A wider realised price-cost spread could lift unit cash contribution.",
+        "confidence": "inference",
+        "alternatives": "Freight or energy costs rise faster than selling prices.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "explanation": "Real Estate: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Re-leasing at higher net rent could raise cash available for debt service.",
+        "confidence": "inference",
+        "alternatives": "Tenant incentives or higher refinancing costs absorb the gain.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "explanation": "Utilities: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "A confirmed recovery timetable could narrow the working-capital shortfall.",
+        "confidence": "inference",
+        "alternatives": "Approval slips or capex cash needs rise.",
+        "source_ids": [
+          "sg"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Information Technology cash impact",
+        "outcome": "Acceptance that releases milestone bills could pull cash receipts forward.",
+        "trigger": "Dated underlying records confirm the relevant change in signed orders and customer acceptance.",
+        "invalidation": "Orders defer or acceptance slips.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next order and collections disclosure.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "name": "Communication Services cash impact",
+        "outcome": "Subscriber retention could reduce reacquisition spend and support cash margin.",
+        "trigger": "Dated underlying records confirm the relevant change in retained subscribers and collected revenue per user.",
+        "invalidation": "Discounts or receivables absorb the benefit.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next subscription and collections update.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "name": "Consumer Discretionary cash impact",
+        "outcome": "Higher full-price sell-through could release inventory cash.",
+        "trigger": "Dated underlying records confirm the relevant change in unit sell-through and markdown rates.",
+        "invalidation": "Promotions explain volume and compress margin.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next monthly sales or issuer inventory update.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "name": "Consumer Staples cash impact",
+        "outcome": "Lower input invoices could rebuild unit margin if price and volumes hold.",
+        "trigger": "Dated underlying records confirm the relevant change in volume, input invoices and shelf pricing.",
+        "invalidation": "Retailer concessions or mix absorb savings.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next input-cost and volume disclosures.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "name": "Energy cash impact",
+        "outcome": "Higher realised prices could lift producer cash but raise buyers’ costs at contract reset.",
+        "trigger": "Dated underlying records confirm the relevant change in realised prices, volumes and hedge terms.",
+        "invalidation": "Hedges, outages or regulated pass-through mute exposure.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next settlement or contract reset.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "name": "Financials cash impact",
+        "outcome": "Sticky funding costs could offset loan yield gains.",
+        "trigger": "Dated underlying records confirm the relevant change in deposit repricing, marginal funding and arrears.",
+        "invalidation": "Deposit mix stabilises and credit losses stay contained.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next funding and credit update.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "name": "Health Care cash impact",
+        "outcome": "More eligible treatments could increase operating cash after claims clear.",
+        "trigger": "Dated underlying records confirm the relevant change in reimbursed volumes and collection days.",
+        "invalidation": "Payer denials or staffing expense absorb the increase.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next reimbursement and collections disclosure.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "name": "Industrials cash impact",
+        "outcome": "Accepted deliveries could turn existing backlog into cash.",
+        "trigger": "Dated underlying records confirm the relevant change in paid backlog, delivery dates and receivables.",
+        "invalidation": "Cancellations or delayed collections weaken conversion.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next shipment and cash conversion update.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "name": "Materials cash impact",
+        "outcome": "A wider realised price-cost spread could lift unit cash contribution.",
+        "trigger": "Dated underlying records confirm the relevant change in realised selling prices, freight and energy costs.",
+        "invalidation": "Freight or energy costs rise faster than selling prices.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next contract and input-cost disclosure.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "name": "Real Estate cash impact",
+        "outcome": "Re-leasing at higher net rent could raise cash available for debt service.",
+        "trigger": "Dated underlying records confirm the relevant change in effective rents, expiries and debt maturities.",
+        "invalidation": "Tenant incentives or higher refinancing costs absorb the gain.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next lease and funding update.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "name": "Utilities cash impact",
+        "outcome": "A confirmed recovery timetable could narrow the working-capital shortfall.",
+        "trigger": "Dated underlying records confirm the relevant change in allowed tariffs, fuel recovery and capital outlays.",
+        "invalidation": "Approval slips or capex cash needs rise.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next tariff or capital plan update.",
+        "source_ids": [
+          "sg"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Review same-date close files, sector panels and issuer disclosures.",
+        "due_at": "2026-12-21T19:00:00+08:00",
+        "confirms": "Consistent final observations establish breadth; original issuer evidence confirms the conditions in the sector scenarios.",
+        "contradicts": "Revised closes or contradictory issuer evidence invalidate the corresponding inference; missing or asynchronous data keep it unresolved.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "signal": "Check official close files and exception notices for SGX.",
+        "due_at": "2026-12-21T19:00:00+08:00",
+        "confirms": "Official session records confirm the applicable trading phase and independently establish index levels and scope.",
+        "contradicts": "A revised close or exceptional session notice invalidates the within-session comparison.",
+        "source_ids": [
+          "sgx-rule",
+          "sg"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-18T12:07:17Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-12-18",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX normal schedule and gazetted holidays checked; exceptional notices and halts not exhaustively verified",
+          "status": "verified-session",
+          "source_ids": [
+            "sgx-rule",
+            "mom-holidays",
+            "sg"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Positive on the reported STI and aggregate breadth; persistence and sector participation unverified.",
+        "indicators": "STI +0.38%, 329 advancers versus 225 decliners and reported turnover S$2.33 billion. Secondary close figures; no exact auction clock.",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December SGX sector panel or matched evidence for signed orders and customer acceptance.",
+          "source_ids": [],
+          "implication": "If confirmed, acceptance that releases milestone bills could pull cash receipts forward; reassess if orders defer or acceptance slips. Horizon: next order and collections disclosure.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in signed orders and customer acceptance; invalidate if orders defer or acceptance slips."
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December SGX sector panel or matched evidence for retained subscribers and collected revenue per user.",
+          "source_ids": [],
+          "implication": "If confirmed, subscriber retention could reduce reacquisition spend and support cash margin; reassess if discounts or receivables absorb the benefit. Horizon: next subscription and collections update.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in retained subscribers and collected revenue per user; invalidate if discounts or receivables absorb the benefit."
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December SGX sector panel or matched evidence for unit sell-through and markdown rates.",
+          "source_ids": [],
+          "implication": "If confirmed, higher full-price sell-through could release inventory cash; reassess if promotions explain volume and compress margin. Horizon: next monthly sales or issuer inventory update.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in unit sell-through and markdown rates; invalidate if promotions explain volume and compress margin."
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December SGX sector panel or matched evidence for volume, input invoices and shelf pricing.",
+          "source_ids": [],
+          "implication": "If confirmed, lower input invoices could rebuild unit margin if price and volumes hold; reassess if retailer concessions or mix absorb savings. Horizon: next input-cost and volume disclosures.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in volume, input invoices and shelf pricing; invalidate if retailer concessions or mix absorb savings."
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December SGX sector panel or matched evidence for realised prices, volumes and hedge terms.",
+          "source_ids": [],
+          "implication": "If confirmed, higher realised prices could lift producer cash but raise buyers’ costs at contract reset; reassess if hedges, outages or regulated pass-through mute exposure. Horizon: next settlement or contract reset.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in realised prices, volumes and hedge terms; invalidate if hedges, outages or regulated pass-through mute exposure."
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December SGX sector panel or matched evidence for deposit repricing, marginal funding and arrears.",
+          "source_ids": [],
+          "implication": "If confirmed, sticky funding costs could offset loan yield gains; reassess if deposit mix stabilises and credit losses stay contained. Horizon: next funding and credit update.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in deposit repricing, marginal funding and arrears; invalidate if deposit mix stabilises and credit losses stay contained."
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December SGX sector panel or matched evidence for reimbursed volumes and collection days.",
+          "source_ids": [],
+          "implication": "If confirmed, more eligible treatments could increase operating cash after claims clear; reassess if payer denials or staffing expense absorb the increase. Horizon: next reimbursement and collections disclosure.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in reimbursed volumes and collection days; invalidate if payer denials or staffing expense absorb the increase."
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December SGX sector panel or matched evidence for paid backlog, delivery dates and receivables.",
+          "source_ids": [],
+          "implication": "If confirmed, accepted deliveries could turn existing backlog into cash; reassess if cancellations or delayed collections weaken conversion. Horizon: next shipment and cash conversion update.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in paid backlog, delivery dates and receivables; invalidate if cancellations or delayed collections weaken conversion."
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December SGX sector panel or matched evidence for realised selling prices, freight and energy costs.",
+          "source_ids": [],
+          "implication": "If confirmed, a wider realised price-cost spread could lift unit cash contribution; reassess if freight or energy costs rise faster than selling prices. Horizon: next contract and input-cost disclosure.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in realised selling prices, freight and energy costs; invalidate if freight or energy costs rise faster than selling prices."
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December SGX sector panel or matched evidence for effective rents, expiries and debt maturities.",
+          "source_ids": [],
+          "implication": "If confirmed, re-leasing at higher net rent could raise cash available for debt service; reassess if tenant incentives or higher refinancing costs absorb the gain. Horizon: next lease and funding update.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in effective rents, expiries and debt maturities; invalidate if tenant incentives or higher refinancing costs absorb the gain."
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December SGX sector panel or matched evidence for allowed tariffs, fuel recovery and capital outlays.",
+          "source_ids": [],
+          "implication": "If confirmed, a confirmed recovery timetable could narrow the working-capital shortfall; reassess if approval slips or capex cash needs rise. Horizon: next tariff or capital plan update.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in allowed tariffs, fuel recovery and capital outlays; invalidate if approval slips or capex cash needs rise."
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "If Singapore gains extend to trade-exposed issuers and align with stronger regional orders, Asian suppliers could see better demand over the next order cycle.",
+          "trigger": "21 December check: dated regional orders and aligned venue breadth both improve.",
+          "invalidation": "Weak order conversion or gains confined to Singapore index heavyweights.",
+          "source_ids": [
+            "sg",
+            "hk"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "If Asian volumes strengthen, European exporters with Singapore distribution exposure could improve inventory turnover next cycle.",
+          "trigger": "21 December check: issuer orders and channel inventories show stronger sell-through.",
+          "invalidation": "Firm index readings coexist with weak orders or rising channel inventories.",
+          "source_ids": [
+            "sg",
+            "hk"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "If stronger regional electronics orders accompany the positive SG close, US suppliers could see better deliveries and collections next reporting cycle.",
+          "trigger": "21 December check: verified orders and delivery acceptances improve.",
+          "invalidation": "Orders do not broaden or collections slow despite stronger prices.",
+          "source_ids": [
+            "sg",
+            "mu"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-asia-close",
+    "title": "Asia close, 18 December: mixed reported closes; India final unverified",
+    "summary": "Reported closes were higher in Japan, Hong Kong and Shanghai and slightly lower in Korea. India’s final levels were withheld because secondary reports conflict; Taiwan and ASEAN ex-Singapore closing coverage was not verified. Five research statuses: US issuers — DATA INCOMPLETE (comparable cash flow and valuation); Singapore issuers — DATA INCOMPLETE (issuer accounts and valuation); global ex-US/ex-Singapore issuers — DATA INCOMPLETE (comparable accounts and valuation); direct REITs — DATA INCOMPLETE (lease cash flows, debt maturities and valuation); funds/ETFs — DATA INCOMPLETE (dated prices, tracking and fees). Web-only catch-up after the Telegram freshness window. Evidence intake completed 18 December at 20:02:16 SGT; later parent source review is recorded separately. Market image gap: no verified, rights-cleared market image or comparable sector heatmap.",
+    "channel": "markets",
+    "regions": [
+      "asia"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-18T12:07:17Z",
+    "updated_at": "2026-12-18T12:07:17Z",
+    "cutoff_at": "2026-12-18T12:02:16Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "hk",
+        "title": "17:24 HKT report; regional closing levels as rounded by the publisher.",
+        "publisher": "RTHK",
+        "url": "https://news.rthk.hk/rthk/en/component/k2/1882050-20261218.htm?archive_date=2026-12-18",
+        "published_at": "2026-12-18T17:24:00+08:00",
+        "accessed_at": "2026-12-18T12:02:16Z",
+        "type": "secondary"
+      },
+      {
+        "id": "mu",
+        "title": "Fiscal 2027 Q1 issuer results, quarter ended 3 December; release time unverified.",
+        "publisher": "Micron Technology",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-18T12:02:16Z",
+        "type": "primary"
+      },
+      {
+        "id": "boj",
+        "title": "18 December policy decision; release time unverified; parent reviewed the original body after Luna intake.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+        "published_at": "2026-12-18",
+        "accessed_at": "2026-12-18T12:05:26Z",
+        "type": "primary"
+      },
+      {
+        "id": "boj-prior",
+        "title": "October outlook: prior overnight call rate target context.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/outlook/gor2610b.pdf",
+        "published_at": "2026-10-30",
+        "accessed_at": "2026-12-18T12:02:16Z",
+        "type": "primary"
+      },
+      {
+        "id": "nse-hours",
+        "title": "Standard equity timings; undated, intake-day proxy.",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://www.nseindia.in/static/market-data/market-timings",
+        "published_at": "2026-12-18",
+        "accessed_at": "2026-12-18T12:02:16Z",
+        "type": "primary"
+      },
+      {
+        "id": "nse-calendar",
+        "title": "Capital market 2026 trading holiday circular.",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "published_at": "2025-12-12",
+        "accessed_at": "2026-12-18T12:02:16Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "RTHK’s 17:24 HKT report gave rounded 18 December levels: Nikkei 225 60,482 (+1.2%); Hang Seng 22,006 (+0.6%); Shanghai Composite 3,619 (+0.1%); KOSPI 5,150 (−0.06%). These are separately timed reported closes; exact auction clocks were not independently verified.",
+        "kind": "fact",
+        "source_ids": [
+          "hk"
+        ]
+      },
+      {
+        "text": "The official NSE normal cash anchor is 15:30 IST (18:00 SGT). The separate closing session is 15:40–16:00 IST. The capital-market holiday circular does not list 18 December. Day-specific exceptional notices and halts were not exhaustively verified; secondary India final levels conflict and no exchange final was verified. Comparable final breadth and official session calendars for the rest of the regional basket were not independently verified.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-hours",
+          "nse-calendar"
+        ]
+      },
+      {
+        "text": "The BOJ voted 7–2 to raise its overnight call rate target from around 1.25% to around 1.50%, effective 21 December. The exact release time is unverified. The decision does not establish what drove any index or currency move.",
+        "kind": "fact",
+        "source_ids": [
+          "boj",
+          "boj-prior"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Information Technology: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Acceptance that releases milestone bills could pull cash receipts forward.",
+        "confidence": "inference",
+        "alternatives": "Orders defer or acceptance slips.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Communication Services: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Subscriber retention could reduce reacquisition spend and support cash margin.",
+        "confidence": "inference",
+        "alternatives": "Discounts or receivables absorb the benefit.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Consumer Discretionary: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Higher full-price sell-through could release inventory cash.",
+        "confidence": "inference",
+        "alternatives": "Promotions explain volume and compress margin.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Consumer Staples: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Lower input invoices could rebuild unit margin if price and volumes hold.",
+        "confidence": "inference",
+        "alternatives": "Retailer concessions or mix absorb savings.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Energy: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Higher realised prices could lift producer cash but raise buyers’ costs at contract reset.",
+        "confidence": "inference",
+        "alternatives": "Hedges, outages or regulated pass-through mute exposure.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Financials: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Sticky funding costs could offset loan yield gains.",
+        "confidence": "inference",
+        "alternatives": "Deposit mix stabilises and credit losses stay contained.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Health Care: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "More eligible treatments could increase operating cash after claims clear.",
+        "confidence": "inference",
+        "alternatives": "Payer denials or staffing expense absorb the increase.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Industrials: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Accepted deliveries could turn existing backlog into cash.",
+        "confidence": "inference",
+        "alternatives": "Cancellations or delayed collections weaken conversion.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Materials: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "A wider realised price-cost spread could lift unit cash contribution.",
+        "confidence": "inference",
+        "alternatives": "Freight or energy costs rise faster than selling prices.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Real Estate: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Re-leasing at higher net rent could raise cash available for debt service.",
+        "confidence": "inference",
+        "alternatives": "Tenant incentives or higher refinancing costs absorb the gain.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Utilities: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "A confirmed recovery timetable could narrow the working-capital shortfall.",
+        "confidence": "inference",
+        "alternatives": "Approval slips or capex cash needs rise.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Information Technology cash impact",
+        "outcome": "Acceptance that releases milestone bills could pull cash receipts forward.",
+        "trigger": "Dated underlying records confirm the relevant change in signed orders and customer acceptance.",
+        "invalidation": "Orders defer or acceptance slips.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next order and collections disclosure.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "name": "Communication Services cash impact",
+        "outcome": "Subscriber retention could reduce reacquisition spend and support cash margin.",
+        "trigger": "Dated underlying records confirm the relevant change in retained subscribers and collected revenue per user.",
+        "invalidation": "Discounts or receivables absorb the benefit.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next subscription and collections update.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "name": "Consumer Discretionary cash impact",
+        "outcome": "Higher full-price sell-through could release inventory cash.",
+        "trigger": "Dated underlying records confirm the relevant change in unit sell-through and markdown rates.",
+        "invalidation": "Promotions explain volume and compress margin.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next monthly sales or issuer inventory update.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "name": "Consumer Staples cash impact",
+        "outcome": "Lower input invoices could rebuild unit margin if price and volumes hold.",
+        "trigger": "Dated underlying records confirm the relevant change in volume, input invoices and shelf pricing.",
+        "invalidation": "Retailer concessions or mix absorb savings.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next input-cost and volume disclosures.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "name": "Energy cash impact",
+        "outcome": "Higher realised prices could lift producer cash but raise buyers’ costs at contract reset.",
+        "trigger": "Dated underlying records confirm the relevant change in realised prices, volumes and hedge terms.",
+        "invalidation": "Hedges, outages or regulated pass-through mute exposure.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next settlement or contract reset.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "name": "Financials cash impact",
+        "outcome": "Sticky funding costs could offset loan yield gains.",
+        "trigger": "Dated underlying records confirm the relevant change in deposit repricing, marginal funding and arrears.",
+        "invalidation": "Deposit mix stabilises and credit losses stay contained.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next funding and credit update.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "name": "Health Care cash impact",
+        "outcome": "More eligible treatments could increase operating cash after claims clear.",
+        "trigger": "Dated underlying records confirm the relevant change in reimbursed volumes and collection days.",
+        "invalidation": "Payer denials or staffing expense absorb the increase.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next reimbursement and collections disclosure.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "name": "Industrials cash impact",
+        "outcome": "Accepted deliveries could turn existing backlog into cash.",
+        "trigger": "Dated underlying records confirm the relevant change in paid backlog, delivery dates and receivables.",
+        "invalidation": "Cancellations or delayed collections weaken conversion.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next shipment and cash conversion update.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "name": "Materials cash impact",
+        "outcome": "A wider realised price-cost spread could lift unit cash contribution.",
+        "trigger": "Dated underlying records confirm the relevant change in realised selling prices, freight and energy costs.",
+        "invalidation": "Freight or energy costs rise faster than selling prices.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next contract and input-cost disclosure.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "name": "Real Estate cash impact",
+        "outcome": "Re-leasing at higher net rent could raise cash available for debt service.",
+        "trigger": "Dated underlying records confirm the relevant change in effective rents, expiries and debt maturities.",
+        "invalidation": "Tenant incentives or higher refinancing costs absorb the gain.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next lease and funding update.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "name": "Utilities cash impact",
+        "outcome": "A confirmed recovery timetable could narrow the working-capital shortfall.",
+        "trigger": "Dated underlying records confirm the relevant change in allowed tariffs, fuel recovery and capital outlays.",
+        "invalidation": "Approval slips or capex cash needs rise.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next tariff or capital plan update.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Review same-date close files, sector panels and issuer disclosures.",
+        "due_at": "2026-12-21T19:00:00+08:00",
+        "confirms": "Consistent final observations establish breadth; original issuer evidence confirms the conditions in the sector scenarios.",
+        "contradicts": "Revised closes or contradictory issuer evidence invalidate the corresponding inference; missing or asynchronous data keep it unresolved.",
+        "source_ids": [
+          "hk",
+          "boj"
+        ]
+      },
+      {
+        "signal": "Check official close files and exception notices for NSE and other basket venues.",
+        "due_at": "2026-12-21T19:00:00+08:00",
+        "confirms": "Official session records confirm the applicable trading phase and independently establish index levels and scope.",
+        "contradicts": "A revised close or exceptional session notice invalidates the within-session comparison.",
+        "source_ids": [
+          "nse-hours",
+          "nse-calendar",
+          "hk"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-18T12:07:17Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "asia",
+      "session_date": "2026-12-18",
+      "calendar_status": "partial",
+      "exchanges": [
+        {
+          "name": "NSE normal cash anchor and holiday schedule verified; exchange final levels unverified",
+          "status": "verified-session",
+          "source_ids": [
+            "nse-hours",
+            "nse-calendar"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Mixed across reported closes; no region-wide breadth inference.",
+        "indicators": "RTHK rounded closes in Japan, Hong Kong, mainland China and Korea; India final, Taiwan and ASEAN ex-Singapore closes, regional turnover and comparable breadth unverified.",
+        "source_ids": [
+          "hk",
+          "nse-calendar"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December regional sector panel or matched evidence for signed orders and customer acceptance.",
+          "source_ids": [],
+          "implication": "If confirmed, acceptance that releases milestone bills could pull cash receipts forward; reassess if orders defer or acceptance slips. Horizon: next order and collections disclosure.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in signed orders and customer acceptance; invalidate if orders defer or acceptance slips."
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December regional sector panel or matched evidence for retained subscribers and collected revenue per user.",
+          "source_ids": [],
+          "implication": "If confirmed, subscriber retention could reduce reacquisition spend and support cash margin; reassess if discounts or receivables absorb the benefit. Horizon: next subscription and collections update.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in retained subscribers and collected revenue per user; invalidate if discounts or receivables absorb the benefit."
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December regional sector panel or matched evidence for unit sell-through and markdown rates.",
+          "source_ids": [],
+          "implication": "If confirmed, higher full-price sell-through could release inventory cash; reassess if promotions explain volume and compress margin. Horizon: next monthly sales or issuer inventory update.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in unit sell-through and markdown rates; invalidate if promotions explain volume and compress margin."
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December regional sector panel or matched evidence for volume, input invoices and shelf pricing.",
+          "source_ids": [],
+          "implication": "If confirmed, lower input invoices could rebuild unit margin if price and volumes hold; reassess if retailer concessions or mix absorb savings. Horizon: next input-cost and volume disclosures.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in volume, input invoices and shelf pricing; invalidate if retailer concessions or mix absorb savings."
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December regional sector panel or matched evidence for realised prices, volumes and hedge terms.",
+          "source_ids": [],
+          "implication": "If confirmed, higher realised prices could lift producer cash but raise buyers’ costs at contract reset; reassess if hedges, outages or regulated pass-through mute exposure. Horizon: next settlement or contract reset.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in realised prices, volumes and hedge terms; invalidate if hedges, outages or regulated pass-through mute exposure."
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December regional sector panel or matched evidence for deposit repricing, marginal funding and arrears.",
+          "source_ids": [],
+          "implication": "If confirmed, sticky funding costs could offset loan yield gains; reassess if deposit mix stabilises and credit losses stay contained. Horizon: next funding and credit update.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in deposit repricing, marginal funding and arrears; invalidate if deposit mix stabilises and credit losses stay contained."
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December regional sector panel or matched evidence for reimbursed volumes and collection days.",
+          "source_ids": [],
+          "implication": "If confirmed, more eligible treatments could increase operating cash after claims clear; reassess if payer denials or staffing expense absorb the increase. Horizon: next reimbursement and collections disclosure.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in reimbursed volumes and collection days; invalidate if payer denials or staffing expense absorb the increase."
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December regional sector panel or matched evidence for paid backlog, delivery dates and receivables.",
+          "source_ids": [],
+          "implication": "If confirmed, accepted deliveries could turn existing backlog into cash; reassess if cancellations or delayed collections weaken conversion. Horizon: next shipment and cash conversion update.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in paid backlog, delivery dates and receivables; invalidate if cancellations or delayed collections weaken conversion."
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December regional sector panel or matched evidence for realised selling prices, freight and energy costs.",
+          "source_ids": [],
+          "implication": "If confirmed, a wider realised price-cost spread could lift unit cash contribution; reassess if freight or energy costs rise faster than selling prices. Horizon: next contract and input-cost disclosure.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in realised selling prices, freight and energy costs; invalidate if freight or energy costs rise faster than selling prices."
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December regional sector panel or matched evidence for effective rents, expiries and debt maturities.",
+          "source_ids": [],
+          "implication": "If confirmed, re-leasing at higher net rent could raise cash available for debt service; reassess if tenant incentives or higher refinancing costs absorb the gain. Horizon: next lease and funding update.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in effective rents, expiries and debt maturities; invalidate if tenant incentives or higher refinancing costs absorb the gain."
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December regional sector panel or matched evidence for allowed tariffs, fuel recovery and capital outlays.",
+          "source_ids": [],
+          "implication": "If confirmed, a confirmed recovery timetable could narrow the working-capital shortfall; reassess if approval slips or capex cash needs rise. Horizon: next tariff or capital plan update.",
+          "watchpoint": "21 December 19:00 SGT editorial check: look for reported changes in allowed tariffs, fuel recovery and capital outlays; invalidate if approval slips or capex cash needs rise."
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "singapore",
+          "scenario": "Higher yen borrowing costs could raise refinancing expenses for exposed Singapore borrowers at the next reset.",
+          "trigger": "21 December check: effective BOJ change and issuer disclosures show unhedged yen funding at higher reset costs.",
+          "invalidation": "Hedges, fixed-rate funding or stable all-in costs contain the effect.",
+          "source_ids": [
+            "boj"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "If yen and Japanese yields reprice persistently, European duration assets could face spillover during the next cash sessions.",
+          "trigger": "21 December check: timestamped Japanese and European yield changes align.",
+          "invalidation": "European yields decouple or Japanese repricing reverses.",
+          "source_ids": [
+            "boj"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "If Asian technology order growth extends beyond index moves, US suppliers could improve shipment and cash conversion next cycle.",
+          "trigger": "21 December check: corroborating Asian customer orders and US supplier acceptance disclosures.",
+          "invalidation": "Orders fail to broaden or collections slow.",
+          "source_ids": [
+            "hk",
+            "mu"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-evening-global-watch",
+    "title": "Evening global watch, 18 December: prior US gains, mixed Asian closes and the BOJ decision",
+    "summary": "The 17 December US cash close was higher across four tracked benchmarks. Reported 18 December Asian closes were mixed, and the BOJ announced a higher policy target effective 21 December. Evening European cash and US futures marks are unverified; the 18 December US regular close was still ahead. Five research statuses: US issuers — DATA INCOMPLETE (comparable cash flow and valuation); Singapore issuers — DATA INCOMPLETE (issuer accounts and valuation); global ex-US/ex-Singapore issuers — DATA INCOMPLETE (comparable accounts and valuation); direct REITs — DATA INCOMPLETE (lease cash flows, debt maturities and valuation); funds/ETFs — DATA INCOMPLETE (dated prices, tracking and fees). Web-only catch-up after the Telegram freshness window. Evidence intake completed 18 December at 20:02:16 SGT; later parent source review is recorded separately. Market image gap: no verified, rights-cleared market image or comparable sector heatmap.",
+    "channel": "markets",
+    "regions": [
+      "global"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "evening-brief",
+    "published_at": "2026-12-18T12:07:17Z",
+    "updated_at": "2026-12-18T12:07:17Z",
+    "cutoff_at": "2026-12-18T12:02:16Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "us",
+        "title": "Final 17 December US regular cash close; original full body reviewed by parent after Luna intake.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-b2472dc7c7411c261a8b7c7834f58d33",
+        "published_at": "2026-12-17T21:40:33Z",
+        "accessed_at": "2026-12-18T12:05:26Z",
+        "type": "secondary"
+      },
+      {
+        "id": "sg",
+        "title": "Chinese original, 17:59 SGT publication; index observation and auction clocks unverified. English translation is the same lineage. Parent full-body check after Luna intake.",
+        "publisher": "Lianhe Zaobao",
+        "url": "https://www.zaobao.com.sg/finance/singapore/story20261218-10175150",
+        "published_at": "2026-12-18T17:59:00+08:00",
+        "accessed_at": "2026-12-18T12:05:26Z",
+        "type": "secondary"
+      },
+      {
+        "id": "hk",
+        "title": "17:24 HKT report; regional closing levels as rounded by the publisher.",
+        "publisher": "RTHK",
+        "url": "https://news.rthk.hk/rthk/en/component/k2/1882050-20261218.htm?archive_date=2026-12-18",
+        "published_at": "2026-12-18T17:24:00+08:00",
+        "accessed_at": "2026-12-18T12:02:16Z",
+        "type": "secondary"
+      },
+      {
+        "id": "mu",
+        "title": "Fiscal 2027 Q1 issuer results, quarter ended 3 December; release time unverified.",
+        "publisher": "Micron Technology",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-18T12:02:16Z",
+        "type": "primary"
+      },
+      {
+        "id": "boj",
+        "title": "18 December policy decision; release time unverified; parent reviewed the original body after Luna intake.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+        "published_at": "2026-12-18",
+        "accessed_at": "2026-12-18T12:05:26Z",
+        "type": "primary"
+      },
+      {
+        "id": "boj-prior",
+        "title": "October outlook: prior overnight call rate target context.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/outlook/gor2610b.pdf",
+        "published_at": "2026-10-30",
+        "accessed_at": "2026-12-18T12:02:16Z",
+        "type": "primary"
+      },
+      {
+        "id": "bea",
+        "title": "Release schedule, publication date unverified; date field is intake-day proxy. Entries are scheduled, with results pending.",
+        "publisher": "Bureau of Economic Analysis",
+        "url": "https://www.bea.gov/news/schedule/full",
+        "published_at": "2026-12-18",
+        "accessed_at": "2026-12-18T12:02:16Z",
+        "type": "primary"
+      },
+      {
+        "id": "rates",
+        "title": "18 December report citing Bloomberg for prior US Treasury close.",
+        "publisher": "Hong Leong Bank",
+        "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Global_Markets/daily-market-watch/2026/18-12-2026.pdf",
+        "published_at": "2026-12-18",
+        "accessed_at": "2026-12-18T12:02:16Z",
+        "type": "secondary"
+      },
+      {
+        "id": "fx",
+        "title": "18 December morning commentary; underlying FX quote times unverified.",
+        "publisher": "Saxo",
+        "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-18-2026-18122026",
+        "published_at": "2026-12-18",
+        "accessed_at": "2026-12-18T12:02:16Z",
+        "type": "secondary"
+      },
+      {
+        "id": "sec-1541617",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://www.sec.gov/Archives/edgar/data/1541617/000154161726000010/0001541617-26-000010-index.html",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-15T00:09:50Z",
+        "type": "primary",
+        "title": "Retained filing identity from the prior draft; no new access credited."
+      },
+      {
+        "id": "sec-1709323",
+        "title": "Exact filer’s public recent-submissions array, bounded by the REDL packet access completion; the date field is the filing date.",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-18T12:00:33Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec-1647251",
+        "title": "Exact filer’s public recent-submissions array, bounded by the REDL packet access completion; the date field is the filing date.",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001647251.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-18T12:00:33Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec-1697868",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697868/000169786826000007/0001697868-26-000007-index.html",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-15T00:09:50Z",
+        "type": "primary",
+        "title": "Retained filing identity from the prior draft; no new access credited."
+      }
+    ],
+    "claims": [
+      {
+        "text": "AP reported 17 December final US regular cash levels: S&P 500 7,196.60 (+3.2%), Dow 48,973.79 (+2.2%), Nasdaq Composite 24,420.18 (+4.1%) and Russell 2000 2,667.86 (+2.3%). The regular session ended at 05:00 SGT on 18 December; the AP article was published later.",
+        "kind": "fact",
+        "source_ids": [
+          "us"
+        ]
+      },
+      {
+        "text": "RTHK’s 17:24 HKT report gave rounded 18 December levels: Nikkei 225 60,482 (+1.2%); Hang Seng 22,006 (+0.6%); Shanghai Composite 3,619 (+0.1%); KOSPI 5,150 (−0.06%). These are separately timed reported closes; exact auction clocks were not independently verified.",
+        "kind": "fact",
+        "source_ids": [
+          "hk"
+        ]
+      },
+      {
+        "text": "Lianhe Zaobao reported the 18 December STI close at 4,705.43 (+0.38%), with 329 advancers, 225 decliners and S$2.33 billion turnover. Publication was 17:59 SGT. The index auction timestamp and official exchange index print were not independently verified.",
+        "kind": "fact",
+        "source_ids": [
+          "sg"
+        ]
+      },
+      {
+        "text": "The BOJ voted 7–2 to raise its overnight call rate target from around 1.25% to around 1.50%, effective 21 December. The exact release time is unverified. The decision does not establish what drove any index or currency move.",
+        "kind": "fact",
+        "source_ids": [
+          "boj",
+          "boj-prior"
+        ]
+      },
+      {
+        "text": "Micron reported US$63.613 billion revenue and US$41.19 GAAP diluted EPS for fiscal 2027 Q1 ended 3 December. This is one issuer’s result; it does not establish sector returns, peer results or a consensus surprise.",
+        "kind": "fact",
+        "source_ids": [
+          "mu"
+        ]
+      },
+      {
+        "text": "For context only, Saxo’s 18 December morning report cited USD/JPY 160.4 and EUR/USD 1.073, with exact quote times unverified. Hong Leong Bank cited 17 December US closing yields of 4.99% (10-year) and 4.81% (2-year). The observations are asynchronous and do not give executable evening marks.",
+        "kind": "fact",
+        "source_ids": [
+          "fx",
+          "rates"
+        ]
+      },
+      {
+        "text": "BEA schedules the Q3 GDP third estimate and November personal income and outlays for 23 December at 08:30 ET / 21:30 SGT. Both are pending at intake.",
+        "kind": "fact",
+        "source_ids": [
+          "bea"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Information Technology: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Acceptance that releases milestone bills could pull cash receipts forward.",
+        "confidence": "inference",
+        "alternatives": "Orders defer or acceptance slips.",
+        "source_ids": [
+          "mu"
+        ]
+      },
+      {
+        "explanation": "Communication Services: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Subscriber retention could reduce reacquisition spend and support cash margin.",
+        "confidence": "inference",
+        "alternatives": "Discounts or receivables absorb the benefit.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Consumer Discretionary: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Higher full-price sell-through could release inventory cash.",
+        "confidence": "inference",
+        "alternatives": "Promotions explain volume and compress margin.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Consumer Staples: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Lower input invoices could rebuild unit margin if price and volumes hold.",
+        "confidence": "inference",
+        "alternatives": "Retailer concessions or mix absorb savings.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Energy: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Higher realised prices could lift producer cash but raise buyers’ costs at contract reset.",
+        "confidence": "inference",
+        "alternatives": "Hedges, outages or regulated pass-through mute exposure.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Financials: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Sticky funding costs could offset loan yield gains.",
+        "confidence": "inference",
+        "alternatives": "Deposit mix stabilises and credit losses stay contained.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Health Care: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "More eligible treatments could increase operating cash after claims clear.",
+        "confidence": "inference",
+        "alternatives": "Payer denials or staffing expense absorb the increase.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Industrials: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Accepted deliveries could turn existing backlog into cash.",
+        "confidence": "inference",
+        "alternatives": "Cancellations or delayed collections weaken conversion.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Materials: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "A wider realised price-cost spread could lift unit cash contribution.",
+        "confidence": "inference",
+        "alternatives": "Freight or energy costs rise faster than selling prices.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Real Estate: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "Re-leasing at higher net rent could raise cash available for debt service.",
+        "confidence": "inference",
+        "alternatives": "Tenant incentives or higher refinancing costs absorb the gain.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "explanation": "Utilities: possible operating channel; no demonstrated session-price driver.",
+        "transmission": "A confirmed recovery timetable could narrow the working-capital shortfall.",
+        "confidence": "inference",
+        "alternatives": "Approval slips or capex cash needs rise.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Information Technology cash impact",
+        "outcome": "Acceptance that releases milestone bills could pull cash receipts forward.",
+        "trigger": "Dated underlying records confirm the relevant change in signed orders and customer acceptance.",
+        "invalidation": "Orders defer or acceptance slips.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next order and collections disclosure.",
+        "source_ids": [
+          "mu"
+        ]
+      },
+      {
+        "name": "Communication Services cash impact",
+        "outcome": "Subscriber retention could reduce reacquisition spend and support cash margin.",
+        "trigger": "Dated underlying records confirm the relevant change in retained subscribers and collected revenue per user.",
+        "invalidation": "Discounts or receivables absorb the benefit.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next subscription and collections update.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "name": "Consumer Discretionary cash impact",
+        "outcome": "Higher full-price sell-through could release inventory cash.",
+        "trigger": "Dated underlying records confirm the relevant change in unit sell-through and markdown rates.",
+        "invalidation": "Promotions explain volume and compress margin.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next monthly sales or issuer inventory update.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "name": "Consumer Staples cash impact",
+        "outcome": "Lower input invoices could rebuild unit margin if price and volumes hold.",
+        "trigger": "Dated underlying records confirm the relevant change in volume, input invoices and shelf pricing.",
+        "invalidation": "Retailer concessions or mix absorb savings.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next input-cost and volume disclosures.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "name": "Energy cash impact",
+        "outcome": "Higher realised prices could lift producer cash but raise buyers’ costs at contract reset.",
+        "trigger": "Dated underlying records confirm the relevant change in realised prices, volumes and hedge terms.",
+        "invalidation": "Hedges, outages or regulated pass-through mute exposure.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next settlement or contract reset.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "name": "Financials cash impact",
+        "outcome": "Sticky funding costs could offset loan yield gains.",
+        "trigger": "Dated underlying records confirm the relevant change in deposit repricing, marginal funding and arrears.",
+        "invalidation": "Deposit mix stabilises and credit losses stay contained.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next funding and credit update.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "name": "Health Care cash impact",
+        "outcome": "More eligible treatments could increase operating cash after claims clear.",
+        "trigger": "Dated underlying records confirm the relevant change in reimbursed volumes and collection days.",
+        "invalidation": "Payer denials or staffing expense absorb the increase.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next reimbursement and collections disclosure.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "name": "Industrials cash impact",
+        "outcome": "Accepted deliveries could turn existing backlog into cash.",
+        "trigger": "Dated underlying records confirm the relevant change in paid backlog, delivery dates and receivables.",
+        "invalidation": "Cancellations or delayed collections weaken conversion.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next shipment and cash conversion update.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "name": "Materials cash impact",
+        "outcome": "A wider realised price-cost spread could lift unit cash contribution.",
+        "trigger": "Dated underlying records confirm the relevant change in realised selling prices, freight and energy costs.",
+        "invalidation": "Freight or energy costs rise faster than selling prices.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next contract and input-cost disclosure.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "name": "Real Estate cash impact",
+        "outcome": "Re-leasing at higher net rent could raise cash available for debt service.",
+        "trigger": "Dated underlying records confirm the relevant change in effective rents, expiries and debt maturities.",
+        "invalidation": "Tenant incentives or higher refinancing costs absorb the gain.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next lease and funding update.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "name": "Utilities cash impact",
+        "outcome": "A confirmed recovery timetable could narrow the working-capital shortfall.",
+        "trigger": "Dated underlying records confirm the relevant change in allowed tariffs, fuel recovery and capital outlays.",
+        "invalidation": "Approval slips or capex cash needs rise.",
+        "horizon": "21 December 19:00 SGT evidence check; impact horizon: next tariff or capital plan update.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "name": "Japan to Asia and Singapore funding",
+        "outcome": "If BOJ tightening persists in relevant funding rates, yen-funded borrowers could face higher costs at rollover.",
+        "trigger": "Official implementation and comparable funding observations show higher all-in yen costs.",
+        "invalidation": "Hedges, stable funding spreads or no yen exposure absorb the effect.",
+        "horizon": "Check 21 December and next refinancing.",
+        "source_ids": [
+          "boj"
+        ]
+      },
+      {
+        "name": "US data to Europe and Asia rates",
+        "outcome": "If the BEA releases prompt a persistent rise in US yields, foreign duration assets could face higher discount rates.",
+        "trigger": "Official releases and comparable post-release US and regional yields rise together.",
+        "invalidation": "Yields reverse or regional curves decouple.",
+        "horizon": "23 December 21:30 SGT and the next local cash sessions.",
+        "source_ids": [
+          "bea"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Review same-date close files, sector panels and issuer disclosures.",
+        "due_at": "2026-12-21T19:00:00+08:00",
+        "confirms": "Consistent final observations establish breadth; original issuer evidence confirms the conditions in the sector scenarios.",
+        "contradicts": "Revised closes or contradictory issuer evidence invalidate the corresponding inference; missing or asynchronous data keep it unresolved.",
+        "source_ids": [
+          "us",
+          "boj"
+        ]
+      },
+      {
+        "signal": "BOJ guideline takes effect on 21 December; editorial check for official implementation and timed funding evidence (review time, not release time).",
+        "due_at": "2026-12-21T09:00:00+09:00",
+        "confirms": "Official implementation and higher relevant reset costs support testing borrower exposure.",
+        "contradicts": "A schedule change or stable realised funding costs weakens the spillover.",
+        "source_ids": [
+          "boj"
+        ]
+      },
+      {
+        "signal": "BEA scheduled Q3 GDP third estimate and November personal income and outlays.",
+        "due_at": "2026-12-23T21:30:00+08:00",
+        "confirms": "Official tables establish the figures; separately timed yields and sector moves can then test rate sensitivity.",
+        "contradicts": "A delayed release, revisions or a lack of consistent cross-market repricing leaves the inference unresolved.",
+        "source_ids": [
+          "bea"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-18T12:07:17Z"
+    },
+    "material_reason": null,
+    "evening_brief": {
+      "date": "2026-12-18",
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December global sector panel or matched evidence for signed orders and customer acceptance. Micron’s fiscal quarter is an issuer datapoint. If confirmed, acceptance that releases milestone bills could pull cash receipts forward; reassess if orders defer or acceptance slips. Horizon: next order and collections disclosure.",
+          "source_ids": [
+            "mu"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December global sector panel or matched evidence for retained subscribers and collected revenue per user. If confirmed, subscriber retention could reduce reacquisition spend and support cash margin; reassess if discounts or receivables absorb the benefit. Horizon: next subscription and collections update.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December global sector panel or matched evidence for unit sell-through and markdown rates. If confirmed, higher full-price sell-through could release inventory cash; reassess if promotions explain volume and compress margin. Horizon: next monthly sales or issuer inventory update.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December global sector panel or matched evidence for volume, input invoices and shelf pricing. If confirmed, lower input invoices could rebuild unit margin if price and volumes hold; reassess if retailer concessions or mix absorb savings. Horizon: next input-cost and volume disclosures.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December global sector panel or matched evidence for realised prices, volumes and hedge terms. If confirmed, higher realised prices could lift producer cash but raise buyers’ costs at contract reset; reassess if hedges, outages or regulated pass-through mute exposure. Horizon: next settlement or contract reset.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December global sector panel or matched evidence for deposit repricing, marginal funding and arrears. If confirmed, sticky funding costs could offset loan yield gains; reassess if deposit mix stabilises and credit losses stay contained. Horizon: next funding and credit update.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December global sector panel or matched evidence for reimbursed volumes and collection days. If confirmed, more eligible treatments could increase operating cash after claims clear; reassess if payer denials or staffing expense absorb the increase. Horizon: next reimbursement and collections disclosure.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December global sector panel or matched evidence for paid backlog, delivery dates and receivables. If confirmed, accepted deliveries could turn existing backlog into cash; reassess if cancellations or delayed collections weaken conversion. Horizon: next shipment and cash conversion update.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December global sector panel or matched evidence for realised selling prices, freight and energy costs. If confirmed, a wider realised price-cost spread could lift unit cash contribution; reassess if freight or energy costs rise faster than selling prices. Horizon: next contract and input-cost disclosure.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December global sector panel or matched evidence for effective rents, expiries and debt maturities. If confirmed, re-leasing at higher net rent could raise cash available for debt service; reassess if tenant incentives or higher refinancing costs absorb the gain. Horizon: next lease and funding update.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 18 December global sector panel or matched evidence for allowed tariffs, fuel recovery and capital outlays. If confirmed, a confirmed recovery timetable could narrow the working-capital shortfall; reassess if approval slips or capex cash needs rise. Horizon: next tariff or capital plan update.",
+          "source_ids": []
+        }
+      ],
+      "redl": [
+        {
+          "cik": "1541617",
+          "outcome": "Altimeter Capital Management, LP: 13F-HR filed 2026-11-16 for 2026-09-30, accession 0001541617-26-000010. Current comparison DATA INCOMPLETE: prior explicit access denial; no retry or alternate route. Retained filing identity only. No archival reconciliation, holdings review, or inference about trades, current positions or intent.",
+          "source_ids": [
+            "sec-1541617"
+          ]
+        },
+        {
+          "cik": "1709323",
+          "outcome": "Himalaya Capital Management LLC: 13F-HR filed 2026-11-16 for 2026-09-30, accession 0002043585-26-000030. Latest 13F-HR/13F-HR/A metadata in the public recent array unchanged versus 17 December. SEC acceptance: 2026-11-16T21:14:27.000Z. No archival reconciliation, holdings review, or inference about trades, current positions or intent.",
+          "source_ids": [
+            "sec-1709323"
+          ]
+        },
+        {
+          "cik": "1647251",
+          "outcome": "TCI Fund Management Ltd: 13F-HR filed 2026-11-16 for 2026-09-30, accession 0001647251-26-000011. Latest 13F-HR/13F-HR/A metadata in the public recent array unchanged versus 17 December. SEC acceptance: 2026-11-16T14:41:35.000Z. No archival reconciliation, holdings review, or inference about trades, current positions or intent.",
+          "source_ids": [
+            "sec-1647251"
+          ]
+        },
+        {
+          "cik": "1697868",
+          "outcome": "Valley Forge Capital Management, LP: 13F-HR filed 2026-11-16 for 2026-09-30, accession 0001697868-26-000007. Current comparison DATA INCOMPLETE: prior explicit access denial; no retry or alternate route. Retained filing identity only. No archival reconciliation, holdings review, or inference about trades, current positions or intent.",
+          "source_ids": [
+            "sec-1697868"
+          ]
+        }
+      ]
+    }
   }
 ]

@@ -1,0 +1,47 @@
+{
+  "checkpoint": "18 December post-close and evening web-only reports",
+  "expected_main": "18fcde51d548a059a2b22fd140e0766c6ea615ce",
+  "base_tree": "cc74e3e4b11e9b380e7a5a6f5da573f49ad9aa07",
+  "local_immutable_base": "f1a06e422dafed94455d4f1226fe4c7650fe50e8",
+  "reviewed_at": "2026-12-18T12:07:17Z",
+  "reports": [
+    {
+      "cutoff_at": "2026-12-18T12:02:16Z",
+      "id": "2026-12-18-singapore-close",
+      "key": "singapore/2026-12-18/close",
+      "report_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-18-singapore-close/",
+      "telegram_status": "suppressed: expired",
+      "expected_live": {
+        "marker": "ee951c334a16d5c338c972401c277faf57bf8755f4e94cdea09271d66290a4ec",
+        "sha256": "20912753490c368233816811b7ef626b7511bb09538001f75301280f1489c4a6"
+      }
+    },
+    {
+      "cutoff_at": "2026-12-18T12:02:16Z",
+      "id": "2026-12-18-asia-close",
+      "key": "asia/2026-12-18/close",
+      "report_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-18-asia-close/",
+      "telegram_status": "suppressed: expired",
+      "expected_live": {
+        "marker": "a622fd9006458b6f8ac19e5a70367ba2b3582b160d1b58d1f99d3b307e492b2a",
+        "sha256": "c3d781f3e1ead7711d758c6d04bcd6c04c54d46571bbd8e7971717d9d65b8f11"
+      }
+    },
+    {
+      "cutoff_at": "2026-12-18T12:02:16Z",
+      "id": "2026-12-18-evening-global-watch",
+      "key": "evening/2026-12-18/brief",
+      "report_url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-18-evening-global-watch/",
+      "telegram_status": "suppressed: expired",
+      "expected_live": {
+        "marker": "8d50d17718a883a2d014db3d9ab504b0fca91a29d344c35998e2fb7b456b674c",
+        "sha256": "b31bdf79d68d302f0364bfa1e4e83221992c0fa1fbb6513df4fcaf7a1e1fb569"
+      }
+    }
+  ],
+  "unfinished": [],
+  "mode": "web-only delayed",
+  "routing": "Luna changed evidence and targeted crosschecks; Sol compiled; parent factual/privacy review separate. Prior accepted daily receipt reused.",
+  "original_checked_base": "7aa7e860fb3367628fc124ebc20407dfe9d91939",
+  "concurrent_reconciliation": "The independent dashboard commit touched six unrelated files. All 211 remote base blobs verified, original daily acceptance retained, and the same reviewed web article payload revalidated against the new build."
+}

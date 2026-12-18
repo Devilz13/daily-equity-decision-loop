@@ -31,7 +31,53 @@
   "intervening_audit": "29 older unresolved session candidates retained plus 7 new past session candidates and tonight’s separate evening product. No historical observations imputed; no expired sends. US17 post-close heatmap not observed in its window; audit not altered by daily recovery.",
   "routing": "Luna 6 bounded public source packets and targeted verification; Sol 6.1 compiled. Parent factual and privacy review separate from tests.",
   "publication": {
-    "status": "Reviewed local release; exact live and daily acceptance pending."
+    "commit": "7aa7e860fb3367628fc124ebc20407dfe9d91939",
+    "tree": "0ad0c048e7efb072e89b5d43593440d2809252b5",
+    "parent": "d11a79662f2f9e769f823228e5ca61c604953671",
+    "workflow_run": 50291682485,
+    "deploy_job": 155123128026,
+    "session_job": 155123572290,
+    "Pages": "2026-12-18T12:06:32.8452706Z Reported success!",
+    "live": [
+      {
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/18/",
+        "marker_kind": "delivery-key",
+        "sha256": "917adde0a8bde942f5ed4281267fdce9832c97fd857cbf14e7aa43a6c9d855c4",
+        "marker": "91:2026-12-18:2026-12-18-v1",
+        "actual_sha256": "917adde0a8bde942f5ed4281267fdce9832c97fd857cbf14e7aa43a6c9d855c4",
+        "http": 200,
+        "marker_match": true,
+        "checked_at": "2026-12-18T12:07:09.481515+00:00"
+      },
+      {
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-18-singapore-open/",
+        "marker_kind": "session-report",
+        "sha256": "18845cfc365f6038abf71df5dcfce001b66f41bd449bf74102581c268a7c94b7",
+        "marker": "d572613462741cea22a0f669943aae8e6ed15da72edcbaa24ba8abaa11415006",
+        "actual_sha256": "18845cfc365f6038abf71df5dcfce001b66f41bd449bf74102581c268a7c94b7",
+        "http": 200,
+        "marker_match": true,
+        "checked_at": "2026-12-18T12:07:09.489545+00:00"
+      },
+      {
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-18-csa-cisco-php-defensive-update/",
+        "marker_kind": null,
+        "sha256": "5d7746542bf0e91bbe2ff633e383a9a338664f6089740c5c68e6384dbc5ab88c",
+        "marker": null,
+        "actual_sha256": "5d7746542bf0e91bbe2ff633e383a9a338664f6089740c5c68e6384dbc5ab88c",
+        "http": 200,
+        "marker_match": true,
+        "checked_at": "2026-12-18T12:07:09.426040+00:00"
+      }
+    ],
+    "Telegram": {
+      "issue": 91,
+      "revision": "91:2026-12-18:2026-12-18-v1",
+      "message_id": 226,
+      "status": "accepted",
+      "accepted_log_at": "2026-12-18T12:06:34.2800127Z",
+      "separate_session_outcome": "2026-12-18T12:06:52.3859204Z No eligible new market session reports; no Telegram message sent."
+    }
   },
   "expected_live": [
     {

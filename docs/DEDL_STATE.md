@@ -2030,3 +2030,13 @@ Cutoff 2026-12-17T13:30:31Z, review/preparation 2026-12-17T13:32:20Z distinct fr
 ## 18 December — reviewed delayed canonical Issue091
 
 Base d11a7966 with 205 mapped blobs. Issue090 and US17pre225 retained. New intake 2026-12-18T12:02:16Z and sign-off 2026-12-18T12:05:17Z; no morning evidence invented. Audit 36 past session candidates; old gaps retained, expired alerts not replayed. Three current close/evening exact keys remain web-only pending. Neither 17-Dec London close nor 17-Dec US close accepted on this head. Luna and Sol routing verified and parent factual/privacy review separate. Proof docs/DEDL_MORNING_2026-12-18.json.
+
+
+## Issue091 — exact live and accepted daily receipt
+
+Checked release 7aa7e860fb3367628fc124ebc20407dfe9d91939/tree 0ad0c048e7efb072e89b5d43593440d2809252b5; Actions 50291682485 deployed the canonical edition and structured companion pages. Pages full bytes and delivery marker matched; daily key 91:2026-12-18:2026-12-18-v1, Telegram 226 accepted 2026-12-18T12:06:34.2800127Z. No separate SGX open alert. Intake 2026-12-18T12:02:16Z, initial preparation 2026-12-18T12:05:17Z; no manufactured morning observations. Upcoming web-only catch-ups stay on separate exact keys. Proof docs/DEDL_MORNING_2026-12-18.json.
+
+
+## 18 December — reviewed web-only close and evening batch
+
+Expected 18fcde51d548a059a2b22fd140e0766c6ea615ce, tree cc74e3e4b11e9b380e7a5a6f5da573f49ad9aa07 after concurrent dashboard change; 211 verified blobs. Intake cutoffs singapore/2026-12-18/close 2026-12-18T12:02:16Z, asia/2026-12-18/close 2026-12-18T12:02:16Z, evening/2026-12-18/brief 2026-12-18T12:02:16Z. Reviewed 2026-12-18T12:07:17Z. Web-only because freshness windows expired; no schedule/request/revision changes. Proof docs/DEDL_CLOSE_EVENING_2026-12-18.json. Unfinished exact keys: none for this batch.
