@@ -114967,5 +114967,353 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-18-singapore-open",
+    "title": "Delayed Singapore opening context: 18 December SGX web companion",
+    "summary": "Delayed web-only companion to the 18 December SGX session. The scheduled 09:00 SGT continuous cash opening had passed by the evening review. No pre-open evidence, opening print or opening breadth is established. No separate Telegram alert.",
+    "channel": "markets",
+    "regions": [
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-18T12:05:17Z",
+    "updated_at": "2026-12-18T12:05:17Z",
+    "cutoff_at": "2026-12-18T12:02:16Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgx",
+        "title": "SGX trading hours and market phases (undated rule; schema date is review date)",
+        "publisher": "Singapore Exchange",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+        "published_at": "2026-12-18",
+        "accessed_at": "2026-12-18T12:02:16Z",
+        "type": "primary"
+      },
+      {
+        "id": "sgx-phases",
+        "title": "SGX Practice Note 8.2.1 (undated rule; retained 17 December review)",
+        "publisher": "Singapore Exchange",
+        "url": "https://rulebook.sgx.com/rulebook/practice-note-821-application-market-phases-and-algorithm",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T00:07:11Z",
+        "type": "primary"
+      },
+      {
+        "id": "mom",
+        "title": "Singapore 2026 public holidays (retained 17 December review; undated listing)",
+        "publisher": "Ministry of Manpower",
+        "url": "https://www.mom.gov.sg/employment-practices/public-holidays",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-17T00:07:11Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "The regular SGX schedule calls for pre-open from 08:30 SGT, continuous trading 09:00–12:00 and 13:00–17:00, the closing routine 17:00–17:06 and trade at close 17:06–17:16. The trade-at-close endpoint is not the index auction timestamp.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "sgx-phases"
+        ]
+      },
+      {
+        "text": "18 December is not a listed public holiday in the retained 2026 list. Schedule context does not independently clear extraordinary halts or certify an opening execution.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "mom"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Opening price discovery starts in distinct phases.",
+        "transmission": "Indicative orders cannot establish executed participation.",
+        "confidence": "inference",
+        "alternatives": "Even a later close cannot establish the opening direction or auction breadth.",
+        "source_ids": [
+          "sgx",
+          "sgx-phases"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Opening evidence becomes available",
+        "outcome": "A dated cash opening can be described after exchange or attributed market data confirms it.",
+        "trigger": "Obtain an attributed first execution and matched breadth and turnover.",
+        "invalidation": "Only an indicative value or later closing observation is available.",
+        "horizon": "Next editorial review, 19 December SGT",
+        "source_ids": [
+          "sgx"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Check for archived SGX opening execution and matched participation",
+        "due_at": "2026-12-19T08:00:00+08:00",
+        "confirms": "An attributed opening print and matching participation figures.",
+        "contradicts": "A later close or untimestamped display cannot fill the opening gap.",
+        "source_ids": [
+          "sgx"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-18T12:05:17Z"
+    },
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-12-18",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX",
+          "status": "verified-session",
+          "source_ids": [
+            "sgx",
+            "mom"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Opening direction and breadth unverified.",
+        "indicators": "Official scheduled phases only; no attributed first cash print or opening breadth reviewed.",
+        "source_ids": [
+          "sgx"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No verified 18 December SGX opening observation for this sector.",
+          "implication": "Evidence to assess: Orders, deliveries and collections for AI memory, equipment and software.",
+          "watchpoint": "Capex plans alone cannot establish accepted shipments or margin.",
+          "source_ids": []
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No verified 18 December SGX opening observation for this sector.",
+          "implication": "Evidence to assess: Advertising demand, subscriptions and network spending.",
+          "watchpoint": "Platform results can mask weaker carriers or ad customers.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No verified 18 December SGX opening observation for this sector.",
+          "implication": "Evidence to assess: Real spending, promotions, financing and retail margins.",
+          "watchpoint": "A nominal sales increase can reflect prices or discounts rather than profitable volume.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No verified 18 December SGX opening observation for this sector.",
+          "implication": "Evidence to assess: Volume, input bills, pricing and working capital.",
+          "watchpoint": "Defensive demand may hold while margins fall.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No verified 18 December SGX opening observation for this sector.",
+          "implication": "Evidence to assess: Realized crude and gas prices, product spreads and freight.",
+          "watchpoint": "A benchmark quote does not measure realized company prices or hedges.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "No verified 18 December SGX opening observation for this sector.",
+          "implication": "Evidence to assess: Funding mixes, net interest margins and arrears.",
+          "watchpoint": "Higher rates can raise deposit costs and impair credit quality.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No verified 18 December SGX opening observation for this sector.",
+          "implication": "Evidence to assess: Reimbursement, procurement, procedures and receivables.",
+          "watchpoint": "Contract or approval headlines may precede actual receipts.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "No verified 18 December SGX opening observation for this sector.",
+          "implication": "Evidence to assess: Order books, cancellations, shipping and collections.",
+          "watchpoint": "Orders can be deferred; nominal exports do not measure unit demand.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No verified 18 December SGX opening observation for this sector.",
+          "implication": "Evidence to assess: Volumes, realized prices, inventories and energy costs.",
+          "watchpoint": "A rise in input benchmarks can compress downstream margins.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "No verified 18 December SGX opening observation for this sector.",
+          "implication": "Evidence to assess: Occupancy, rents, leverage, and refinancing for property operators.",
+          "watchpoint": "Direct trust distributions and hedge ladders require their own review.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No verified 18 December SGX opening observation for this sector.",
+          "implication": "Evidence to assess: Rate recovery, firm load agreements, connection dates and financing.",
+          "watchpoint": "Announced load may be delayed; recovery can trail spending.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Broad SGX participation could support a regional demand reading.",
+          "trigger": "Compare matched regional cash breadth and sector participation.",
+          "invalidation": "Export-heavy peers or SGD moves point in a different direction.",
+          "source_ids": [
+            "sgx"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "SGD funding and European input prices could affect local margins.",
+          "trigger": "Match relevant FX and yields against issuer disclosures.",
+          "invalidation": "Existing hedges absorb the change.",
+          "source_ids": [
+            "sgx"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Singapore participation could align with broader risk appetite.",
+          "trigger": "Compare with the next verified US cash breadth.",
+          "invalidation": "US cash participation diverges or the SGX move rests on a few large stocks.",
+          "source_ids": [
+            "sgx"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-csa-cisco-php-defensive-update",
+    "title": "CSA flags Cisco firewall exploitation and PHP security updates",
+    "summary": "On 18 December, CSA relayed Cisco’s report of active exploitation affecting certain firewall products and advised affected operators to update promptly. A separate CSA alert covered PHP updates. CSA referenced reported exploitation of one PHP issue; the reviewed evidence did not independently confirm it. Neither alert verifies a Singapore compromise, outage or financial loss.",
+    "channel": "cybersecurity",
+    "regions": [
+      "global",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "cybersecurity",
+      "cyber-frontier"
+    ],
+    "format": "short",
+    "published_at": "2026-12-18T12:05:17Z",
+    "updated_at": "2026-12-18T12:05:17Z",
+    "cutoff_at": "2026-12-18T12:01:49Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "csa-cisco",
+        "title": "CSA alert on affected Cisco firewall products",
+        "publisher": "Cyber Security Agency of Singapore",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-184/",
+        "published_at": "2026-12-18",
+        "accessed_at": "2026-12-18T12:01:49Z",
+        "type": "primary"
+      },
+      {
+        "id": "csa-php",
+        "title": "CSA alert on PHP Group security updates",
+        "publisher": "Cyber Security Agency of Singapore",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-185/",
+        "published_at": "2026-12-18",
+        "accessed_at": "2026-12-18T12:01:49Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "On 18 December, CSA relayed Cisco’s report of active exploitation affecting certain firewall products and advised affected operators to update promptly. A separate CSA alert covered PHP updates. CSA referenced reported exploitation of one PHP issue; the reviewed evidence did not independently confirm it. Neither alert verifies a Singapore compromise, outage or financial loss.",
+        "kind": "fact",
+        "source_ids": [
+          "csa-cisco",
+          "csa-php"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Affected deployed products can require rapid remediation.",
+        "transmission": "Updates and service verification can add operating workload.",
+        "confidence": "inference",
+        "alternatives": "Actual exposure and service impact depend on installed versions and controls.",
+        "source_ids": [
+          "csa-cisco",
+          "csa-php"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Prioritized defensive review",
+        "outcome": "Check affected products and supported versions against vendor advisories, prioritize exposed systems, coordinate updates with service owners, and verify deployment and service recovery. Maintained versions, limited exposure and existing mitigations may reduce operational impact.",
+        "trigger": "Asset inventory identifies affected software or products.",
+        "invalidation": "Inventory confirms no affected deployment, or remediation is already verified.",
+        "horizon": "18–19 December SGT",
+        "source_ids": [
+          "csa-cisco",
+          "csa-php"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Check vendor guidance and any operator incident confirmations",
+        "due_at": "2026-12-19T08:00:00+08:00",
+        "confirms": "A primary notice confirms affected scope or actual disruption.",
+        "contradicts": "No such notice leaves local impact unverified.",
+        "source_ids": [
+          "csa-cisco",
+          "csa-php"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-18T12:05:17Z"
+    }
   }
 ]
