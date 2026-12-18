@@ -5,6 +5,7 @@ import {channels,regions,lenses,topics,validateArticles,validatePromotions,sgDat
 import {marketDesks,sectors} from './market-read.mjs';
 import {publicationKey} from './telegram-message.mjs';
 import {sessionKey,sessionMarker} from './session-telegram.mjs';
+import {dashboard} from './dashboard.mjs';
 
 export const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const out=path.join(root,'dist');
@@ -42,7 +43,7 @@ function homePage(html,issues) {
   const latest=issues.find(regularEdition) ?? issues[0];
   const featured=`<div data-featured-edition="${esc(latest.path)}">
         <div class="issue-meta"><span class="chip">${issueLabel(latest)}</span><time class="chip" datetime="${esc(latest.date)}">${dateLabel(latest)}</time><span class="chip">${regularEdition(latest)?'Latest regular edition':'Latest edition'}</span></div>
-        <section class="hero"><h1>${esc(latest.title)}</h1></section>
+        <section class="hero"><h3>${esc(latest.title)}</h3></section>
         <div class="statusbar"><p>${link(latest.path,'Read the full issue')}</p><span class="chip">${esc(statusLabel(latest))}</span></div>
       </div>`;
   const rows=issues.map(i=>`<a class="archive-row" href="${esc(i.path)}"><time class="date" datetime="${esc(i.date)}">${dateLabel(i)}</time><span class="number">${issueLabel(i)}${regularEdition(i)?'':' · Special'}</span><span class="title">${esc(i.title)}</span><span class="state">${esc(statusLabel(i))}</span></a>`).join('\n');
@@ -129,7 +130,7 @@ export function build(now=new Date()) {
     check(!html.includes('data-editorial-shell'),'Do not commit generated output over source editions');
     return html.replace('</head>',`<link rel="stylesheet" href="${prefix}assets/editorial.css"></head>`).replace(/<body([^>]*)>/,`<body$1><div data-editorial-shell class="legacy-editorial-shell"><div class="wrap">${navigation(prefix)}${facets(prefix)}</div></div>`);
   };
-  write('index.html',inject(homePage(read('index.html'),issues),''));
+  write('index.html',dashboard(homePage(read('index.html'),issues),issues,articles,promo,now));
   for(const issue of issues) {
     const p=issue.path+'index.html';check(!lstatSync(path.join(root,p)).isSymbolicLink(),'Issue symlinks forbidden');
     const html=inject(read(p),'../'.repeat(issue.path.split('/').filter(Boolean).length));

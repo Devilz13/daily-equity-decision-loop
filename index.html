@@ -3,67 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#071017">
-  <meta name="description" content="Daily AI-generated equity research newsletter covering US, Singapore, Global, REIT and Fund markets with source-linked observations and a permanent archive.">
-  <title>DEDL Market Brief — Daily Equity Research</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071017'/%3E%3Cpath d='M12 45h40M17 38l10-10 9 7 12-19' fill='none' stroke='%2367dfc6' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="assets/styles.css">
+  <meta name="theme-color" content="#111211">
+  <meta name="description" content="DEDL public research dashboard: daily brief, global market desks, sectors, editorial intelligence and archive.">
+  <title>DEDL HQ | Market Brief</title>
+  <link rel="stylesheet" href="assets/hq.css">
+  <script defer src="assets/hq.js"></script>
 </head>
-<body>
-  <header class="masthead">
-    <div class="wrap mastbar">
-      <a class="brand" href="#top"><span class="brandmark"><svg viewBox="0 0 28 28" fill="none"><path d="M3 23h22M6 19l6-6 5 4 7-12" stroke="#67dfc6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><span>Daily equity research</span><b>DEDL Market Brief</b></span></a>
-      <nav class="nav" aria-label="Primary"><a href="#markets">Markets</a><a href="#redl">REDL</a><a href="#archive">Archive</a><a href="#telegram">Telegram</a></nav>
-    </div>
-  </header>
-  <main id="top">
-    <div class="wrap"><p><a href="ai-trade-research/">AI Trade Research ↗</a> · Equity research and educational options payoffs</p></div>
-    <div class="wrap">
-      <div class="statusbar"><p><strong>Special reader letter · 27 Oct:</strong> <a href="issues/2026/10/27/video-guidance/">How to assess geopolitical videos and which developments deserve attention</a>.</p></div>
-      <!-- latest-edition -->
-      <div class="statusbar delivery-correction"><p><strong>Delivery apology · 25 Oct 2026:</strong> Issue 038 was published on the website, but its morning Telegram digest failed before sending. We apologise for the missed message. The corrected late digest was accepted by Telegram as message 40. <a href="issues/2026/10/25/#delivery-correction">Read the correction</a>.</p></div>
-    </div>
-
-    <section class="section" id="markets">
-      <div class="wrap">
-        <div class="section-head"><div><span class="kicker">Research coverage</span><h2>Market desks</h2></div><p>See the latest full issue above for dated research findings. These desk cards explain how incomplete evidence is handled.</p></div>
-        <div class="market-grid">
-          <article class="market us"><div class="market-top"><div><span class="kicker">United States</span><h3>US Market</h3></div><span class="flag" aria-hidden="true">🇺🇸</span></div><span class="verdict">DATA INCOMPLETE</span><p>No exchange-wide current result was certified, so no prior US name is carried forward.</p><ul><li><span>01</span>No inherited candidate</li><li><span>02</span>Current universe not certified</li><li><span>03</span>No security-level conclusion</li></ul></article>
-          <article class="market sg"><div class="market-top"><div><span class="kicker">Singapore</span><h3>SG Market</h3></div><span class="flag" aria-hidden="true">🇸🇬</span></div><span class="verdict">DATA INCOMPLETE</span><p>No SGX-wide current result was certified, so no prior Singapore name is carried forward.</p><ul><li><span>01</span>No inherited candidate</li><li><span>02</span>Current universe not certified</li><li><span>03</span>No security-level conclusion</li></ul></article>
-          <article class="market global"><div class="market-top"><div><span class="kicker">Ex-US · Ex-SG</span><h3>Global Market</h3></div><span class="flag" aria-hidden="true">🌐</span></div><span class="verdict">DATA INCOMPLETE</span><p>No reproducible multi-market universe result was certified, so no prior global name is carried forward.</p><ul><li><span>01</span>No inherited candidate</li><li><span>02</span>Current universe not certified</li><li><span>03</span>No security-level conclusion</li></ul></article>
-          <article class="market reit"><div class="market-top"><div><span class="kicker">Listed property</span><h3>REITs</h3></div><span class="flag" aria-hidden="true">🏢</span></div><span class="verdict">DATA INCOMPLETE</span><p>No cross-market direct-property universe result was certified, so no prior REIT name is carried forward.</p><ul><li><span>01</span>No inherited candidate</li><li><span>02</span>Current universe not certified</li><li><span>03</span>No security-level conclusion</li></ul></article>
-          <article class="market fund"><div class="market-top"><div><span class="kicker">Pooled investments</span><h3>Funds &amp; ETFs</h3></div><span class="flag" aria-hidden="true">◉</span></div><span class="verdict">DATA INCOMPLETE</span><p>No cross-market fund universe result was certified. No qualifying underlying or comparable wrapper result was certified.</p><ul><li><span>01</span>No inherited candidate</li><li><span>02</span>Current universe not certified</li><li><span>03</span>No wrapper substitution</li></ul></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap">
-        <div class="section-head"><div><span class="kicker">Reading the brief</span><h2>Evidence before interpretation</h2></div><p>Each public observation is dated and linked where possible. Secondary market snapshots are labelled separately from issuer and regulatory records.</p></div>
-        <div class="flow-grid">
-          <div class="flow-card"><h3>1 · What happened</h3><p>The dated event or company fact, its source, and what is confirmed versus alleged or estimated.</p></div>
-          <div class="flow-card"><h3>2 · Cause and transmission</h3><p>Why the event occurred where evidence supports it, and the path through rates, costs, demand, trade, regulation or risk.</p></div>
-          <div class="flow-card"><h3>3 · Likely and conditional effects</h3><p>Direct effects are separated from second-order possibilities. Uncertain causal links are labelled rather than stated as fact.</p></div>
-          <div class="flow-card"><h3>4 · What changes the next decision</h3><p>Each issue states the confirming signals, invalidating evidence and dated condition DEDL is waiting for before it changes a classification.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="redl"><div class="wrap"><div class="section-head"><div><span class="kicker">Public REDL lens</span><h2>Investor reasoning, disclosed activity only</h2></div><p>REDL follows Brad Gerstner, Li Lu, Chris Hohn and Dev Kantesaria through primary public filings. It studies the published record and its reasoning; it is not copy trading and never represents delayed filings as daily trades.</p></div><div class="flow-grid"><div class="flow-card"><h3>Who is followed</h3><p>Altimeter, Himalaya, TCI and Valley Forge offer contrasting public records in growth, quality, engagement and long-duration compounding.</p></div><div class="flow-card"><h3>What is recorded</h3><p>Dated Form 13F and Schedule 13D/G disclosures, their reporting period, and only changes supported by the primary filing.</p></div><div class="flow-card"><h3>What is not claimed</h3><p>No intraday activity, undisclosed assets, derivatives, cash, cost basis or personal portfolio inference. The latest ledger is in the current issue.</p></div></div></div></section>
-
-    <section class="section" id="archive">
-        <div class="wrap"><div class="section-head"><div><span class="kicker">Permanent record</span><h2>Edition archive</h2></div><p>Published editions are retained by date. Corrections or privacy redactions are labelled rather than presented as new research.</p></div><div class="archive-table">
-          <!-- edition-archive -->
-</div></div>
-    </section>
-
-    <section class="section" id="telegram">
-      <div class="wrap telegram"><div><span class="kicker">Alternative delivery</span><h2>Receive the 08:00 SGT brief on Telegram</h2><p>Join the public DEDL Market Brief channel for one concise daily digest with a link to the full US, Singapore, Global, REIT and Fund edition.</p><a class="button" href="https://t.me/DEDLMarketBrief" target="_blank" rel="noopener noreferrer">Join the Telegram channel</a><p class="fine">Publishing bot: <a href="https://t.me/DEDLMarketBriefBot" target="_blank" rel="noopener noreferrer">@DEDLMarketBriefBot</a>. Subscriber chat IDs and credentials are not stored in this public repository.</p></div><div class="telegram-side"><b>Telegram delivery</b><code>@DEDLMarketBrief — public channel</code><code>@DEDLMarketBriefBot — publishing bot</code><code>08:00 SGT — daily target</code><code>US · Singapore · Global · REITs · Funds</code><code>Full archive remains on the website</code><code>AI-generated · not investment advice</code></div></div>
-    </section>
-
-    <section class="section"><div class="wrap disclaimer"><h2>AI-generated research · important notice</h2><p>This website and every edition are generated and maintained using generative AI supplied by OpenAI. The content is not a personal statement, endorsement, representation or recommendation by the site operator or any associated user.</p><p>Nothing here is investment, financial, legal, tax or trading advice. Generative AI can omit facts, misread sources, use stale data, calculate incorrectly or hallucinate. Prices, filings, estimates, ownership records and links must be independently verified before use.</p><p>Use of this information is entirely at the reader’s own risk. To the maximum extent permitted by applicable law, the site operator, associated users, contributors and OpenAI disclaim liability for trading losses, opportunity costs, damages or decisions arising from reliance on this website.</p></div></section>
-  </main>
-  <footer><div class="wrap footer"><span>DEDL Market Brief · Daily from 08:00 Singapore time</span><span>Public research only · No automatic trading</span></div></footer>
-  <script src="assets/app.js"></script>
+<body id="top">
+<a class="skip" href="#content">Skip to main content</a>
+<header class="topbar">
+  <div class="brand"><span class="mark" aria-hidden="true">D</span><div><strong>DEDL<span class="accent"> HQ</span></strong><small>Market Brief</small></div></div>
+  <nav aria-label="Dashboard sections"><a href="#brief">Briefing</a><a href="#markets">Markets</a><a href="#intelligence">Intelligence</a><a href="#archive">Archive</a></nav>
+  <div class="clock"><strong id="sg-clock">Singapore</strong><small>SGT · UTC+8</small></div>
+</header>
+<main class="workspace" id="content">
+  <div class="mast"><div><p class="eyebrow">DAILY EQUITY DECISION LOOP</p><h1>Research headquarters<span class="accent">.</span></h1><p>Daily evidence, market sessions and global intelligence in one view.</p></div><a class="button secondary" href="briefing/">Editorial overview →</a></div>
+  <!-- hq-stats -->
+  <div class="dashboard">
+    <section class="panel lead" id="brief"><div class="panel-head"><h2>Daily briefing</h2><span class="tag">08:00 SGT target</span></div><!-- latest-edition --><!-- hq-digest --></section>
+    <section class="panel sessions" id="markets"><div class="panel-head"><h2>Market session desk</h2><a href="lighthouse/">Lighthouse →</a></div><!-- hq-sessions --><p class="fine">Latest published opening and closing reports, not live market prices or trading status.</p></section>
+    <section class="panel sectors"><div class="panel-head"><h2>Sector coverage</h2><a href="sectors/">All sectors →</a></div><!-- hq-sectors --><p class="fine">● Sourced observation · ○ Data incomplete · — Awaiting scan. Observations may refer to earlier periods.</p></section>
+    <section class="panel evening"><div class="panel-head"><h2>Evening intelligence</h2><a href="channels/markets/">Market desk →</a></div><!-- hq-evening --></section>
+    <section class="panel intel" id="intelligence"><div class="panel-head"><h2>Editorial intelligence</h2><a href="briefing/">All desks →</a></div><!-- hq-intel --></section>
+    <section class="panel focal"><div class="panel-head"><h2>Singapore focus</h2><a href="singapore/">Open dashboard →</a></div><!-- hq-sg --></section>
+    <section class="panel research" id="redl"><div class="panel-head"><h2>Research &amp; tools</h2></div><div class="tool-links">
+      <a href="lenses/dedl/"><b>DEDL</b><span>Decision research and evidence →</span></a>
+      <a href="lenses/redl/"><b>REDL</b><span>Public investor filings, not live trades →</span></a>
+      <a href="ai-trade-research/"><b>AI Trade Research</b><span>Equity research and educational options payoffs →</span></a>
+      <a href="promotions/"><b>Promotions &amp; Cards</b><span>Singapore offers and card terms →</span></a>
+    </div><!-- hq-research --><div class="region-links"><span class="fine">Browse regions</span><a href="regions/global/">Global</a><a href="regions/us/">US</a><a href="regions/europe/">Europe</a><a href="regions/asia/">Asia</a><a href="regions/singapore/">Singapore</a></div></section>
+    <section class="panel latest"><div class="panel-head"><h2>Latest reports</h2><a href="briefing/">Full feed →</a></div><!-- hq-reports --></section>
+    <section class="panel archive" id="archive"><div class="panel-head"><h2>Edition archive</h2><span class="fine">All published editions</span></div><label class="search-label" for="archive-search">Search by date, title or issue number</label><input type="search" id="archive-search" placeholder="Search editions…" autocomplete="off"><p id="archive-count" class="fine" aria-live="polite"></p><div class="archive-scroll"><!-- edition-archive --></div></section>
+    <section class="panel delivery" id="telegram"><div class="panel-head"><h2>Delivery &amp; standards</h2></div><p>Public daily digest with links to full editions. Research only; no automatic trading.</p><a class="button" href="https://t.me/DEDLMarketBrief">Telegram channel →</a><div class="tool-links"><a href="standards/"><b>Editorial standards</b><span>Sources &amp; evidence policy →</span></a><a href="corrections/"><b>Corrections</b><span>Published revision history →</span></a><a href="https://github.com/Devilz13/daily-equity-decision-loop"><b>GitHub repository</b><span>Public source and archive →</span></a></div></section>
+  </div>
+  <footer><p><strong>Public research only.</strong> Generated with AI; information may be incomplete, stale or incorrect. Verify primary sources independently. Nothing here is personal investment, financial, legal, tax or trading advice. Use is at your own risk; to the maximum extent permitted by law, the site operator, associated users, contributors and OpenAI disclaim liability for decisions, losses or damages arising from reliance on this material.</p><a href="#top">Back to top ↑</a></footer>
+</main>
 </body>
 </html>
