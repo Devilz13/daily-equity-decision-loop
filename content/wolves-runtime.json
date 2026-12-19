@@ -2,12 +2,12 @@
   "schema": 1,
   "generation": "FRESH-2026-12",
   "created_at": "2026-12-18T13:42:19Z",
-  "updated_at": "2026-12-19T02:15:30Z",
+  "updated_at": "2026-12-19T08:05:08Z",
   "last_local": null,
   "source": "github",
   "coverage": {
     "us_completed_session": "2026-12-18",
-    "us_fresh": 0,
+    "us_fresh": 12,
     "us_universe": 12,
     "sg_bars_available": 5,
     "sg_trade_status": "SCAN_ONLY_NO_SGD_FUNDING",
@@ -569,8 +569,12 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [],
-      "evaluated": 0,
+      "missing": [
+        "ebitda_positive",
+        "net_debt_to_ebitda",
+        "positive_fcf_years_last_3"
+      ],
+      "evaluated": 12,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -607,8 +611,13 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [],
-      "evaluated": 0,
+      "missing": [
+        "eps_cagr_2y_pct",
+        "fcf_cagr_2y_pct",
+        "positive_eps_years_last_3",
+        "positive_fcf_years_last_3"
+      ],
+      "evaluated": 12,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -645,8 +654,12 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [],
-      "evaluated": 0,
+      "missing": [
+        "dividend_cash_coverage",
+        "dividend_yield_pct",
+        "sgx_blue_chip_verified"
+      ],
+      "evaluated": 12,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -683,8 +696,13 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [],
-      "evaluated": 0,
+      "missing": [
+        "confirming_observations",
+        "falsifiable_thesis_logged",
+        "independent_permitted_sources",
+        "unfamiliar_sector_logged"
+      ],
+      "evaluated": 12,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -721,8 +739,11 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [],
-      "evaluated": 0,
+      "missing": [
+        "comparable_guidance_eps_raise_pct",
+        "latest_reported_eps_yoy_pct"
+      ],
+      "evaluated": 12,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -757,10 +778,10 @@
       "realized_pnl": 0.0,
       "equity": 2000.0,
       "peak": 2000.0,
-      "status": "Evidence incomplete",
+      "status": "Screened; no qualifying evidence",
       "qualified": [],
       "missing": [],
-      "evaluated": 0,
+      "evaluated": 12,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -797,8 +818,12 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [],
-      "evaluated": 0,
+      "missing": [
+        "dated_constraint_and_exposure",
+        "relevant_backlog_yoy_pct",
+        "signed_order_scale_disclosed"
+      ],
+      "evaluated": 12,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -835,8 +860,13 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [],
-      "evaluated": 0,
+      "missing": [
+        "forward_multiple_positive",
+        "forward_multiple_to_3y_median",
+        "operating_margin_yoy_pp",
+        "trailing_fcf"
+      ],
+      "evaluated": 12,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -871,10 +901,10 @@
       "realized_pnl": 0.0,
       "equity": 2000.0,
       "peak": 2000.0,
-      "status": "Evidence incomplete",
+      "status": "Screened; no qualifying evidence",
       "qualified": [],
       "missing": [],
-      "evaluated": 0,
+      "evaluated": 12,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -911,8 +941,13 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [],
-      "evaluated": 0,
+      "missing": [
+        "official_event_verified",
+        "payoff_to_downside_ratio",
+        "scenario_falsifier_expiry_logged",
+        "sessions_to_event"
+      ],
+      "evaluated": 12,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -949,8 +984,10 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [],
-      "evaluated": 0,
+      "missing": [
+        "solvency_supported"
+      ],
+      "evaluated": 12,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -987,8 +1024,12 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [],
-      "evaluated": 0,
+      "missing": [
+        "cash_runway_months",
+        "frontier_profile_and_independent_evidence",
+        "sessions_to_commercial_milestone"
+      ],
+      "evaluated": 12,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -1025,8 +1066,13 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [],
-      "evaluated": 0,
+      "missing": [
+        "cash_or_redeemed_same_currency_funds_cover_max_debit",
+        "fundamental_score",
+        "sentiment_score",
+        "technical_score"
+      ],
+      "evaluated": 12,
       "critic": {
         "sample": 0,
         "win_rate": null,
