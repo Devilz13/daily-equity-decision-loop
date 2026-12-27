@@ -116912,5 +116912,410 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-28-asia-open",
+    "title": "Asia pre-open, 28 December: Tokyo regular session scheduled; BOJ opinions due before cash",
+    "summary": "Tokyo cash is scheduled for 09:00 JST, after the BOJ’s 08:50 JST Summary of Opinions. Hong Kong is marked Full in the HKSCC calendar. Current prices, breadth, turnover and comparable evidence across all 11 sectors remain DATA INCOMPLETE; scheduled publications establish no policy outcome. Market image gap remains.",
+    "channel": "markets",
+    "regions": [
+      "asia",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-27T23:05:45Z",
+    "updated_at": "2026-12-27T23:05:45Z",
+    "cutoff_at": "2026-12-27T23:05:45Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "jpx-calendar",
+        "title": "Holiday calendar: 28 December not listed. Publication date unknown; published_at records the 27 December UTC review date to satisfy the existing schema, not an asserted publication date. Parent body check completed BY accessed_at; exact retrieval instant unknown. Article published_at is local preparation time under the repository contract, not verified live deployment.",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
+        "published_at": "2026-12-27",
+        "accessed_at": "2026-12-27T23:01:46Z",
+        "type": "primary"
+      },
+      {
+        "id": "jpx-hours",
+        "title": "Domestic cash hours; order entry is separate. Publication date unknown; published_at is the UTC review date, not a publication assertion. Parent body check completed BY accessed_at, not an exact fetch instant.",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html",
+        "published_at": "2026-12-27",
+        "accessed_at": "2026-12-27T23:02:21Z",
+        "type": "primary"
+      },
+      {
+        "id": "boj-calendar",
+        "title": "Release calendar last updated 25 December; update hour unknown. Scheduled releases only. Parent body check completed BY accessed_at.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+        "published_at": "2026-12-25",
+        "accessed_at": "2026-12-27T23:02:21Z",
+        "type": "primary"
+      },
+      {
+        "id": "boj-meetings",
+        "title": "Meeting schedule confirms opinions date and usual 08:50 JST release; same BOJ lineage as release calendar, not independent corroboration. Publication date unknown; published_at is the UTC review date. Parent body check completed BY accessed_at.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+        "published_at": "2026-12-27",
+        "accessed_at": "2026-12-27T23:02:21Z",
+        "type": "primary"
+      },
+      {
+        "id": "hkex-calendar",
+        "title": "HKSCC calendar circular dated 1 December: 28 December Full. Parent independently checked PDF body BY accessed_at; exact retrieval instant unknown. No Hong Kong cash opening or auction hour established here.",
+        "publisher": "HKEX / HKSCC",
+        "url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_CLR_047_2026.pdf",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-27T23:03:00Z",
+        "type": "primary"
+      },
+      {
+        "id": "rthk-prior",
+        "title": "24 December half-day report; agency-derived secondary chain (Agencies), not independent Reuters corroboration. Parent full-body confirmation supplied before the 23:04:18 UTC intake clock; accessed_at is that completion bound, not an exact fetch instant. Prior-session context only; secondary-report index-level conflict has no official resolution. Brief factual paraphrase, no asset copying.",
+        "publisher": "RTHK",
+        "url": "https://news.rthk.hk/rthk/en/component/k2/1882731-20261224.htm",
+        "published_at": "2026-12-24T08:57:00Z",
+        "accessed_at": "2026-12-27T23:04:18Z",
+        "type": "secondary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Monday 28 December is absent from JPX’s holiday list. Scheduled domestic cash hours are 09:00–11:30 and 12:30–15:30 JST. The opening is 09:00 JST / 08:00 SGT / 00:00 UTC on 28 December. Orders accepted from 08:00 JST are not cash trades. This verifies the regular calendar anchor, not the absence of unscheduled interruptions or every regional venue’s calendar.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx-calendar",
+          "jpx-hours"
+        ]
+      },
+      {
+        "text": "The BOJ calendar, last updated 25 December, schedules the Summary of Opinions for the 17–18 December meeting on 28 December at 08:50 JST / 07:50 SGT / 27 December 23:50 UTC. The meeting schedule supports the same date and usual hour within one BOJ source lineage. No release contents, new decision or market reaction are verified at this pre-release cutoff.",
+        "kind": "fact",
+        "source_ids": [
+          "boj-calendar",
+          "boj-meetings"
+        ]
+      },
+      {
+        "text": "The BOJ schedules November average contract interest rates on loans and discounts for 29 December at 08:50 JST, and November settlement statistics for 30 December at 11:00 JST. These are future schedules, not known results or live funding quotes.",
+        "kind": "fact",
+        "source_ids": [
+          "boj-calendar"
+        ]
+      },
+      {
+        "text": "The HKSCC circular dated 1 December marks 28 December Full. No exact Hong Kong cash or auction clock is established by this packet, and other regional calendars remain unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "hkex-calendar"
+        ]
+      },
+      {
+        "text": "RTHK’s 24 December 16:57 HKT agency-derived report describes a higher Hang Seng in a half-day session and reports HK$93.4 billion turnover. This is attributed historical context only. Its index level conflicts with another published number without official resolution, so index levels and returns are omitted; no exact cash auction clock or 28 December observation is supplied.",
+        "kind": "fact",
+        "source_ids": [
+          "rthk-prior"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: no usable current benchmark, issuer valuation, funded-order, delivery or cash-conversion evidence is supplied. The supplied AP context lacks a sufficiently established observation clock and is not used as a current price.",
+        "kind": "fact",
+        "source_ids": [
+          "boj-calendar"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: no current STI, breadth, turnover, issuer exposure, funding terms or verified SGX session calendar is supplied. Singapore remains a separate market desk.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx-calendar"
+        ]
+      },
+      {
+        "text": "Global ex-US / ex-Singapore — DATA INCOMPLETE: verified Tokyo and Hong Kong calendars and one attributed historical Hong Kong report do not establish synchronized regional prices, sector comparisons or issuer fundamentals.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx-calendar",
+          "hkex-calendar",
+          "rthk-prior"
+        ]
+      },
+      {
+        "text": "Direct listed REITs / property trusts — DATA INCOMPLETE: no trust-level occupancy, collections, debt maturities, hedges or distribution coverage is supplied. A BOJ schedule is not a completed trust screen.",
+        "kind": "fact",
+        "source_ids": [
+          "boj-calendar"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE: no verified fund holdings, NAV, spreads, fees, tracking, liquidity or fund flows is supplied. Historical index turnover is not fund-level flow.",
+        "kind": "fact",
+        "source_ids": [
+          "rthk-prior"
+        ]
+      },
+      {
+        "text": "Source and image gaps: JPX quote values are excluded because the body showed dashes and QUICK use restrictions; Nikkei historical numbers and derived returns are excluded because business-use rights remain unresolved. No usable current cash, futures, FX, rates, commodity or all-sector panel is verified. The 27 December export-control report is inaccessible in full and conflicts with earlier reporting; current legal status and the earlier truce claim remain unverified and are not confirmed catalysts. No comparable chart inputs or licensed image asset are available; market image gap remains. Calendar citations support timing only, not the missing market evidence.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx-calendar",
+          "boj-calendar"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Scheduled BOJ opinions can provide information about the earlier meeting, but the schedule itself establishes neither a policy surprise nor a price driver.",
+        "transmission": "Conditional inference: unexpected funding guidance could affect yen and yields, then loan repricing, import invoices and refinancing as contracts reset. No such movement or issuer cash effect is observed here.",
+        "confidence": "inference",
+        "alternatives": "The text may add nothing new; overseas yields, local news or thin holiday liquidity may dominate. Fixed debt, hedges and natural currency offsets may absorb exposure.",
+        "source_ids": [
+          "boj-calendar",
+          "boj-meetings"
+        ]
+      },
+      {
+        "explanation": "A scheduled regular Tokyo session and a Full Hong Kong calendar entry establish availability, not investor risk appetite or synchronized regional trading.",
+        "transmission": "Conditional inference: only observed cash participation and comparable sector breadth could make a later regional signal useful; historical Hong Kong turnover cannot establish current participation.",
+        "confidence": "inference",
+        "alternatives": "A narrow or illiquid opening can mislead; different venue calendars, index weights and local catalysts can produce divergence.",
+        "source_ids": [
+          "jpx-calendar",
+          "hkex-calendar",
+          "rthk-prior"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Opinions change funding expectations",
+        "outcome": "Exposed lenders, importers, exporters and trusts could experience different funding and cash effects; no directional forecast is made.",
+        "trigger": "Actual 28 December BOJ text adds material information, with separately timestamped yen and yield observations and identified issuer exposures.",
+        "invalidation": "No new information, reversed prices, unrelated offshore drivers or effective hedges weaken the interpretation.",
+        "horizon": "28 December release and Tokyo opening; issuer cash effects at subsequent contract and debt resets.",
+        "source_ids": [
+          "boj-calendar"
+        ]
+      },
+      {
+        "name": "Opening participation confirms or rejects a regional signal",
+        "outcome": "A comparable broad cash move could support an observed sentiment assessment after trading begins.",
+        "trigger": "28 December timestamped cash prints, defined breadth, turnover and comparable sector series are available under permitted use.",
+        "invalidation": "Stale or indicative marks, narrow gains, thin participation or regional divergence leave the signal incomplete.",
+        "horizon": "28 December Tokyo opening and subsequent verified regional sessions.",
+        "source_ids": [
+          "jpx-hours",
+          "hkex-calendar"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "28 December 08:50 JST / 07:50 SGT: scheduled BOJ Summary of Opinions for 17–18 December.",
+        "due_at": "2026-12-27T23:50:00Z",
+        "confirms": "Actual release, publication clock and separately timestamped FX and yield observations; compare with prior communicated policy.",
+        "contradicts": "A schedule mistaken for contents, a new decision or an observed market response.",
+        "source_ids": [
+          "boj-calendar",
+          "boj-meetings"
+        ]
+      },
+      {
+        "signal": "28 December 09:00 JST / 08:00 SGT: scheduled Tokyo cash open.",
+        "due_at": "2026-12-28T00:00:00Z",
+        "confirms": "Permitted timestamped cash observations, breadth universe, turnover and sector series; verify interruptions and each other venue separately.",
+        "contradicts": "08:00 JST order entry, stale closes or futures substituted for cash; no usable quotes leaves DATA INCOMPLETE.",
+        "source_ids": [
+          "jpx-hours",
+          "jpx-calendar"
+        ]
+      },
+      {
+        "signal": "29 December 08:50 JST / 07:50 SGT: scheduled November average contract loan and discount rates.",
+        "due_at": "2026-12-28T23:50:00Z",
+        "confirms": "Published November series, definitions and comparison basis before discussing funding transmission.",
+        "contradicts": "Monthly averages treated as current marginal funding costs or issuer-specific borrowing terms.",
+        "source_ids": [
+          "boj-calendar"
+        ]
+      },
+      {
+        "signal": "30 December 11:00 JST / 10:00 SGT: scheduled November settlement statistics.",
+        "due_at": "2026-12-30T02:00:00Z",
+        "confirms": "Released November table, reporting scope and units.",
+        "contradicts": "Historical settlement activity treated as current cash-market turnover or fund flows.",
+        "source_ids": [
+          "boj-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-27T23:05:45Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "asia",
+      "session_date": "2026-12-28",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "JPX scheduled domestic cash anchor; unscheduled interruptions and other regional calendars not exhaustively checked",
+          "status": "verified-session",
+          "source_ids": [
+            "jpx-calendar",
+            "jpx-hours"
+          ]
+        },
+        {
+          "name": "Hong Kong: HKSCC calendar marks 28 December Full; exact cash hours not established here",
+          "status": "verified-session",
+          "source_ids": [
+            "hkex-calendar"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "DATA INCOMPLETE: no verified current risk-on or risk-off assessment. The attributed 24 December Hong Kong half-day report is historical context, not 28 December sentiment.",
+        "indicators": "Historical RTHK direction and HK$93.4 billion turnover only; conflicting index levels excluded. Current cash, futures, FX, yields, commodities, breadth, volume, volatility, positioning and comparable sector returns remain unverified. Calendars establish timing, not sentiment.",
+        "source_ids": [
+          "rthk-prior",
+          "jpx-hours"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 28 December sector panel or chip, equipment or software prices, funded orders, accepted deliveries or collections.",
+          "implication": "Conditional inference only: Funding changes could alter customer spending and supplier cash conversion; firm funded orders or hedges could limit effects. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "28 December 09:00 JST opening review: seek funded orders, acceptance, inventories and receivables; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified.",
+          "source_ids": []
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 28 December sector panel or subscriber trends, advertising receipts, network spending or sector prices.",
+          "implication": "Conditional inference only: Financing changes could affect network spending; recurring receipts or fixed funding could absorb them. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "28 December 09:00 JST opening review: seek paid usage, ad receipts and committed network spending; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 28 December sector panel or unit sales, bookings, discounts, household credit or sector prices.",
+          "implication": "Conditional inference only: Funding or FX changes could affect purchases and import costs; resilient volumes, mix or hedges could offset them. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "28 December 09:00 JST opening review: seek unit sales, cancellations, discounts and collections; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 28 December sector panel or unit volumes, input invoices, inventory turnover or sector prices.",
+          "implication": "Conditional inference only: Currency changes could reach landed inputs after inventory rolls; pricing, substitution or hedges could cushion them. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "28 December 09:00 JST opening review: seek unit volumes, paid inputs and contract resets; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 28 December sector panel or matched crude or LNG quotes, physical flows, realizations or sector prices.",
+          "implication": "Conditional inference only: Currency and funding changes could affect landed costs; contract terms, inventory or hedges could limit effects. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "28 December 09:00 JST opening review: seek dated permitted commodity observations, volumes and realized contracts; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 28 December sector panel or matched yield curves, deposit repricing, losses or sector prices.",
+          "implication": "Conditional inference only: Lending yields and funding costs may reprice differently; stable deposits or lower losses could offset pressure. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "28 December 09:00 JST opening review: seek timestamped yields, deposit costs and credit disclosures; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 28 December sector panel or provider volumes, reimbursement, collections or sector prices.",
+          "implication": "Conditional inference only: Imported equipment and financing costs could affect cash; contracted prices or payer mix could cushion them. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "28 December 09:00 JST opening review: seek reimbursement terms, treatment volumes and collection lags; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 28 December sector panel or funded machinery orders, freight receipts, accepted shipments or sector prices.",
+          "implication": "Conditional inference only: Funding and FX could affect orders and invoice conversion; fixed contracts or diversified demand could mute effects. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "28 December 09:00 JST opening review: seek funded orders, accepted shipments and collections; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 28 December sector panel or physical volumes, inventories, contract spreads or sector prices.",
+          "implication": "Conditional inference only: Funding and FX could change input costs and demand; inventory buffers or substitution could reduce exposure. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "28 December 09:00 JST opening review: seek deliveries, inventories and realized price-cost spreads; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 28 December sector panel or occupancy, rent receipts, debt maturities, hedges or sector prices.",
+          "implication": "Conditional inference only: Refinancing changes could reach near maturities first; fixed debt and stable rent receipts could protect cash. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "28 December 09:00 JST opening review: seek issuer maturity ladders, net rent collections and refinance terms; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 28 December sector panel or fuel pass-through, generation availability, grid capacity or sector prices.",
+          "implication": "Conditional inference only: Fuel and financing costs could squeeze cash before tariff recovery; hedges and regulated pass-through could limit effects. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "28 December 09:00 JST opening review: seek tariff reset dates, realized fuel costs and billed load; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "singapore",
+          "scenario": "Conditional inference: If BOJ information changes actual regional funding or FX, Singapore lenders, importers and trusts could face different cash effects as contracts reset. No STI direction or SGX session outcome is inferred.",
+          "trigger": "28 December local review: actual BOJ text, matched FX and yields, identified invoice exposure and debt maturities; verify SGX calendar separately.",
+          "invalidation": "Fixed debt, natural hedges, unchanged pricing or stronger local receipts absorb the effect.",
+          "source_ids": [
+            "boj-calendar"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Conditional inference: If verified yen or Japanese funding changes reach European exporters or borrowers, invoice margins and funding costs could change. European cash direction and venue calendars remain unverified.",
+          "trigger": "28 December review: material BOJ text plus timed currency observations, documented orders and settlement-currency exposures.",
+          "invalidation": "Local demand, unrelated policy, currency hedges or fixed contracts explain or absorb changes.",
+          "source_ids": [
+            "boj-calendar"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Conditional inference: If verified Japanese funding or demand changes reach US suppliers, purchase-order financing and acceptance could affect collections. No US price direction, legal export-control outcome or current truce status is established.",
+          "trigger": "28 December review: actual BOJ text, matched funding observations and issuer-documented orders, acceptance and payment terms.",
+          "invalidation": "Domestic demand, existing funded backlogs, inventory buffers or hedges dominate; unverified policy headlines do not satisfy the trigger.",
+          "source_ids": [
+            "boj-calendar"
+          ]
+        }
+      ]
+    }
   }
 ]

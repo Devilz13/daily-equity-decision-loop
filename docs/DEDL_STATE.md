@@ -2045,3 +2045,10 @@ Expected 18fcde51d548a059a2b22fd140e0766c6ea615ce, tree cc74e3e4b11e9b380e7a5a6f
 ## 18 December — exact live close and evening web-only proof
 
 Release 4ea96984c9e94af249889124dbea4c5e4dc7231e / tree 1f0d5cb98fc817293b69892db821e57c63336954; Actions 50292224425 deployed the Singapore close, Asia close and evening global watch. All three live HTML hashes and markers match. Original freshness windows expired; each exact receipt ref is absent and the daily and session guards confirmed no sends. Issue091/226 remains accepted unchanged. No later replay. Earlier unresolved and unobserved windows retained. Proof docs/DEDL_CLOSE_EVENING_2026-12-18.json. Next due US pre-open.
+
+
+## 28 December Asia pre-open — reviewed resumption batch
+
+Base f5a598854b2009dd8adcfa5fd35558c738c347d0/tree5e91c904c5992086139a9566c418c5059d8b348e; all229 official blobs matched fresh detached snapshot. Issue091/226 retained. No existing asia/2026-12-28/open article or receipt. Maintenance18–27December deliberately skipped, not replayed; old unresolved history retained without expired sends. Promotions and Cards retired; Wolf pipeline untouched.
+
+Luna6 research and targeted source/rights/clock/contradiction checks fed into Sol6.1 compilation; parent factual/privacy review separate. Cutoff/preparation2026-12-27T23:05:45Z, not first-live time. JPX calendar/hour and HK Full day verified; BOJ opinions scheduled28Dec08:50JST, not contents. Current market/11sector/five coverage gaps explicit. Restricted quote inputs omitted; secondary-report conflicts not silently resolved.55tests and required checks passed; proof docs/DEDL_ASIA_OPEN_2026-12-28.json. Next exact checked release, live marker and original accepted key+messageID.08:00 daily remains independently due, no holiday editions to replay.
