@@ -2052,3 +2052,10 @@ Release 4ea96984c9e94af249889124dbea4c5e4dc7231e / tree 1f0d5cb98fc817293b69892d
 Base f5a598854b2009dd8adcfa5fd35558c738c347d0/tree5e91c904c5992086139a9566c418c5059d8b348e; all229 official blobs matched fresh detached snapshot. Issue091/226 retained. No existing asia/2026-12-28/open article or receipt. Maintenance18–27December deliberately skipped, not replayed; old unresolved history retained without expired sends. Promotions and Cards retired; Wolf pipeline untouched.
 
 Luna6 research and targeted source/rights/clock/contradiction checks fed into Sol6.1 compilation; parent factual/privacy review separate. Cutoff/preparation2026-12-27T23:05:45Z, not first-live time. JPX calendar/hour and HK Full day verified; BOJ opinions scheduled28Dec08:50JST, not contents. Current market/11sector/five coverage gaps explicit. Restricted quote inputs omitted; secondary-report conflicts not silently resolved.55tests and required checks passed; proof docs/DEDL_ASIA_OPEN_2026-12-28.json. Next exact checked release, live marker and original accepted key+messageID.08:00 daily remains independently due, no holiday editions to replay.
+
+
+## Asia28December — exact live and accepted receipt
+
+Release55f11838dccc754a0feb34fa759319494102a1e0/tree1f1d142548efe635933bbc38981992ee0464df9f accepted nonforce againstf5a5988. Actions52185737507 deploy161373474748/session161373680487 completed success. Pages23:07:40.5454739UTC; exact liveHTTP200/fullSHA256/marker matched23:08:26.854406UTC, after acceptance. Original key asia/2026-12-28/open, message229 accepted2026-12-27T23:08:06.6197512Z; durable23:08:07.6826652Z; annotatedtage97364ea5ca0a59226df5bb6e01f95e97b0525e9 independently matched. Acceptance is not readership. No manual/retry/revision/newkey send. Daily unchanged, no digest resend.
+
+Proofdocs/DEDL_ASIA_OPEN_2026-12-28.json. Receipt-only maintenance changes no issue/article/key and selects none. First resumption output verified; next due08:00 canonical daily still to verify independently. BOJ07:50SGT release future at intake, not an outcome. Recurrence unchanged, holiday issues not replayed.
