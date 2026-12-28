@@ -26,12 +26,15 @@
     "session_job": 161649839566,
     "Telegram": {
       "key": "singapore/2026-12-28/close",
-      "status": "UNCONFIRMED: pre-target native job in progress",
+      "status": "accepted",
       "target_at": "2026-12-28T10:16:00Z",
       "receipt_refs_at_10_02_35UTC": [],
-      "message_id": null,
-      "accepted_at": null,
-      "next_action": "Reconcile original job and exact pending/accepted refs at next checkpoint. Do not retry, change key or restart waiting job."
+      "message_id": 231,
+      "accepted_at": "2026-12-28T10:16:02.9905210Z",
+      "next_action": "Reuse accepted original; never resend.",
+      "durable_at": "2026-12-28T10:16:04.3008320Z",
+      "tag": "2d3cd3f04060cf802b8eba99925b9d01511b1e51",
+      "reconciled_at": "2026-12-28T11:03:09Z"
     }
   },
   "cutoff_at": "2026-12-28T10:00:00Z",

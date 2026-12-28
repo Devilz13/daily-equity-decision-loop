@@ -2092,3 +2092,15 @@ ReviewedSG28close cutoff/prep10:00UTC parentfactualprivacyby10:00:28UTC;55tests/
 Releasee284bfb0285a7a2fcdf7f6eeeaf4b0b6640d5943/tree61a9d82e7a091cc05e92cab5e225416a816f0a28 acceptedagainstba4b8d3. Actions52271524600 deploy161649458106 success,Pages10:01:51.2433483UTC. ExactliveHTTP200/fullSHA256/markermatched10:02:16.909862UTC. DailyIssue092unchanged/no send10:01:51.3126419UTC. Sessionjob161649839566 inprogress before10:16UTCtarget; matchingreceiptrefs emptyat10:02:35UTC. TelegramUNCONFIRMED, noacceptanceID/timeavailable; nativeguardwaits fortarget beforeatomicreservation/send. No manualsend/retry/newkey/requestrevision.
 
 Proofdocs/DEDL_SINGAPORE_CLOSE_2026-12-28.json retainscutoff,review,mainSHA andliveproof. Nextcheckpointfirstreconcileoriginaljobandexactaccepted/pendingrefs; reuseoriginalmessageifaccepted, neverblindlyretry. Receipt-state-onlymaintenance unchangedarticle/issue andselectsnone; queueddeploymentmayfolloworiginalwaitingjob. Asia28close/evening19SGT remainlaterdue. Recurrenceunchanged.
+
+
+## SG28close — original receipt reconciled
+
+Originalsessionjob161649839566 completed/success; key singapore/2026-12-28/close acceptedmessage231 at2026-12-28T10:16:02.9905210Z; durable10:16:04.3008320Z. Annotatedtag2d3cd3f04060cf802b8eba99925b9d01511b1e51 independentlymatches originale284bfbrelease/report/key/ID. Exactlivehash/markermatchedagain11:03:09.626198UTC. PriorpretargetUNCONFIRMED nowresolved, noretry/resend. Daily092/230andAsiaopen229 retained.
+
+## 28 December Asia close and evening — preparation
+
+Base772d8d32ff32bbb0038043499c974ceefd19c4a8/tree9266896ab880eebfec38698672293e6fedfc96d3;233remotehashesverifiedsnapshot. Bothnewkeysabsentonbase. Luna wrongyear2025 researchpacket rejected; targeted2026NSEcalendar/timezonechecks returnedcorrectMonday28Dec2026:15:30IST=18SGT,target19. Numericclosingreports excludedforunresolvedtimestamp/rights; no fictionalSundayclosureorclosingquote. Sourcehealthgapretained. Sol6.1compiles2dueproducts fromcorrectedpacket, parentfactual/privacyreview separate. No18–27holidaycatchup, noCards/Wolf/USheatmap/private work. Proofdocs/DEDL_ASIA_EVENING_2026-12-28.json.
+
+
+Asia28close/evening prepared2026-12-28T11:07:23Z distinctfromactualpublication.55tests andrequiredchecks passed,92editions332reports460links,all330incumbentarticles exact. Parent factual/privacy review passed aftersourceclockcorrection. Bothoriginal19targets freshuntil20SGT; no newkey/revision. Nextcheckedatomicrelease,exactlive2markers andoriginal2Telegramacceptancereceipts. SG231reused.
