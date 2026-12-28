@@ -119145,5 +119145,402 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-28-us-open",
+    "title": "US pre-open: regular cash schedule and Census release watch; current participation unverified",
+    "summary": "Monday 28 December: NYSE core cash is scheduled for 09:30 EST / 22:30 SGT. November advance economic indicators are scheduled for 08:30 EST / 21:30 SGT; no result is verified. Current cash, premarket, futures and sector comparisons remain incomplete.",
+    "channel": "markets",
+    "regions": [
+      "us",
+      "europe",
+      "asia",
+      "singapore",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-28T13:04:56Z",
+    "updated_at": "2026-12-28T13:04:56Z",
+    "cutoff_at": "2026-12-28T13:04:56Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nyse-hours",
+        "title": "Standing core hours 09:30–16:00 Eastern verified by parent after public read; accessed_at is completion upper bound, not exact request second. Publication/update unknown; published_at is a schema-required review-date proxy, not an asserted publication date. Current holiday table covers 2027–29 only and does not verify 2026 exceptions. Brief factual paraphrase only; no table/image/feed redistribution rights inferred.",
+        "publisher": "NYSE",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-28T13:00:23Z"
+      },
+      {
+        "id": "ice-2026",
+        "title": "Original calendar release dated 23 December 2025 applies to 2026–28. Parent verified body by accessed_at, a completion upper bound. 25 December 2026 Christmas closure and 24 December 13:00 Eastern early close; 28 December regular status inferred with core hours, not a separate explicit session notice. Same NYSE/ICE calendar lineage, not independent venue confirmation. Brief calendar facts only; no source assets copied.",
+        "publisher": "Intercontinental Exchange / NYSE",
+        "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/",
+        "type": "primary",
+        "published_at": "2025-12-23",
+        "accessed_at": "2026-12-28T13:02:40Z"
+      },
+      {
+        "id": "census-schedule",
+        "title": "Parent verified rows 47–51: November 2026 advance indicators scheduled 28 December at 08:30 Eastern. Publication/update unknown; published_at is a schema-required review-date proxy, not an asserted publication date; accessed_at completion upper bound, not request instant. Scheduled event only, no release result or observation as-of established. Brief schedule facts only; no table copied.",
+        "publisher": "US Census Bureau",
+        "url": "https://www.census.gov/econ/indicators/release_schedule.html",
+        "type": "primary",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-28T13:02:40Z"
+      },
+      {
+        "id": "evening",
+        "title": "Existing 28 December evening report reused from pinned repository during this compilation; original cutoff/preparation 11:07:23 UTC, no new external retrieval. This accessed_at is the repository compilation completion bound. Underlying source clocks and rights remain unchanged; derivative report is not independent confirmation.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-28-evening-global-watch/",
+        "type": "primary",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-28T13:04:56Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Monday 28 December 2026 regular NYSE core cash status is inferred from the original 2026 holiday/early-close calendar and standing core hours. Christmas was 25 December and 24 December had a 13:00 Eastern early close. No exhaustive unscheduled-closure or individual-security halt review is claimed. The newer 2027–29 table alone cannot establish 2026 exceptions.",
+        "kind": "fact",
+        "source_ids": [
+          "ice-2026",
+          "nyse-hours"
+        ]
+      },
+      {
+        "text": "EST is UTC−05:00 and SGT UTC+08:00. Scheduled cash open 28 December 09:30 EST = 14:30 UTC = 22:30 SGT. Intended pre-open target 08:30 EST = 13:30 UTC = 21:30 SGT, one hour earlier. These clocks are schedules, not executed trades, first publication or delivery receipts.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse-hours",
+          "ice-2026"
+        ]
+      },
+      {
+        "text": "Census schedules November 2026 advance economic indicators for 28 December 08:30 Eastern / 13:30 UTC / 21:30 SGT. At the 13:04:56 UTC compilation cutoff this remains future; no November result, revision or market response is verified. Schedule publication/update time is unknown.",
+        "kind": "fact",
+        "source_ids": [
+          "census-schedule"
+        ]
+      },
+      {
+        "text": "Reused evening evidence is dated 28 December with its original 11:07:23 UTC compilation cutoff. Regional closing numbers remain excluded for unresolved source clocks and rights; no replay or new current observation is implied. Retained BOJ opinions concern an earlier meeting, not a new policy decision; London holiday status does not describe every European venue.",
+        "kind": "fact",
+        "source_ids": [
+          "evening"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: current benchmark prices, breadth, turnover, issuer cash-flow and valuation comparisons remain unverified for this read. This independent status is not cleared by another market group, a calendar or one issuer.",
+        "kind": "fact",
+        "source_ids": [
+          "evening"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: new final STI, breadth, turnover and issuer funding comparisons remain unverified for this read. This independent status is not cleared by another market group, a calendar or one issuer.",
+        "kind": "fact",
+        "source_ids": [
+          "evening"
+        ]
+      },
+      {
+        "text": "Global ex-US / ex-Singapore — DATA INCOMPLETE: synchronized regional cash/FX and comparable issuer accounts remain unverified for this read. This independent status is not cleared by another market group, a calendar or one issuer.",
+        "kind": "fact",
+        "source_ids": [
+          "evening"
+        ]
+      },
+      {
+        "text": "Direct listed REITs / property trusts — DATA INCOMPLETE: trust-level rents, collections, distribution coverage, maturities and hedges remain unverified for this read. This independent status is not cleared by another market group, a calendar or one issuer.",
+        "kind": "fact",
+        "source_ids": [
+          "evening"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE: current holdings/NAV, spreads, fees, tracking, liquidity and verified flows remain unverified for this read. This independent status is not cleared by another market group, a calendar or one issuer.",
+        "kind": "fact",
+        "source_ids": [
+          "evening"
+        ]
+      },
+      {
+        "text": "Market image gap: no verified time-aligned, rights-cleared sector/breadth dataset supports a current image. No current quotes, returns, flows or reconstructed snapshots are supplied.",
+        "kind": "fact",
+        "source_ids": [
+          "evening"
+        ]
+      },
+      {
+        "text": "The bounded material-source review after 28 December 11:00 UTC, supplied by Luna with completion bound 13:00:43 UTC, established no independently supported new primary development among the material checked. This is not an exhaustive 11-sector scan or proof of no events. Inaccessible original bodies, derivative reporting and a conflicting year label were not used as catalysts, facts or causal evidence; no retries were made. Later parent calendar/Census checks completed by 13:02:40 UTC and precede the 13:04:56 UTC compilation cutoff; the later internal repository read added no new external observation.",
+        "kind": "fact",
+        "source_ids": [
+          "evening"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "A scheduled statistical release is a potential catalyst; it is not a verified cause of a market move.",
+        "transmission": "Only a verified November body, revisions and matched price observations could connect trade/inventory information to demand, working capital and issuer receipts.",
+        "confidence": "inference",
+        "alternatives": "Revisions, inventory timing, contracts, FX hedges and unrelated news may dominate; no synchronized reaction or consensus surprise is verified.",
+        "source_ids": [
+          "census-schedule"
+        ]
+      },
+      {
+        "explanation": "Cash participation must be observed independently of premarket or futures indications.",
+        "transmission": "Comparable breadth and turnover after the scheduled opening could test whether any direction extends beyond large weights.",
+        "confidence": "inference",
+        "alternatives": "Thin liquidity, mechanical rebalancing and index concentration can mimic broad demand. None is established as today’s cause.",
+        "source_ids": [
+          "nyse-hours"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Broad participation confirmed",
+        "outcome": "A subsequently observed move has wider cash support.",
+        "trigger": "Time-stamped advances/declines, comparable turnover and multiple sector observations agree after 14:30 UTC on 28 December.",
+        "invalidation": "Concentration, reversal or missing comparable observations.",
+        "horizon": "28 December 2026 cash opening through first cash hour.",
+        "source_ids": [
+          "nyse-hours"
+        ]
+      },
+      {
+        "name": "Release transmission becomes testable",
+        "outcome": "A verified November release may clarify demand and inventory exposures.",
+        "trigger": "Official release body and revisions are available, with matched rates/FX and issuer exposure evidence.",
+        "invalidation": "Only a calendar is available, clocks conflict, or contracts and hedges absorb the proposed channel.",
+        "horizon": "28 December 13:30 UTC release slot through cash session.",
+        "source_ids": [
+          "census-schedule"
+        ]
+      },
+      {
+        "name": "Evidence remains incomplete",
+        "outcome": "All five coverage statuses and current sector comparisons remain incomplete.",
+        "trigger": "Comparable dated evidence remains unavailable or rights unresolved.",
+        "invalidation": "Each market/instrument gap is independently resolved.",
+        "horizon": "28 December opening and subsequent existing session review.",
+        "source_ids": [
+          "evening",
+          "nyse-hours"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "28 December 2026 Census scheduled release: 08:30 EST / 13:30 UTC / 21:30 SGT; no result at cutoff.",
+        "due_at": "2026-12-28T13:30:00Z",
+        "confirms": "Original November body, revisions and component definitions become accessible with verified publication/as-of clocks.",
+        "contradicts": "Schedule only, stale period, missing body or inconsistent clocks; no outcome inferred.",
+        "source_ids": [
+          "census-schedule"
+        ]
+      },
+      {
+        "signal": "28 December NYSE scheduled core open: 09:30 EST / 14:30 UTC / 22:30 SGT.",
+        "due_at": "2026-12-28T14:30:00Z",
+        "confirms": "Independent dated cash breadth, comparable turnover and sector participation verify any opening direction.",
+        "contradicts": "Futures/premarket only, a few weights, reversal or unresolved timestamps.",
+        "source_ids": [
+          "nyse-hours",
+          "ice-2026"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-28T13:04:56Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-12-28",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE core cash anchor; regular status inferred from original 2026 calendar and standing hours; exceptional halts not exhaustively checked",
+          "status": "verified-session",
+          "source_ids": [
+            "ice-2026",
+            "nyse-hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "DATA INCOMPLETE: no verified directional sentiment call.",
+        "indicators": "Cash: 28 December core session has not opened at cutoff; no prior close is relabelled current. Premarket: no verified time-stamped comparable panel. Futures: no verified current contract, price or as-of clock. Rates, FX, commodities, volatility, breadth and volume are not synchronized. Calendar and Census schedule are not sentiment observations.",
+        "source_ids": [
+          "nyse-hours",
+          "census-schedule",
+          "evening"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no current independently verified primary sector panel or comparable sector return. Retained evening BOJ and supplier qualification context is dated background; qualification is not accepted delivery or revenue.",
+          "implication": "Conditional: Funded infrastructure demand can reach realized revenue via accepted deliveries and collections; inventory and customer concentration can erode cash conversion.",
+          "watchpoint": "28 December 2026 14:30 UTC / 22:30 SGT opening and first cash hour: verify dated Information Technology participation, comparable turnover and issuer operating/cash evidence; otherwise retain the gap.",
+          "source_ids": [
+            "evening"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no current independently verified primary sector panel or comparable sector return. No new comparable issuer operating/cash evidence verified.",
+          "implication": "Conditional: Higher engagement helps when paid demand and retention cover service and investment costs; discounts or infrastructure spending can absorb the gains.",
+          "watchpoint": "28 December 2026 14:30 UTC / 22:30 SGT opening and first cash hour: verify dated Communication Services participation, comparable turnover and issuer operating/cash evidence; otherwise retain the gap.",
+          "source_ids": [
+            "evening"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no current independently verified primary sector panel or comparable sector return. No new comparable issuer operating/cash evidence verified.",
+          "implication": "Conditional: Lower landed costs could help margins if unit volumes hold; discounts or weaker credit demand can offset them.",
+          "watchpoint": "28 December 2026 14:30 UTC / 22:30 SGT opening and first cash hour: verify dated Consumer Discretionary participation, comparable turnover and issuer operating/cash evidence; otherwise retain the gap.",
+          "source_ids": [
+            "evening"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no current independently verified primary sector panel or comparable sector return. No new comparable issuer operating/cash evidence verified.",
+          "implication": "Conditional: Procurement relief can improve margins after inventory turns; promotions or weak volume can consume it.",
+          "watchpoint": "28 December 2026 14:30 UTC / 22:30 SGT opening and first cash hour: verify dated Consumer Staples participation, comparable turnover and issuer operating/cash evidence; otherwise retain the gap.",
+          "source_ids": [
+            "evening"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no current independently verified primary sector panel or comparable sector return. No verified current physical price, inventory or disruption impact.",
+          "implication": "Conditional: Higher physical prices could lift producer receipts and raise user costs; hedges or ample supply can mute both effects.",
+          "watchpoint": "28 December 2026 14:30 UTC / 22:30 SGT opening and first cash hour: verify dated Energy participation, comparable turnover and issuer operating/cash evidence; otherwise retain the gap.",
+          "source_ids": [
+            "evening"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no current independently verified primary sector panel or comparable sector return. No new comparable issuer operating/cash evidence verified.",
+          "implication": "Conditional: Repricing can lift asset income or compress margins through deposit costs and losses; fixed funding or diversified fees can absorb some pressure.",
+          "watchpoint": "28 December 2026 14:30 UTC / 22:30 SGT opening and first cash hour: verify dated Financials participation, comparable turnover and issuer operating/cash evidence; otherwise retain the gap.",
+          "source_ids": [
+            "evening"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no current independently verified primary sector panel or comparable sector return. No new comparable issuer operating/cash evidence verified.",
+          "implication": "Conditional: Utilization helps cash receipts only when payer rates and collections hold; payment delays or staffing costs can erase gains.",
+          "watchpoint": "28 December 2026 14:30 UTC / 22:30 SGT opening and first cash hour: verify dated Health Care participation, comparable turnover and issuer operating/cash evidence; otherwise retain the gap.",
+          "source_ids": [
+            "evening"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no current independently verified primary sector panel or comparable sector return. No verified current funded-order, freight or collections panel.",
+          "implication": "Conditional: Orders reach cash through production, acceptance and payment; cancellations or delayed approvals can interrupt that sequence.",
+          "watchpoint": "28 December 2026 14:30 UTC / 22:30 SGT opening and first cash hour: verify dated Industrials participation, comparable turnover and issuer operating/cash evidence; otherwise retain the gap.",
+          "source_ids": [
+            "evening"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no current independently verified primary sector panel or comparable sector return. No verified current physical volumes, inventories or realized spreads.",
+          "implication": "Conditional: Cost relief can widen spreads if realized selling prices and volumes hold; excess inventory or weaker demand can offset it.",
+          "watchpoint": "28 December 2026 14:30 UTC / 22:30 SGT opening and first cash hour: verify dated Materials participation, comparable turnover and issuer operating/cash evidence; otherwise retain the gap.",
+          "source_ids": [
+            "evening"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no current independently verified primary sector panel or comparable sector return. No new comparable issuer operating/cash evidence verified.",
+          "implication": "Conditional: Refinancing can reduce distributable cash as obligations reset; fixed debt, hedges and steady rent collection can cushion it.",
+          "watchpoint": "28 December 2026 14:30 UTC / 22:30 SGT opening and first cash hour: verify dated Real Estate participation, comparable turnover and issuer operating/cash evidence; otherwise retain the gap.",
+          "source_ids": [
+            "evening"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no current independently verified primary sector panel or comparable sector return. No new comparable issuer operating/cash evidence verified.",
+          "implication": "Conditional: New load helps when contracted demand turns into billable capacity and tariff or customer payments recover investment; delays can strand capital.",
+          "watchpoint": "28 December 2026 14:30 UTC / 22:30 SGT opening and first cash hour: verify dated Utilities participation, comparable turnover and issuer operating/cash evidence; otherwise retain the gap.",
+          "source_ids": [
+            "evening"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Conditional inference: US demand and funding changes could reach Asian suppliers through accepted orders and paid invoices.",
+          "trigger": "At 28 December US cash and next verified Asian session, match customer disclosures, receipts and local FX/funding clocks.",
+          "invalidation": "Inventory, substitution, local demand or hedges can dominate; no Asian direction inferred from US schedules.",
+          "source_ids": [
+            "census-schedule",
+            "nyse-hours",
+            "evening"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Conditional inference: Verified US demand or funding changes could affect European exporters and dollar borrowers.",
+          "trigger": "From 28 December 13:30 UTC onward, match any verified release and rates/FX response with actual issuer exposures; use each venue’s calendar.",
+          "invalidation": "London holiday liquidity, fixed contracts and hedges can weaken transmission; no London cash print or pan-European closure inferred.",
+          "source_ids": [
+            "census-schedule",
+            "nyse-hours",
+            "evening"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Conditional inference: Dollar funding resets and paid freight demand could affect Singapore borrowers, trusts and logistics issuers.",
+          "trigger": "At 28 December US opening and next verified SGX session, check maturity/hedge schedules, actual collections and matched FX.",
+          "invalidation": "Fixed debt, local tenants, hedges and diversified routes can limit effects; current SGX prices remain unverified.",
+          "source_ids": [
+            "census-schedule",
+            "nyse-hours",
+            "evening"
+          ]
+        }
+      ]
+    }
   }
 ]
