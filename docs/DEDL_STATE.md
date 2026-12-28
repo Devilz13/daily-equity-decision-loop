@@ -2071,3 +2071,10 @@ Bounded Luna6 markets/Forex/NVIDIA/REDL andWorldWatch/Military/Cyber evidence re
 ## Issue092 — reviewed canonical release batch
 
 Prepared/cutoff2026-12-28T00:02:50Z; parent factual/privacy review completeby00:05:29Z, distinct fromfirstlive. Fullcurrent-day edition delayed honestly, sourcecompletionbounds distinct fromfetchinstants. NewSGX28webopening, SingaporeAIcyberdefensivereport andBekaaMondaystrategicreport; no duplicatedConflictcard.55tests/dryrun/context/build92editions329reports/457pagelinks/editorial/history/diffpassed; all326incumbents exact. Proofdocs/DEDL_MORNING_2026-12-28.json. Nextatomicexpected-head release, exactPagesmarkers andoriginaldailyreceipt; SGXopening no separatealert. Recurrenceunchanged.
+
+
+## Issue092 — exact live and accepted daily receipt
+
+Releaseeef4aeb0bbd40e485d621c26ca7a2636986ad4dd/tree1daf9cd02836aa0c422ddff336dfb83999977fe0 acceptednonforce against4fdb4ae. Actions52192437573 deploy161395088019/session161395355183 completed success. Pages2026-12-28T00:07:03.8764059Z; exactliveissue and3reports HTTP200/fullSHA256 matched00:07:46.375344–00:07:54.346762UTC, dailykey92:2026-12-28:2026-12-28-v1 andSGXmarker matched. Telegram230accepted00:07:04.7528804UTC; acceptance isnotreadership. Separate sessionguard00:07:19.7074730UTC noeligible/no send. No secondSGX orAsia alert.
+
+Cutoff/prep00:02:50UTC distinctfromsourceclockbounds,parentreview andfirstlive.55tests andrequiredchecks passed,incumbents exact. Proofdocs/DEDL_MORNING_2026-12-28.json. Bothfirstresumptionproducts nowverifiedlive+accepted: Asia28/229 andIssue092/230. Priorunresolvedhistory retainedwithoutbacksend;18–27maintenance notreplayed. Receipt-onlymaintenance changes noarticle/issue/key andselectsnone. Recurrence unchanged.
