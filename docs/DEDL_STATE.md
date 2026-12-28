@@ -2138,3 +2138,8 @@ Basef89118a5feb5ec0964b7205ad640ac280a3588e9/treeb892ad5cbf46e981efbb1d39c7dfb71
 ## US28close — exact live and original accepted receipt
 
 Releasea743f5e91e11623d9d1d114dc93a2e46b0ff0641/treee37e89bc29c28e03267118db519ab778190431ae acceptednonforce againstf89118a.55tests andrequiredchecks passed,92editions334reports462pages. Actions52395476497 deploy162070445913/session162070732088 completed/success. Pagesstatus22:06:09.1927994UTC; exactliveHTTP200/fullSHA256/marker matched22:06:40.862025UTC. Originalkeyus/2026-12-28/close message235accepted22:06:32.5968556UTC,durable22:06:34.0285974UTC; annotatedtaga7addf240d68854922f2cc74c821516fb74df19e independentlymatchedoriginalrelease/report/key/ID. Acceptanceisnotreadership. Daily092unchanged/nosend. Proofdocs/DEDL_US_CLOSE_2026-12-28.json. Outcome-onlymaintenance changesnoarticle/issue/key andselectsnone. NextAsia29preopen07SGT anddaily29at08; noholidaybackfill, Cards/Wolf/private/schedulechanges.
+
+
+## Asia29open — reviewed preparation
+
+Base87c66efffc926c734c1ffa6f62b189e722f1bd30/tree1d53c441b88b3d9fa235543f857cf50e884cef4a;236officialblobhashesverifiedfreshsnapshot. Luna6boundedcalendar/changedresearch,targetedbody/clock/rightsquestions fedSol6.1compilation. ParentJPXcalendar/hoursverified23:03:52UTC:29Tuesdayregularinferred,09JST08SGTcashopen. WPrights/uncorroboratedWHclaims excluded; US28close235reusedoriginalclocks, noUSheatmapornewquote. All11sector/fivecoveragegaps explicit. Parentfactualprivacyreview 2026-12-28T23:06:06Z. Keyasia/2026-12-29/open beforecash00UTC. Proofdocs/DEDL_ASIA_OPEN_2026-12-29.json. Noholidaybackfill/Cards/Wolf/private/schedulechanges.

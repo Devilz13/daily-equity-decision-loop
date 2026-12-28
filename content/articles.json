@@ -120004,5 +120004,428 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-29-asia-open",
+    "title": "Asia pre-open: Tokyo schedule verified; dated US declines await regional confirmation",
+    "summary": "29 December Tokyo regular cash schedule is inferred from verified JPX calendar and hours. AP’s 28 December US closes provide dated overseas context only; current Asia quotes, breadth, all 11 sectors and matched cross-assets remain DATA INCOMPLETE.",
+    "channel": "markets",
+    "regions": [
+      "asia",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-28T23:06:06Z",
+    "updated_at": "2026-12-28T23:06:06Z",
+    "cutoff_at": "2026-12-28T23:05:38Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "jpx-calendar",
+        "title": "Parent full-body verification completed by 23:03:52 UTC on 28 December, an after-read completion bound, not an exact retrieval second. 2026 holiday table lists 31 December, not 29 December; no explicit 29 December session row. Regular Tuesday 29 December status is inferred with standing hours. Publication/update date unknown; published_at is a schema-required UTC review-date proxy, not an asserted publication date. Brief calendar/hour facts only; no source table or image copied. No other regional venue calendar is verified by this source.",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html",
+        "type": "primary",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-28T23:03:52Z"
+      },
+      {
+        "id": "jpx-hours",
+        "title": "Parent full-body verification completed by 23:03:52 UTC on 28 December, an after-read completion bound, not an exact retrieval second. Domestic cash hours 09:00–11:30 and 12:30–15:30 JST; 31 December closure. Order entry is not cash trading. Publication/update date unknown; published_at is a schema-required UTC review-date proxy, not an asserted publication date. Brief calendar/hour facts only; no source table or image copied. No other regional venue calendar is verified by this source.",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html",
+        "type": "primary",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-28T23:03:52Z"
+      },
+      {
+        "id": "ap-close",
+        "title": "28 December US cash close; Luna-supplied accessible full body reviewed by 22:02:17 UTC after-read completion bound, not an exact fetch second. Publication 21:42:51 UTC supplied by corrected packet; update time unknown. Parent body-reader failed at approximately 22:02 UTC and did not retry; not parent-confirmed. AP is one reporting lineage, with no primary closing-feed corroboration. Brief reported index facts only; no source text, table or image copied. Reused from the 28 December US-close article; original external access clock retained unchanged, no new external read during this Asia compilation.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be",
+        "type": "secondary",
+        "published_at": "2026-12-28T21:42:51Z",
+        "accessed_at": "2026-12-28T22:02:17Z"
+      },
+      {
+        "id": "auction-wire",
+        "title": "Nasdaq hosts RTTNews wire body: Luna-supplied full-body review completed by 22:02:17 UTC after-read bound, not exact fetch second. Published 13:09 ET / 18:09 UTC on 28 December; update unknown. Title contains a typo; body identifies two-year and five-year auctions. Parent body-reader inaccessible at approximately 22:02 UTC; no retry. Treasury original results NOT verified. Nasdaq and RTTNews are one lineage, not two independent sources. Brief qualified factual paraphrase only; no copied tables or assets. Reused from the 28 December US-close article; original external access clock retained unchanged, no new external read during this Asia compilation.",
+        "publisher": "RTTNews via Nasdaq",
+        "url": "https://www.nasdaq.com/articles/two-five-five-year-note-auctions-attract-below-average-demand",
+        "type": "secondary",
+        "published_at": "2026-12-28T18:09:00Z",
+        "accessed_at": "2026-12-28T22:02:17Z"
+      },
+      {
+        "id": "census-schedule",
+        "title": "Parent verified rows 47–51: November 2026 advance indicators scheduled 28 December at 08:30 Eastern. Publication/update unknown; published_at is a schema-required review-date proxy, not an asserted publication date; accessed_at completion upper bound, not request instant. Scheduled event only, no release result or observation as-of established. Brief schedule facts only; no table copied. Retained unchanged external access clock from the published 28 December US-open article; not refreshed during this close compilation. Reused from the 28 December US-close article; original external access clock retained unchanged, no new external read during this Asia compilation.",
+        "publisher": "US Census Bureau",
+        "url": "https://www.census.gov/econ/indicators/release_schedule.html",
+        "type": "primary",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-28T13:02:40Z"
+      },
+      {
+        "id": "boj-calendar",
+        "title": "Release calendar last updated 25 December; update hour unknown. Scheduled releases only. Parent body check completed BY accessed_at. Retained unchanged from the 28 December Asia-open source register; no refreshed access or release-body verification during this compilation.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+        "published_at": "2026-12-25",
+        "accessed_at": "2026-12-27T23:02:21Z",
+        "type": "primary"
+      },
+      {
+        "id": "us-close",
+        "title": "Local repository reuse of published-status 28 December US-close article. Original cutoff 22:04:26 UTC and recorded local preparation 22:05:01 UTC. accessed_at is this local compilation completion, not an external page refresh or proof of first-live publication. DEDL synthesis is not independent AP or auction corroboration.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-28-us-close/",
+        "type": "primary",
+        "published_at": "2026-12-28T22:05:01Z",
+        "accessed_at": "2026-12-28T23:05:38Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Tuesday 29 December 2026 regular Tokyo cash schedule is inferred from the parent-verified JPX 2026 holiday table (31 December listed, 29 December absent) plus standing domestic cash hours 09:00–11:30 and 12:30–15:30 JST. Scheduled opening 29 December 09:00 JST = 08:00 SGT = 00:00 UTC; pre-open target 07:00 SGT = 28 December 23:00 UTC. This compilation is after that target but before scheduled cash opening. These are verified schedule facts and an explicit regular-session inference, not a future print or an exhaustive interruption check. Other regional calendars are unverified, not declared closed.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx-calendar",
+          "jpx-hours"
+        ]
+      },
+      {
+        "text": "AP reports the completed 28 December US cash close: S&P 500 7,418.97 (−0.2%), Dow Jones Industrial Average 50,481.92 (−0.1%), Nasdaq Composite 25,090.63 (−0.4%). Percentages are reported rounded changes, not reconstructed returns. This is dated overseas cash context, not 29 December Asia prices, futures or after-hours. AP is one reporting lineage; no independent primary closing-feed confirmation. Original AP publication 21:42:51 UTC; supplied full-body review completed by 22:02:17 UTC. Parent body-reader failure and lack of corroboration remain as recorded in the US close.",
+        "kind": "fact",
+        "source_ids": [
+          "ap-close",
+          "us-close"
+        ]
+      },
+      {
+        "text": "RTTNews via Nasdaq reported below-average two-year and five-year note auction demand relative to its ten-auction averages on 28 December. Original Treasury results, comparison series and synchronized yields remain unverified; no auction figures or proven equity-market cause is inferred. The 28 December Census slot is a retained schedule only: release contents, revisions and surprise remain unavailable.",
+        "kind": "fact",
+        "source_ids": [
+          "auction-wire",
+          "census-schedule"
+        ]
+      },
+      {
+        "text": "Retained BOJ calendar updated 25 December schedules November average contract loan and discount rates for 29 December 08:50 JST and November settlement statistics for 30 December 11:00 JST. These schedules are not actual releases, current marginal funding rates or issuer borrowing terms. The 28 December Summary of Opinions slot is past; no verified release body or market response is supplied here.",
+        "kind": "fact",
+        "source_ids": [
+          "boj-calendar"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: three AP-reported prior-session closes do not establish sector returns, breadth, turnover, issuer valuations or cash conversion. Each status is independent; evidence for another group or one issuer cannot clear it.",
+        "kind": "fact",
+        "source_ids": [
+          "ap-close",
+          "us-close"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: no current STI, breadth, turnover, matched funding observations or newly verified SGX session calendar is supplied. Singapore remains a separate desk. Each status is independent; evidence for another group or one issuer cannot clear it.",
+        "kind": "fact",
+        "source_ids": [
+          "us-close"
+        ]
+      },
+      {
+        "text": "Global ex-US / ex-Singapore — DATA INCOMPLETE: the JPX schedule does not establish current regional cash prices, sector participation, issuer fundamentals or calendars for Korea, Taiwan, mainland China, Hong Kong, India and ASEAN. No basket-wide closure or synchronized opening is asserted. Each status is independent; evidence for another group or one issuer cannot clear it.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx-calendar",
+          "jpx-hours"
+        ]
+      },
+      {
+        "text": "Direct listed REITs / property trusts — DATA INCOMPLETE: current occupancy, rent collections, distribution coverage, maturities, refinancing and hedges remain unverified. A funding narrative cannot clear this independent status. Each status is independent; evidence for another group or one issuer cannot clear it.",
+        "kind": "fact",
+        "source_ids": [
+          "us-close"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE: current holdings, NAV, spreads, fees, tracking, liquidity and verified flows remain unavailable. Index moves or turnover do not establish fund flows. Each status is independent; evidence for another group or one issuer cannot clear it.",
+        "kind": "fact",
+        "source_ids": [
+          "us-close"
+        ]
+      },
+      {
+        "text": "Market image gap: no current synchronized, rights-cleared Asia sector/breadth panel is available. No new US heatmap, third-party screenshot, synthetic sector return, current FX/rates/commodity quote or futures snapshot is supplied. Unresolved geopolitical and policy claims are excluded; no geopolitical catalyst is established.",
+        "kind": "fact",
+        "source_ids": [
+          "us-close",
+          "ap-close"
+        ]
+      },
+      {
+        "text": "Source-clock lineage: local compilation and evidence/privacy review completed at 2026-12-28T23:05:38Z. JPX parent full-body after-read bound is 2026-12-28T23:03:52Z; final targeted research handoff was completed by 23:03:59 UTC. No newly dated notice is added without a supplied exact source URL. AP, auction, Census and BOJ sources retain original external clocks; local reuse is not a fresh external check. Undated JPX and Census published_at values are explicitly labelled schema-required review-date proxies, not source publication dates. Article published_at is actual local reviewed preparation under the repository contract, not proof of deployment, first-live publication or delivery.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx-calendar",
+          "jpx-hours",
+          "ap-close",
+          "auction-wire",
+          "census-schedule",
+          "boj-calendar",
+          "us-close"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "The three AP-reported US indices declined, with Nasdaq showing the largest rounded decline. This is an observed reported outcome, not evidence of a cause or of an Asia-sector move.",
+        "transmission": "Conditional inference: comparable regional cash breadth and constituent evidence after a verified opening could show whether overseas weakness transmits to Asian exporters, suppliers or domestic demand exposures.",
+        "confidence": "inference",
+        "alternatives": "Index weights, a few constituents, local catalysts, currency offsets or liquidity may produce regional divergence. No matched sector panel establishes broad risk aversion.",
+        "source_ids": [
+          "ap-close"
+        ]
+      },
+      {
+        "explanation": "Secondary auction-demand reporting and a scheduled BOJ historical-rate release provide questions for funding review, not an established funding shock.",
+        "transmission": "Conditional inference: verified yield or currency repricing could reach borrower refinancing, import invoices and capital spending through identified debt and contract resets.",
+        "confidence": "inference",
+        "alternatives": "Dealer absorption, maturity-specific positioning, fixed borrowing, currency hedges and natural offsets may absorb any pressure; monthly averages cannot establish current issuer funding.",
+        "source_ids": [
+          "auction-wire",
+          "boj-calendar"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Overseas weakness gains regional confirmation",
+        "outcome": "A broad comparable Asia cash decline would strengthen the regional transmission interpretation.",
+        "trigger": "After verified venue openings, dated cash-sector returns, stated breadth universes and turnover show broad weakness with matched FX/yield observations.",
+        "invalidation": "Narrow constituent effects, positive breadth, regional divergence or absent comparable data leave the interpretation incomplete.",
+        "horizon": "29 December 2026 verified Tokyo opening and later separately verified regional sessions.",
+        "source_ids": [
+          "ap-close",
+          "jpx-calendar",
+          "jpx-hours"
+        ]
+      },
+      {
+        "name": "Funding pressure is absorbed or remains unproven",
+        "outcome": "Local receipts, hedges or stable refinancing could limit cash effects despite the overseas index decline.",
+        "trigger": "Primary auction evidence and matched yields are reconciled; issuer funding and contract disclosures show stable costs or effective offsets.",
+        "invalidation": "Verified funding repricing and unhedged near-term maturities show measurable cash pressure.",
+        "horizon": "29 December 2026 review and subsequent dated issuer debt or contract resets; disclosure dates remain unverified.",
+        "source_ids": [
+          "auction-wire",
+          "boj-calendar",
+          "ap-close"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "29 December 08:50 JST / 07:50 SGT: retained scheduled November average contract loan and discount rates; recheck the BOJ schedule and actual release.",
+        "due_at": "2026-12-28T23:50:00Z",
+        "confirms": "Actual November release body, publication clock, definitions and comparison basis; distinguish historical averages from current funding.",
+        "contradicts": "Only cached schedule evidence or unverified numbers; retain DATA INCOMPLETE.",
+        "source_ids": [
+          "boj-calendar"
+        ]
+      },
+      {
+        "signal": "29 December scheduled Tokyo cash open 09:00 JST / 08:00 SGT; regular status inferred from verified calendar and standing hours.",
+        "due_at": "2026-12-29T00:00:00Z",
+        "confirms": "Permitted timestamped cash prints, comparable sector series, breadth universe and turnover; check interruptions and other venue calendars separately.",
+        "contradicts": "Order entry, stale US closes, indicative prices or futures substituted for cash; interruption or missing data.",
+        "source_ids": [
+          "jpx-calendar",
+          "jpx-hours",
+          "ap-close"
+        ]
+      },
+      {
+        "signal": "29 December 19:00 SGT editorial review; review checkpoint, not an asserted exchange close or official release.",
+        "due_at": "2026-12-29T11:00:00Z",
+        "confirms": "Separately verified venue calendars and dated regional observations, primary auction results and actual Census release resolve specified gaps.",
+        "contradicts": "Only schedules, copied reporting or mismatched observation periods remain available.",
+        "source_ids": [
+          "auction-wire",
+          "census-schedule",
+          "us-close"
+        ]
+      },
+      {
+        "signal": "30 December 11:00 JST / 10:00 SGT: retained scheduled November settlement statistics; verify actual publication.",
+        "due_at": "2026-12-30T02:00:00Z",
+        "confirms": "Released table, scope, reporting month and units.",
+        "contradicts": "Historical settlement totals presented as current turnover, prices or ETF flows.",
+        "source_ids": [
+          "boj-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-28T23:06:06Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "asia",
+      "session_date": "2026-12-29",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "JPX Tokyo cash anchor only; regular 29 December inferred from 2026 holiday table and standing hours; other regional calendars unverified",
+          "status": "verified-session",
+          "source_ids": [
+            "jpx-calendar",
+            "jpx-hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Dated US benchmark declines; current Asia sentiment DATA INCOMPLETE.",
+        "indicators": "AP-reported 28 December US cash closes are overseas context only. No 29 December Asia cash print, synchronized rates/FX/commodities, breadth, turnover, volatility or sector returns verified. No futures snapshot used; calendar availability is not risk appetite.",
+        "source_ids": [
+          "ap-close",
+          "jpx-calendar"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 29 December sector panel or chip, equipment or software prices, funded orders, accepted deliveries or collections. The prior US benchmark changes do not establish this Asia sector’s return.",
+          "implication": "Conditional inference only: Funding changes could alter customer spending and supplier cash conversion; firm funded orders or hedges could limit effects. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "29 December 09:00 JST opening review: seek funded orders, acceptance, inventories and receivables; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified. Seek permitted time-aligned sector prices and breadth after verifying each venue calendar.",
+          "source_ids": []
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 29 December sector panel or subscriber trends, advertising receipts, network spending or sector prices. The prior US benchmark changes do not establish this Asia sector’s return.",
+          "implication": "Conditional inference only: Financing changes could affect network spending; recurring receipts or fixed funding could absorb them. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "29 December 09:00 JST opening review: seek paid usage, ad receipts and committed network spending; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified. Seek permitted time-aligned sector prices and breadth after verifying each venue calendar.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 29 December sector panel or unit sales, bookings, discounts, household credit or sector prices. The prior US benchmark changes do not establish this Asia sector’s return.",
+          "implication": "Conditional inference only: Funding or FX changes could affect purchases and import costs; resilient volumes, mix or hedges could offset them. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "29 December 09:00 JST opening review: seek unit sales, cancellations, discounts and collections; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified. Seek permitted time-aligned sector prices and breadth after verifying each venue calendar.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 29 December sector panel or unit volumes, input invoices, inventory turnover or sector prices. The prior US benchmark changes do not establish this Asia sector’s return.",
+          "implication": "Conditional inference only: Currency changes could reach landed inputs after inventory rolls; pricing, substitution or hedges could cushion them. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "29 December 09:00 JST opening review: seek unit volumes, paid inputs and contract resets; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified. Seek permitted time-aligned sector prices and breadth after verifying each venue calendar.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 29 December sector panel or matched crude or LNG quotes, physical flows, realizations or sector prices. The prior US benchmark changes do not establish this Asia sector’s return.",
+          "implication": "Conditional inference only: Currency and funding changes could affect landed costs; contract terms, inventory or hedges could limit effects. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "29 December 09:00 JST opening review: seek dated permitted commodity observations, volumes and realized contracts; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified. Seek permitted time-aligned sector prices and breadth after verifying each venue calendar.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 29 December sector panel or matched yield curves, deposit repricing, losses or sector prices. The prior US benchmark changes do not establish this Asia sector’s return.",
+          "implication": "Conditional inference only: Lending yields and funding costs may reprice differently; stable deposits or lower losses could offset pressure. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "29 December 09:00 JST opening review: seek timestamped yields, deposit costs and credit disclosures; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified. Seek permitted time-aligned sector prices and breadth after verifying each venue calendar.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 29 December sector panel or provider volumes, reimbursement, collections or sector prices. The prior US benchmark changes do not establish this Asia sector’s return.",
+          "implication": "Conditional inference only: Imported equipment and financing costs could affect cash; contracted prices or payer mix could cushion them. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "29 December 09:00 JST opening review: seek reimbursement terms, treatment volumes and collection lags; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified. Seek permitted time-aligned sector prices and breadth after verifying each venue calendar.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 29 December sector panel or funded machinery orders, freight receipts, accepted shipments or sector prices. The prior US benchmark changes do not establish this Asia sector’s return.",
+          "implication": "Conditional inference only: Funding and FX could affect orders and invoice conversion; fixed contracts or diversified demand could mute effects. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "29 December 09:00 JST opening review: seek funded orders, accepted shipments and collections; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified. Seek permitted time-aligned sector prices and breadth after verifying each venue calendar.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 29 December sector panel or physical volumes, inventories, contract spreads or sector prices. The prior US benchmark changes do not establish this Asia sector’s return.",
+          "implication": "Conditional inference only: Funding and FX could change input costs and demand; inventory buffers or substitution could reduce exposure. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "29 December 09:00 JST opening review: seek deliveries, inventories and realized price-cost spreads; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified. Seek permitted time-aligned sector prices and breadth after verifying each venue calendar.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 29 December sector panel or occupancy, rent receipts, debt maturities, hedges or sector prices. The prior US benchmark changes do not establish this Asia sector’s return.",
+          "implication": "Conditional inference only: Refinancing changes could reach near maturities first; fixed debt and stable rent receipts could protect cash. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "29 December 09:00 JST opening review: seek issuer maturity ladders, net rent collections and refinance terms; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified. Seek permitted time-aligned sector prices and breadth after verifying each venue calendar.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no verified comparable 29 December sector panel or fuel pass-through, generation availability, grid capacity or sector prices. The prior US benchmark changes do not establish this Asia sector’s return.",
+          "implication": "Conditional inference only: Fuel and financing costs could squeeze cash before tariff recovery; hedges and regulated pass-through could limit effects. No observed sector return or demonstrated causal effect is asserted.",
+          "watchpoint": "29 December 09:00 JST opening review: seek tariff reset dates, realized fuel costs and billed load; operating effects require the next dated issuer disclosure or contract reset, whose date is not verified. Seek permitted time-aligned sector prices and breadth after verifying each venue calendar.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "singapore",
+          "scenario": "Conditional inference: verified Asia funding or demand changes could affect lender funding, exporter receipts and trust refinancing. No singapore price direction or venue session status is inferred.",
+          "trigger": "29 December 2026 desk review: verify that desk’s calendar independently, then match timestamped cash/FX/yield evidence to issuer contracts and funding exposures.",
+          "invalidation": "Regional divergence or stable deposits, rent collections, fixed debt and hedges absorb the proposed effect; missing comparable evidence leaves the scenario unconfirmed.",
+          "source_ids": [
+            "ap-close",
+            "auction-wire",
+            "jpx-calendar"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Conditional inference: verified Asia funding or demand changes could affect Asian customer orders, settlement-currency invoices and supplier working capital. No europe price direction or venue session status is inferred.",
+          "trigger": "29 December 2026 desk review: verify that desk’s calendar independently, then match timestamped cash/FX/yield evidence to issuer contracts and funding exposures.",
+          "invalidation": "Regional divergence or local demand, fixed contracts and currency hedges absorb the proposed effect; missing comparable evidence leaves the scenario unconfirmed.",
+          "source_ids": [
+            "ap-close",
+            "auction-wire",
+            "jpx-calendar"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Conditional inference: verified Asia funding or demand changes could affect Asian customer acceptance, funded orders and supplier collections. No us price direction or venue session status is inferred.",
+          "trigger": "29 December 2026 desk review: verify that desk’s calendar independently, then match timestamped cash/FX/yield evidence to issuer contracts and funding exposures.",
+          "invalidation": "Regional divergence or domestic orders, funded backlogs and inventory buffers absorb the proposed effect; missing comparable evidence leaves the scenario unconfirmed.",
+          "source_ids": [
+            "ap-close",
+            "auction-wire",
+            "jpx-calendar"
+          ]
+        }
+      ]
+    }
   }
 ]
