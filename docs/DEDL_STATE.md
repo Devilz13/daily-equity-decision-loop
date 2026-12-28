@@ -2104,3 +2104,10 @@ Base772d8d32ff32bbb0038043499c974ceefd19c4a8/tree9266896ab880eebfec38698672293e6
 
 
 Asia28close/evening prepared2026-12-28T11:07:23Z distinctfromactualpublication.55tests andrequiredchecks passed,92editions332reports460links,all330incumbentarticles exact. Parent factual/privacy review passed aftersourceclockcorrection. Bothoriginal19targets freshuntil20SGT; no newkey/revision. Nextcheckedatomicrelease,exactlive2markers andoriginal2Telegramacceptancereceipts. SG231reused.
+
+
+## Asia28close/evening — exact live and original accepted receipts
+
+Release865d0be38a359cd3ce9de09ba9f035cad045285f/tree49059c57d2df611f2fc6bed01cd234781d6f7631 acceptednonforce against772d8d3. Actions52282507221 deploy161686004185/session161686269298 completed/success. Pages11:10:36.4045504UTC; bothHTTP200/fullSHA256/markers matched11:11:26.370199–11:11:29.054004UTC afteroriginalacceptances. asia/2026-12-28/close message232 accepted11:10:55.7395231UTC,durable11:10:56.9543506, tag5a1d8aae6a4359db0365bf757a6ea49000cb4a8f. evening/2026-12-28/brief message233 accepted11:10:58.6699276UTC,durable11:10:59.8196625, taga48054cf2f5790d65fc9e1499169667510ee7832. Bothannotatedtags independentlymatched originalrelease/report/key/ID. Acceptance isnotreadership. DailyIssue092unchanged/nosend. SG231originalreused, no retry.
+
+Proofdocs/DEDL_ASIA_EVENING_2026-12-28.json preserves cutoffsandclock/rights/evidencegaps. Receipt-onlymaintenance changes no issue/article/key andselectsnone. NextUSpreopen21:30SGT withinoriginalguard; noUSheatmap beforethatresearchwindow. No holidaybackfill, noCards/Wolf/privatechanges; recurrenceunchanged.

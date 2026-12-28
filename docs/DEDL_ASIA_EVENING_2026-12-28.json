@@ -10,7 +10,35 @@
     "evening/2026-12-28/brief"
   ],
   "routing": "Luna6 changed-evidence research; wrongyear2025packet rejected, targeted2026calendar/timezone/closingfactverification returned toLuna; Sol6.1 synthesis; parentfactualprivacy review separate.",
-  "publication": "pending",
+  "publication": {
+    "commit": "865d0be38a359cd3ce9de09ba9f035cad045285f",
+    "tree": "49059c57d2df611f2fc6bed01cd234781d6f7631",
+    "workflow_run": 52282507221,
+    "deploy_job": 161686004185,
+    "session_job": 161686269298,
+    "jobs": "completed/success",
+    "Pages_at": "2026-12-28T11:10:36.4045504Z",
+    "daily_guard": "2026-12-28T11:10:36.4578202Z unchanged/no send",
+    "live": "BothHTTP200 exactfullhash+marker matched11:11:26.370199\u201311:11:29.054004UTC afteracceptance",
+    "Telegram": [
+      {
+        "key": "asia/2026-12-28/close",
+        "message_id": 232,
+        "accepted_at": "2026-12-28T11:10:55.7395231Z",
+        "durable_at": "2026-12-28T11:10:56.9543506Z",
+        "tag": "5a1d8aae6a4359db0365bf757a6ea49000cb4a8f"
+      },
+      {
+        "key": "evening/2026-12-28/brief",
+        "message_id": 233,
+        "accepted_at": "2026-12-28T11:10:58.6699276Z",
+        "durable_at": "2026-12-28T11:10:59.8196625Z",
+        "tag": "a48054cf2f5790d65fc9e1499169667510ee7832"
+      }
+    ],
+    "tag_contents_match_release_report_key_ID": true,
+    "acceptance_not_readership": true
+  },
   "cutoff_at": "2026-12-28T11:07:23Z",
   "prepared_at": "2026-12-28T11:07:23Z",
   "validation": "55tests,dryrun,context,build92editions332reports,460pagelinks,editorial,immutablehistory,diff passed. Parent source/factual/privacy review passed after targeted sourceclock correction.",
