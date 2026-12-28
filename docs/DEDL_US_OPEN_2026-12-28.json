@@ -7,7 +7,17 @@
   "key": "us/2026-12-28/open",
   "report_id": "2026-12-28-us-open",
   "routing": "Luna6 mainwebresearch andseparateboundedheatmapsourcehealthcheck; targetedwindow/year/sourceclock/extraordinaryclaimverification sentback toLuna. Sol6.1synthesis, parentfactsprivacyreview separate.",
-  "publication": "Validated exact batch ready for expected-head connector publication; native Telegram waits13:30UTC; no acceptance yet.",
+  "publication": {
+    "release_sha": "7d7e912e5cfcbbb478ad8ad5ee3cff1b3d85d3a5",
+    "tree_sha": "d1f2d63a5fe3faaab5a2280c63f4dd5bb388f07d",
+    "expected_head_accepted": "06634d70702299e3f4ada647034510eff609f5ca",
+    "force": false,
+    "workflow_run": 52301251628,
+    "deploy_job": 161748431343,
+    "deploy_status": "completed/success",
+    "pages_deployment_status_checked_at": "2026-12-28T13:07:13.4351530Z",
+    "daily_unchanged_no_send_at": "2026-12-28T13:07:13.6547832Z"
+  },
   "cutoff_at": "2026-12-28T13:04:56Z",
   "prepared_at": "2026-12-28T13:04:56Z",
   "parent_review": {
@@ -20,5 +30,25 @@
     "checks": "daily dryrun/context/build92editions333reports/link461pages/editorial/history/diff pass",
     "preserved": "332priorarticles/23auditrecords/11completeddatekeys exact",
     "calendar_audit": "GenericEuropeoverdue selector is known28DecemberLSEholiday; no alert/backfill."
+  },
+  "live": {
+    "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-28-us-open/",
+    "http_status": 200,
+    "checked_at": "2026-12-28T13:07:50.003777+00:00",
+    "sha256": "cbe85154c5b5c7a41f8e395ec4cedff63da5da55984eb6da07c91cb0401c0f45",
+    "local_sha256": "cbe85154c5b5c7a41f8e395ec4cedff63da5da55984eb6da07c91cb0401c0f45",
+    "marker": "7c4e9b48ac07ad095f52185ae1b5f24d2fc57e75ae035b5a39b2e1ccd7d757b5",
+    "marker_matched": true,
+    "bytes_equal": true
+  },
+  "telegram": {
+    "key": "us/2026-12-28/open",
+    "session_job": 161748695163,
+    "status": "UNCONFIRMED: originalnativejobinprogressbefore13:30UTCtarget; exactmatchingrefs empty by13:08:24UTC (after-read clockbound)",
+    "target_at": "2026-12-28T13:30:00Z",
+    "deadline_at": "2026-12-28T14:30:00Z",
+    "acceptance_id": null,
+    "acceptance_time": null,
+    "next_action": "Reconcile originaljob and exact accepted/pendingrefs nextcheckpoint; reuseacceptedreceipt. Neverblindlyretry uncertain send."
   }
 }
