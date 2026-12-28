@@ -44,11 +44,27 @@
   "telegram": {
     "key": "us/2026-12-28/open",
     "session_job": 161748695163,
-    "status": "UNCONFIRMED: originalnativejobinprogressbefore13:30UTCtarget; exactmatchingrefs empty by13:08:24UTC (after-read clockbound)",
+    "status": "ACCEPTED: original workflow and annotated receipt independently reconciled; no retry/resend",
     "target_at": "2026-12-28T13:30:00Z",
     "deadline_at": "2026-12-28T14:30:00Z",
-    "acceptance_id": null,
-    "acceptance_time": null,
-    "next_action": "Reconcile originaljob and exact accepted/pendingrefs nextcheckpoint; reuseacceptedreceipt. Neverblindlyretry uncertain send."
+    "acceptance_id": 234,
+    "acceptance_time": "2026-12-28T13:30:02.2329187Z",
+    "next_action": "Reuse accepted message234; next US28close checkpoint on29December SGT, no missing holiday catch-up.",
+    "durable_receipt_time": "2026-12-28T13:30:03.4916977Z",
+    "accepted_tag": "221d046fbb37b7823cda88afa97115275d19403f",
+    "session_job_status": "completed/success"
+  },
+  "receipt_reconciliation": {
+    "observed_main": "8ced7494085ea50f761712e56d4e82df625e4e5f",
+    "fresh_snapshot": "235 officialblobhashes verified; treef3906557364a6af29d9281d2d09aa969373445e0",
+    "live": {
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-28-us-open/",
+      "status": 200,
+      "sha256": "cbe85154c5b5c7a41f8e395ec4cedff63da5da55984eb6da07c91cb0401c0f45",
+      "marker_match": true,
+      "checked_at": "2026-12-28T15:59:05.049853+00:00"
+    },
+    "review": "Separate factual/privacy review: exact originalkey/report/release/message and log times match annotatedtag. No content/revision/request or source observation changed.",
+    "validation": "55tests/dryrun/context/audit/build92editions333reports/link461pages/editorial/history/diffpassed. Maintenance selector0; issue/article/request bytesunchanged."
   }
 }
