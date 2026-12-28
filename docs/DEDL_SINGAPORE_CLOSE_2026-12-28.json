@@ -8,7 +8,32 @@
   "report_id": "2026-12-28-singapore-close",
   "calendar": "28December schedulednormalSGXday, continuouscashends17:00SGT andTradeatCloseends17:16; originaltarget18:16SGT. LSEclosed28Dec; noLondonalert.",
   "routing": "Luna6 boundedSGclosingresearch andtargetedfinal-vs-intraday/issuerlisting/rightsverification; Sol6.1compilation; parentfactual/privacyreview separate.",
-  "publication": "pending",
+  "publication": {
+    "commit": "e284bfb0285a7a2fcdf7f6eeeaf4b0b6640d5943",
+    "tree": "61a9d82e7a091cc05e92cab5e225416a816f0a28",
+    "workflow_run": 52271524600,
+    "deploy_job": 161649458106,
+    "deploy": "completed/success",
+    "Pages_at": "2026-12-28T10:01:51.2433483Z",
+    "daily_guard": "2026-12-28T10:01:51.3126419Z unchanged/no send",
+    "live": {
+      "http": 200,
+      "sha256": "70b24183be8ff405efa699d3af50201de81b37683ca32be2b7c912b2eab2b4ba",
+      "marker": "e02d479922caeecdae8763865bb41d8d78c973df83d83081ed9ce8e413c0b7ab",
+      "matched": true,
+      "checked_at": "2026-12-28T10:02:16.909862+00:00"
+    },
+    "session_job": 161649839566,
+    "Telegram": {
+      "key": "singapore/2026-12-28/close",
+      "status": "UNCONFIRMED: pre-target native job in progress",
+      "target_at": "2026-12-28T10:16:00Z",
+      "receipt_refs_at_10_02_35UTC": [],
+      "message_id": null,
+      "accepted_at": null,
+      "next_action": "Reconcile original job and exact pending/accepted refs at next checkpoint. Do not retry, change key or restart waiting job."
+    }
+  },
   "cutoff_at": "2026-12-28T10:00:00Z",
   "prepared_at": "2026-12-28T10:00:00Z",
   "parent_review_by": "2026-12-28T10:00:28Z",
