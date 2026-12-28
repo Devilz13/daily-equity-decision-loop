@@ -2059,3 +2059,15 @@ Luna6 research and targeted source/rights/clock/contradiction checks fed into So
 Release55f11838dccc754a0feb34fa759319494102a1e0/tree1f1d142548efe635933bbc38981992ee0464df9f accepted nonforce againstf5a5988. Actions52185737507 deploy161373474748/session161373680487 completed success. Pages23:07:40.5454739UTC; exact liveHTTP200/fullSHA256/marker matched23:08:26.854406UTC, after acceptance. Original key asia/2026-12-28/open, message229 accepted2026-12-27T23:08:06.6197512Z; durable23:08:07.6826652Z; annotatedtage97364ea5ca0a59226df5bb6e01f95e97b0525e9 independently matched. Acceptance is not readership. No manual/retry/revision/newkey send. Daily unchanged, no digest resend.
 
 Proofdocs/DEDL_ASIA_OPEN_2026-12-28.json. Receipt-only maintenance changes no issue/article/key and selects none. First resumption output verified; next due08:00 canonical daily still to verify independently. BOJ07:50SGT release future at intake, not an outcome. Recurrence unchanged, holiday issues not replayed.
+
+
+## 28 December morning — resumption preparation
+
+Expected main4fdb4ae88154f4db972e8eedf948a79cc872f7b2/tree8dda3ec987cf61ee20a547d737d9d088b95324da; fresh230blob verifiedsnapshot. Issue091/226 andAsia28/229 originalacceptedreceipts retained, no resend.28Decembercanonical missing onbase.18–27maintenance deliberately skipped, no backfill; Cards retired andWolf pipeline unchanged.
+
+Bounded Luna6 markets/Forex/NVIDIA/REDL andWorldWatch/Military/Cyber evidence reused acrossdesks; Sol6.1 compilation. Targeted review corrected SECtimezone ambiguity byomittingacceptancetimes, distinguished detailidentity fromcurrentcomparison, andseparated23DecCSAletter fromolderincidentstatistic. One currentHimalaya13Fmetadata comparison, TCIcurrentindexgap andtwo priorno-retrygaps remain distinct fromarchivereconciliation/trading. BOJopinions released28Dec08:50JST concern17–18meeting, notnewdecision. Parent factual/privacy review andallrequiredchecks stillneedcompletion beforeatomicrelease. Proofdocs/DEDL_MORNING_2026-12-28.json.
+
+
+## Issue092 — reviewed canonical release batch
+
+Prepared/cutoff2026-12-28T00:02:50Z; parent factual/privacy review completeby00:05:29Z, distinct fromfirstlive. Fullcurrent-day edition delayed honestly, sourcecompletionbounds distinct fromfetchinstants. NewSGX28webopening, SingaporeAIcyberdefensivereport andBekaaMondaystrategicreport; no duplicatedConflictcard.55tests/dryrun/context/build92editions329reports/457pagelinks/editorial/history/diffpassed; all326incumbents exact. Proofdocs/DEDL_MORNING_2026-12-28.json. Nextatomicexpected-head release, exactPagesmarkers andoriginaldailyreceipt; SGXopening no separatealert. Recurrenceunchanged.
