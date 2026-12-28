@@ -117778,5 +117778,341 @@
       "strategic_only": true,
       "reviewed_at": "2026-12-28T00:02:50Z"
     }
+  },
+  {
+    "id": "2026-12-28-singapore-close",
+    "title": "Singapore close, 28 December: final cash evidence remains incomplete",
+    "summary": "Final STI close, closing breadth and exchange-wide turnover remain unverified at the cutoff. Opening news is not a closing print. All 11 sector rows and five independent coverage statuses remain DATA INCOMPLETE. Market image gap: no permitted verified closing panel. Local preparation is not deployment or delivery.",
+    "channel": "markets",
+    "regions": [
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-28T10:00:00Z",
+    "updated_at": "2026-12-28T10:00:00Z",
+    "cutoff_at": "2026-12-28T10:00:00Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgx-rule",
+        "title": "Standing normal trading phases, including Trade at Close 17:06–17:16 SGT. Undated: published_at is the schema-required review-date proxy, not an asserted publication date or hour. Parent full-body read completed BY 2026-12-28T09:57:46Z; accessed_at is that upper bound, not an exact fetch instant. Primary original; short factual paraphrase only, no licensed feed or screenshot.",
+        "publisher": "Singapore Exchange",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+        "type": "primary",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-28T09:57:46Z"
+      },
+      {
+        "id": "mom-holidays",
+        "title": "Public holidays for 2026, published 16 June 2025; publication hour unverified. Original morning parent body-read completion bound retained: 2026-12-27T23:59:14Z. Not refreshed for this close. Primary original; calendar facts paraphrased only.",
+        "publisher": "Ministry of Manpower",
+        "url": "https://www.mom.gov.sg/newsroom/press-releases/2025/0616-public-holidays-for-2026",
+        "type": "primary",
+        "published_at": "2025-06-16",
+        "accessed_at": "2026-12-27T23:59:14Z"
+      },
+      {
+        "id": "zaobao-open",
+        "title": "Singapore shares open lower after Christmas; 28 December body date, publication hour unverified. Observation is 09:05 SGT opening context. AI English translation of Chinese canonical reporting: one evidence chain, not independent corroboration. Luna final review completed BY 2026-12-28T09:57:59Z, not exact retrieval time; parent reader failed once. Only attributed opening narrative used; no raw quote panel, numeric snapshot, full-text reproduction or inferred redistribution rights.",
+        "publisher": "Lianhe Zaobao",
+        "url": "https://www.zaobao.com.sg/en/finance/singapore/singapore-shares-open-lower-first-trading-day-after-christmas-all-three-major-banks-fall",
+        "type": "secondary",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-28T09:57:59Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Monday 28 December: SGX standing normal cash phases are 09:00–12:00 and 13:00–17:00 SGT, followed by closing phases and eligible Trade at Close 17:06–17:16. MOM lists Friday 25 December as Christmas Day, not 28 December. This establishes the normal calendar reference, not exhaustive individual-halt clearance or proof of executed trades.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-rule",
+          "mom-holidays"
+        ]
+      },
+      {
+        "text": "The separate native delivery target is 28 December 18:16 SGT / 10:16 UTC, one hour after Trade at Close ends. Preparation before the target is not permission to send early; deployment, exact live marker and original-key freshness/receipt checks remain for the native guard. This local record does not establish publication or delivery.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-rule"
+        ]
+      },
+      {
+        "text": "Zaobao describes a lower opening and weakness in the three major banks at 09:05 SGT on 28 December. This is attributed opening context, not final bank closes or a Financials sector return. No post-17:16 closing body from Zaobao, CNA or The Business Times was verified in the final source follow-up.",
+        "kind": "fact",
+        "source_ids": [
+          "zaobao-open",
+          "sgx-rule"
+        ]
+      },
+      {
+        "text": "At the final follow-up through 09:57:59 UTC, the final STI cash close, closing breadth and exchange-wide turnover remained unverified. Intraday, historical-vendor and CFD indications differ in instrument or time; disagreement does not disprove a cash close. Raw-feed numeric quotes are omitted because timing, comparability and reuse rights were not resolved. A morning global-market headline is not closing evidence or proof of a causal driver.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-rule",
+          "zaobao-open"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: no current permitted benchmark/breadth panel or matched issuer earnings, cash flow and valuation comparison. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-rule",
+          "mom-holidays"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: no verified final STI, closing breadth, exchange-wide turnover or matched issuer cash/funding screen. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-rule",
+          "mom-holidays"
+        ]
+      },
+      {
+        "text": "Global ex-US / ex-Singapore — DATA INCOMPLETE: no synchronized regional cash panel, FX-adjusted issuer comparison or verified cross-market attribution. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-rule",
+          "mom-holidays"
+        ]
+      },
+      {
+        "text": "Direct listed REITs / property trusts — DATA INCOMPLETE: no current trust-level collections, occupancy, distribution coverage, hedges and maturity reconciliation. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-rule",
+          "mom-holidays"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE: no current holdings/NAV reconciliation, spreads, fees, tracking comparison or verified flows. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-rule",
+          "mom-holidays"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "No closing-market cause is established. Calendar timing and a weaker opening do not identify the final session direction or its driver.",
+        "transmission": "DEDL conditional analysis: documented funding, currency or demand changes could affect exposed firms through debt resets, invoice costs or customer collections, but require matched observations and issuer exposure.",
+        "confidence": "inference",
+        "alternatives": "Opening weakness can reverse; issuer-specific news, thin participation, fixed contracts and hedges can dominate. Morning policy context alone supplies no new closing attribution.",
+        "source_ids": [
+          "sgx-rule",
+          "zaobao-open"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Closing evidence resolves the gap",
+        "outcome": "A permitted final cash record could support a closing sentiment comparison without inferring sector performance from the STI.",
+        "trigger": "Dated final cash basis, prior comparable session, defined advance/decline universe and exchange-wide turnover become available.",
+        "invalidation": "Only opening, intraday, CFD or untimed vendor indications are available, or quote reuse remains unresolved.",
+        "horizon": "28 December 18:16 SGT review and subsequent dated correction if evidence arrives later.",
+        "source_ids": [
+          "sgx-rule",
+          "zaobao-open"
+        ]
+      },
+      {
+        "name": "Funding or demand transmission is confirmed",
+        "outcome": "Exposed borrowers, importers or suppliers could face changed costs or cash receipts.",
+        "trigger": "Matched FX/rate observations and dated issuer debt, invoice or shipment disclosures establish material exposure.",
+        "invalidation": "Moves reverse, funding is fixed or hedged, or orders fail to become deliveries and cash.",
+        "horizon": "28 December 19:00 SGT evidence checkpoint and subsequent dated issuer disclosures; this report does not produce an evening edition.",
+        "source_ids": [
+          "sgx-rule",
+          "mom-holidays"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "28 December 18:16 SGT: review permitted final SGX cash evidence and the native delivery gate; target is not a send receipt.",
+        "due_at": "2026-12-28T10:16:00Z",
+        "confirms": "Final dated cash records, comparable prior session, breadth universe and turnover units resolve their respective gaps; delivery separately requires the native live/receipt guard.",
+        "contradicts": "Intraday or derivative rows and opening news cannot resolve the close; no live or receipt proof means delivery remains unconfirmed.",
+        "source_ids": [
+          "sgx-rule",
+          "mom-holidays"
+        ]
+      },
+      {
+        "signal": "28 December 19:00 SGT: next evidence checkpoint for issuer cash exposure and closing-panel reconciliation, not an Asia/India close or evening report in this scope.",
+        "due_at": "2026-12-28T11:00:00Z",
+        "confirms": "Permitted timed FX/rates and original issuer disclosures establish a testable funding or demand channel.",
+        "contradicts": "Calendar entries, inaccessible notice bodies or unmatched price moves leave the hypotheses unconfirmed.",
+        "source_ids": [
+          "sgx-rule",
+          "mom-holidays"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-28T10:00:00Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-12-28",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX normal-day reference; individual halts not exhaustively cleared",
+          "status": "verified-session",
+          "source_ids": [
+            "sgx-rule",
+            "mom-holidays"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "DATA INCOMPLETE: final closing sentiment and change from the prior comparable cash session are unresolved.",
+        "indicators": "Current session: attributed 09:05 SGT weaker-opening narrative only. Current closing STI, breadth and turnover unavailable; prior comparable final cash proxies unavailable in the permitted packet. No quantified current-versus-prior closing comparison, risk-on/off label or final sector direction is inferred. Source access and observation clocks are distinct.",
+        "source_ids": [
+          "zaobao-open",
+          "sgx-rule"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No verified 28 December closing sector-return panel; matched funded orders, accepted deliveries and collections unavailable.",
+          "implication": "DEDL conditional analysis: Higher accepted shipments could help cash generation. No observed sector return or causal effect asserted.",
+          "watchpoint": "28 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Qualification or announced demand need not become receipts.",
+          "source_ids": []
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No verified 28 December closing sector-return panel; matched paid usage, subscriber receipts and network spending unavailable.",
+          "implication": "DEDL conditional analysis: Paid demand could support recurring cash. No observed sector return or causal effect asserted.",
+          "watchpoint": "28 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Adoption or traffic can rise without monetization.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No verified 28 December closing sector-return panel; matched unit sales, bookings, cancellations and collections unavailable.",
+          "implication": "DEDL conditional analysis: Completed sales could help margins if pricing holds. No observed sector return or causal effect asserted.",
+          "watchpoint": "28 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Discounting and cancellations can erase the gain.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No verified 28 December closing sector-return panel; matched volumes, input invoices and inventory turns unavailable.",
+          "implication": "DEDL conditional analysis: Lower input costs could help gross margins. No observed sector return or causal effect asserted.",
+          "watchpoint": "28 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Price pass-through or weaker volumes can offset savings.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No verified 28 December closing sector-return panel; matched physical deliveries, realized prices and contract resets unavailable.",
+          "implication": "DEDL conditional analysis: Higher realized prices could help sellers but raise customer costs. No observed sector return or causal effect asserted.",
+          "watchpoint": "28 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Fixed contracts or hedges can delay transmission.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "No verified 28 December closing sector-return panel; matched closing bank panel, deposits, lending margins and credit losses unavailable. Zaobao opening bank narrative is not a final cash panel.",
+          "implication": "DEDL conditional analysis: Asset repricing could support margins if funding and losses stay contained. No observed sector return or causal effect asserted.",
+          "watchpoint": "28 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Opening bank weakness is not sector performance; deposit costs may offset asset yields.",
+          "source_ids": [
+            "zaobao-open"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No verified 28 December closing sector-return panel; matched treatment volumes, reimbursements and collections unavailable.",
+          "implication": "DEDL conditional analysis: More paid procedures could cover fixed costs. No observed sector return or causal effect asserted.",
+          "watchpoint": "28 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Staffing costs or delayed reimbursement can absorb growth.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "No verified 28 December closing sector-return panel; matched funded orders, accepted shipments and freight receipts unavailable.",
+          "implication": "DEDL conditional analysis: Completed orders could support operating cash. No observed sector return or causal effect asserted.",
+          "watchpoint": "28 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Backlog announcements can be deferred or cancelled.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No verified 28 December closing sector-return panel; matched tonnage, inventories and realized input/output spreads unavailable.",
+          "implication": "DEDL conditional analysis: Better realized spreads could support margins. No observed sector return or causal effect asserted.",
+          "watchpoint": "28 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Benchmark moves may not reach realized prices.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "No verified 28 December closing sector-return panel; matched trust closing panel, collections, occupancy, hedges and debt maturities unavailable.",
+          "implication": "DEDL conditional analysis: Refinancing changes could affect distribution coverage. No observed sector return or causal effect asserted.",
+          "watchpoint": "28 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Fixed debt and steady collections can cushion costs; direct trust screening remains separate.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No verified 28 December closing sector-return panel; matched billed load, tariff recovery and funded connections unavailable.",
+          "implication": "DEDL conditional analysis: Higher billed demand could cover fixed costs. No observed sector return or causal effect asserted.",
+          "watchpoint": "28 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Unconnected announced load or unrecovered costs can absorb benefits.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Conditional: verified Singapore customer demand or funding changes could affect exposed Asian suppliers; no regional or India closing direction is asserted.",
+          "trigger": "Dated Singapore issuer orders/collections and identified Asian counterparty exposure, with matched funding observations.",
+          "invalidation": "Local demand, cancelled orders or hedges dominate; no documented exposure means no demonstrated transmission.",
+          "source_ids": [
+            "sgx-rule",
+            "mom-holidays"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Conditional: Singapore-linked European borrowers or exporters could face changed hedge costs or demand. London 28 December closure is retained from the confirmed morning calendar outcome, not treated as a live London cash signal; no fresh LSE retrieval is claimed here.",
+          "trigger": "After a verified next European trading session, permitted funding quotes and issuer disclosures establish exposure; continental venues require separate calendars.",
+          "invalidation": "Closed venues, stable funding, fixed contracts or no exposure prevent a cash-market inference. Morning closure evidence is reused without advancing its clock.",
+          "source_ids": [
+            "sgx-rule",
+            "mom-holidays"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Conditional: Singapore USD invoices or US supplier demand could transmit a verified FX or order change; no US session outcome is inferred.",
+          "trigger": "Timed permitted USD/SGD observations and original importer or supplier disclosures show material unhedged costs or accepted orders.",
+          "invalidation": "Hedges, stable landed costs, reversed FX moves or uncollected orders weaken transmission.",
+          "source_ids": [
+            "sgx-rule",
+            "mom-holidays"
+          ]
+        }
+      ]
+    }
   }
 ]
