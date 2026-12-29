@@ -2207,3 +2207,8 @@ Releasec1bc3e2147b61bbbdd0098288f0b987b83d34f92/treea34f0ad00ce7b6b884336359a673
 ## US29open — original accepted receipt reconciled
 
 Observedmaincded1cc39ca3fe025c59eb30cfc396afca89412a/treed6524956d8a1fa3a0e2e731fca860e225e0296fe;243officialblobhashesverifiedfreshsnapshot. Originalsessionjob162510931849 acceptedkeyus/2026-12-29/open message242at13:30:02.3999672UTC29Dec,durable13:30:03.8435957UTC. Annotatedtag29318de957e6dc89afe18123124553de2bf109ba independentlymatchedoriginalc1bc3e2release/report/key/ID. ExactliveHTTP200/fullSHA256/marker matchedagain 2026-12-29T15:57:47.638062+00:00. PriorpretargetUNCONFIRMED resolved, no retry/resend. Proofdocs/DEDL_US_OPEN_2026-12-29.json. Outcome-onlymaintenance changesnoarticle/issue/key andselectsnone. No newduebriefatthischeck; nextLondon29close30Dec01:30SGT thenUS29close06SGT, noearlyheatmap/research/holidaybackfill/Cards/Wolf/private/schedulechanges.
+
+
+## London29close — reviewed preparation
+
+Base91a46875f5ecf4893fe595c63a2652e2cbd349fc/treeac953f34d5632eb9ec562205e909105e37a91c31;243officialblobhashesverifiedfreshsnapshot. Luna6boundedresearch,targetedBoEseries/postcloseclassification/Fedcalendar/clock/rightsquestions fedSol6.1. ParentfullbodyLSEcalendar/hours,BoEandFedverifiedby16:59:23UTCcompletionbound. NoverifiedfinalFTSE/breadth/turnover/11sectors;conflictingvendorquotesexcluded,holidayliquidityonlyhypothesis.31Deccalendarclosingprocessstartnotfinalprint. Cutoff17:00UTC; parentfactualprivacyreview 2026-12-29T17:02:41Z. Keyeurope/2026-12-29/close,target17:30UTC30Dec01:30SGT;nativeguardonly. Proofdocs/DEDL_LONDON_CLOSE_2026-12-29.json. Earlier29accepted236–242reused;London28closednotmissing. Noissue/holidaybackfill/Cards/Wolf/private/heatmap/schedulechanges. Requiredchecksnext.

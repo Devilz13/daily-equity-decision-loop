@@ -123169,5 +123169,424 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-29-europe-close",
+    "title": "London close: final-price gaps, reused UK financing evidence and the Fed minutes watch",
+    "summary": "29 December London close: final FTSE direction, breadth, turnover and all eleven sector panels remain unverified. BoE November financing is reused morning evidence; Fed minutes are schedule-only. Five independent groups remain DATA INCOMPLETE. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "europe",
+      "us",
+      "asia",
+      "singapore",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-29T17:03:48Z",
+    "updated_at": "2026-12-29T17:03:48Z",
+    "cutoff_at": "2026-12-29T17:00:00Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "lse-calendar",
+        "title": "Official business-days calendar: 28 December non-trading and 31 December half-day, closing process commencing from 12:30 London time. Regular Tuesday 29 December status is inferred from the weekday calendar and absence of an exception, not an explicit dated regular-session row or exhaustive halt clearance. Publication/update unknown; published_at is a schema-required review-date proxy. Parent full-body review completed by 16:59:23 UTC on 29 December, an upper bound rather than exact retrieval second. Brief factual paraphrase only.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-29T16:59:23Z"
+      },
+      {
+        "id": "lse-hours",
+        "title": "Standing official personal-investing FAQ: 08:00–16:30 London trading hours. Publication/update unknown; published_at is a schema-required review-date proxy. Parent full-body review completed by 29 December 16:59:23 UTC, an upper bound rather than exact retrieval second. Scheduled hours do not verify final executions, every auction, security halt or other European venue. Brief factual paraphrase only.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing",
+        "type": "primary",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-29T16:59:23Z"
+      },
+      {
+        "id": "boe-capital",
+        "title": "November 2026 capital issuance: parent full-body result verified by 29 December 09:59:02 UTC and reconfirmed by 16:59:23 UTC after-read completion upper bound. Latest accessed_at records the supplied parent recheck bound, not exact retrieval second or a new release. Published 29 December, hour unknown. UK residents, all currencies, not seasonally adjusted. Reused morning result; no new post-close development. Brief factual paraphrase only, no copied tables.",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/statistics/capital-issuance/2026/november-2026",
+        "type": "primary",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-29T16:59:23Z"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "Official December calendar full body: minutes of 8–9 December meeting scheduled 30 December at 14:00 ET. Last updated 24 June 2025; not a newly issued calendar. Parent review completed by 29 December 16:59:23 UTC, an upper bound rather than exact retrieval second. Schedule only; no minutes, policy outcome or reaction verified. Brief factual paraphrase only.",
+        "publisher": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "type": "primary",
+        "published_at": "2025-06-24",
+        "accessed_at": "2026-12-29T16:59:23Z"
+      },
+      {
+        "id": "dedl-close-audit",
+        "title": "Public-safe DEDL research audit of the supplied parent/Luna evidence packet: primary full-body completion upper bound 16:59:23 UTC; Luna 16:58:45 UTC is a before-read clock, not an after-read timestamp. Records excluded vendor lineage, conflicting/stale as-of labels and unverified reuse rights without copied numerical quotes, plus final-price, five-group, eleven-sector, FX, image and other evidence gaps. published_at is the audit review-date proxy, not website first publication. accessed_at records this compilation of the supplied audit metadata, not a fresh vendor or website retrieval. No independent website fetch claimed.",
+        "publisher": "DEDL",
+        "url": "https://github.com/Devilz13/daily-equity-decision-loop/blob/main/docs/DEDL_LONDON_CLOSE_2026-12-29.json",
+        "type": "primary",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-29T17:03:31Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Tuesday 29 December 2026 is the Europe desk-local session date. Regular London trading is inferred from the official weekday calendar: 28 December is non-trading and 31 December is a half-day with the closing process commencing from 12:30 London. The standing FAQ supports an 08:00–16:30 London cash anchor. On 29 December London is GMT: scheduled cash close 16:30 UTC / 30 December 00:30 SGT. This is calendar-and-hours evidence, not proof of a final auction print, an uninterrupted session or continental exchange coverage.",
+        "kind": "fact",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours"
+        ]
+      },
+      {
+        "text": "This report uses a 29 December 17:00 UTC / 30 December 01:00 SGT evidence cutoff. The assigned closing-read target is 17:30 UTC / 30 December 01:30 SGT; the report is prepared before that target. Scheduled cash close, editorial target, evidence cutoff and actual preparation time are different clocks. Preparation does not establish accepted publication, deployment or delivery; these are reconciled separately.",
+        "kind": "fact",
+        "source_ids": [
+          "lse-hours"
+        ]
+      },
+      {
+        "text": "No primary final FTSE 100/250 close, final European index panel, breadth, turnover or all-eleven-sector closing panel is verified in the supplied packet. Current synchronized yields, FX, commodities, volatility and positioning are also unavailable. No FTSE level, return, direction, closing leadership or contribution is adopted. These are evidence gaps, not zero changes or proof that the market was flat.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-close-audit"
+        ]
+      },
+      {
+        "text": "The supplied final crosscheck does not establish a consistent final cash observation. No vendor numerical quotes, tables, screenshots or market images are reproduced; reuse rights are not verified. Market image unavailable: no verified, reusable current image or attachment is established.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-close-audit"
+        ]
+      },
+      {
+        "text": "Bank of England November net capital issuance by UK residents was £13.5bn versus £1.9bn in October, across all currencies and not seasonally adjusted. The increase mainly reflected £10.6bn lower repayments alongside £1.0bn higher issuance. These supplied component changes are rounded. This result was already verified by 09:59:02 UTC and reconfirmed by the 16:59:23 UTC parent review bound: reused morning evidence, not a new post-close release or closing-market catalyst.",
+        "kind": "fact",
+        "source_ids": [
+          "boe-capital"
+        ]
+      },
+      {
+        "text": "The Fed December calendar, last updated 24 June 2025, schedules minutes of the 8–9 December meeting for 30 December at 14:00 ET, which is 14:00 EST / 19:00 UTC / 31 December 03:00 SGT. This is a confirmed schedule only, not released minutes, a new policy decision or an observed market reaction.",
+        "kind": "fact",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "text": "No contemporary liquidity measurement is supplied. Thin holiday trading is only an alternative hypothesis for any subsequently verified price behavior; it is not an observed condition, a measured volume result or an established explanation for this close. No new Cuba or UKMTO update is verified in this packet.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-close-audit"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE. No current independent final cash panel, breadth, turnover, all-sector comparison, issuer cash conversion or comparable valuation evidence is supplied. The US cash session is separate from the London close; the Fed schedule supplies no current price verdict.",
+        "kind": "fact",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE. No independent verified SGX final breadth/turnover, comparable issuer receipts, funding exposure or valuation panel is supplied. UK aggregate financing cannot establish Singapore performance or business quality.",
+        "kind": "fact",
+        "source_ids": [
+          "boe-capital"
+        ]
+      },
+      {
+        "text": "Global ex-US / ex-Singapore — DATA INCOMPLETE. London calendar context and a UK historical aggregate do not provide synchronized final European or Asian prices, sector panels, issuer economics or currency exposure. No regional directional conclusion is established.",
+        "kind": "fact",
+        "source_ids": [
+          "lse-calendar",
+          "boe-capital"
+        ]
+      },
+      {
+        "text": "Direct listed REITs / property trusts — DATA INCOMPLETE. Trust-specific occupancy, rent collections, debt maturities, hedges, refinancing costs and distribution coverage are not verified. A property-sector label or aggregate issuance cannot replace trust-level cash evidence.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-close-audit"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE. Current holdings, NAV, premiums/discounts, spreads, flows, tracking, fees and executable liquidity are unverified. Index direction is itself unavailable and cannot establish fund economics. All five coverage groups retain independent gaps; none inherits a conclusion from another.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-close-audit"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: a rise in net issuance driven mainly by lower repayments is different from a broad acceleration in gross financing demand.",
+        "transmission": "Reduced repayments can raise the aggregate net financing balance without proving stronger investment, easier funding or improved receipts at a named issuer. Check the instruments, issuer mix, maturity schedule and use of proceeds before drawing an operating conclusion.",
+        "confidence": "inference",
+        "alternatives": "Timing, refinancing and repayment concentration can dominate the monthly aggregate. The smaller rise in issuance could still matter to particular borrowers, but no issuer-level allocation or contemporaneous market response is verified.",
+        "source_ids": [
+          "boe-capital"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: upcoming Fed minutes could affect expectations only after their contents and the relevant market observations are verified.",
+        "transmission": "Any change in expected US funding conditions could reach European borrowers, dollar revenues and refinancing through actual currency, maturity and hedge exposures.",
+        "confidence": "inference",
+        "alternatives": "The minutes may reiterate known information; subsequent data, fixed funding and hedges can dominate. Calendar proximity does not establish a surprise or cause today’s London close.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "explanation": "No evidence-supported explanation of London closing direction is available.",
+        "transmission": "Final cash observations and matched participation would be needed before connecting any move to macro news, corporate developments or trading conditions.",
+        "confidence": "uncertain",
+        "alternatives": "Issuer-specific news, positioning, other markets or holiday liquidity could be alternative hypotheses; none is measured or established in this packet.",
+        "source_ids": [
+          "dedl-close-audit"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Financing evidence supports operating activity",
+        "outcome": "Reassess named borrowers only if new records connect financing with funded investment, accepted deliveries and receipts.",
+        "trigger": "Issuer disclosures identify actual new financing, terms, deployment and cash conversion rather than only fewer repayments.",
+        "invalidation": "Maturity timing, refinancing or lower repayments explain the aggregate without incremental operating cash.",
+        "horizon": "30 December existing editorial review and subsequent dated issuer disclosures; no invented company release date.",
+        "source_ids": [
+          "boe-capital"
+        ]
+      },
+      {
+        "name": "Minutes change funding expectations",
+        "outcome": "Assess European and cross-market funding sensitivity conditionally after the actual minutes.",
+        "trigger": "30 December minutes contain material information relative to known policy and verified post-release yields, FX and funding terms show a corresponding change.",
+        "invalidation": "Known information, offsetting subsequent data or fixed funding and hedges contain transmission; an unverified price move does not confirm the case.",
+        "horizon": "30 December 19:00 UTC / 31 December 03:00 SGT release and subsequent verified observations.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "name": "Closing evidence remains unresolved",
+        "outcome": "Retain no directional verdict and all eleven sector and five independent coverage gaps.",
+        "trigger": "Final cash labels, observation periods, breadth, turnover and permitted source rights remain unresolved.",
+        "invalidation": "Coherent dated final-session records and instrument-specific evidence resolve each gap independently.",
+        "horizon": "30 December existing 08:00 SGT editorial review; later evidence must retain its actual access time.",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "30 December 08:00 SGT existing editorial review: resolve the 29 December final cash, sector and image gaps; review clock only, not an exchange release.",
+        "due_at": "2026-12-30T00:00:00Z",
+        "confirms": "Explicit final-session labels, coherent as-of clocks, breadth/turnover, all eleven sector observations and usable source rights; named financing and cash records where available.",
+        "contradicts": "Stale or derived headers, conflicting rows, one stock as a sector proxy or an inferred liquidity condition offered as a final close.",
+        "source_ids": [
+          "lse-hours",
+          "boe-capital"
+        ]
+      },
+      {
+        "signal": "30 December 14:00 EST / 19:00 UTC / 31 December 03:00 SGT: scheduled publication of minutes of the Fed 8–9 December meeting.",
+        "due_at": "2026-12-30T19:00:00Z",
+        "confirms": "Actual minutes, verified publication clock and material incremental content, followed by matched market and borrower evidence.",
+        "contradicts": "Schedule text treated as released minutes, a policy decision or a current market reaction.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "signal": "31 December from 12:30 London / UTC, 20:30 SGT: calendar-listed commencement of London half-day closing process. Verify final trading phases before setting the closing-read clock.",
+        "due_at": "2026-12-31T12:30:00Z",
+        "confirms": "Official half-day terms and actual final-phase timing support an appropriately timed future closing read.",
+        "contradicts": "Using the normal 16:30 cash anchor or claiming that a calendar entry certifies an executed final price.",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-29T17:03:48Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-12-29",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "LSE regular Tuesday session inferred from official calendar and standing London hours; continental exceptions and individual interruptions not exhaustively verified.",
+          "status": "verified-session",
+          "source_ids": [
+            "lse-calendar",
+            "lse-hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Closing risk appetite and FTSE direction remain unverified; no bullish, bearish or flat verdict is established.",
+        "indicators": "No verified final cash levels, breadth, turnover, eleven-sector leadership, synchronized yields/FX/commodities, volatility or positioning. No contemporary liquidity measurement: thin holiday trading is an alternative hypothesis only. Morning BoE data and a Fed calendar cannot establish closing causation.",
+        "source_ids": [
+          "boe-capital",
+          "fed-calendar"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No verified closing technology panel, funded supplier orders, accepted deliveries or collections.",
+          "implication": "DEDL conditional analysis: A financing aggregate does not establish AI or other technology demand. Funded deployment and cash conversion would support a named supplier; deferral, substitution and execution costs could offset it.",
+          "watchpoint": "30 December morning review: original funded orders, delivery acceptance and receipts; retain the sector-close gap.",
+          "source_ids": [
+            "boe-capital"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No verified closing platform/telecom panel, advertising receipts, subscriber retention or network economics.",
+          "implication": "DEDL conditional analysis: No current sector demand conclusion is supported. Contracted monetization and collections would matter; churn, spending restraint or delayed capacity use are countercases.",
+          "watchpoint": "30 December morning review: original operator disclosures, receipts and service continuity; no inferred sector return.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No verified closing discretionary panel, sales volumes, household credit performance or issuer collections.",
+          "implication": "DEDL conditional analysis: Funding conditions may affect demand only through actual borrower and customer exposures. Income, promotions, product mix and fixed borrowing terms can offset the channel.",
+          "watchpoint": "30 December morning review and later issuer disclosures: units, realized margins, credit losses and collections.",
+          "source_ids": [
+            "fed-calendar"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No verified closing staples panel, unit volumes, procurement resets or realized price mix.",
+          "implication": "DEDL conditional analysis: No current defensive leadership is established. Input-cost relief requires contract and inventory evidence; discounting or weak volumes can absorb any benefit.",
+          "watchpoint": "30 December morning review: original procurement, volumes, pricing and cash evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No verified closing energy panel, oil/gas settlement, physical-flow change or matched issuer realizations.",
+          "implication": "DEDL conditional analysis: No energy-price direction or new disruption is established. Actual supply loss could affect realizations, while inventories, alternative supply, hedges and weak demand could offset it.",
+          "watchpoint": "30 December morning review: dated settlement basis and original operator evidence; no new maritime update assumed.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "UK aggregate issuance is verified; closing bank/insurer returns, borrower mix, deposit costs and credit losses are not.",
+          "implication": "DEDL conditional analysis: Lower repayments dominate the net-issuance change and do not prove stronger loan demand or bank revenue. Repayment timing and refinancing are countercases to a demand interpretation.",
+          "watchpoint": "30 December morning review: instrument and issuer composition, actual funding terms, deposits and credit evidence.",
+          "source_ids": [
+            "boe-capital"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No verified closing health-care panel, reimbursement changes, provider receipts or regulatory outcomes.",
+          "implication": "DEDL conditional analysis: No new sector operating thesis is established. Any funding sensitivity needs actual debt and reimbursement exposure; fixed funding, productivity and payment terms can offset pressure.",
+          "watchpoint": "30 December morning review: original provider/regulator disclosures and comparable receipts.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "No verified closing industrials panel, funded backlog, accepted deliveries or logistics cash evidence.",
+          "implication": "DEDL conditional analysis: Aggregate net issuance cannot establish capital spending or delivery demand. Financed orders and customer acceptance would support transmission; options, delays and refinancing can weaken it.",
+          "watchpoint": "30 December morning review: funded scope, execution milestones, deliveries and cash.",
+          "source_ids": [
+            "boe-capital"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No verified closing materials panel, physical purchasing, inventories, output or realized spreads.",
+          "implication": "DEDL conditional analysis: No current physical-demand conclusion follows from financing totals. Actual purchases and collections would matter; stock accumulation, substitution or weaker demand are countercases.",
+          "watchpoint": "30 December morning review: original physical demand, inventory and realized-margin evidence.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "No verified closing property panel or trust-level occupancy, rent receipts, debt ladders, hedges and distribution coverage.",
+          "implication": "DEDL conditional analysis: Any funding benefit requires actual maturities and refinancing terms. Fixed debt, funded refinancing or resilient rent may cushion pressure; weaker collections may offset easier funding.",
+          "watchpoint": "30 December morning review and post-minutes evidence: trust-specific receipts, maturities and funding; retain the independent REIT gap.",
+          "source_ids": [
+            "boe-capital",
+            "fed-calendar"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No verified closing utilities panel, commissioned capacity, connected load, tariff recovery or project cash evidence.",
+          "implication": "DEDL conditional analysis: Financing does not establish energized capacity or recoverable revenue. Enforceable recovery and accepted connections could support returns; delays, idle assets and funding costs are countercases.",
+          "watchpoint": "30 December morning review: original operator/regulator commissioning, recovery and cash records.",
+          "source_ids": [
+            "boe-capital"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "us",
+          "scenario": "DEDL inference: UK financing composition and eventual Fed information may matter to US lenders, customers or suppliers through identified contracts and funding exposures; no US directional conclusion is established.",
+          "trigger": "Actual minutes and named currency, maturity, credit and customer-payment evidence establish a material link.",
+          "invalidation": "Known information, limited linkage, fixed funding, hedges or repayment timing prevent the assumed operating effect.",
+          "source_ids": [
+            "boe-capital",
+            "fed-calendar"
+          ]
+        },
+        {
+          "market": "asia",
+          "scenario": "DEDL inference: European demand and dollar funding may reach Asian suppliers and borrowers through actual funded orders and balance-sheet exposure; no current Asian return is inferred.",
+          "trigger": "Named accepted orders, collections, invoice currencies and actual funding changes demonstrate transmission.",
+          "invalidation": "Domestic demand, inventory buffers, substitution, hedges or execution delays dominate; UK net issuance alone is insufficient.",
+          "source_ids": [
+            "boe-capital",
+            "fed-calendar"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "DEDL inference: SG lenders, logistics firms, suppliers and trusts require specific borrower, customer or tenant links before UK financing or US expectations can affect their cash economics.",
+          "trigger": "Issuer records establish actual repricing, currency exposure, maturities, deliveries and rent or customer collections.",
+          "invalidation": "Limited exposure, fixed funding, hedging or resilient receipts contain transmission; no SGX direction or trust distribution conclusion is established.",
+          "source_ids": [
+            "boe-capital",
+            "fed-calendar"
+          ]
+        }
+      ]
+    }
   }
 ]
