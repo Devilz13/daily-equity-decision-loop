@@ -123588,5 +123588,413 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-29-us-close",
+    "title": "US close: reported index declines; sector confirmation remains incomplete",
+    "summary": "AP reports lower US closes: S&P 500 7,393.40, Dow 50,455.94 and Nasdaq 24,936.33. Sector, cross-asset and independent instrument evidence remain incomplete. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "us",
+      "europe",
+      "asia",
+      "singapore",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-29T22:03:12Z",
+    "updated_at": "2026-12-29T22:03:12Z",
+    "cutoff_at": "2026-12-29T22:02:30Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nyse-hours",
+        "title": "Standing 09:30–16:00 Eastern core hours; parent full-body recheck completed by accessed_at, an upper bound rather than request instant. Publication/update unknown; published_at is a schema-required review-date proxy, not asserted publication. Regular Tuesday inferred jointly with original 2026 exceptions; exceptional halts not exhaustively checked. Brief calendar facts only.",
+        "publisher": "NYSE",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-29T21:59:42Z"
+      },
+      {
+        "id": "ice-2026",
+        "title": "Original 2026–28 calendar release: 24 December 2026 early close 13:00 ET, 25 December closed. Parent full-body recheck completed by accessed_at upper bound. Regular 29 December Tuesday inferred with standing hours, not an explicit session row or exhaustive halt review. Same ICE/NYSE lineage. Brief calendar facts only.",
+        "publisher": "Intercontinental Exchange / NYSE",
+        "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/",
+        "type": "primary",
+        "published_at": "2025-12-23",
+        "accessed_at": "2026-12-29T22:00:43Z"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "December calendar updated 24 June 2025; parent full-body recheck completed by accessed_at upper bound. Minutes scheduled 30 December 14:00 EST / 19:00 UTC / 31 December 03:00 SGT. Future calendar only; no released minutes or outcome.",
+        "publisher": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "type": "primary",
+        "published_at": "2025-06-24",
+        "accessed_at": "2026-12-29T21:59:42Z"
+      },
+      {
+        "id": "ap-close",
+        "title": "Parent full-body target lines 1799–1814 verified by 22:00:43 UTC after-read completion bound, not exact request second. published_at 21:33:23 UTC is Luna-supplied SEARCH metadata, not body-verified publication time; update unknown. One AP secondary reporting lineage; primary closing feed unavailable. Brief factual paraphrase only; no copied table/image.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-a258be904578b15928e8122c9aebd531",
+        "type": "secondary",
+        "published_at": "2026-12-29T21:33:23Z",
+        "accessed_at": "2026-12-29T22:00:43Z"
+      },
+      {
+        "id": "audit-gap",
+        "title": "Parent-supplied public-safe US29 close audit proof and compilation gap record. Own research limitations only, never external market evidence or independent corroboration. published_at is schema-required local record-date proxy, not verified first-live publication; accessed_at denotes local supplied-packet compilation bound, not a public URL fetch.",
+        "publisher": "DEDL",
+        "url": "https://github.com/Devilz13/daily-equity-decision-loop/blob/main/docs/DEDL_US_CLOSE_2026-12-29.json",
+        "type": "primary",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-29T22:02:30Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Regular Tuesday 29 December NYSE cash schedule inferred from standing hours and original 2026 exceptions: 09:30–16:00 EST; cash end 21:00 UTC / 30 December 05:00 SGT. Post-close target 22:00 UTC / 30 December 06:00 SGT. Calendar evidence does not certify all securities or exclude every exceptional halt.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse-hours",
+          "ice-2026"
+        ]
+      },
+      {
+        "text": "AP reports S&P 500 7,393.40, down 25.57 points; Dow 50,455.94, down 25.98; Nasdaq Composite 24,936.33, down 154.30; Russell 2000 2,686.33, down 5.86. Roughly 58% of S&P names closed lower. One secondary lineage; primary closing-feed confirmation unavailable.",
+        "kind": "fact",
+        "source_ids": [
+          "ap-close"
+        ]
+      },
+      {
+        "text": "Federal Reserve minutes remain a future scheduled event: 30 December 14:00 EST / 19:00 UTC / 31 December 03:00 SGT. No minutes result, policy surprise or session causation is established.",
+        "kind": "fact",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: final comparable sector participation, turnover, volatility, synchronized cross-assets and issuer cash evidence remain unverified in this compilation. This independent coverage status is not cleared by another group or an individual instrument.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: current STI, local breadth, turnover and issuer funding evidence remain unverified in this compilation. This independent coverage status is not cleared by another group or an individual instrument.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Global ex-US / ex-Singapore — DATA INCOMPLETE: synchronized regional cash, FX and comparable issuer evidence across markets excluding both the US and Singapore remain unverified in this compilation. This independent coverage status is not cleared by another group or an individual instrument.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Direct listed REITs / property trusts — DATA INCOMPLETE: trust-level rents, collections, distribution coverage, debt maturities and hedges remain unverified in this compilation. This independent coverage status is not cleared by another group or an individual instrument.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE: current holdings, NAV, spreads, fees, tracking, liquidity and verified flows remain unverified in this compilation. This independent coverage status is not cleared by another group or an individual instrument.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Market image gap: no verified time-aligned, rights-cleared sector panel is available. No vendor table, screenshot or inferred sector returns supplied.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Evidence exclusions: unqualified vendor tables and numerical sector observations, uncertain pre-close wire metadata, rights-unverified reporting and issuer assertions without verified primary support are excluded. Missing observations are neither zero returns nor evidence of no event. Cash-close observations are distinct from intraday, futures and after-hours evidence.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Evidence cutoff is 29 December 22:02:30 UTC / 30 December 06:02:30 SGT. Preparation is delayed relative to the 06:00 SGT closing-read target. Source access clocks are completion bounds, not observation timestamps. Accepted publication, exact live report and delivery are reconciled separately.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Session causation remains unestablished: missing synchronized sector, constituent and cross-asset evidence prevents attributing market outcomes to a particular catalyst.",
+        "transmission": "Conditional only: changes in demand or financing could reach issuer revenue, collections and refinancing costs when matched observations and contractual exposures support the link.",
+        "confidence": "uncertain",
+        "alternatives": "Concentration, routine positioning, local news, hedges or liquidity conditions could dominate; no explanation is verified as the session driver.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "explanation": "A future central-bank publication cannot establish a released policy outcome at this cutoff.",
+        "transmission": "Conditional only: subsequent verified changes in policy expectations could affect discount rates, FX and funding when time-aligned evidence confirms repricing.",
+        "confidence": "inference",
+        "alternatives": "An unsurprising release, prior pricing, fixed funding and hedges could limit transmission; calendar timing alone proves no market effect.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Participation becomes testable",
+        "outcome": "Resolve individual sector gaps only where comparable evidence supports it.",
+        "trigger": "Dated final sector, breadth and turnover observations have a stated universe and permitted use.",
+        "invalidation": "Conflicting universes, stale clocks or concentrated constituent effects leave generalization unsupported.",
+        "horizon": "30–31 December 2026 scheduled editorial and session reviews; no extra research task created.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "name": "Funding repricing after scheduled minutes",
+        "outcome": "Assess exposed issuers only if funding transmission is subsequently verified.",
+        "trigger": "Released minutes and matched rates/FX observations corroborate changed expectations and issuer exposure.",
+        "invalidation": "No surprise, contrary cross-assets, hedges or fixed funding weaken the proposed link.",
+        "horizon": "30–31 December 2026 scheduled editorial and session reviews; no extra research task created.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "name": "Evidence gaps persist",
+        "outcome": "Retain each of the five independent incomplete coverage statuses.",
+        "trigger": "Dated attributable evidence or use rights remain unresolved.",
+        "invalidation": "Each group independently obtains sufficient comparable evidence.",
+        "horizon": "30–31 December 2026 scheduled editorial and session reviews; no extra research task created.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "30 December 08:00 SGT / 00:00 UTC editorial review; review checkpoint, not a data release.",
+        "due_at": "2026-12-30T00:00:00Z",
+        "confirms": "Resolve final sector and instrument evidence with dated sources and explicit rights.",
+        "contradicts": "Unqualified tables, absent observations or incompatible universes retain gaps.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "signal": "30 December scheduled NYSE cash open 09:30 EST / 14:30 UTC / 22:30 SGT; recheck calendar exceptions.",
+        "due_at": "2026-12-30T14:30:00Z",
+        "confirms": "Verified venue status and separately dated new-session participation support comparisons.",
+        "contradicts": "Changed hours, exceptional closure or absent time-aligned evidence prevents comparison.",
+        "source_ids": [
+          "nyse-hours",
+          "ice-2026"
+        ]
+      },
+      {
+        "signal": "30 December Fed minutes scheduled 14:00 EST / 19:00 UTC / 31 December 03:00 SGT; future calendar only.",
+        "due_at": "2026-12-30T19:00:00Z",
+        "confirms": "Actual released text and synchronized rates/FX evidence permit a new assessment.",
+        "contradicts": "Delay, unavailable body or no corroborated repricing leaves the conditional transmission unresolved.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-29T22:03:12Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-12-29",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE cash anchor; regular Tuesday inferred from standing hours and original 2026 exceptions; exceptional halts not exhaustively checked",
+          "status": "verified-session",
+          "source_ids": [
+            "nyse-hours",
+            "ice-2026"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Broad sentiment remains DATA INCOMPLETE.",
+        "indicators": "Comparable volatility, turnover and synchronized cross-assets remain unavailable; no causal attribution established.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "29 December 2026 cash-close Information Technology evidence gap: no qualified comparable final sector return, breadth or turnover panel with verified observation clock, universe and use rights. An index or issuer observation is not a sector proxy.",
+          "implication": "Conditional only: Accepted deliveries and collections could convert funded technology demand into cash; inventory or customer concentration could offset it.",
+          "watchpoint": "30 December 2026 00:00 UTC / 08:00 SGT editorial review: seek dated Information Technology final participation and issuer cash evidence; retain gap if unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "29 December 2026 cash-close Communication Services evidence gap: no qualified comparable final sector return, breadth or turnover panel with verified observation clock, universe and use rights. An index or issuer observation is not a sector proxy.",
+          "implication": "Conditional only: Paid demand and retention could support receipts; service costs and investment could absorb gains.",
+          "watchpoint": "30 December 2026 00:00 UTC / 08:00 SGT editorial review: seek dated Communication Services final participation and issuer cash evidence; retain gap if unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "29 December 2026 cash-close Consumer Discretionary evidence gap: no qualified comparable final sector return, breadth or turnover panel with verified observation clock, universe and use rights. An index or issuer observation is not a sector proxy.",
+          "implication": "Conditional only: Stable unit demand and lower landed costs could help margins; discounts and credit stress could offset them.",
+          "watchpoint": "30 December 2026 00:00 UTC / 08:00 SGT editorial review: seek dated Consumer Discretionary final participation and issuer cash evidence; retain gap if unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "29 December 2026 cash-close Consumer Staples evidence gap: no qualified comparable final sector return, breadth or turnover panel with verified observation clock, universe and use rights. An index or issuer observation is not a sector proxy.",
+          "implication": "Conditional only: Procurement relief could improve margins after inventory turns; weak volume or promotions could consume it.",
+          "watchpoint": "30 December 2026 00:00 UTC / 08:00 SGT editorial review: seek dated Consumer Staples final participation and issuer cash evidence; retain gap if unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "29 December 2026 cash-close Energy evidence gap: no qualified comparable final sector return, breadth or turnover panel with verified observation clock, universe and use rights. An index or issuer observation is not a sector proxy.",
+          "implication": "Conditional only: Physical prices could affect producer receipts and user costs; supply and hedges could mute transmission.",
+          "watchpoint": "30 December 2026 00:00 UTC / 08:00 SGT editorial review: seek dated Energy final participation and issuer cash evidence; retain gap if unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "29 December 2026 cash-close Financials evidence gap: no qualified comparable final sector return, breadth or turnover panel with verified observation clock, universe and use rights. An index or issuer observation is not a sector proxy.",
+          "implication": "Conditional only: Asset repricing could lift income; deposit costs and credit losses could compress margins.",
+          "watchpoint": "30 December 2026 00:00 UTC / 08:00 SGT editorial review: seek dated Financials final participation and issuer cash evidence; retain gap if unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "29 December 2026 cash-close Health Care evidence gap: no qualified comparable final sector return, breadth or turnover panel with verified observation clock, universe and use rights. An index or issuer observation is not a sector proxy.",
+          "implication": "Conditional only: Utilization could support collections; payer delays and staffing costs could erode cash conversion.",
+          "watchpoint": "30 December 2026 00:00 UTC / 08:00 SGT editorial review: seek dated Health Care final participation and issuer cash evidence; retain gap if unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "29 December 2026 cash-close Industrials evidence gap: no qualified comparable final sector return, breadth or turnover panel with verified observation clock, universe and use rights. An index or issuer observation is not a sector proxy.",
+          "implication": "Conditional only: Orders could reach cash through production, acceptance and payment; cancellations or delays could interrupt conversion.",
+          "watchpoint": "30 December 2026 00:00 UTC / 08:00 SGT editorial review: seek dated Industrials final participation and issuer cash evidence; retain gap if unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "29 December 2026 cash-close Materials evidence gap: no qualified comparable final sector return, breadth or turnover panel with verified observation clock, universe and use rights. An index or issuer observation is not a sector proxy.",
+          "implication": "Conditional only: Cost relief could widen spreads; weaker selling prices, volumes or inventory accumulation could offset it.",
+          "watchpoint": "30 December 2026 00:00 UTC / 08:00 SGT editorial review: seek dated Materials final participation and issuer cash evidence; retain gap if unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "29 December 2026 cash-close Real Estate evidence gap: no qualified comparable final sector return, breadth or turnover panel with verified observation clock, universe and use rights. An index or issuer observation is not a sector proxy.",
+          "implication": "Conditional only: Refinancing could reduce distributable cash; fixed debt, hedges and rent collection could cushion it.",
+          "watchpoint": "30 December 2026 00:00 UTC / 08:00 SGT editorial review: seek dated Real Estate final participation and issuer cash evidence; retain gap if unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "29 December 2026 cash-close Utilities evidence gap: no qualified comparable final sector return, breadth or turnover panel with verified observation clock, universe and use rights. An index or issuer observation is not a sector proxy.",
+          "implication": "Conditional only: Contracted demand could become billable capacity; delays or inadequate cost recovery could strand capital.",
+          "watchpoint": "30 December 2026 00:00 UTC / 08:00 SGT editorial review: seek dated Utilities final participation and issuer cash evidence; retain gap if unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Conditional inference: Verified US demand or funding changes could reach Asian suppliers through orders, accepted deliveries and collections.",
+          "trigger": "At the next verified Asian sessions, match dated customer disclosures, receipts and local funding/FX exposures.",
+          "invalidation": "Local demand, substitution, inventory or hedges dominate; missing matched evidence prevents direction claims.",
+          "source_ids": [
+            "audit-gap",
+            "fed-calendar"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Conditional inference: Verified demand or dollar-funding changes could affect exporters and borrowers.",
+          "trigger": "At the next verified European sessions, match actual refinancing and sales exposures with dated rates/FX evidence.",
+          "invalidation": "Fixed contracts, local factors and hedges absorb the change; no regional direction is implied.",
+          "source_ids": [
+            "audit-gap",
+            "fed-calendar"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Conditional inference: Verified funding or demand changes could reach borrowers, trusts and logistics issuers through debt resets and paid demand.",
+          "trigger": "At the next verified SGX session, compare maturity and hedge terms, tenant collections and realized transport receipts.",
+          "invalidation": "Fixed debt, local tenants, hedges or diversified routes cushion exposure; no local price or distribution direction follows.",
+          "source_ids": [
+            "audit-gap",
+            "fed-calendar"
+          ]
+        }
+      ]
+    }
   }
 ]
