@@ -2168,3 +2168,8 @@ Base961cf206239f3b4fbde3fb8cc1312aabf74c1a7b/tree8f956763ba8795c23699ac0b9ea46d4
 ## London29open — exact live and original accepted receipt
 
 Releasec78adfba275c72277de33af20970ec1986d96dc3/treef6a501cf62c88b49bda284d30809d02579f2bf03 acceptednonforce against961cf20.55tests/requiredcheckspassed,93editions338reports467pages,337incumbentsexact. Actions52469794087 deploy162318412681/session162318871100; Pagesstatus07:06:39.1062700UTC, exactliveHTTP200/fullSHA256/marker matched07:07:12.506925UTC. Originalkeyeurope/2026-12-29/open message238accepted07:06:57.6808828UTC,durable07:06:58.9100451UTC; annotatedtagdfb4c4f15ea2cb9c3203f1fdbd3afb4a55be9d70 independentlymatchedoriginalrelease/report/key/ID. Acceptanceisnotreadership. Daily093unchanged/nosend. Proofdocs/DEDL_LONDON_OPEN_2026-12-29.json. Outcome-onlymaintenance changesnoarticle/issue/key andselectsnone. NextSG29close18:16SGT thenAsia29close/evening19SGT; BoE09:30UTCschedule notverifiedresult. Noholidaybackfill/Cards/Wolf/private/schedulechanges.
+
+
+## SG29close — reviewed preparation
+
+Basecf40c9f509b8447841671abaee29b1fa42e4336a/treeea32b3de898c1f0a19ad7072b6503c9701932416;240officialblobhashesverifiedfreshsnapshot. Luna6boundedresearch,targetedcash/TAC/deliveryclock andBoEbodyquestions fedSol6.1. ParentBoEbodyverified09:59:02UTC:UKresidentNovnet13.5vsOct1.9billionGBP/allcurrencies/NSA lowerrepayments, conditionalSingaporechannelnotactualfundingshift. No verifiedfinalSTI/breadth/turnover/11sectorpanels; stale/intraday/CFDquotesexcluded. Cutoff10:00:11UTC, parentfactualprivacyreview 2026-12-29T10:00:52Z. Keysingapore/2026-12-29/close target10:16UTC, noearlysend. Proofdocs/DEDL_SINGAPORE_CLOSE_2026-12-29.json. Nootherdesk/issue/heatmap/private/Cards/Wolf/schedulechanges. Requiredchecksnext.

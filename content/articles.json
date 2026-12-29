@@ -121233,5 +121233,402 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-29-singapore-close",
+    "title": "Singapore close, 29 December: final cash evidence unavailable; UK issuance context verified",
+    "summary": "SGX cash and Trade at Close have ended, but final STI, closing breadth and turnover remain unverified. All 11 sectors and five independent research statuses remain DATA INCOMPLETE. Verified November UK issuance is funding context only. Market image gap: no permitted verified closing panel. Delivery target is 18:16 SGT.",
+    "channel": "markets",
+    "regions": [
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-29T10:00:52Z",
+    "updated_at": "2026-12-29T10:00:52Z",
+    "cutoff_at": "2026-12-29T10:00:11Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgx",
+        "title": "Indexed full-body evidence supplied by 29 December 00:02:16 UTC after-read bound, not exact fetch time. Parent live page returned a shell only; no live-body verification asserted. Standing cash phases and both 24/31 December half-days are visible; 29 December absent. Publication date unknown; published_at is the schema-required review-date proxy, not publication.",
+        "publisher": "Singapore Exchange",
+        "url": "https://www.sgx.com/securities/trading",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-29T00:02:16Z",
+        "type": "primary"
+      },
+      {
+        "id": "mom",
+        "title": "Parent full-body check completed by 29 December 00:01:51 UTC after-read upper bound, not an exact retrieval instant. 2026 table lists 25 December, not 29 December. Publication date unknown; published_at is the schema-required review-date proxy, not publication.",
+        "publisher": "Ministry of Manpower",
+        "url": "https://www.mom.gov.sg/employment-practices/public-holidays",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-29T00:01:51Z",
+        "type": "primary"
+      },
+      {
+        "id": "sgx-rule",
+        "title": "Standing normal trading phases, including Trade at Close 17:06–17:16 SGT. Undated: published_at is the schema-required review-date proxy, not an asserted publication date or hour. Parent full-body read completed BY 2026-12-28T09:57:46Z; accessed_at is that upper bound, not an exact fetch instant. Primary original; short factual paraphrase only, no licensed feed or screenshot.",
+        "publisher": "Singapore Exchange",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+        "type": "primary",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-28T09:57:46Z"
+      },
+      {
+        "id": "boe-capital",
+        "title": "November 2026 capital issuance: parent verified full body by 29 December 09:59:02 UTC after-read completion bound, not exact fetch second. Published 29 December, hour unknown. UK residents, all currencies, non-seasonally adjusted. Current result supersedes the earlier placeholder only for this read; prior London report unchanged. Short factual paraphrase only; no copied tables.",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/statistics/capital-issuance/2026/november-2026",
+        "type": "primary",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-29T09:59:02Z"
+      },
+      {
+        "id": "issue093",
+        "title": "Canonical Issue093; market source cutoff 29 December 00:02:16 UTC, desk bound 00:02:04 UTC, preparation 00:09:26 UTC. Original external clocks retained, including AP 28 December 22:02:17 UTC; no external refresh through local reuse. accessed_at denotes local compilation completion only, not an external request or first-live check. Currentlocalcompilationcompletion bound; underlyingexternalclocksunchanged.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/29/",
+        "type": "primary",
+        "published_at": "2026-12-29T00:09:26Z",
+        "accessed_at": "2026-12-29T10:00:11Z"
+      },
+      {
+        "id": "asia-open",
+        "title": "29 December Asia opening report; original cutoff 28 December 23:05:38 UTC and original JPX body bound 23:03:52 UTC. Tokyo schedule is not current Asian cash evidence. accessed_at denotes local compilation completion only, not an external request or first-live check. Currentlocalcompilationcompletion bound; underlyingexternalclocksunchanged.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-29-asia-open/",
+        "type": "primary",
+        "published_at": "2026-12-28T23:06:06Z",
+        "accessed_at": "2026-12-29T10:00:11Z"
+      },
+      {
+        "id": "us-close",
+        "title": "28 December US-close report; original cutoff 22:04:26 UTC. DEDL derivative reuse, not independent AP corroboration. accessed_at denotes local compilation completion only, not an external request or first-live check. Currentlocalcompilationcompletion bound; underlyingexternalclocksunchanged.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-28-us-close/",
+        "type": "primary",
+        "published_at": "2026-12-28T22:05:01Z",
+        "accessed_at": "2026-12-29T10:00:11Z"
+      },
+      {
+        "id": "ap-close",
+        "title": "28 December US cash close; Luna-supplied accessible full body reviewed by 22:02:17 UTC after-read completion bound, not an exact fetch second. Publication 21:42:51 UTC supplied by corrected packet; update time unknown. Parent body-reader failed at approximately 22:02 UTC and did not retry; not parent-confirmed. AP is one reporting lineage, with no primary closing-feed corroboration. Brief reported index facts only; no source text, table or image copied. Retained unchanged original external access clock; local London reuse is not a fresh external read.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be",
+        "type": "secondary",
+        "published_at": "2026-12-28T21:42:51Z",
+        "accessed_at": "2026-12-28T22:02:17Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Tuesday 29 December regular-session status is inferred from retained indexed SGX hours and the checked MOM holiday table, not exhaustive interruption clearance. Scheduled cash ends at 17:00 SGT; eligible Trade at Close ends at 17:16. Both phases have elapsed at this cutoff. This does not verify an executed final price. Original source access bounds are retained; the unsupported live SGX route was not retried.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "mom",
+          "sgx-rule"
+        ]
+      },
+      {
+        "text": "18:16 SGT / 10:16 UTC is the separate native delivery target, one hour after TAC ends, not a cash-market deadline. Local compilation is distinct from first-live publication and delivery. The original singapore/2026-12-29/close key remains subject to native deployment, live-marker, freshness and receipt guards; no early send.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-rule"
+        ]
+      },
+      {
+        "text": "Final 29 December STI cash close, closing breadth, exchange-wide turnover and all 11 sector closing panels remain unverified in the supplied bounded review. SGX home/snippets concern 28 December; vendor intraday and delayed feeds are excluded in full, including numbers and direction. Neither earlier opening context nor stale quotes establish this close. No current cash, CFD, futures or intraday price is asserted.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "issue093"
+        ]
+      },
+      {
+        "text": "The bounded changed-evidence search substantiated no material new issuer, cybersecurity or policy development in the checked material. This describes the search outcome, not proof that no events occurred or exhaustive market coverage. Source and current-price gaps remain open.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "issue093"
+        ]
+      },
+      {
+        "text": "The Bank of England reports November net capital issuance by UK residents of £13.5bn versus £1.9bn in October, across all currencies and not seasonally adjusted. The rise mainly reflects lower repayments. The result body was parent-verified by 09:59:02 UTC on 29 December; publication date is 29 December and publication hour is unknown. This replaces the earlier schedule-only placeholder for the current read; the prior London report remains unchanged.",
+        "kind": "fact",
+        "source_ids": [
+          "boe-capital"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: no current permitted benchmark/breadth panel or matched issuer earnings, cash flow and valuation comparison. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "issue093"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: no verified final STI, closing breadth, exchange-wide turnover or matched issuer cash/funding screen. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "issue093"
+        ]
+      },
+      {
+        "text": "Global ex-US / ex-Singapore — DATA INCOMPLETE: no synchronized regional cash panel, FX-adjusted issuer comparison or verified cross-market attribution. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "issue093"
+        ]
+      },
+      {
+        "text": "Direct listed REITs / property trusts — DATA INCOMPLETE: no current trust-level collections, occupancy, distribution coverage, hedges and maturity reconciliation. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "issue093"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE: no current holdings/NAV reconciliation, spreads, fees, tracking comparison or verified flows. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "issue093"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "No current Singapore closing direction or market cause is established. UK issuance is historical monthly financing context, not a contemporaneous SGX performance indicator.",
+        "transmission": "DEDL conditional analysis: disclosed UK borrower or customer exposure could reach Singapore banks, trusts or suppliers through refinancing terms, debt resets and collections; matched issuer exposure and current funding observations are required.",
+        "confidence": "inference",
+        "alternatives": "Lower repayments can increase net issuance without demonstrating stronger new funding demand. Fixed debt, hedges, immaterial UK exposure and issuer-specific conditions can dominate; no Singapore effect follows from this release alone.",
+        "source_ids": [
+          "boe-capital",
+          "sgx",
+          "issue093"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Closing evidence resolves the gap",
+        "outcome": "A permitted final cash record could support a closing sentiment comparison without inferring sector performance from the STI.",
+        "trigger": "Dated final cash basis, prior comparable session, defined advance/decline universe and exchange-wide turnover become available.",
+        "invalidation": "Only opening, intraday, CFD or untimed vendor indications are available, or quote reuse remains unresolved.",
+        "horizon": "29 December 18:16 SGT review and subsequent dated correction if evidence arrives later.",
+        "source_ids": [
+          "sgx",
+          "boe-capital"
+        ]
+      },
+      {
+        "name": "Funding or demand transmission is confirmed",
+        "outcome": "Exposed borrowers, importers or suppliers could face changed costs or cash receipts.",
+        "trigger": "Dated issuer UK exposure and matched borrowing, FX or collection evidence establish a material funding channel; the monthly aggregate alone is insufficient.",
+        "invalidation": "Moves reverse, funding is fixed or hedged, or orders fail to become deliveries and cash.",
+        "horizon": "29 December 19:00 SGT evidence checkpoint and subsequent dated issuer disclosures; this report does not produce an evening edition.",
+        "source_ids": [
+          "sgx",
+          "boe-capital"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "29 December 18:16 SGT: review permitted final SGX cash evidence and the native delivery gate; target is not a send receipt.",
+        "due_at": "2026-12-29T10:16:00Z",
+        "confirms": "Final dated cash records, comparable prior session, breadth universe and turnover units resolve their respective gaps; delivery separately requires the native live/receipt guard.",
+        "contradicts": "Intraday or derivative rows and opening news cannot resolve the close; no live or receipt proof means delivery remains unconfirmed.",
+        "source_ids": [
+          "sgx-rule",
+          "boe-capital"
+        ]
+      },
+      {
+        "signal": "29 December 19:00 SGT: next evidence checkpoint for issuer cash exposure and closing-panel reconciliation, not an Asia/India close or evening report in this scope.",
+        "due_at": "2026-12-29T11:00:00Z",
+        "confirms": "Permitted timed FX/rates and original issuer disclosures establish a testable funding or demand channel.",
+        "contradicts": "Calendar entries, inaccessible notice bodies or unmatched price moves leave the hypotheses unconfirmed.",
+        "source_ids": [
+          "sgx-rule",
+          "boe-capital"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-29T10:00:52Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-12-29",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX normal-day reference; individual halts not exhaustively cleared",
+          "status": "verified-session",
+          "source_ids": [
+            "sgx",
+            "mom",
+            "sgx-rule"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "DATA INCOMPLETE: final Singapore closing sentiment and comparison with the prior comparable cash close are unresolved.",
+        "indicators": "No verified final STI, advance/decline universe, turnover, sector breadth, volatility or matched FX/rates panel. Stale vendor direction is excluded. Dated overseas context and the UK monthly financing release do not establish current SGX risk-on/off sentiment.",
+        "source_ids": [
+          "sgx",
+          "boe-capital",
+          "issue093"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No verified 29 December closing sector-return panel; matched funded orders, accepted deliveries and collections unavailable.",
+          "implication": "DEDL conditional analysis: Higher accepted shipments could help cash generation. No observed sector return or causal effect asserted.",
+          "watchpoint": "29 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Qualification or announced demand need not become receipts.",
+          "source_ids": []
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No verified 29 December closing sector-return panel; matched paid usage, subscriber receipts and network spending unavailable.",
+          "implication": "DEDL conditional analysis: Paid demand could support recurring cash. No observed sector return or causal effect asserted.",
+          "watchpoint": "29 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Adoption or traffic can rise without monetization.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No verified 29 December closing sector-return panel; matched unit sales, bookings, cancellations and collections unavailable.",
+          "implication": "DEDL conditional analysis: Completed sales could help margins if pricing holds. No observed sector return or causal effect asserted.",
+          "watchpoint": "29 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Discounting and cancellations can erase the gain.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No verified 29 December closing sector-return panel; matched volumes, input invoices and inventory turns unavailable.",
+          "implication": "DEDL conditional analysis: Lower input costs could help gross margins. No observed sector return or causal effect asserted.",
+          "watchpoint": "29 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Price pass-through or weaker volumes can offset savings.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No verified 29 December closing sector-return panel; matched physical deliveries, realized prices and contract resets unavailable.",
+          "implication": "DEDL conditional analysis: Higher realized prices could help sellers but raise customer costs. No observed sector return or causal effect asserted.",
+          "watchpoint": "29 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Fixed contracts or hedges can delay transmission.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "No verified 29 December closing sector-return or bank panel; deposit repricing, lending margins and credit-loss evidence remain incomplete. UK monthly issuance is separate financing context.",
+          "implication": "DEDL conditional analysis: Asset repricing could support margins if funding and losses stay contained. No observed sector return or causal effect asserted.",
+          "watchpoint": "29 December 19:00 SGT editorial evidence review: seek current funding terms and disclosed borrower exposure. Countercase: lower repayments do not establish new credit demand or Singapore bank performance.",
+          "source_ids": [
+            "boe-capital"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No verified 29 December closing sector-return panel; matched treatment volumes, reimbursements and collections unavailable.",
+          "implication": "DEDL conditional analysis: More paid procedures could cover fixed costs. No observed sector return or causal effect asserted.",
+          "watchpoint": "29 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Staffing costs or delayed reimbursement can absorb growth.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "No verified 29 December closing sector-return panel; matched funded orders, accepted shipments and freight receipts unavailable.",
+          "implication": "DEDL conditional analysis: Completed orders could support operating cash. No observed sector return or causal effect asserted.",
+          "watchpoint": "29 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Backlog announcements can be deferred or cancelled.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No verified 29 December closing sector-return panel; matched tonnage, inventories and realized input/output spreads unavailable.",
+          "implication": "DEDL conditional analysis: Better realized spreads could support margins. No observed sector return or causal effect asserted.",
+          "watchpoint": "29 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Benchmark moves may not reach realized prices.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "No verified 29 December closing sector-return panel; matched trust closing panel, collections, occupancy, hedges and debt maturities unavailable.",
+          "implication": "DEDL conditional analysis: Refinancing changes could affect distribution coverage. No observed sector return or causal effect asserted.",
+          "watchpoint": "29 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Fixed debt and steady collections can cushion costs; direct trust screening remains separate.",
+          "source_ids": [
+            "boe-capital"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No verified 29 December closing sector-return panel; matched billed load, tariff recovery and funded connections unavailable.",
+          "implication": "DEDL conditional analysis: Higher billed demand could cover fixed costs. No observed sector return or causal effect asserted.",
+          "watchpoint": "29 December 19:00 SGT evidence review: seek dated original operating disclosures and permitted final records. Countercase: Unconnected announced load or unrecovered costs can absorb benefits.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Conditional: verified Singapore customer demand or funding changes could affect exposed Asian suppliers; no regional or India closing direction is asserted. UK financing context is conditional and does not establish a current cash response.",
+          "trigger": "Dated Singapore issuer orders/collections and identified Asian counterparty exposure, with matched funding observations.",
+          "invalidation": "Local demand, cancelled orders or hedges dominate; no documented exposure means no demonstrated transmission.",
+          "source_ids": [
+            "sgx",
+            "boe-capital",
+            "issue093"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Conditional: Singapore-linked European borrowers or exporters could face changed hedge costs or demand. London 28 December closure is retained from the confirmed morning calendar outcome, not treated as a live London cash signal; no fresh LSE retrieval is claimed here. UK financing context is conditional and does not establish a current cash response.",
+          "trigger": "After a verified next European trading session, permitted funding quotes and issuer disclosures establish exposure; continental venues require separate calendars.",
+          "invalidation": "Closed venues, stable funding, fixed contracts or no exposure prevent a cash-market inference. Morning closure evidence is reused without advancing its clock.",
+          "source_ids": [
+            "sgx",
+            "boe-capital",
+            "issue093"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Conditional: Singapore USD invoices or US supplier demand could transmit a verified FX or order change; no US session outcome is inferred. UK financing context is conditional and does not establish a current cash response.",
+          "trigger": "Timed permitted USD/SGD observations and original importer or supplier disclosures show material unhedged costs or accepted orders.",
+          "invalidation": "Hedges, stable landed costs, reversed FX moves or uncollected orders weaken transmission.",
+          "source_ids": [
+            "sgx",
+            "boe-capital",
+            "issue093"
+          ]
+        }
+      ]
+    }
   }
 ]
