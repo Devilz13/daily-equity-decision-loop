@@ -2153,3 +2153,8 @@ Release42bf9545e6e23157e232277ea2c85d5f68ac4c30/tree0cf5e9a6bc462c5979260c1c2c95
 ## Issue093 — reviewed morning preparation
 
 Base4e5ee012bb12aa7fe5a484e0e5e39dab2ef9c970/tree752c02e1760726b40e0ec39f173f31d65e014e0d;237officialblobhashesverifiedfreshsnapshot. Luna6markets/desks,targetedclock/sourceauthentication/rightsquestions fedSol6.1. Sourcecutoff00:02:16UTC29Dec,prep00:09:26UTCdelayededition. NewSGX29webcompanioninmainmorningdigest; qualifiedUKMTOmaster-reportmaterialMilitaryupdate,noduplicateConflictcard. Cubaclaimsheld,Parliamentofficialsourcegap,olderhospitalcontextonly;BOJNovemberactualunverified. Exactly4REDLoutcomes,onlyHimalayacurrentmetadatacheck,otherno-retrygaps preserved. Parentfactual/privacyreviewcomplete,requiredchecksnext. Asia236/US235reused; noholidaybackfill/Cards/Wolf/privatechanges. Proofdocs/DEDL_MORNING_2026-12-29.json.
+
+
+## Issue093 — exact live and accepted daily receipt
+
+Release0547f70f9faa44bf826d465cf06ae4694e190f24/treea755b89e55e6667742f60e34bc2af4cb279ec85c acceptednonforce against4e5ee01.55tests/requiredcheckspassed,93editions337reports466pages,335incumbentsexact. Actions52414654894 deploy162135001208/session162135296174 bothcompleted/success. Pagesstatus00:11:26.5235953UTC; exactliveissue+2reportsHTTP200/fullSHA256matched00:11:57.910442–00:12:04.826395UTC. Dailykey93:2026-12-29:2026-12-29-v1 Telegram237accepted00:11:27.7935413UTC originalresponse,notreadership. Separate sessionguard00:11:45.1497158UTC noeligible/nosend. No extraSGX orAsiaalert; originalAsia236/US235reused. Proofdocs/DEDL_MORNING_2026-12-29.json. Outcome-onlymaintenance unchangedarticle/issue/key andselectsnone. NextLondon29preopencalendarcheck, SGclose/eveninglater; noholidaybackfill/Cards/Wolf/private/schedulechanges.

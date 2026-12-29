@@ -5,12 +5,53 @@
   "local_base": "e83e6d19007681b131158f60d9d5707886ca14fb",
   "snapshot": "237officialblobhashesmatchedfreshsnapshot",
   "routing": "Luna6markets+desksboundedresearch, targetedclock/lineage/rights/sourceauthenticationquestions backtoLuna, answersfedSol6.1; parentreviewseparate",
-  "publication": "pending",
+  "publication": {
+    "release": "0547f70f9faa44bf826d465cf06ae4694e190f24",
+    "tree": "a755b89e55e6667742f60e34bc2af4cb279ec85c",
+    "expected_head": "4e5ee012bb12aa7fe5a484e0e5e39dab2ef9c970",
+    "force": false,
+    "workflow": 52414654894,
+    "deploy": 162135001208,
+    "session": 162135296174,
+    "status": "bothcompleted/success",
+    "pages_status_at": "2026-12-29T00:11:26.5235953Z"
+  },
   "cutoff_at": "2026-12-29T00:02:16Z",
   "prepared_at": "2026-12-29T00:09:26Z",
   "parent_review": {
     "at": "2026-12-29T00:10:19.112268+00:00",
     "result": "Factual/privacy reviewpassed: masterreportedmaritimeinjuryqualified,nocoordinates/attribution; olderhospitalcontextonlyno12300claim;Parliamentgapnotnositting;Cubaunconfirmedexcluded;SGXindexednotlive/MOMbodyregularinference;BOJpastslotnotoutcome;4REDLCIKs/metadata vsarchive;11sectors/fivestatuses/imagegap;privatepositionsabsent."
   },
-  "validation": "55tests/dryrun/context/build93editions337reports/link466pages/editorial/history/diffpass;335incumbentarticlesexact"
+  "validation": "55tests/dryrun/context/build93editions337reports/link466pages/editorial/history/diffpass;335incumbentarticlesexact",
+  "live": [
+    {
+      "path": "issues/2026/12/29/",
+      "status": 200,
+      "sha256": "a0902a0be9affa8ccb8798bbed9b3f9c1d15b3bfb43e662533b1f674f94f6f1b",
+      "bytes_equal": true,
+      "checked_at": "2026-12-29T00:11:57.910442+00:00"
+    },
+    {
+      "path": "reports/2026-12-29-singapore-open/",
+      "status": 200,
+      "sha256": "65e68b046ba18a8164358122461c0c721bab2492bf998ac19fc99915c83b5463",
+      "bytes_equal": true,
+      "checked_at": "2026-12-29T00:12:01.471062+00:00"
+    },
+    {
+      "path": "reports/2026-12-29-maritime-injury-strategic-review/",
+      "status": 200,
+      "sha256": "f5f82c2315c51be88fad79ec3c72144a3853e5ac1efaa3163ee6137eb1304816",
+      "bytes_equal": true,
+      "checked_at": "2026-12-29T00:12:04.826395+00:00"
+    }
+  ],
+  "telegram": {
+    "key": "93:2026-12-29:2026-12-29-v1",
+    "id": 237,
+    "accepted_at": "2026-12-29T00:11:27.7935413Z",
+    "session_guard_no_send_at": "2026-12-29T00:11:45.1497158Z",
+    "source": "originaldeployjobacceptedresponse afterlivekeyverification",
+    "no_retry": true
+  }
 }
