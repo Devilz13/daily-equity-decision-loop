@@ -7,7 +7,16 @@
   "key": "europe/2026-12-29/close",
   "routing": "Luna6boundedmainresearch,targetedBoEseries/postcloseclassification/Fedcalendar/clock/rightsquestions fedSol6.1compilation;parentfactualprivacyreview separate",
   "publication": {
-    "status": "PREPARATION;notyetaccepted"
+    "release": "f83ff1329162dc2652478287368b284220d40aed",
+    "tree": "81efa8939d5baf139d7b3922d2eda6cfe45b31ea",
+    "status": "ACCEPTED expected-head nonforce;Pagesandexactliveverified",
+    "workflow": 52570584754,
+    "deploy": 162661315228,
+    "deploy_status": "completed/success",
+    "session": 162661667895,
+    "session_status": "in_progressbeforetarget",
+    "pages_status_at": "2026-12-29T17:05:05.3878353Z",
+    "daily_unchanged_no_send_at": "2026-12-29T17:05:05.4482682Z"
   },
   "calendar": {
     "cash_at": "2026-12-29T16:30:00Z",
@@ -17,11 +26,11 @@
   "reconciliation": "Issue093daily237/Asia236/Londonopen238/SGclose239/Asiaclose240/evening241/USopen242acceptedreused;London28closednotmissing;holiday18\u201327deliberatelyskipped;nextdaily30notdueuntil08SGT. NoCards/Wolf/private/heatmap/schedulechanges.",
   "telegram": {
     "key": "europe/2026-12-29/close",
-    "status": "NOTYETATTEMPTED;originalguardonly",
+    "status": "UNCONFIRMED:originalguardjobinprogressbefore17:30UTCtarget;matchingrefs empty by17:05:36UTCafterreadbound",
     "id": null,
     "accepted_at": null,
     "target": "2026-12-29T17:30:00Z",
-    "next_action": "Verifyoriginaldeploy/exactlive/job/receipt;neverblindlyretry."
+    "next_action": "Nextcheckpointreconcileoriginaljob162661667895andaccepted/pendingrefs;reuseacceptedID;neverblindlyretry. NextUS29close30Dec06SGTwithdueheatmapevaluation,then30Decdaily08SGT."
   },
   "cutoff_at": "2026-12-29T17:00:00Z",
   "prepared_at": "2026-12-29T17:03:48Z",
@@ -56,5 +65,14 @@
     ],
     "retained_facts": "BoENovUKresidentallcurrenciesNSA net13.5vs1.9bnGBP lowerrepayments10.6bnandissuance1bn;morningnotnewpostclose. Fedminutes30Dec14EST31Dec03SGTscheduleonly. LSE29regularweekdayinference;31closingprocessstart12:30notfinalexecution."
   },
-  "validation": "55tests/dryrun/context/build93editions343reports/link472pages/editorial/history/diffpass;342incumbentsexact;unchangedissues/request/private/Wolf/heatmap"
+  "validation": "55tests/dryrun/context/build93editions343reports/link472pages/editorial/history/diffpass;342incumbentsexact;unchangedissues/request/private/Wolf/heatmap",
+  "live": {
+    "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-29-europe-close/",
+    "status": 200,
+    "sha256": "cda25f98c6602f8bf8c5f7a7d64c4100ba13dfed00cbd2dcd193f532fbd4839f",
+    "bytes_equal": true,
+    "marker": "3949a7ab3fd2ab36644bde439574a9dd147a95073dbee7d7b7eed6573cf631d4",
+    "marker_matched": true,
+    "checked_at": "2026-12-29T17:05:28.901410+00:00"
+  }
 }
