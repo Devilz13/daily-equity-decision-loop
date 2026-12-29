@@ -2163,3 +2163,8 @@ Release0547f70f9faa44bf826d465cf06ae4694e190f24/treea755b89e55e6667742f60e34bc2a
 ## London29open — reviewed preparation
 
 Base961cf206239f3b4fbde3fb8cc1312aabf74c1a7b/tree8f956763ba8795c23699ac0b9ea46d45e4da30e5;239officialblobhashesverifiedfreshsnapshot, independentWolfchange preserved. Luna6boundedresearch,targetedwindow/schedulebody/clock/lineagecorrection fedSol6.1. LSEregularweekdayinferred/08GMT16SGTcashopening, BoE09:30UKfutureplaceholdernotresult. PriorUS/APclocks retained; secondarydirection/policyclaimsexcluded. 11sectors/fivecoveragegroups DATAINCOMPLETE. Parentfactualprivacyreviewcomplete. Keyeurope/2026-12-29/open;beforecash08UTC. Proofdocs/DEDL_LONDON_OPEN_2026-12-29.json. Noissue/private/heatmap/Cards/Wolf/schedulechanges.
+
+
+## London29open — exact live and original accepted receipt
+
+Releasec78adfba275c72277de33af20970ec1986d96dc3/treef6a501cf62c88b49bda284d30809d02579f2bf03 acceptednonforce against961cf20.55tests/requiredcheckspassed,93editions338reports467pages,337incumbentsexact. Actions52469794087 deploy162318412681/session162318871100; Pagesstatus07:06:39.1062700UTC, exactliveHTTP200/fullSHA256/marker matched07:07:12.506925UTC. Originalkeyeurope/2026-12-29/open message238accepted07:06:57.6808828UTC,durable07:06:58.9100451UTC; annotatedtagdfb4c4f15ea2cb9c3203f1fdbd3afb4a55be9d70 independentlymatchedoriginalrelease/report/key/ID. Acceptanceisnotreadership. Daily093unchanged/nosend. Proofdocs/DEDL_LONDON_OPEN_2026-12-29.json. Outcome-onlymaintenance changesnoarticle/issue/key andselectsnone. NextSG29close18:16SGT thenAsia29close/evening19SGT; BoE09:30UTCschedule notverifiedresult. Noholidaybackfill/Cards/Wolf/private/schedulechanges.
