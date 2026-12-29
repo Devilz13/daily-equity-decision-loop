@@ -2,12 +2,12 @@
   "schema": 1,
   "generation": "FRESH-2026-12",
   "created_at": "2026-12-18T13:42:19Z",
-  "updated_at": "2026-12-28T19:08:12Z",
+  "updated_at": "2026-12-29T02:27:36Z",
   "last_local": null,
   "source": "github",
   "coverage": {
-    "us_completed_session": "2026-12-24",
-    "us_fresh": 12,
+    "us_completed_session": "2026-12-28",
+    "us_fresh": 0,
     "us_universe": 12,
     "sg_bars_available": 5,
     "sg_trade_status": "SCAN_ONLY_NO_SGD_FUNDING",
@@ -16,7 +16,7 @@
     "fee_profile": "MOOMOO-SG-PAPER-ESTIMATE-2026-12-18",
     "fee_notes": "Eligible USD commission assumed zero; platform USD 0.99 per order, GST 9%; settlement and SEC sell reserve modeled, TAF zero per published broker notice, CAT reserve estimated. Not an invoice or eligibility confirmation. No margin/FX or SG execution."
   },
-  "decisions": 78,
+  "decisions": 91,
   "events": [
     {
       "sequence": 1,
@@ -1573,6 +1573,227 @@
       },
       "previous": "3a8e1bd57ef7beeb2283f96d19a81fbc7d2191b2ec6850c48bde38129e807443",
       "hash": "424a7fc3e976b5bfe239da2e77607e98cf16c7c69b2e7bc4078ae569b8de1ceb"
+    },
+    {
+      "sequence": 79,
+      "wolf": "W01",
+      "kind": "DECISION",
+      "at": "2026-12-29T02:27:36Z",
+      "rule_hash": "2cc5cfe4b4263afcce4c938c6d04b941c67ed2b27fb13475c02ab2819ba47702",
+      "details": {
+        "session": "2026-12-28",
+        "qualified": [],
+        "missing": [],
+        "evaluated": 0,
+        "features_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": "Evidence incomplete"
+      },
+      "previous": "424a7fc3e976b5bfe239da2e77607e98cf16c7c69b2e7bc4078ae569b8de1ceb",
+      "hash": "86e95bbe40ecdd69975b9ae580b340e0de5af21c3813ee8712c79f9ab87fd77e"
+    },
+    {
+      "sequence": 80,
+      "wolf": "W02",
+      "kind": "DECISION",
+      "at": "2026-12-29T02:27:36Z",
+      "rule_hash": "9229a7eac81fdd3f0db618b7c42c86ef401958aea239532c4ca4ec4ddc6779b1",
+      "details": {
+        "session": "2026-12-28",
+        "qualified": [],
+        "missing": [],
+        "evaluated": 0,
+        "features_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": "Evidence incomplete"
+      },
+      "previous": "86e95bbe40ecdd69975b9ae580b340e0de5af21c3813ee8712c79f9ab87fd77e",
+      "hash": "570d6382e35436bfcbcb70e8218ebec29dd45d8f354ea5233118f769e61addb8"
+    },
+    {
+      "sequence": 81,
+      "wolf": "W03",
+      "kind": "DECISION",
+      "at": "2026-12-29T02:27:36Z",
+      "rule_hash": "3435a6663854cd76d7e2b1b5f707d20dfd33787fc602a36748e659c4e8b17430",
+      "details": {
+        "session": "2026-12-28",
+        "qualified": [],
+        "missing": [],
+        "evaluated": 0,
+        "features_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": "Evidence incomplete"
+      },
+      "previous": "570d6382e35436bfcbcb70e8218ebec29dd45d8f354ea5233118f769e61addb8",
+      "hash": "a31e15c7570bef8813b4b5289f821cc533129d5728e38e2725e4031acd05fa68"
+    },
+    {
+      "sequence": 82,
+      "wolf": "W04",
+      "kind": "DECISION",
+      "at": "2026-12-29T02:27:36Z",
+      "rule_hash": "42b07526af538d9f5f2d949dbb18936ac9723ae34b7d0bcbed9ce86b1db04ebc",
+      "details": {
+        "session": "2026-12-28",
+        "qualified": [],
+        "missing": [],
+        "evaluated": 0,
+        "features_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": "Evidence incomplete"
+      },
+      "previous": "a31e15c7570bef8813b4b5289f821cc533129d5728e38e2725e4031acd05fa68",
+      "hash": "6545bad30dc746ab788d7b30a9f3521cc316b56bbe276b242a40d2e49563fac9"
+    },
+    {
+      "sequence": 83,
+      "wolf": "W05",
+      "kind": "DECISION",
+      "at": "2026-12-29T02:27:36Z",
+      "rule_hash": "78af8455d3ab9c2da71af738778e2beb4853827423180eb73ac8a31956209f51",
+      "details": {
+        "session": "2026-12-28",
+        "qualified": [],
+        "missing": [],
+        "evaluated": 0,
+        "features_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": "Evidence incomplete"
+      },
+      "previous": "6545bad30dc746ab788d7b30a9f3521cc316b56bbe276b242a40d2e49563fac9",
+      "hash": "1dbb5dbbbe2523e22a7b3434f3be8a378beda144808085eb84ea09ef84128b33"
+    },
+    {
+      "sequence": 84,
+      "wolf": "W06",
+      "kind": "DECISION",
+      "at": "2026-12-29T02:27:36Z",
+      "rule_hash": "3bdc4407dce466bb42dc82bd26be92aa8c192fe5ae01d4bd52c8fea571f3cfb7",
+      "details": {
+        "session": "2026-12-28",
+        "qualified": [],
+        "missing": [],
+        "evaluated": 0,
+        "features_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": "Evidence incomplete"
+      },
+      "previous": "1dbb5dbbbe2523e22a7b3434f3be8a378beda144808085eb84ea09ef84128b33",
+      "hash": "5b89ec95b0db5d00fb2ef07e4ad14178fc49f40c06185db1caec788deddf73e1"
+    },
+    {
+      "sequence": 85,
+      "wolf": "W07",
+      "kind": "DECISION",
+      "at": "2026-12-29T02:27:36Z",
+      "rule_hash": "ca06d8c9c70f757d98f8316dadea44ae601f3dc22a7b9a6e72b16f32e9f384ac",
+      "details": {
+        "session": "2026-12-28",
+        "qualified": [],
+        "missing": [],
+        "evaluated": 0,
+        "features_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": "Evidence incomplete"
+      },
+      "previous": "5b89ec95b0db5d00fb2ef07e4ad14178fc49f40c06185db1caec788deddf73e1",
+      "hash": "163865237911505af978e59f8a3c7a5da6820664bab8b6fe86592dfa8aa8a92f"
+    },
+    {
+      "sequence": 86,
+      "wolf": "W08",
+      "kind": "DECISION",
+      "at": "2026-12-29T02:27:36Z",
+      "rule_hash": "bcbc02b73b404a3551e51015f087fbf1b541a43d5773a14eaf0f67382862db9b",
+      "details": {
+        "session": "2026-12-28",
+        "qualified": [],
+        "missing": [],
+        "evaluated": 0,
+        "features_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": "Evidence incomplete"
+      },
+      "previous": "163865237911505af978e59f8a3c7a5da6820664bab8b6fe86592dfa8aa8a92f",
+      "hash": "18e5767f4ed2dbb9853310ac47bf67ff7e56b137e7da4f89045723025ce6ad11"
+    },
+    {
+      "sequence": 87,
+      "wolf": "W09",
+      "kind": "DECISION",
+      "at": "2026-12-29T02:27:36Z",
+      "rule_hash": "5345f6643bcea83a741def73cb1ef69320f96e89b9745e49c8f670051729bc43",
+      "details": {
+        "session": "2026-12-28",
+        "qualified": [],
+        "missing": [],
+        "evaluated": 0,
+        "features_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": "Evidence incomplete"
+      },
+      "previous": "18e5767f4ed2dbb9853310ac47bf67ff7e56b137e7da4f89045723025ce6ad11",
+      "hash": "3c8d244c763e04e0c4bf0017727fd33824116770bd51ca97cf6bf931d230aaff"
+    },
+    {
+      "sequence": 88,
+      "wolf": "W10",
+      "kind": "DECISION",
+      "at": "2026-12-29T02:27:36Z",
+      "rule_hash": "6d10f3bb399921c5a2c640a4516a4ccef3bccd34b1db6c1fb8b74eb58555f098",
+      "details": {
+        "session": "2026-12-28",
+        "qualified": [],
+        "missing": [],
+        "evaluated": 0,
+        "features_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": "Evidence incomplete"
+      },
+      "previous": "3c8d244c763e04e0c4bf0017727fd33824116770bd51ca97cf6bf931d230aaff",
+      "hash": "d93d787b60695e9cb01350d81bcf0c449b0eab9849c36db1f2db3e48f5187ebe"
+    },
+    {
+      "sequence": 89,
+      "wolf": "W11",
+      "kind": "DECISION",
+      "at": "2026-12-29T02:27:36Z",
+      "rule_hash": "4abc851d5bb4fa9b6af487e03cb4931fc22e2b89901d5bc7f277167c077e4c93",
+      "details": {
+        "session": "2026-12-28",
+        "qualified": [],
+        "missing": [],
+        "evaluated": 0,
+        "features_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": "Evidence incomplete"
+      },
+      "previous": "d93d787b60695e9cb01350d81bcf0c449b0eab9849c36db1f2db3e48f5187ebe",
+      "hash": "3c111b327c874420ed82a59a47f504cbac2d7873e2b520409aeaeb8e7386bfe7"
+    },
+    {
+      "sequence": 90,
+      "wolf": "W12",
+      "kind": "DECISION",
+      "at": "2026-12-29T02:27:36Z",
+      "rule_hash": "784450e0a99925905e3e7b8dce9a268fbd3cb2d5d6c4a2545b6d9d8fd0011378",
+      "details": {
+        "session": "2026-12-28",
+        "qualified": [],
+        "missing": [],
+        "evaluated": 0,
+        "features_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": "Evidence incomplete"
+      },
+      "previous": "3c111b327c874420ed82a59a47f504cbac2d7873e2b520409aeaeb8e7386bfe7",
+      "hash": "25464cae2085e46292a2d44dc78289f7d07b2c1436e76d96558521c3fd7a03e1"
+    },
+    {
+      "sequence": 91,
+      "wolf": "W13",
+      "kind": "DECISION",
+      "at": "2026-12-29T02:27:36Z",
+      "rule_hash": "c935496f05a4ab839544f033bafdaac3222d3f7fe7a46b344145f1efa9862c48",
+      "details": {
+        "session": "2026-12-28",
+        "qualified": [],
+        "missing": [],
+        "evaluated": 0,
+        "features_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": "Evidence incomplete"
+      },
+      "previous": "25464cae2085e46292a2d44dc78289f7d07b2c1436e76d96558521c3fd7a03e1",
+      "hash": "58b8fb0241241670773216d998a40707819f2189119df69f9cc9b8f7394e3940"
     }
   ],
   "wolves": [
@@ -1591,12 +1812,8 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [
-        "ebitda_positive",
-        "net_debt_to_ebitda",
-        "positive_fcf_years_last_3"
-      ],
-      "evaluated": 12,
+      "missing": [],
+      "evaluated": 0,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -1616,7 +1833,7 @@
         "promotion_allowed": false,
         "rule_hash": "2cc5cfe4b4263afcce4c938c6d04b941c67ed2b27fb13475c02ab2819ba47702"
       },
-      "last_decision": "2026-12-24"
+      "last_decision": "2026-12-28"
     },
     {
       "wolf": "W02",
@@ -1633,13 +1850,8 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [
-        "eps_cagr_2y_pct",
-        "fcf_cagr_2y_pct",
-        "positive_eps_years_last_3",
-        "positive_fcf_years_last_3"
-      ],
-      "evaluated": 12,
+      "missing": [],
+      "evaluated": 0,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -1659,7 +1871,7 @@
         "promotion_allowed": false,
         "rule_hash": "9229a7eac81fdd3f0db618b7c42c86ef401958aea239532c4ca4ec4ddc6779b1"
       },
-      "last_decision": "2026-12-24"
+      "last_decision": "2026-12-28"
     },
     {
       "wolf": "W03",
@@ -1676,12 +1888,8 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [
-        "dividend_cash_coverage",
-        "dividend_yield_pct",
-        "sgx_blue_chip_verified"
-      ],
-      "evaluated": 12,
+      "missing": [],
+      "evaluated": 0,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -1701,7 +1909,7 @@
         "promotion_allowed": false,
         "rule_hash": "3435a6663854cd76d7e2b1b5f707d20dfd33787fc602a36748e659c4e8b17430"
       },
-      "last_decision": "2026-12-24"
+      "last_decision": "2026-12-28"
     },
     {
       "wolf": "W04",
@@ -1718,13 +1926,8 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [
-        "confirming_observations",
-        "falsifiable_thesis_logged",
-        "independent_permitted_sources",
-        "unfamiliar_sector_logged"
-      ],
-      "evaluated": 12,
+      "missing": [],
+      "evaluated": 0,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -1744,7 +1947,7 @@
         "promotion_allowed": false,
         "rule_hash": "42b07526af538d9f5f2d949dbb18936ac9723ae34b7d0bcbed9ce86b1db04ebc"
       },
-      "last_decision": "2026-12-24"
+      "last_decision": "2026-12-28"
     },
     {
       "wolf": "W05",
@@ -1761,11 +1964,8 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [
-        "comparable_guidance_eps_raise_pct",
-        "latest_reported_eps_yoy_pct"
-      ],
-      "evaluated": 12,
+      "missing": [],
+      "evaluated": 0,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -1785,7 +1985,7 @@
         "promotion_allowed": false,
         "rule_hash": "78af8455d3ab9c2da71af738778e2beb4853827423180eb73ac8a31956209f51"
       },
-      "last_decision": "2026-12-24"
+      "last_decision": "2026-12-28"
     },
     {
       "wolf": "W06",
@@ -1800,10 +2000,10 @@
       "realized_pnl": 0.0,
       "equity": 2000.0,
       "peak": 2000.0,
-      "status": "Screened; no qualifying evidence",
+      "status": "Evidence incomplete",
       "qualified": [],
       "missing": [],
-      "evaluated": 12,
+      "evaluated": 0,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -1823,7 +2023,7 @@
         "promotion_allowed": false,
         "rule_hash": "3bdc4407dce466bb42dc82bd26be92aa8c192fe5ae01d4bd52c8fea571f3cfb7"
       },
-      "last_decision": "2026-12-24"
+      "last_decision": "2026-12-28"
     },
     {
       "wolf": "W07",
@@ -1840,12 +2040,8 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [
-        "dated_constraint_and_exposure",
-        "relevant_backlog_yoy_pct",
-        "signed_order_scale_disclosed"
-      ],
-      "evaluated": 12,
+      "missing": [],
+      "evaluated": 0,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -1865,7 +2061,7 @@
         "promotion_allowed": false,
         "rule_hash": "ca06d8c9c70f757d98f8316dadea44ae601f3dc22a7b9a6e72b16f32e9f384ac"
       },
-      "last_decision": "2026-12-24"
+      "last_decision": "2026-12-28"
     },
     {
       "wolf": "W08",
@@ -1882,13 +2078,8 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [
-        "forward_multiple_positive",
-        "forward_multiple_to_3y_median",
-        "operating_margin_yoy_pp",
-        "trailing_fcf"
-      ],
-      "evaluated": 12,
+      "missing": [],
+      "evaluated": 0,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -1908,7 +2099,7 @@
         "promotion_allowed": false,
         "rule_hash": "bcbc02b73b404a3551e51015f087fbf1b541a43d5773a14eaf0f67382862db9b"
       },
-      "last_decision": "2026-12-24"
+      "last_decision": "2026-12-28"
     },
     {
       "wolf": "W09",
@@ -1923,10 +2114,10 @@
       "realized_pnl": 0.0,
       "equity": 2000.0,
       "peak": 2000.0,
-      "status": "Screened; no qualifying evidence",
+      "status": "Evidence incomplete",
       "qualified": [],
       "missing": [],
-      "evaluated": 12,
+      "evaluated": 0,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -1946,7 +2137,7 @@
         "promotion_allowed": false,
         "rule_hash": "5345f6643bcea83a741def73cb1ef69320f96e89b9745e49c8f670051729bc43"
       },
-      "last_decision": "2026-12-24"
+      "last_decision": "2026-12-28"
     },
     {
       "wolf": "W10",
@@ -1963,13 +2154,8 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [
-        "official_event_verified",
-        "payoff_to_downside_ratio",
-        "scenario_falsifier_expiry_logged",
-        "sessions_to_event"
-      ],
-      "evaluated": 12,
+      "missing": [],
+      "evaluated": 0,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -1989,7 +2175,7 @@
         "promotion_allowed": false,
         "rule_hash": "6d10f3bb399921c5a2c640a4516a4ccef3bccd34b1db6c1fb8b74eb58555f098"
       },
-      "last_decision": "2026-12-24"
+      "last_decision": "2026-12-28"
     },
     {
       "wolf": "W11",
@@ -2006,10 +2192,8 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [
-        "solvency_supported"
-      ],
-      "evaluated": 12,
+      "missing": [],
+      "evaluated": 0,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -2029,7 +2213,7 @@
         "promotion_allowed": false,
         "rule_hash": "4abc851d5bb4fa9b6af487e03cb4931fc22e2b89901d5bc7f277167c077e4c93"
       },
-      "last_decision": "2026-12-24"
+      "last_decision": "2026-12-28"
     },
     {
       "wolf": "W12",
@@ -2046,12 +2230,8 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [
-        "cash_runway_months",
-        "frontier_profile_and_independent_evidence",
-        "sessions_to_commercial_milestone"
-      ],
-      "evaluated": 12,
+      "missing": [],
+      "evaluated": 0,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -2071,7 +2251,7 @@
         "promotion_allowed": false,
         "rule_hash": "784450e0a99925905e3e7b8dce9a268fbd3cb2d5d6c4a2545b6d9d8fd0011378"
       },
-      "last_decision": "2026-12-24"
+      "last_decision": "2026-12-28"
     },
     {
       "wolf": "W13",
@@ -2088,13 +2268,8 @@
       "peak": 2000.0,
       "status": "Evidence incomplete",
       "qualified": [],
-      "missing": [
-        "cash_or_redeemed_same_currency_funds_cover_max_debit",
-        "fundamental_score",
-        "sentiment_score",
-        "technical_score"
-      ],
-      "evaluated": 12,
+      "missing": [],
+      "evaluated": 0,
       "critic": {
         "sample": 0,
         "win_rate": null,
@@ -2114,7 +2289,7 @@
         "promotion_allowed": false,
         "rule_hash": "c935496f05a4ab839544f033bafdaac3222d3f7fe7a46b344145f1efa9862c48"
       },
-      "last_decision": "2026-12-24"
+      "last_decision": "2026-12-28"
     }
   ]
 }
