@@ -121630,5 +121630,1076 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-29-asia-close",
+    "title": "Asia close, 29 December: scheduled NSE anchor; regional final evidence incomplete",
+    "summary": "29 December: regional finals and all 11 sector panels remain unverified; five independent coverage groups are DATA INCOMPLETE. UK residents’ November net capital issuance £13.5bn versus £1.9bn is verified historical context. Market image gap.",
+    "channel": "markets",
+    "regions": [
+      "asia"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-29T11:10:05Z",
+    "updated_at": "2026-12-29T11:10:05Z",
+    "cutoff_at": "2026-12-29T11:09:20Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nse-calendar",
+        "title": "2026 equity holidays; circular published 12 December 2025. Parent verified both pages by 29 December 11:07:40 UTC after-read completion bound. 25 December listed; 29 December absent. Establishes scheduled-day inference only, not hours or executed trades.",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "published_at": "2025-12-12",
+        "accessed_at": "2026-12-29T11:07:40Z",
+        "type": "primary"
+      },
+      {
+        "id": "nse-hours",
+        "title": "Retained 28 December standing-hours register: normal cash 09:15–15:30 IST; separate closing session 15:40–16:00 IST. Original parent full-body completion bound 28 December 11:03:50 UTC unchanged. Current official timings URL unreadable; no fresh hours verification. Calendar circular does not establish hours. No undocumented API used.",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://www.nseindia.in/static/market-data/market-timings",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-28T11:03:50Z",
+        "type": "primary"
+      },
+      {
+        "id": "boj-calendar",
+        "title": "Last updated 25 December. Original morning body-check completion bound retained, not refreshed. Same BOJ lineage as opinions; schedules only.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+        "published_at": "2026-12-25",
+        "accessed_at": "2026-12-27T23:57:55Z",
+        "type": "primary"
+      },
+      {
+        "id": "boe-capital",
+        "title": "November 2026 capital issuance: parent verified full body by 29 December 09:59:02 UTC after-read completion bound, not exact fetch second. Published 29 December, hour unknown. UK residents, all currencies, non-seasonally adjusted. Current result supersedes the earlier placeholder only for this read; prior London report unchanged. Short factual paraphrase only; no copied tables.",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/statistics/capital-issuance/2026/november-2026",
+        "type": "primary",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-29T09:59:02Z"
+      },
+      {
+        "id": "issue093",
+        "title": "Canonical Issue093; market source cutoff 29 December 00:02:16 UTC, desk bound 00:02:04 UTC, preparation 00:09:26 UTC. Original external clocks retained, including AP 28 December 22:02:17 UTC; no external refresh through local reuse. accessed_at denotes local compilation completion only, not an external request or first-live check. Currentlocalcompilationcompletion bound; underlyingexternalclocksunchanged.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/29/",
+        "type": "primary",
+        "published_at": "2026-12-29T00:09:26Z",
+        "accessed_at": "2026-12-29T11:09:20Z"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "December calendar; updated 24 June 2025. Parent full-body verification by 29 December 11:07:40 UTC after-read completion bound. Minutes of 8–9 December meeting scheduled 30 December 14:00 ET / 19:00 UTC / 31 December 03:00 SGT. Schedule only, no minutes outcome.",
+        "publisher": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "type": "primary",
+        "published_at": "2025-06-24",
+        "accessed_at": "2026-12-29T11:07:40Z"
+      },
+      {
+        "id": "sec-1541617",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://www.sec.gov/Archives/edgar/data/1541617/000154161726000010/0001541617-26-000010-index.html",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-15T00:09:50Z",
+        "type": "primary",
+        "title": "Retained filing identity from the prior draft; no new access credited. Original 15 December retained access clock; prior explicit denial, no evening retry or new access."
+      },
+      {
+        "id": "sec-1709323",
+        "title": "Luna supplied exact current submissions endpoint body by 29 December 11:07:45 UTC after-read completion bound. Latest 13F-HR metadata compared with retained identity: 0002043585-26-000030, filed 16 November, period 30 September. Bounded metadata comparison only; no broader current filing proof or holdings/archive work.",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-29T11:07:45Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec-1647251",
+        "title": "TCI retained filing identity from canonical Issue093. Current metadata endpoint gap; NO RETRY. Original external retrieval clock unknown. accessed_at retains prior local provenance bound only, not a fresh SEC check.",
+        "publisher": "DEDL / retained SEC identity",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/28/",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-28T11:07:23Z",
+        "type": "secondary"
+      },
+      {
+        "id": "sec-1697868",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697868/000169786826000007/0001697868-26-000007-index.html",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-15T00:09:50Z",
+        "type": "primary",
+        "title": "Retained filing identity from the prior draft; no new access credited. Original 15 December retained access clock; prior explicit denial, no evening retry or new access."
+      }
+    ],
+    "claims": [
+      {
+        "text": "Tuesday 29 December is absent from the NSE 2026 equity holiday circular. Regular scheduled-day status is inferred; exceptional changes, halts and the rest of the regional basket are not exhaustively cleared. Calendar evidence does not verify executed trades or closing prices.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-calendar"
+        ]
+      },
+      {
+        "text": "Retained standing hours place normal NSE cash close at 15:30 IST / 10:00 UTC / 18:00 SGT. The separate closing session is not normal cash. Original hours source bound remains 28 December 11:03:50 UTC; current timings route unreadable. Native Asia-close and evening targets are 29 December 19:00 SGT / 11:00 UTC; freshness deadlines 20:00 SGT / 12:00 UTC. No expired alert, changed receipt key or delivery claim is authorized.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-hours",
+          "nse-calendar"
+        ]
+      },
+      {
+        "text": "DATA INCOMPLETE: no verified comparable 29 December regional final cash levels, closing breadth, turnover or 11-sector returns. Japan, India, China, Hong Kong, Korea, Taiwan and ASEAN closing evidence remain gaps. No direction, causal driver or numbers are guessed; opening, intraday, derivative and stale 28 December Singapore quotes are excluded.",
+        "kind": "fact",
+        "source_ids": [
+          "issue093",
+          "nse-calendar"
+        ]
+      },
+      {
+        "text": "Bank of England November net capital issuance by UK residents was £13.5bn versus £1.9bn in October, all currencies, not seasonally adjusted; the rise mainly reflected lower repayments. Exact capital-issuance body parent-verified by 29 December 09:59:02 UTC; original clock retained. Corrected supplied body confirms the result; the separate Bankstats schedule does not contradict this series. This historical aggregate establishes neither stronger gross funding demand nor current market performance.",
+        "kind": "fact",
+        "source_ids": [
+          "boe-capital"
+        ]
+      },
+      {
+        "text": "Canonical Issue093 and the separate 29 December Singapore close retain their original evidence boundaries. BOJ November loan-rate result remains unverified after its scheduled slot; a passed calendar slot is not a release outcome. No new strategic, cyber or parliamentary outcome is established by the supplied closing packet. Morning attributed maritime and older hospital context are not fresh evening incidents.",
+        "kind": "fact",
+        "source_ids": [
+          "issue093",
+          "boj-calendar"
+        ]
+      },
+      {
+        "text": "REDL studies public growth, quality, engagement and compounding records without inferring motives. All four retained identities are 13F-HR filed 16 November 2026 for 30 September 2026. One bounded current Himalaya metadata comparison and three no-retry gaps are distinct outcomes. No archive reconstruction, holdings-line reconciliation, transaction date, daily buying or current position is inferred. Missing filings do not prove no trading; failures and exits matter alongside survivors.",
+        "kind": "fact",
+        "source_ids": [
+          "sec-1541617",
+          "sec-1709323",
+          "sec-1647251",
+          "sec-1697868"
+        ]
+      },
+      {
+        "text": "Local compilation completed 2026-12-29T11:09:20Z; this is preparation, not measured first-live publication, deployment or Telegram acceptance, and not a reconstructed 19:00 snapshot. Market image gap: no synchronized rights-cleared inputs; no US heatmap supplied. Original targets and freshness guards remain authoritative.",
+        "kind": "fact",
+        "source_ids": [
+          "issue093",
+          "nse-hours"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: no current permitted benchmark/breadth panel or matched issuer earnings, cash flow and valuation comparison. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: no verified final STI, closing breadth, exchange-wide turnover or matched issuer cash/funding screen. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "text": "Global ex-US / ex-Singapore — DATA INCOMPLETE: no synchronized regional cash panel, FX-adjusted issuer comparison or verified cross-market attribution. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "text": "Direct listed REITs / property trusts — DATA INCOMPLETE: no current trust-level collections, occupancy, distribution coverage, hedges and maturity reconciliation. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE: no current holdings/NAV reconciliation, spreads, fees, tracking comparison or verified flows. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "issue093"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Information Technology: no demonstrated 29 December session-price cause.",
+        "transmission": "Accepted deliveries could accelerate collections.",
+        "confidence": "inference",
+        "alternatives": "Qualification delays, unfunded commitments or inventory accumulation defer cash.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Communication Services: no demonstrated 29 December session-price cause.",
+        "transmission": "Subscriber retention could support operating cash.",
+        "confidence": "inference",
+        "alternatives": "Discounts, network spending or receivables absorb the benefit.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Consumer Discretionary: no demonstrated 29 December session-price cause.",
+        "transmission": "Full-price sales could release inventory cash.",
+        "confidence": "inference",
+        "alternatives": "Promotional volume or weaker demand compresses margins.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Consumer Staples: no demonstrated 29 December session-price cause.",
+        "transmission": "Lower input costs could support cash margins.",
+        "confidence": "inference",
+        "alternatives": "Retailer concessions or adverse mix absorb savings.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Energy: no demonstrated 29 December session-price cause.",
+        "transmission": "Persistent shipping disruption could raise delivered costs.",
+        "confidence": "inference",
+        "alternatives": "Uninterrupted transit, inventories or hedges limit pass-through.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Financials: no demonstrated 29 December session-price cause.",
+        "transmission": "Higher funding resets could pressure borrower and lender cash.",
+        "confidence": "inference",
+        "alternatives": "Sticky deposits, fixed debt and contained credit losses offset pressure.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Health Care: no demonstrated 29 December session-price cause.",
+        "transmission": "Faster reimbursement could support cash conversion.",
+        "confidence": "inference",
+        "alternatives": "Claim denials and staffing expenses absorb gains.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Industrials: no demonstrated 29 December session-price cause.",
+        "transmission": "Accepted backlog could convert into collections.",
+        "confidence": "inference",
+        "alternatives": "Cancellations, freight delays or unpaid deliveries delay cash.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Materials: no demonstrated 29 December session-price cause.",
+        "transmission": "A wider price-cost spread could raise unit cash contribution.",
+        "confidence": "inference",
+        "alternatives": "Energy or freight costs rise faster than selling prices.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Real Estate: no demonstrated 29 December session-price cause.",
+        "transmission": "Stronger net collections could support debt service.",
+        "confidence": "inference",
+        "alternatives": "Tenant incentives or refinancing costs absorb the gain.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Utilities: no demonstrated 29 December session-price cause.",
+        "transmission": "Timely tariff recovery could reduce working-capital pressure.",
+        "confidence": "inference",
+        "alternatives": "Approval delays and capital spending increase the funding gap.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "No current regional closing direction or cause is established. UK issuance is historical monthly financing context; lower repayments explain the reported net increase.",
+        "transmission": "DEDL conditional analysis: disclosed UK borrower or customer exposure could reach Singapore banks, trusts or suppliers through refinancing terms, debt resets and collections; matched issuer exposure and current funding observations are required.",
+        "confidence": "inference",
+        "alternatives": "Lower repayments can increase net issuance without demonstrating stronger new funding demand. Fixed debt, hedges, immaterial UK exposure and issuer-specific conditions can dominate; no Singapore effect follows from this release alone.",
+        "source_ids": [
+          "boe-capital",
+          "issue093"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Asia transmission to singapore",
+        "outcome": "Conditional inference: Verified regional funding or demand changes could affect Singapore lenders, importers and suppliers at contract reset. No current price direction is asserted.",
+        "trigger": "29–31 December editorial checks, not a source release time: Matched permitted rates/FX and issuer-documented orders, collections and unhedged exposures.",
+        "invalidation": "Fixed debt, natural hedges, steady orders or local demand dominate.",
+        "horizon": "29 December–1 January dated editorial checks and subsequent verified issuer disclosures; exact issuer release dates unverified.",
+        "source_ids": [
+          "issue093",
+          "boj-calendar"
+        ]
+      },
+      {
+        "name": "Asia transmission to europe",
+        "outcome": "Conditional inference: Verified Asian order or currency changes could affect exposed European exporters and borrowers. No current price direction is asserted.",
+        "trigger": "29–31 December editorial checks, not a source release time: Next independently verified open venue plus comparable funding and issuer exposure evidence.",
+        "invalidation": "Closed venues, currency hedges, diversified customers or fixed contracts prevent the proposed effect.",
+        "horizon": "29 December–1 January dated editorial checks and subsequent verified issuer disclosures; exact issuer release dates unverified.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "name": "Asia transmission to us",
+        "outcome": "Conditional inference: Verified Asian qualification, orders or financing changes could alter US supplier acceptance and collections. No current price direction is asserted.",
+        "trigger": "29–31 December editorial checks, not a source release time: Funded orders, named customer acceptance and separately timed permitted FX/funding observations.",
+        "invalidation": "Existing funded backlog, inventories, domestic demand or hedges absorb the change.",
+        "horizon": "29 December–1 January dated editorial checks and subsequent verified issuer disclosures; exact issuer release dates unverified.",
+        "source_ids": [
+          "issue093",
+          "boj-calendar"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "29 December BOJ November average contract loan/discount rates: scheduled slot 08:50 JST / 07:50 SGT has passed. Canonical morning result gap retained, not evidence of delayed publication.",
+        "due_at": "2026-12-29T07:50:00+08:00",
+        "confirms": "Actual dated November tables and definitions resolve the historical release gap; current borrowing terms require separate observations.",
+        "contradicts": "Schedule or October archive item alone does not establish November outcome.",
+        "source_ids": [
+          "boj-calendar"
+        ]
+      },
+      {
+        "signal": "BOJ scheduled November settlement statistics: 30 December 11:00 JST / 10:00 SGT. Historical reporting, not current equity turnover.",
+        "due_at": "2026-12-30T10:00:00+08:00",
+        "confirms": "Official released tables establish the reporting-period outcome.",
+        "contradicts": "Schedule changes or missing comparable tables keep the outcome unresolved.",
+        "source_ids": [
+          "boj-calendar"
+        ]
+      },
+      {
+        "signal": "Fed minutes for 8–9 December meeting: scheduled 30 December 14:00 ET / 19:00 UTC, 31 December 03:00 SGT. Parent calendar full body checked by 29 December 11:07:40 UTC; schedule only, not a new rate decision.",
+        "due_at": "2026-12-31T03:00:00+08:00",
+        "confirms": "Released text and separately timed permitted yields/FX allow an expectations test.",
+        "contradicts": "Delayed publication, anticipated content or reversed repricing weakens transmission.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "signal": "1 January weekly watch: permitted official notices and any genuinely scheduled release require separate verification; no additional event time or venue closure is asserted.",
+        "due_at": "2027-01-01T19:00:00+08:00",
+        "confirms": "Dated official schedules and issuer notices establish actual events.",
+        "contradicts": "No verified event leaves an explicit weekly catalyst gap.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "signal": "29 December 19:00 SGT editorial checkpoint; original alert freshness deadline 20:00 SGT. Seek final panels and exact-filer disclosures; preparation is not delivery.",
+        "due_at": "2026-12-29T11:00:00Z",
+        "confirms": "Permitted final cash records with as-of basis and comparable breadth/turnover resolve each gap independently; native live/receipt evidence is separately required.",
+        "contradicts": "Unresolved source clocks, intraday prices, expired freshness or absent live/receipt evidence do not establish a current delivered alert.",
+        "source_ids": [
+          "nse-calendar",
+          "nse-hours",
+          "sec-1709323"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-29T11:10:05Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "asia",
+      "session_date": "2026-12-29",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NSE scheduled regular normal cash anchor only; exceptional halts and other basket calendars not exhaustively cleared",
+          "status": "verified-session",
+          "source_ids": [
+            "nse-calendar",
+            "nse-hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "DATA INCOMPLETE: no verified closing risk-on/risk-off assessment or current-versus-prior comparable change.",
+        "indicators": "Final regional cash levels, breadth, turnover, volatility and sector returns unverified. Opening/intraday, futures and CFD indications are not closing proxies; rates, FX and commodities lack a usable timed panel. Calendar evidence establishes timing only.",
+        "source_ids": [
+          "nse-hours",
+          "nse-calendar"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 29 December final regional Information Technology price/breadth panel or matched current evidence for funded orders, customer qualification and accepted deliveries. No direction or return inferred from a country index or single issuer.",
+          "implication": "Conditional operating channel, not an observed price driver: accepted deliveries could accelerate collections; countercase: qualification delays, unfunded commitments or inventory accumulation defer cash.",
+          "watchpoint": "29–31 December dated editorial review and next verified issuer disclosure: establish funded orders, customer qualification and accepted deliveries; disclosure dates unverified. Confirm with original comparable records; reject the inference if qualification delays, unfunded commitments or inventory accumulation defer cash.",
+          "source_ids": []
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 29 December final regional Communication Services price/breadth panel or matched current evidence for retained subscribers, collected revenue and network costs. No direction or return inferred from a country index or single issuer.",
+          "implication": "Conditional operating channel, not an observed price driver: subscriber retention could support operating cash; countercase: discounts, network spending or receivables absorb the benefit.",
+          "watchpoint": "29–31 December dated editorial review and next verified issuer disclosure: establish retained subscribers, collected revenue and network costs; disclosure dates unverified. Confirm with original comparable records; reject the inference if discounts, network spending or receivables absorb the benefit.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 29 December final regional Consumer Discretionary price/breadth panel or matched current evidence for unit sell-through, markdowns and inventories. No direction or return inferred from a country index or single issuer.",
+          "implication": "Conditional operating channel, not an observed price driver: full-price sales could release inventory cash; countercase: promotional volume or weaker demand compresses margins.",
+          "watchpoint": "29–31 December dated editorial review and next verified issuer disclosure: establish unit sell-through, markdowns and inventories; disclosure dates unverified. Confirm with original comparable records; reject the inference if promotional volume or weaker demand compresses margins.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 29 December final regional Consumer Staples price/breadth panel or matched current evidence for volumes, input invoices and shelf prices. No direction or return inferred from a country index or single issuer.",
+          "implication": "Conditional operating channel, not an observed price driver: lower input costs could support cash margins; countercase: retailer concessions or adverse mix absorb savings.",
+          "watchpoint": "29–31 December dated editorial review and next verified issuer disclosure: establish volumes, input invoices and shelf prices; disclosure dates unverified. Confirm with original comparable records; reject the inference if retailer concessions or adverse mix absorb savings.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 29 December final regional Energy price/breadth panel or matched current evidence for realised prices, shipment volumes, insurance and hedges. No direction or return inferred from a country index or single issuer.",
+          "implication": "Conditional operating channel, not an observed price driver: persistent shipping disruption could raise delivered costs; countercase: uninterrupted transit, inventories or hedges limit pass-through.",
+          "watchpoint": "29–31 December dated editorial review and next verified issuer disclosure: establish realised prices, shipment volumes, insurance and hedges; disclosure dates unverified. Confirm with original comparable records; reject the inference if uninterrupted transit, inventories or hedges limit pass-through.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 29 December final regional Financials price/breadth panel or matched current evidence for deposit repricing, loan yields, arrears and funding terms. No direction or return inferred from a country index or single issuer.",
+          "implication": "Conditional operating channel, not an observed price driver: higher funding resets could pressure borrower and lender cash; countercase: sticky deposits, fixed debt and contained credit losses offset pressure.",
+          "watchpoint": "29–31 December dated editorial review and next verified issuer disclosure: establish deposit repricing, loan yields, arrears and funding terms; disclosure dates unverified. Confirm with original comparable records; reject the inference if sticky deposits, fixed debt and contained credit losses offset pressure.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 29 December final regional Health Care price/breadth panel or matched current evidence for reimbursed volumes, collection days and staffing costs. No direction or return inferred from a country index or single issuer.",
+          "implication": "Conditional operating channel, not an observed price driver: faster reimbursement could support cash conversion; countercase: claim denials and staffing expenses absorb gains.",
+          "watchpoint": "29–31 December dated editorial review and next verified issuer disclosure: establish reimbursed volumes, collection days and staffing costs; disclosure dates unverified. Confirm with original comparable records; reject the inference if claim denials and staffing expenses absorb gains.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 29 December final regional Industrials price/breadth panel or matched current evidence for paid backlog, shipments, delivery acceptance and receivables. No direction or return inferred from a country index or single issuer.",
+          "implication": "Conditional operating channel, not an observed price driver: accepted backlog could convert into collections; countercase: cancellations, freight delays or unpaid deliveries delay cash.",
+          "watchpoint": "29–31 December dated editorial review and next verified issuer disclosure: establish paid backlog, shipments, delivery acceptance and receivables; disclosure dates unverified. Confirm with original comparable records; reject the inference if cancellations, freight delays or unpaid deliveries delay cash.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 29 December final regional Materials price/breadth panel or matched current evidence for realised selling prices, freight and energy costs. No direction or return inferred from a country index or single issuer.",
+          "implication": "Conditional operating channel, not an observed price driver: a wider price-cost spread could raise unit cash contribution; countercase: energy or freight costs rise faster than selling prices.",
+          "watchpoint": "29–31 December dated editorial review and next verified issuer disclosure: establish realised selling prices, freight and energy costs; disclosure dates unverified. Confirm with original comparable records; reject the inference if energy or freight costs rise faster than selling prices.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 29 December final regional Real Estate price/breadth panel or matched current evidence for effective rents, tenant collections, incentives and maturities. No direction or return inferred from a country index or single issuer.",
+          "implication": "Conditional operating channel, not an observed price driver: stronger net collections could support debt service; countercase: tenant incentives or refinancing costs absorb the gain.",
+          "watchpoint": "29–31 December dated editorial review and next verified issuer disclosure: establish effective rents, tenant collections, incentives and maturities; disclosure dates unverified. Confirm with original comparable records; reject the inference if tenant incentives or refinancing costs absorb the gain.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable 29 December final regional Utilities price/breadth panel or matched current evidence for tariff recovery, fuel costs, grid connections and capital outlays. No direction or return inferred from a country index or single issuer.",
+          "implication": "Conditional operating channel, not an observed price driver: timely tariff recovery could reduce working-capital pressure; countercase: approval delays and capital spending increase the funding gap.",
+          "watchpoint": "29–31 December dated editorial review and next verified issuer disclosure: establish tariff recovery, fuel costs, grid connections and capital outlays; disclosure dates unverified. Confirm with original comparable records; reject the inference if approval delays and capital spending increase the funding gap.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "singapore",
+          "scenario": "Conditional inference: Verified regional funding or demand changes could affect Singapore lenders, importers and suppliers at contract reset. No current price direction is asserted.",
+          "trigger": "29–31 December editorial checks, not a source release time: Matched permitted rates/FX and issuer-documented orders, collections and unhedged exposures.",
+          "invalidation": "Fixed debt, natural hedges, steady orders or local demand dominate.",
+          "source_ids": [
+            "issue093",
+            "boe-capital"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Conditional inference: Verified Asian order or currency changes could affect exposed European exporters and borrowers. No current price direction is asserted.",
+          "trigger": "29–31 December editorial checks, not a source release time: Next independently verified open venue plus comparable funding and issuer exposure evidence.",
+          "invalidation": "Closed venues, currency hedges, diversified customers or fixed contracts prevent the proposed effect.",
+          "source_ids": [
+            "issue093",
+            "boe-capital"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Conditional inference: Verified Asian qualification, orders or financing changes could alter US supplier acceptance and collections. No current price direction is asserted.",
+          "trigger": "29–31 December editorial checks, not a source release time: Funded orders, named customer acceptance and separately timed permitted FX/funding observations.",
+          "invalidation": "Existing funded backlog, inventories, domestic demand or hedges absorb the change.",
+          "source_ids": [
+            "issue093",
+            "boe-capital"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-evening-global-watch",
+    "title": "Evening global watch, 29 December: verified UK issuance; regional panels incomplete",
+    "summary": "29 December: regional finals and all 11 sector panels remain unverified; five independent coverage groups are DATA INCOMPLETE. UK residents’ November net capital issuance £13.5bn versus £1.9bn is verified historical context. Market image gap.",
+    "channel": "markets",
+    "regions": [
+      "global",
+      "us",
+      "europe",
+      "asia",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl",
+      "redl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "evening-brief",
+    "published_at": "2026-12-29T11:10:05Z",
+    "updated_at": "2026-12-29T11:10:05Z",
+    "cutoff_at": "2026-12-29T11:09:20Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nse-calendar",
+        "title": "2026 equity holidays; circular published 12 December 2025. Parent verified both pages by 29 December 11:07:40 UTC after-read completion bound. 25 December listed; 29 December absent. Establishes scheduled-day inference only, not hours or executed trades.",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "published_at": "2025-12-12",
+        "accessed_at": "2026-12-29T11:07:40Z",
+        "type": "primary"
+      },
+      {
+        "id": "nse-hours",
+        "title": "Retained 28 December standing-hours register: normal cash 09:15–15:30 IST; separate closing session 15:40–16:00 IST. Original parent full-body completion bound 28 December 11:03:50 UTC unchanged. Current official timings URL unreadable; no fresh hours verification. Calendar circular does not establish hours. No undocumented API used.",
+        "publisher": "National Stock Exchange of India",
+        "url": "https://www.nseindia.in/static/market-data/market-timings",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-28T11:03:50Z",
+        "type": "primary"
+      },
+      {
+        "id": "boj-calendar",
+        "title": "Last updated 25 December. Original morning body-check completion bound retained, not refreshed. Same BOJ lineage as opinions; schedules only.",
+        "publisher": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+        "published_at": "2026-12-25",
+        "accessed_at": "2026-12-27T23:57:55Z",
+        "type": "primary"
+      },
+      {
+        "id": "boe-capital",
+        "title": "November 2026 capital issuance: parent verified full body by 29 December 09:59:02 UTC after-read completion bound, not exact fetch second. Published 29 December, hour unknown. UK residents, all currencies, non-seasonally adjusted. Current result supersedes the earlier placeholder only for this read; prior London report unchanged. Short factual paraphrase only; no copied tables.",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/statistics/capital-issuance/2026/november-2026",
+        "type": "primary",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-29T09:59:02Z"
+      },
+      {
+        "id": "issue093",
+        "title": "Canonical Issue093; market source cutoff 29 December 00:02:16 UTC, desk bound 00:02:04 UTC, preparation 00:09:26 UTC. Original external clocks retained, including AP 28 December 22:02:17 UTC; no external refresh through local reuse. accessed_at denotes local compilation completion only, not an external request or first-live check. Currentlocalcompilationcompletion bound; underlyingexternalclocksunchanged.",
+        "publisher": "DEDL",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/29/",
+        "type": "primary",
+        "published_at": "2026-12-29T00:09:26Z",
+        "accessed_at": "2026-12-29T11:09:20Z"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "December calendar; updated 24 June 2025. Parent full-body verification by 29 December 11:07:40 UTC after-read completion bound. Minutes of 8–9 December meeting scheduled 30 December 14:00 ET / 19:00 UTC / 31 December 03:00 SGT. Schedule only, no minutes outcome.",
+        "publisher": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "type": "primary",
+        "published_at": "2025-06-24",
+        "accessed_at": "2026-12-29T11:07:40Z"
+      },
+      {
+        "id": "sec-1541617",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://www.sec.gov/Archives/edgar/data/1541617/000154161726000010/0001541617-26-000010-index.html",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-15T00:09:50Z",
+        "type": "primary",
+        "title": "Retained filing identity from the prior draft; no new access credited. Original 15 December retained access clock; prior explicit denial, no evening retry or new access."
+      },
+      {
+        "id": "sec-1709323",
+        "title": "Luna supplied exact current submissions endpoint body by 29 December 11:07:45 UTC after-read completion bound. Latest 13F-HR metadata compared with retained identity: 0002043585-26-000030, filed 16 November, period 30 September. Bounded metadata comparison only; no broader current filing proof or holdings/archive work.",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-29T11:07:45Z",
+        "type": "primary"
+      },
+      {
+        "id": "sec-1647251",
+        "title": "TCI retained filing identity from canonical Issue093. Current metadata endpoint gap; NO RETRY. Original external retrieval clock unknown. accessed_at retains prior local provenance bound only, not a fresh SEC check.",
+        "publisher": "DEDL / retained SEC identity",
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/28/",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-28T11:07:23Z",
+        "type": "secondary"
+      },
+      {
+        "id": "sec-1697868",
+        "publisher": "US Securities and Exchange Commission",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697868/000169786826000007/0001697868-26-000007-index.html",
+        "published_at": "2026-11-16",
+        "accessed_at": "2026-12-15T00:09:50Z",
+        "type": "primary",
+        "title": "Retained filing identity from the prior draft; no new access credited. Original 15 December retained access clock; prior explicit denial, no evening retry or new access."
+      }
+    ],
+    "claims": [
+      {
+        "text": "Tuesday 29 December is absent from the NSE 2026 equity holiday circular. Regular scheduled-day status is inferred; exceptional changes, halts and the rest of the regional basket are not exhaustively cleared. Calendar evidence does not verify executed trades or closing prices.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-calendar"
+        ]
+      },
+      {
+        "text": "Retained standing hours place normal NSE cash close at 15:30 IST / 10:00 UTC / 18:00 SGT. The separate closing session is not normal cash. Original hours source bound remains 28 December 11:03:50 UTC; current timings route unreadable. Native Asia-close and evening targets are 29 December 19:00 SGT / 11:00 UTC; freshness deadlines 20:00 SGT / 12:00 UTC. No expired alert, changed receipt key or delivery claim is authorized.",
+        "kind": "fact",
+        "source_ids": [
+          "nse-hours",
+          "nse-calendar"
+        ]
+      },
+      {
+        "text": "DATA INCOMPLETE: no verified comparable 29 December regional final cash levels, closing breadth, turnover or 11-sector returns. Japan, India, China, Hong Kong, Korea, Taiwan and ASEAN closing evidence remain gaps. No direction, causal driver or numbers are guessed; opening, intraday, derivative and stale 28 December Singapore quotes are excluded.",
+        "kind": "fact",
+        "source_ids": [
+          "issue093",
+          "nse-calendar"
+        ]
+      },
+      {
+        "text": "Bank of England November net capital issuance by UK residents was £13.5bn versus £1.9bn in October, all currencies, not seasonally adjusted; the rise mainly reflected lower repayments. Exact capital-issuance body parent-verified by 29 December 09:59:02 UTC; original clock retained. Corrected supplied body confirms the result; the separate Bankstats schedule does not contradict this series. This historical aggregate establishes neither stronger gross funding demand nor current market performance.",
+        "kind": "fact",
+        "source_ids": [
+          "boe-capital"
+        ]
+      },
+      {
+        "text": "Canonical Issue093 and the separate 29 December Singapore close retain their original evidence boundaries. BOJ November loan-rate result remains unverified after its scheduled slot; a passed calendar slot is not a release outcome. No new strategic, cyber or parliamentary outcome is established by the supplied closing packet. Morning attributed maritime and older hospital context are not fresh evening incidents.",
+        "kind": "fact",
+        "source_ids": [
+          "issue093",
+          "boj-calendar"
+        ]
+      },
+      {
+        "text": "REDL studies public growth, quality, engagement and compounding records without inferring motives. All four retained identities are 13F-HR filed 16 November 2026 for 30 September 2026. One bounded current Himalaya metadata comparison and three no-retry gaps are distinct outcomes. No archive reconstruction, holdings-line reconciliation, transaction date, daily buying or current position is inferred. Missing filings do not prove no trading; failures and exits matter alongside survivors.",
+        "kind": "fact",
+        "source_ids": [
+          "sec-1541617",
+          "sec-1709323",
+          "sec-1647251",
+          "sec-1697868"
+        ]
+      },
+      {
+        "text": "Local compilation completed 2026-12-29T11:09:20Z; this is preparation, not measured first-live publication, deployment or Telegram acceptance, and not a reconstructed 19:00 snapshot. Market image gap: no synchronized rights-cleared inputs; no US heatmap supplied. Original targets and freshness guards remain authoritative.",
+        "kind": "fact",
+        "source_ids": [
+          "issue093",
+          "nse-hours"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: no current permitted benchmark/breadth panel or matched issuer earnings, cash flow and valuation comparison. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: no verified final STI, closing breadth, exchange-wide turnover or matched issuer cash/funding screen. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "text": "Global ex-US / ex-Singapore — DATA INCOMPLETE: no synchronized regional cash panel, FX-adjusted issuer comparison or verified cross-market attribution. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "text": "Direct listed REITs / property trusts — DATA INCOMPLETE: no current trust-level collections, occupancy, distribution coverage, hedges and maturity reconciliation. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE: no current holdings/NAV reconciliation, spreads, fees, tracking comparison or verified flows. These are independent coverage outcomes; one calendar or opening report cannot complete another group.",
+        "kind": "fact",
+        "source_ids": [
+          "issue093"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Information Technology: hypothetical operating exposure; no demonstrated current price cause.",
+        "transmission": "Accepted deliveries could accelerate collections.",
+        "confidence": "inference",
+        "alternatives": "Qualification delays, unfunded commitments or inventory accumulation defer cash.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Communication Services: hypothetical operating exposure; no demonstrated current price cause.",
+        "transmission": "Subscriber retention could support operating cash.",
+        "confidence": "inference",
+        "alternatives": "Discounts, network spending or receivables absorb the benefit.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Consumer Discretionary: hypothetical operating exposure; no demonstrated current price cause.",
+        "transmission": "Full-price sales could release inventory cash.",
+        "confidence": "inference",
+        "alternatives": "Promotional volume or weaker demand compresses margins.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Consumer Staples: hypothetical operating exposure; no demonstrated current price cause.",
+        "transmission": "Lower input costs could support cash margins.",
+        "confidence": "inference",
+        "alternatives": "Retailer concessions or adverse mix absorb savings.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Energy: hypothetical operating exposure; no demonstrated current price cause.",
+        "transmission": "Persistent shipping disruption could raise delivered costs.",
+        "confidence": "inference",
+        "alternatives": "Uninterrupted transit, inventories or hedges limit pass-through.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Financials: hypothetical operating exposure; no demonstrated current price cause.",
+        "transmission": "Higher funding resets could pressure borrower and lender cash.",
+        "confidence": "inference",
+        "alternatives": "Sticky deposits, fixed debt and contained credit losses offset pressure.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Health Care: hypothetical operating exposure; no demonstrated current price cause.",
+        "transmission": "Faster reimbursement could support cash conversion.",
+        "confidence": "inference",
+        "alternatives": "Claim denials and staffing expenses absorb gains.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Industrials: hypothetical operating exposure; no demonstrated current price cause.",
+        "transmission": "Accepted backlog could convert into collections.",
+        "confidence": "inference",
+        "alternatives": "Cancellations, freight delays or unpaid deliveries delay cash.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Materials: hypothetical operating exposure; no demonstrated current price cause.",
+        "transmission": "A wider price-cost spread could raise unit cash contribution.",
+        "confidence": "inference",
+        "alternatives": "Energy or freight costs rise faster than selling prices.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Real Estate: hypothetical operating exposure; no demonstrated current price cause.",
+        "transmission": "Stronger net collections could support debt service.",
+        "confidence": "inference",
+        "alternatives": "Tenant incentives or refinancing costs absorb the gain.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "Utilities: hypothetical operating exposure; no demonstrated current price cause.",
+        "transmission": "Timely tariff recovery could reduce working-capital pressure.",
+        "confidence": "inference",
+        "alternatives": "Approval delays and capital spending increase the funding gap.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "explanation": "No current regional closing direction or cause is established. UK issuance is historical monthly financing context; lower repayments explain the reported net increase.",
+        "transmission": "DEDL conditional analysis: disclosed UK borrower or customer exposure could reach Singapore banks, trusts or suppliers through refinancing terms, debt resets and collections; matched issuer exposure and current funding observations are required.",
+        "confidence": "inference",
+        "alternatives": "Lower repayments can increase net issuance without demonstrating stronger new funding demand. Fixed debt, hedges, immaterial UK exposure and issuer-specific conditions can dominate; no Singapore effect follows from this release alone.",
+        "source_ids": [
+          "boe-capital",
+          "issue093"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Conditional cross-desk transmission: singapore",
+        "outcome": "Conditional inference: Verified regional funding or demand changes could affect Singapore lenders, importers and suppliers at contract reset. No current price direction is asserted.",
+        "trigger": "29–31 December editorial checks, not a source release time: Matched permitted rates/FX and issuer-documented orders, collections and unhedged exposures.",
+        "invalidation": "Fixed debt, natural hedges, steady orders or local demand dominate.",
+        "horizon": "29 December–1 January dated editorial checks and subsequent verified issuer disclosures; exact issuer release dates unverified.",
+        "source_ids": [
+          "issue093",
+          "boj-calendar"
+        ]
+      },
+      {
+        "name": "Conditional cross-desk transmission: europe",
+        "outcome": "Conditional inference: Verified Asian order or currency changes could affect exposed European exporters and borrowers. No current price direction is asserted.",
+        "trigger": "29–31 December editorial checks, not a source release time: Next independently verified open venue plus comparable funding and issuer exposure evidence.",
+        "invalidation": "Closed venues, currency hedges, diversified customers or fixed contracts prevent the proposed effect.",
+        "horizon": "29 December–1 January dated editorial checks and subsequent verified issuer disclosures; exact issuer release dates unverified.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "name": "Conditional cross-desk transmission: us",
+        "outcome": "Conditional inference: Verified Asian qualification, orders or financing changes could alter US supplier acceptance and collections. No current price direction is asserted.",
+        "trigger": "29–31 December editorial checks, not a source release time: Funded orders, named customer acceptance and separately timed permitted FX/funding observations.",
+        "invalidation": "Existing funded backlog, inventories, domestic demand or hedges absorb the change.",
+        "horizon": "29 December–1 January dated editorial checks and subsequent verified issuer disclosures; exact issuer release dates unverified.",
+        "source_ids": [
+          "issue093",
+          "boj-calendar"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "29 December BOJ November average contract loan/discount rates: scheduled slot 08:50 JST / 07:50 SGT has passed. Canonical morning result gap retained, not evidence of delayed publication.",
+        "due_at": "2026-12-29T07:50:00+08:00",
+        "confirms": "Actual dated November tables and definitions resolve the historical release gap; current borrowing terms require separate observations.",
+        "contradicts": "Schedule or October archive item alone does not establish November outcome.",
+        "source_ids": [
+          "boj-calendar"
+        ]
+      },
+      {
+        "signal": "BOJ scheduled November settlement statistics: 30 December 11:00 JST / 10:00 SGT. Historical reporting, not current equity turnover.",
+        "due_at": "2026-12-30T10:00:00+08:00",
+        "confirms": "Official released tables establish the reporting-period outcome.",
+        "contradicts": "Schedule changes or missing comparable tables keep the outcome unresolved.",
+        "source_ids": [
+          "boj-calendar"
+        ]
+      },
+      {
+        "signal": "Fed minutes for 8–9 December meeting: scheduled 30 December 14:00 ET / 19:00 UTC, 31 December 03:00 SGT. Parent calendar full body checked by 29 December 11:07:40 UTC; schedule only, not a new rate decision.",
+        "due_at": "2026-12-31T03:00:00+08:00",
+        "confirms": "Released text and separately timed permitted yields/FX allow an expectations test.",
+        "contradicts": "Delayed publication, anticipated content or reversed repricing weakens transmission.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "signal": "1 January weekly watch: permitted official notices and any genuinely scheduled release require separate verification; no additional event time or venue closure is asserted.",
+        "due_at": "2027-01-01T19:00:00+08:00",
+        "confirms": "Dated official schedules and issuer notices establish actual events.",
+        "contradicts": "No verified event leaves an explicit weekly catalyst gap.",
+        "source_ids": [
+          "issue093"
+        ]
+      },
+      {
+        "signal": "29 December 19:00 SGT editorial checkpoint; original alert freshness deadline 20:00 SGT. Seek final panels and exact-filer disclosures; preparation is not delivery.",
+        "due_at": "2026-12-29T11:00:00Z",
+        "confirms": "Permitted final cash records with as-of basis and comparable breadth/turnover resolve each gap independently; native live/receipt evidence is separately required.",
+        "contradicts": "Unresolved source clocks, intraday prices, expired freshness or absent live/receipt evidence do not establish a current delivered alert.",
+        "source_ids": [
+          "nse-calendar",
+          "nse-hours",
+          "sec-1709323"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-29T11:10:05Z"
+    },
+    "material_reason": null,
+    "evening_brief": {
+      "date": "2026-12-29",
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable current global Information Technology panel or complete evidence for funded orders, customer qualification and accepted deliveries. Conditional transmission only: accepted deliveries could accelerate collections. Strong countercase: qualification delays, unfunded commitments or inventory accumulation defer cash. Confirm through original issuer/operating records at 29–31 December editorial reviews and the next actual disclosure; exact issuer date unverified. No observed sector return or cause is asserted.",
+          "source_ids": []
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable current global Communication Services panel or complete evidence for retained subscribers, collected revenue and network costs. Conditional transmission only: subscriber retention could support operating cash. Strong countercase: discounts, network spending or receivables absorb the benefit. Confirm through original issuer/operating records at 29–31 December editorial reviews and the next actual disclosure; exact issuer date unverified. No observed sector return or cause is asserted.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable current global Consumer Discretionary panel or complete evidence for unit sell-through, markdowns and inventories. Conditional transmission only: full-price sales could release inventory cash. Strong countercase: promotional volume or weaker demand compresses margins. Confirm through original issuer/operating records at 29–31 December editorial reviews and the next actual disclosure; exact issuer date unverified. No observed sector return or cause is asserted.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable current global Consumer Staples panel or complete evidence for volumes, input invoices and shelf prices. Conditional transmission only: lower input costs could support cash margins. Strong countercase: retailer concessions or adverse mix absorb savings. Confirm through original issuer/operating records at 29–31 December editorial reviews and the next actual disclosure; exact issuer date unverified. No observed sector return or cause is asserted.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable current global Energy panel or complete evidence for realised prices, shipment volumes, insurance and hedges. Conditional transmission only: persistent shipping disruption could raise delivered costs. Strong countercase: uninterrupted transit, inventories or hedges limit pass-through. Confirm through original issuer/operating records at 29–31 December editorial reviews and the next actual disclosure; exact issuer date unverified. No observed sector return or cause is asserted.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable current global Financials panel or complete evidence for deposit repricing, loan yields, arrears and funding terms. Conditional transmission only: higher funding resets could pressure borrower and lender cash. Strong countercase: sticky deposits, fixed debt and contained credit losses offset pressure. Confirm through original issuer/operating records at 29–31 December editorial reviews and the next actual disclosure; exact issuer date unverified. No observed sector return or cause is asserted.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable current global Health Care panel or complete evidence for reimbursed volumes, collection days and staffing costs. Conditional transmission only: faster reimbursement could support cash conversion. Strong countercase: claim denials and staffing expenses absorb gains. Confirm through original issuer/operating records at 29–31 December editorial reviews and the next actual disclosure; exact issuer date unverified. No observed sector return or cause is asserted.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable current global Industrials panel or complete evidence for paid backlog, shipments, delivery acceptance and receivables. Conditional transmission only: accepted backlog could convert into collections. Strong countercase: cancellations, freight delays or unpaid deliveries delay cash. Confirm through original issuer/operating records at 29–31 December editorial reviews and the next actual disclosure; exact issuer date unverified. No observed sector return or cause is asserted.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable current global Materials panel or complete evidence for realised selling prices, freight and energy costs. Conditional transmission only: a wider price-cost spread could raise unit cash contribution. Strong countercase: energy or freight costs rise faster than selling prices. Confirm through original issuer/operating records at 29–31 December editorial reviews and the next actual disclosure; exact issuer date unverified. No observed sector return or cause is asserted.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable current global Real Estate panel or complete evidence for effective rents, tenant collections, incentives and maturities. Conditional transmission only: stronger net collections could support debt service. Strong countercase: tenant incentives or refinancing costs absorb the gain. Confirm through original issuer/operating records at 29–31 December editorial reviews and the next actual disclosure; exact issuer date unverified. No observed sector return or cause is asserted.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no comparable current global Utilities panel or complete evidence for tariff recovery, fuel costs, grid connections and capital outlays. Conditional transmission only: timely tariff recovery could reduce working-capital pressure. Strong countercase: approval delays and capital spending increase the funding gap. Confirm through original issuer/operating records at 29–31 December editorial reviews and the next actual disclosure; exact issuer date unverified. No observed sector return or cause is asserted.",
+          "source_ids": []
+        }
+      ],
+      "redl": [
+        {
+          "cik": "1541617",
+          "outcome": "Brad Gerstner / Altimeter Capital Management, LP, exact CIK 1541617: 13F-HR filed 2026-11-16, reporting period 2026-09-30, accession 0001541617-26-000010. Prior denial gap retained, no retry or alternate route; 29 December evening current comparison DATA INCOMPLETE. No new filing, holdings-line/archive reconciliation, transaction, current position or investor intent inferred.",
+          "source_ids": [
+            "sec-1541617",
+            "issue093"
+          ]
+        },
+        {
+          "cik": "1709323",
+          "outcome": "Li Lu / Himalaya Capital Management LLC, exact CIK 1709323: current exact submissions endpoint supplied body reread by 29 December 11:07:45 UTC. Latest 13F-HR metadata remains accession 0002043585-26-000030, filed 2026-11-16, reporting period 2026-09-30, compared with retained morning identity (00:02:16 UTC original bound). Bounded current metadata comparison only; no broader current filing proof, holdings/archive reconciliation, transaction, current position or intent inferred.",
+          "source_ids": [
+            "sec-1709323",
+            "issue093"
+          ]
+        },
+        {
+          "cik": "1647251",
+          "outcome": "Chris Hohn / TCI Fund Management Ltd, exact CIK 1647251: 13F-HR filed 2026-11-16, reporting period 2026-09-30, accession 0001647251-26-000011. Retained verified detail identity only; current recent-index endpoint gap retained with no retry. Evening current comparison DATA INCOMPLETE; no new unchanged comparison claimed. No new filing, holdings-line/archive reconciliation, transaction, current position or investor intent inferred.",
+          "source_ids": [
+            "sec-1647251",
+            "issue093"
+          ]
+        },
+        {
+          "cik": "1697868",
+          "outcome": "Dev Kantesaria / Valley Forge Capital Management, LP, exact CIK 1697868: 13F-HR filed 2026-11-16, reporting period 2026-09-30, accession 0001697868-26-000007. Prior denial gap retained, no retry or alternate route; 29 December evening current comparison DATA INCOMPLETE. No new filing, holdings-line/archive reconciliation, transaction, current position or investor intent inferred.",
+          "source_ids": [
+            "sec-1697868",
+            "issue093"
+          ]
+        }
+      ]
+    }
   }
 ]
