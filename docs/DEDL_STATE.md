@@ -2187,3 +2187,8 @@ Originaljob162408260507 acceptedkeysingapore/2026-12-29/close message239at2026-1
 ## Asia29close/evening — preparation
 
 Base5c87472ab72ebf222832421b1b60f340c28d6005/tree1dc7ae8d4d3d8dcc0af2adbfa7bf8eb0a6ef6669;241officialblobhashesverifiedfreshsnapshot, independentWolfchangepreserved. Luna6boundedresearch,targetedsource-series/calendarclock/filingcomparisoncorrections fedSol6.1. BoEcapitalissuanceoriginalverifiedresultnotcontradictedbyseparateBankstatsreleasecalendar. NSEcalendar2026regular29inference;nomade-upclosingquotes. Fedminutes30Dec14ET31Dec03SGTscheduleonly. Both19targets freshuntil20SGT. Parentreview/requiredchecksnext. Proofdocs/DEDL_ASIA_EVENING_2026-12-29.json.
+
+
+## Asia29close/evening — exact live and original accepted receipts
+
+Release8a6c6750e4fe9ae3aeae76046b05ebc5d685466e/tree15e1ea26dc361dfd64b542220e571ee9de8f4f10 acceptednonforce against5c87472.55tests/requiredcheckspassed,93editions341reports470pages,339incumbentsexact. Actions52508006469 deploy162446311610/session162446602850;Pagesstatus11:11:16.6727424UTC; bothliveHTTP200/fullSHA256/markers matched11:11:56.927403–11:12:00.222383UTC. Originalkeyasia/2026-12-29/close message240accepted11:11:36.2601731UTC,durable11:11:37.9065364UTC,tag382ce858c9ce04c4dfa9991ab769eb84b2080a40. Originalkeyevening/2026-12-29/brief message241accepted11:11:39.8901477UTC,durable11:11:41.0807420UTC,tag842e43aa69ef95a470a051f325fb48c3ccb0f5eb. Bothannotatedtags independentlymatchedoriginalrelease/report/key/ID;acceptanceisnotreadership. Daily093unchanged/nosend. SG239reused. Proofdocs/DEDL_ASIA_EVENING_2026-12-29.json. Outcome-onlymaintenance changesnoarticle/issue/key andselectsnone. NextUS29preopen21:30SGTwithdueheatmapcheck; noearlyscan/holidaybackfill/Cards/Wolf/private/schedulechanges.
