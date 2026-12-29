@@ -14,7 +14,7 @@
     "deploy": 162661315228,
     "deploy_status": "completed/success",
     "session": 162661667895,
-    "session_status": "in_progressbeforetarget",
+    "session_status": "completed/success;originalacceptanceverified",
     "pages_status_at": "2026-12-29T17:05:05.3878353Z",
     "daily_unchanged_no_send_at": "2026-12-29T17:05:05.4482682Z"
   },
@@ -23,14 +23,28 @@
     "target_at": "2026-12-29T17:30:00Z",
     "status": "regularweekdayinferredfromofficialweekdayruleandexceptions;notexhaustivehaltclearance"
   },
-  "reconciliation": "Issue093daily237/Asia236/Londonopen238/SGclose239/Asiaclose240/evening241/USopen242acceptedreused;London28closednotmissing;holiday18\u201327deliberatelyskipped;nextdaily30notdueuntil08SGT. NoCards/Wolf/private/heatmap/schedulechanges.",
+  "reconciliation": {
+    "observed_main": "10198b33597291f0d012173c7e78cb9fe0e5c8d7",
+    "snapshot": "244officialblobhashesverifiedfreshsnapshot;independentWolfchangepreserved",
+    "live": {
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-29-europe-close/",
+      "status": 200,
+      "sha256": "cda25f98c6602f8bf8c5f7a7d64c4100ba13dfed00cbd2dcd193f532fbd4839f",
+      "marker_matched": true,
+      "checked_at": "2026-12-29T21:01:12.549550+00:00"
+    },
+    "review": "Separatefacts/privacyreview originalrelease/report/key/ID matchtagandlogs;noarticle/issue/request/sourceobservationschanged.",
+    "validation": "55tests/dryrun/context/audit/build93editions343reports/link472pages/editorial/history/diffpass;maintenance selector0;issue/article/requestbytesunchanged"
+  },
   "telegram": {
     "key": "europe/2026-12-29/close",
-    "status": "UNCONFIRMED:originalguardjobinprogressbefore17:30UTCtarget;matchingrefs empty by17:05:36UTCafterreadbound",
-    "id": null,
-    "accepted_at": null,
+    "status": "ACCEPTED:originaljobandannotatedtagindependentlymatched;no retry/resend",
+    "id": 243,
+    "accepted_at": "2026-12-29T17:30:02.2044357Z",
     "target": "2026-12-29T17:30:00Z",
-    "next_action": "Nextcheckpointreconcileoriginaljob162661667895andaccepted/pendingrefs;reuseacceptedID;neverblindlyretry. NextUS29close30Dec06SGTwithdueheatmapevaluation,then30Decdaily08SGT."
+    "next_action": "Reuse243;nextUS29close30December06SGTwithdueheatmapevaluation;noearlyextraevaluation. Daily30at08SGT.",
+    "durable_at": "2026-12-29T17:30:03.5347699Z",
+    "tag": "a0f60d2acb265a7d9ad5544933b9578db2a24731"
   },
   "cutoff_at": "2026-12-29T17:00:00Z",
   "prepared_at": "2026-12-29T17:03:48Z",
