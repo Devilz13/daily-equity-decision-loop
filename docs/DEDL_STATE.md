@@ -2232,3 +2232,8 @@ Basea6204c530854d08848e642d454af98fdb5619fa7/tree2d695c6a468b08540d39533cc049b40
 ## US29close — exact live and original accepted receipt
 
 Release04efd526be5eb11e4fb9ab8a980ddb1cd6ae448e/treedabba1fb6f3c9fad84ede575de43203d733baf57 acceptednonforceagainsta6204c5.55tests/requiredcheckspassed,93editions344reports473pages,343incumbentsand26priorauditrecordsexact. Actions52623536175 deploy162843832384/session162844105566;Pagesstatus22:04:20.9104549UTC. LiveHTTP200/fullSHA256/marker matched22:04:41.769029UTC. Originalkeyus/2026-12-29/close message244accepted22:04:42.6894368UTC,durable22:04:43.8636340UTC,tag248c10425a2aec7b2ffb4ed19a75a4bfc1dd6481independentlymatchedoriginalrelease/report/key/ID;acceptanceisnotreadership. Daily093unchanged/nosend22:04:20.9644894UTC. London243reused. Proofdocs/DEDL_US_CLOSE_2026-12-29.json. Outcome-onlymaintenance changesnoarticle/issue/keyandselectsnone. NextAsia30open07SGTthendaily30at08SGT;noearlyscan/holidaybackfill/Cards/Wolf/private/schedulechanges.
+
+
+## Asia30open — reviewed preparation
+
+Base29ddaf811/tree2e6fbe69;245officialblobhashesverifiedfreshsnapshot. Luna6boundedchangedresearch,targetedcutoff/calendarinference/sourcegapanswers fedSol6.1. JPX30regularweekdayinferred,09JST08SGTcashdeadline;31holiday. US29APdatedcontextoriginalclockretained,Fedfutureminutesonly.11sector/fivegroupsgaps. Parentfacts/privacyreview 2026-12-29T23:11:20Z. Proofdocs/DEDL_ASIA_OPEN_2026-12-30.json. US244/London243acceptedreused;noheatmap/issue/holidaybackfill/Cards/Wolf/private/schedulechanges.

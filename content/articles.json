@@ -123996,5 +123996,418 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-30-asia-open",
+    "title": "Asia opening context: Tokyo regular schedule inferred; regional confirmation remains incomplete",
+    "summary": "30 December Tokyo regular cash hours are inferred from the verified JPX calendar and standing hours. Dated US closing context awaits regional confirmation; current Asia quotes, all 11 sector panels and five independent coverage groups remain DATA INCOMPLETE.",
+    "channel": "markets",
+    "regions": [
+      "asia",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-29T23:11:20Z",
+    "updated_at": "2026-12-29T23:11:20Z",
+    "cutoff_at": "2026-12-29T23:10:52Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "jpx-calendar",
+        "title": "Parent full-body verification completed by 23:08:46 UTC on 29 December, an after-read upper bound. Calendar lists 31 December as a holiday; Wednesday 30 December regular status is an inference with standing hours, not an explicit session row. No exhaustive halt clearance or verification of other Asian exchanges. Publication/update date unknown; published_at is a schema-required review-date proxy, not asserted publication. Brief schedule facts only; no table or image copied.",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
+        "type": "primary",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-29T23:08:46Z"
+      },
+      {
+        "id": "jpx-hours",
+        "title": "Parent full-body verification completed by 23:08:46 UTC on 29 December, an after-read upper bound. Standing domestic cash hours 09:00–11:30 and 12:30–15:30 JST; scheduled opening 09:00 JST / 08:00 SGT. Order entry is distinct from cash trading; no exhaustive interruption clearance. Publication/update date unknown; published_at is a schema-required review-date proxy, not asserted publication. Brief schedule facts only; no table or image copied.",
+        "publisher": "Japan Exchange Group",
+        "url": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html",
+        "type": "primary",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-29T23:08:46Z"
+      },
+      {
+        "id": "ap-close",
+        "title": "Parent full-body target lines 1799–1814 verified by 22:00:43 UTC after-read completion bound, not exact request second. published_at 21:33:23 UTC is Luna-supplied SEARCH metadata, not body-verified publication time; update unknown. One AP secondary reporting lineage; primary closing feed unavailable. Brief factual paraphrase only; no copied table/image. Reused from the 29 December US-close source register; original external access clock retained unchanged. Local reuse is not a new external check.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-a258be904578b15928e8122c9aebd531",
+        "type": "secondary",
+        "published_at": "2026-12-29T21:33:23Z",
+        "accessed_at": "2026-12-29T22:00:43Z"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "December calendar updated 24 June 2025; parent full-body recheck completed by accessed_at upper bound. Minutes scheduled 30 December 14:00 EST / 19:00 UTC / 31 December 03:00 SGT. Future calendar only; no released minutes or outcome. Reused from the 29 December US-close source register; original external access clock retained unchanged. Local reuse is not a new external check.",
+        "publisher": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "type": "primary",
+        "published_at": "2025-06-24",
+        "accessed_at": "2026-12-29T21:59:42Z"
+      },
+      {
+        "id": "audit-gap",
+        "title": "Parent-supplied Asia30 opening packet and local compilation gap record. Own evidence limitations only; not external market proof or independent corroboration. published_at is a schema-required local record-date proxy, not first-live publication. accessed_at is the local compilation cutoff, not a public URL fetch. Luna bounded changed-check after-read completion 23:08:45 UTC; parent JPX completion upper bound 23:08:46 UTC. No fresh source clocks inferred from local reuse.",
+        "publisher": "DEDL",
+        "url": "https://github.com/Devilz13/daily-equity-decision-loop/blob/main/docs/DEDL_ASIA_OPEN_2026-12-30.json",
+        "type": "primary",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-29T23:10:52Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Wednesday 30 December 2026 regular Tokyo cash trading is inferred from the parent-verified JPX calendar (31 December holiday) and standing hours 09:00–11:30 and 12:30–15:30 JST. Scheduled cash opening is 30 December 09:00 JST / 08:00 SGT / 00:00 UTC. The editorial target was 07:00 SGT / 29 December 23:00 UTC; this report is prepared late against that target and before the scheduled cash deadline. No exhaustive halt check or clearance of other Asian exchange calendars is established. Other venues are unverified, not declared closed.",
+        "kind": "fact",
+        "source_ids": [
+          "jpx-calendar",
+          "jpx-hours"
+        ]
+      },
+      {
+        "text": "AP reports the completed 29 December US cash close: S&P 500 7,393.40, down 25.57 points; Dow 50,455.94, down 25.98; Nasdaq Composite 24,936.33, down 154.30; Russell 2000 2,686.33, down 5.86. Roughly 58% of S&P names closed lower. One secondary AP lineage, without primary closing-feed confirmation; dated overseas context, not current Asia quotes.",
+        "kind": "fact",
+        "source_ids": [
+          "ap-close"
+        ]
+      },
+      {
+        "text": "Federal Reserve minutes remain a future scheduled event: 30 December 14:00 EST / 19:00 UTC / 31 December 03:00 SGT. Retained December calendar evidence supplies timing only; no released minutes, policy surprise or market effect is established.",
+        "kind": "fact",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "text": "The bounded changed-check completed by 29 December 23:08:45 UTC verified no qualifying new primary catalyst after the US-close cutoff of 22:02:30 UTC. This limited result does not establish that no events occurred. Routine SGX search items do not prove absence of events; flow claims are not established.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: comparable final sector participation, turnover, synchronized cross-assets and issuer cash evidence remain unverified in this compilation. This status is independent; another group or one instrument cannot clear it.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: current STI, breadth, turnover, local funding and issuer evidence remain unverified in this compilation. This status is independent; another group or one instrument cannot clear it.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Global ex-US / ex-Singapore — DATA INCOMPLETE: current regional cash, comparable sector participation, FX and issuer evidence across markets excluding both the US and Singapore remain unverified in this compilation. This status is independent; another group or one instrument cannot clear it.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Direct listed REITs / property trusts — DATA INCOMPLETE: trust-level rent collections, occupancy, distribution coverage, debt maturities and hedges remain unverified in this compilation. This status is independent; another group or one instrument cannot clear it.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE: current holdings, NAV, spreads, fees, tracking, liquidity and verified flows remain unverified in this compilation. This status is independent; another group or one instrument cannot clear it.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Current Asia cash quotes and a comparable 11-sector panel are unavailable. No synchronized current rates, FX, commodity or futures panel is verified. Market image gap: no current time-aligned, rights-cleared sector panel or usable image is supplied. Missing evidence is not zero performance.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Excluded evidence: the 19:21 UTC WSJ item is pre-close and its reuse rights are unknown; QUICK derivatives observations are not reproducible with cleared rights. Neither supports a current cash, sector, flow or causal claim.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Actual local compilation cutoff is 2026-12-29T23:10:52Z. Preparation timestamps describe this local draft, not deployment, first-live publication or delivery. AP access remains 29 December 22:00:43 UTC; its 21:33:23 UTC publication value is SEARCH metadata, not a body-verified clock. Fed access remains 21:59:42 UTC. Local gap metadata is not external market evidence.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Regional session causation remains unestablished because current Asian cash, sector and matched cross-asset observations are missing.",
+        "transmission": "Conditional inference: verified changes in overseas demand or financing could reach regional issuers through orders, deliveries, collections and debt resets.",
+        "confidence": "uncertain",
+        "alternatives": "Local demand, constituent concentration, currency offsets, hedges or liquidity could dominate; dated overseas observations alone cannot establish transmission.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "explanation": "A future central-bank publication cannot establish a released policy outcome at this cutoff.",
+        "transmission": "Conditional inference: after release, verified expectation changes could affect discount rates, FX and funding where matched observations and issuer exposure support the link.",
+        "confidence": "inference",
+        "alternatives": "An unsurprising release, prior pricing, fixed funding or hedges could limit the effect; the schedule proves no repricing.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Regional participation becomes testable",
+        "outcome": "Resolve only those sector gaps supported by comparable evidence.",
+        "trigger": "After verified venue openings, permitted timestamped cash returns, breadth universes and turnover establish participation.",
+        "invalidation": "Stale clocks, incompatible universes, narrow constituent moves or absent observations leave the interpretation incomplete.",
+        "horizon": "30–31 December 2026 verified sessions and dated editorial reviews.",
+        "source_ids": [
+          "jpx-calendar",
+          "jpx-hours",
+          "audit-gap"
+        ]
+      },
+      {
+        "name": "Funding effects are verified or absorbed",
+        "outcome": "Assess issuer cash effects only when actual repricing and exposure are established.",
+        "trigger": "Released minutes and matched rates/FX evidence corroborate changed expectations and identified debt or contract resets.",
+        "invalidation": "No surprise, contrary observations, fixed debt, natural offsets or hedges weaken transmission.",
+        "horizon": "30–31 December 2026 verified sessions and dated editorial reviews.",
+        "source_ids": [
+          "fed-calendar",
+          "audit-gap"
+        ]
+      },
+      {
+        "name": "Coverage gaps persist",
+        "outcome": "Retain all five independent DATA INCOMPLETE statuses.",
+        "trigger": "Attributable comparable evidence or use rights remain unresolved.",
+        "invalidation": "Each group independently obtains sufficient dated evidence; another group does not clear it.",
+        "horizon": "30–31 December 2026 verified sessions and dated editorial reviews.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "30 December scheduled Tokyo cash open 09:00 JST / 08:00 SGT; opening deadline distinct from delayed 07:00 SGT editorial target.",
+        "due_at": "2026-12-30T00:00:00Z",
+        "confirms": "Permitted dated cash prints and comparable sector breadth/turnover; separately verify interruptions and other venue calendars.",
+        "contradicts": "Indicative orders, futures, stale overseas observations or absent current evidence cannot confirm cash participation.",
+        "source_ids": [
+          "jpx-calendar",
+          "jpx-hours",
+          "audit-gap"
+        ]
+      },
+      {
+        "signal": "30 December 19:00 SGT editorial review; checkpoint, not an asserted exchange close or release.",
+        "due_at": "2026-12-30T11:00:00Z",
+        "confirms": "Dated venue calendars, regional cash evidence and independently sufficient coverage resolve specified gaps.",
+        "contradicts": "Missing observations, incompatible periods or unresolved rights retain the gaps.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "signal": "30 December Fed minutes scheduled 14:00 EST / 19:00 UTC / 31 December 03:00 SGT; future calendar only.",
+        "due_at": "2026-12-30T19:00:00Z",
+        "confirms": "Actual released text and synchronized rates/FX observations permit a new assessment.",
+        "contradicts": "Delay, missing body or no corroborated repricing leaves funding transmission unresolved.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-29T23:11:20Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "asia",
+      "session_date": "2026-12-30",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "JPX Tokyo cash anchor only; regular Wednesday 30 December inferred from verified calendar and standing hours; other regional calendars and exhaustive halts unverified",
+          "status": "verified-session",
+          "source_ids": [
+            "jpx-calendar",
+            "jpx-hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Regional sentiment remains DATA INCOMPLETE.",
+        "indicators": "Current Asian cash participation, volatility, turnover and synchronized cross-assets are unavailable; no verified flow or causal conclusion.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "30 December Asia opening Information Technology evidence gap: no verified comparable current cash-sector return, breadth or turnover panel with stated universe, clock and use rights. A country index or one issuer cannot substitute.",
+          "implication": "Conditional only: Accepted deliveries and collections could convert funded technology demand into cash; inventory or customer concentration could offset it.",
+          "watchpoint": "30 December 08:00 SGT scheduled Tokyo opening and later separately verified venue sessions: seek dated Information Technology participation and issuer cash evidence; retain the gap if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "30 December Asia opening Communication Services evidence gap: no verified comparable current cash-sector return, breadth or turnover panel with stated universe, clock and use rights. A country index or one issuer cannot substitute.",
+          "implication": "Conditional only: Paid demand and retention could support receipts; service costs and investment could absorb gains.",
+          "watchpoint": "30 December 08:00 SGT scheduled Tokyo opening and later separately verified venue sessions: seek dated Communication Services participation and issuer cash evidence; retain the gap if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "30 December Asia opening Consumer Discretionary evidence gap: no verified comparable current cash-sector return, breadth or turnover panel with stated universe, clock and use rights. A country index or one issuer cannot substitute.",
+          "implication": "Conditional only: Stable unit demand and lower landed costs could help margins; discounts and credit stress could offset them.",
+          "watchpoint": "30 December 08:00 SGT scheduled Tokyo opening and later separately verified venue sessions: seek dated Consumer Discretionary participation and issuer cash evidence; retain the gap if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "30 December Asia opening Consumer Staples evidence gap: no verified comparable current cash-sector return, breadth or turnover panel with stated universe, clock and use rights. A country index or one issuer cannot substitute.",
+          "implication": "Conditional only: Procurement relief could improve margins after inventory turns; weak volume or promotions could consume it.",
+          "watchpoint": "30 December 08:00 SGT scheduled Tokyo opening and later separately verified venue sessions: seek dated Consumer Staples participation and issuer cash evidence; retain the gap if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "30 December Asia opening Energy evidence gap: no verified comparable current cash-sector return, breadth or turnover panel with stated universe, clock and use rights. A country index or one issuer cannot substitute.",
+          "implication": "Conditional only: Physical prices could affect producer receipts and user costs; supply and hedges could mute transmission.",
+          "watchpoint": "30 December 08:00 SGT scheduled Tokyo opening and later separately verified venue sessions: seek dated Energy participation and issuer cash evidence; retain the gap if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "30 December Asia opening Financials evidence gap: no verified comparable current cash-sector return, breadth or turnover panel with stated universe, clock and use rights. A country index or one issuer cannot substitute.",
+          "implication": "Conditional only: Asset repricing could lift income; deposit costs and credit losses could compress margins.",
+          "watchpoint": "30 December 08:00 SGT scheduled Tokyo opening and later separately verified venue sessions: seek dated Financials participation and issuer cash evidence; retain the gap if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "30 December Asia opening Health Care evidence gap: no verified comparable current cash-sector return, breadth or turnover panel with stated universe, clock and use rights. A country index or one issuer cannot substitute.",
+          "implication": "Conditional only: Utilization could support collections; payer delays and staffing costs could erode cash conversion.",
+          "watchpoint": "30 December 08:00 SGT scheduled Tokyo opening and later separately verified venue sessions: seek dated Health Care participation and issuer cash evidence; retain the gap if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "30 December Asia opening Industrials evidence gap: no verified comparable current cash-sector return, breadth or turnover panel with stated universe, clock and use rights. A country index or one issuer cannot substitute.",
+          "implication": "Conditional only: Orders could reach cash through production, acceptance and payment; cancellations or delays could interrupt conversion.",
+          "watchpoint": "30 December 08:00 SGT scheduled Tokyo opening and later separately verified venue sessions: seek dated Industrials participation and issuer cash evidence; retain the gap if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "30 December Asia opening Materials evidence gap: no verified comparable current cash-sector return, breadth or turnover panel with stated universe, clock and use rights. A country index or one issuer cannot substitute.",
+          "implication": "Conditional only: Cost relief could widen spreads; weaker selling prices, volumes or inventory accumulation could offset it.",
+          "watchpoint": "30 December 08:00 SGT scheduled Tokyo opening and later separately verified venue sessions: seek dated Materials participation and issuer cash evidence; retain the gap if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "30 December Asia opening Real Estate evidence gap: no verified comparable current cash-sector return, breadth or turnover panel with stated universe, clock and use rights. A country index or one issuer cannot substitute.",
+          "implication": "Conditional only: Refinancing could reduce distributable cash; fixed debt, hedges and rent collection could cushion it.",
+          "watchpoint": "30 December 08:00 SGT scheduled Tokyo opening and later separately verified venue sessions: seek dated Real Estate participation and issuer cash evidence; retain the gap if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "30 December Asia opening Utilities evidence gap: no verified comparable current cash-sector return, breadth or turnover panel with stated universe, clock and use rights. A country index or one issuer cannot substitute.",
+          "implication": "Conditional only: Contracted demand could become billable capacity; delays or inadequate cost recovery could strand capital.",
+          "watchpoint": "30 December 08:00 SGT scheduled Tokyo opening and later separately verified venue sessions: seek dated Utilities participation and issuer cash evidence; retain the gap if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "singapore",
+          "scenario": "Conditional inference: verified Asian demand or funding changes could affect Singapore borrowers, trusts and logistics receipts.",
+          "trigger": "At a separately verified SGX session, match maturity and hedge terms, tenant collections and paid transport demand.",
+          "invalidation": "Fixed funding, local tenants, diversified routes or hedges absorb pressure; no local price or distribution direction follows.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Conditional inference: verified Asian demand or supply changes could reach European exporters and industrial input costs.",
+          "trigger": "At separately verified European sessions, reconcile actual orders, deliveries, invoices and FX exposure.",
+          "invalidation": "Local demand, substitutions, inventories or hedges dominate; regional direction remains unproven.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Conditional inference: verified Asian demand or production changes could reach US suppliers and multinational receipts.",
+          "trigger": "At a separately verified US session, match issuer orders, accepted deliveries and collections with dated regional evidence.",
+          "invalidation": "Domestic demand, inventory, sourcing alternatives or currency offsets dominate; no automatic US direction follows.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        }
+      ]
+    }
   }
 ]
