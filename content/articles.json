@@ -120427,5 +120427,391 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-29-singapore-open",
+    "title": "Singapore opening context: regular 29 December schedule inferred; current prices incomplete",
+    "summary": "Official indexed SGX hours and the MOM holiday table support a regular 29 December schedule inference. No live SGX body or opening print is verified. All 11 sectors and five independent research groups remain DATA INCOMPLETE.",
+    "channel": "markets",
+    "regions": [
+      "singapore",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-29T00:09:26Z",
+    "updated_at": "2026-12-29T00:09:26Z",
+    "cutoff_at": "2026-12-29T00:02:16Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgx",
+        "title": "Indexed full-body evidence supplied by 29 December 00:02:16 UTC after-read bound, not exact fetch time. Parent live page returned a shell only; no live-body verification asserted. Standing cash phases and both 24/31 December half-days are visible; 29 December absent. Publication date unknown; published_at is the schema-required review-date proxy, not publication.",
+        "publisher": "Singapore Exchange",
+        "url": "https://www.sgx.com/securities/trading",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-29T00:02:16Z",
+        "type": "primary"
+      },
+      {
+        "id": "mom",
+        "title": "Parent full-body check completed by 29 December 00:01:51 UTC after-read upper bound, not an exact retrieval instant. 2026 table lists 25 December, not 29 December. Publication date unknown; published_at is the schema-required review-date proxy, not publication.",
+        "publisher": "Ministry of Manpower",
+        "url": "https://www.mom.gov.sg/employment-practices/public-holidays",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-29T00:01:51Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Indexed SGX full-body evidence shows normal scheduled cash 09:00–12:00 and 13:00–17:00 SGT, opening routine from 08:30, and half-days on BOTH 24 and 31 December. The reviewed holiday table lists 25 December, not 29 December. Regular Tuesday 29 December status is inferred, not an exhaustive interruption clearance or observed trade. Parent live SGX access yielded a shell only.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "mom"
+        ]
+      },
+      {
+        "text": "Clarification dated 29 December: any earlier 24-December-only half-day summary was incomplete; indexed evidence also lists 31 December. Prior records remain unchanged. This clarification does not turn 29 December into a half-day.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: AP-reported 28 December cash declines are dated overseas context; current breadth, sector participation, issuer economics and valuation remain incomplete. Each group remains independent; another group’s evidence cannot clear it.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: No current STI, cash opening print, breadth, turnover, matched funding observations or complete issuer screen is verified. Each group remains independent; another group’s evidence cannot clear it.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx"
+        ]
+      },
+      {
+        "text": "Global ex-US / ex-Singapore — DATA INCOMPLETE: Tokyo schedule and dated US context do not establish the other venues’ calendars, regional cash prices, sector participation or FX-adjusted comparisons. Each group remains independent; another group’s evidence cannot clear it.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx"
+        ]
+      },
+      {
+        "text": "Direct REITs / property trusts — DATA INCOMPLETE: Trust-level occupancy, rent collections, distribution coverage, refinancing, hedge terms and debt maturities remain unreconciled. Each group remains independent; another group’s evidence cannot clear it.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE: Current holdings, NAV, spreads, fees, tracking, liquidity and verified creations/redemptions or flows remain unavailable. Each group remains independent; another group’s evidence cannot clear it.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx"
+        ]
+      },
+      {
+        "text": "Evidence cutoff 2026-12-29T00:02:16Z; local reviewed preparation 2026-12-29T00:09:26Z. Source-specific after-read bounds remain distinct; preparation is not first-live availability. The normal SGX opening context is carried in the morning digest; no separate opening alert is requested. Current FX, rates, commodity and sector panels remain unavailable; no US heatmap is created.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "mom"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL analysis: a scheduled session establishes timing, not sentiment or price direction.",
+        "transmission": "Only permitted dated prices, defined breadth and issuer exposures could support subsequent funding or demand analysis.",
+        "alternatives": "Thin participation, hedges and local differences may weaken a regional inference.",
+        "confidence": "inference",
+        "source_ids": [
+          "sgx"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Opening evidence becomes available",
+        "outcome": "A broad timed cash panel could support a later sentiment assessment.",
+        "trigger": "Permitted opening prices, breadth universe and turnover after trading begins.",
+        "invalidation": "Stale closes, futures or an opening routine mistaken for cash leave evidence incomplete.",
+        "horizon": "29 December review and subsequent dated operator or issuer disclosures",
+        "source_ids": [
+          "sgx"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "29 December 19:00 SGT evidence review; 09:00 cash remains a schedule until observed.",
+        "due_at": "2026-12-29T11:00:00Z",
+        "confirms": "Dated cash prices, issuer evidence and any exchange notices.",
+        "contradicts": "Calendar timing alone or unavailable quotes cannot establish returns.",
+        "source_ids": [
+          "sgx"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-29T00:09:26Z"
+    },
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-12-29",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "SGX: regular 29 December inferred from indexed official hours/half-days and parent-verified MOM holiday body; live SGX shell only, interruptions not exhaustively cleared",
+          "status": "verified-session",
+          "source_ids": [
+            "sgx",
+            "mom"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "DATA INCOMPLETE: no verified current risk-on or risk-off assessment.",
+        "indicators": "No current STI, timed breadth, turnover, comparable sector panel, FX or yields. Scheduled availability is not sentiment.",
+        "source_ids": [
+          "sgx"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified current comparable sector panel or funded orders, delivery acceptance, receivables.",
+          "implication": "DEDL conditional analysis only: funding or demand changes require documented issuer exposure; no observed return or causal effect.",
+          "watchpoint": "29 December 19:00 SGT review: seek dated disclosures and permitted observations. Countercase: Qualification is not accepted shipment or cash.",
+          "source_ids": []
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified current comparable sector panel or paid usage, subscriber receipts and committed network spending.",
+          "implication": "DEDL conditional analysis only: funding or demand changes require documented issuer exposure; no observed return or causal effect.",
+          "watchpoint": "29 December 19:00 SGT review: seek dated disclosures and permitted observations. Countercase: Tool adoption need not change recurring receipts.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified current comparable sector panel or unit sales, bookings, cancellations and collections.",
+          "implication": "DEDL conditional analysis only: funding or demand changes require documented issuer exposure; no observed return or causal effect.",
+          "watchpoint": "29 December 19:00 SGT review: seek dated disclosures and permitted observations. Countercase: Nominal sales can hide discounting or weaker volumes.",
+          "source_ids": []
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified current comparable sector panel or volumes, input invoices and inventory turns.",
+          "implication": "DEDL conditional analysis only: funding or demand changes require documented issuer exposure; no observed return or causal effect.",
+          "watchpoint": "29 December 19:00 SGT review: seek dated disclosures and permitted observations. Countercase: Hedges and pricing can absorb input changes.",
+          "source_ids": []
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified current comparable sector panel or physical deliveries, contract prices and insurance costs.",
+          "implication": "DEDL conditional analysis only: funding or demand changes require documented issuer exposure; no observed return or causal effect.",
+          "watchpoint": "29 December 19:00 SGT review: seek dated disclosures and permitted observations. Countercase: An incident report does not prove interrupted supply.",
+          "source_ids": []
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified current comparable sector panel or deposit repricing, lending margins and credit losses.",
+          "implication": "DEDL conditional analysis only: funding or demand changes require documented issuer exposure; no observed return or causal effect.",
+          "watchpoint": "29 December 19:00 SGT review: seek dated disclosures and permitted observations. Countercase: Asset and funding rates can reset differently.",
+          "source_ids": []
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified current comparable sector panel or treatment volumes, reimbursement and collections.",
+          "implication": "DEDL conditional analysis only: funding or demand changes require documented issuer exposure; no observed return or causal effect.",
+          "watchpoint": "29 December 19:00 SGT review: seek dated disclosures and permitted observations. Countercase: Contracts or approvals need not become receipts.",
+          "source_ids": []
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified current comparable sector panel or funded machinery orders, accepted shipments and freight receipts.",
+          "implication": "DEDL conditional analysis only: funding or demand changes require documented issuer exposure; no observed return or causal effect.",
+          "watchpoint": "29 December 19:00 SGT review: seek dated disclosures and permitted observations. Countercase: Backlogs can be deferred or cancelled.",
+          "source_ids": []
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified current comparable sector panel or physical volumes, inventories and realized spreads.",
+          "implication": "DEDL conditional analysis only: funding or demand changes require documented issuer exposure; no observed return or causal effect.",
+          "watchpoint": "29 December 19:00 SGT review: seek dated disclosures and permitted observations. Countercase: Benchmark moves need not become realized margins.",
+          "source_ids": []
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified current comparable sector panel or occupancy, collections, maturity ladders and refinancing.",
+          "implication": "DEDL conditional analysis only: funding or demand changes require documented issuer exposure; no observed return or causal effect.",
+          "watchpoint": "29 December 19:00 SGT review: seek dated disclosures and permitted observations. Countercase: Fixed funding may cushion repricing; trust screen remains separate.",
+          "source_ids": []
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified current comparable sector panel or billed load, tariff resets and funded grid connections.",
+          "implication": "DEDL conditional analysis only: funding or demand changes require documented issuer exposure; no observed return or causal effect.",
+          "watchpoint": "29 December 19:00 SGT review: seek dated disclosures and permitted observations. Countercase: Announced load can precede connections and cash.",
+          "source_ids": []
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "DEDL conditional analysis: verified Singapore demand or funding changes could affect exposed counterparties; no cash direction inferred.",
+          "trigger": "29 December review: verify each destination calendar independently, then obtain dated cash observations and documented cross-border contractual exposure.",
+          "invalidation": "Local drivers, hedges or no material exposure weaken transmission.",
+          "source_ids": [
+            "sgx"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "DEDL conditional analysis: verified Singapore demand or funding changes could affect exposed counterparties; no cash direction inferred.",
+          "trigger": "29 December review: verify each destination calendar independently, then obtain dated cash observations and documented cross-border contractual exposure.",
+          "invalidation": "Local drivers, hedges or no material exposure weaken transmission.",
+          "source_ids": [
+            "sgx"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "DEDL conditional analysis: verified Singapore demand or funding changes could affect exposed counterparties; no cash direction inferred.",
+          "trigger": "29 December review: verify each destination calendar independently, then obtain dated cash observations and documented cross-border contractual exposure.",
+          "invalidation": "Local drivers, hedges or no material exposure weaken transmission.",
+          "source_ids": [
+            "sgx"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-maritime-injury-strategic-review",
+    "title": "Maritime strategic update: UKMTO relays a master’s injury report; vessel continues",
+    "summary": "Warning 275-26 relays a 28 December incident and one injury. The master reports continued movement under own power and no environmental impact. Cause, perpetrator and wider commercial disruption remain unverified.",
+    "channel": "military",
+    "regions": [
+      "global",
+      "asia",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "regional-military"
+    ],
+    "format": "material-update",
+    "published_at": "2026-12-29T00:09:26Z",
+    "updated_at": "2026-12-29T00:09:26Z",
+    "cutoff_at": "2026-12-29T00:02:04Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "ukmto",
+        "title": "Warning 275-26 dated 28 December, publication hour unknown: date-only published_at is explicit, not an invented midnight release. Reported event 28 December 10:10 UTC. Supplied full PDF body reviewed by 29 December 00:02:04 UTC after-read completion bound, not exact fetch time. Parent reader failed; no retry. UKMTO relays a master report, not independent onboard confirmation. Brief strategic paraphrase only; no coordinates, tactical location or copied asset.",
+        "publisher": "UK Maritime Trade Operations",
+        "url": "https://www.ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_275-26.pdf",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-29T00:02:04Z",
+        "type": "primary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "UKMTO warning 275-26, dated 28 December with publication hour unknown, relays a master-reported incident at 10:10 UTC on 28 December: one person injured, vessel continuing under own power, and no environmental impact reported. This is an attributed agency report, not independent confirmation of an attack, perpetrator or route closure.",
+        "kind": "fact",
+        "source_ids": [
+          "ukmto"
+        ]
+      },
+      {
+        "text": "Tuesday is outside the routine Monday/Wednesday/Friday Military review cadence. The reported injury warrants one material strategic update; no filler review or duplicate Conflict card is added. No tactical locations or operational details are included.",
+        "kind": "fact",
+        "source_ids": [
+          "ukmto"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL conditional inference: a reported injury is material to strategic maritime monitoring; it does not establish a wider transport interruption.",
+        "transmission": "Only verified changes in exposed operators’ transit continuity, insurance terms, freight contracts or delivery timing would support economic transmission to Singapore logistics and importers. No observed Singapore loss, freight repricing or energy move is established.",
+        "confidence": "inference",
+        "alternatives": "Continued movement under own power and reported absence of environmental impact are consistent with limited commercial transmission. Contractual risk transfer, inventories and alternative capacity can contain effects.",
+        "source_ids": [
+          "ukmto"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Commercial continuity holds",
+        "outcome": "Wider logistics effects remain limited or unproven while the reported injury is investigated.",
+        "trigger": "Original agency and operator updates establish stable transit and deliveries without changed commercial terms.",
+        "invalidation": "Corroborated sustained disruption or changed exposed insurance and freight terms would weaken the limited-impact case.",
+        "horizon": "29 December 2026 19:00 SGT editorial review and subsequent dated original operator updates; no announcement time promised.",
+        "source_ids": [
+          "ukmto"
+        ]
+      },
+      {
+        "name": "Documented commercial exposure emerges",
+        "outcome": "An identified exposed operator could face delays or higher cost; downstream issuer effects remain conditional.",
+        "trigger": "Independent operator evidence establishes actual interruption, delivery dependency and changed costs.",
+        "invalidation": "Uninterrupted deliveries, inventories, existing cover or no material contractual exposure weaken this interpretation.",
+        "horizon": "29 December 2026 19:00 SGT editorial review and subsequent dated original disclosures.",
+        "source_ids": [
+          "ukmto"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "29 December 19:00 SGT strategic editorial review: original UKMTO and operator updates, without tactical tracking.",
+        "due_at": "2026-12-29T11:00:00Z",
+        "confirms": "Dated original reporting clarifies the injured person’s status, vessel continuity and any actual commercial effects.",
+        "contradicts": "Repeated master-derived reporting is treated as independent forensics, proven attack attribution, closure or Singapore damage.",
+        "source_ids": [
+          "ukmto"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-29T00:09:26Z"
+    },
+    "material_reason": "A newly reviewed dated master report of one injury warrants strategic monitoring outside routine Military cadence; economic effects and attribution remain unresolved."
   }
 ]
