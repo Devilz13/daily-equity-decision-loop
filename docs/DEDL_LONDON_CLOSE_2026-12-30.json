@@ -23,7 +23,7 @@
   ],
   "gaps": "ConflictingFTSEclose/inconsistentintradaypageexcludedallquotes/breadth. RNSfeednotannouncementbody, issuerclaimsexcluded. Reutersintradaytimingnotreproducibleexcluded. NoqualifiedUKfinalclose/sector/breadth/crossassetpanel orindependentUSSGglobalexbothdirectREITfundscreen. Gapsnotnoevents. No copiedfeed/assets, privateholdings/methods or tacticaldata.",
   "reconciliation": "351incumbentarticles/Issue094retained. US30open250acceptedreused; SG30UNKNOWNpendingunchangednoretry. London30closeabsent/receiptrefsempty. London28selectorfalsegapsverifiedholidayclosure. Noholiday18–27backfill. Daily31notdue08SGT.",
-  "next_stage": "Originalguardedreceipt reconciliation; nextUS30close06SGT, daily31at08SGT; no new scheduler",
+  "next_stage": "US30postclose06SGT with due heatmap check; daily31at08SGT. Neither due during this preclose reconciliation; no early research/scan.",
   "parent_review": "Passed17:08:25UTC: BLSnewNovemberNSA/yoy distinctsurveymeasures; LSEcalendarregularinferenceandcash/deliverydistinction; conflictingquotesexcluded, 11sectors5groupsgaps, Fedfuture; no private/tactical/copiedassets.",
   "publication": {
     "release": "eea6bb9bff56becc4778ef300d2d6d57c0860144",
@@ -32,7 +32,8 @@
     "deploy": 163432002483,
     "deploy_status": "completed/success",
     "session": 163432313473,
-    "session_status": "in_progress beforetarget"
+    "session_status": "completed/success",
+    "workflow_status": "completed/success"
   },
   "live": {
     "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-30-europe-close/",
@@ -44,11 +45,15 @@
   "validation": "55tests/dryrun/context/build94editions352reports/link482pages/editorial/history/diffpass;351incumbents exact",
   "telegram": {
     "key": "europe/2026-12-30/close",
-    "status": "UNCONFIRMED beforetarget",
-    "message_id": null,
-    "accepted_at": null,
+    "status": "accepted",
+    "message_id": 251,
+    "accepted_at": "2026-12-30T17:30:02.8171578Z",
     "target_at": "2026-12-30T17:30:00Z",
-    "receipt_refs": "empty at17:16UTC",
-    "next_action": "Reconcile originaljob163432313473/acceptedtag atnextwake; no blindretry/revision/resend"
-  }
+    "receipt_refs": "Annotated accepted tag independently matches original releaseeea6bb9b/report2026-12-30-europe-close/keyeurope/2026-12-30/close/message251; pending retained as historical reservation",
+    "next_action": "Reuse accepted receipt; never resend. Acceptance is not readership.",
+    "durable_at": "2026-12-30T17:30:04.8591363Z",
+    "accepted_tag": "611714aa057a454014dfb20b3b9df921f9ee19da"
+  },
+  "reconciled_at": "2026-12-30T20:56:48.427418Z",
+  "live_recheck": "HTTP200/hash/marker unchanged at20:56:48.427418UTC"
 }
