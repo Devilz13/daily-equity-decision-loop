@@ -16,9 +16,10 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
-  "completed_sessions_checked": 13,
+  "completed_sessions_checked": 14,
   "sessions_with_reproducible_observations": 0,
   "status": "observational-in-progress",
   "counting_rule": "Count each completed New York cash-session date once across pre/post records. Access failures remain untestable attempts, not observed signals or performance samples. Never backfill unobserved pre-open history.",
@@ -27,7 +28,7 @@
     "useful": 0,
     "misleading": 0,
     "redundant": 0,
-    "untestable": 28
+    "untestable": 29
   },
   "records": [
     {
@@ -875,6 +876,35 @@
       "outcome": "untestable",
       "telegram_context_published": false,
       "baseline_comparison": "Untestable: no reproducible dated rows, comparable baseline or verified rights; zero reproducible observations and no conclusion change. PRE30 is an attempt only, not completion of the 30 December cash session. Audit only; no public report or Telegram flow paragraph."
+    },
+    {
+      "checked_at": "2026-12-30T22:01:51Z",
+      "market_session_date": "2026-12-30",
+      "period": "post",
+      "source_url": "https://darkpoolheatmap.com/heatmap",
+      "source_health": "observable",
+      "data_status": "DATA UNAVAILABLE",
+      "access_observations": [
+        "Luna public shell read: controls visible, no dated rows or values. Original packet after-read bound 22:00:40 UTC; final follow-up after-read bound 22:01:51 UTC. These are completion bounds, not displayed observation timestamps. Scheduled NYSE cash end 21:00 UTC has passed. No compiler retrieval, workaround or reconstructed history."
+      ],
+      "displayed_observation_timestamps": [],
+      "release_lag": {
+        "provider_described_minutes": null,
+        "independently_verified": false,
+        "scope": "Actual lag unknown; final checked_at is Luna after-read completion bound only."
+      },
+      "data_coverage_rights": null,
+      "sector_or_ticker": null,
+      "normalized_activity_ratio": null,
+      "price_volume_context": null,
+      "print_condition_review": null,
+      "alternative_explanation": null,
+      "subsequent_test_horizon": null,
+      "independent_checks_beyond_heatmap": [],
+      "independently_changed_conclusion": false,
+      "outcome": "untestable",
+      "telegram_context_published": false,
+      "baseline_comparison": "Untestable: no dated values, as-of, universe, measured lag, rights or comparable baseline; no two independent corroborating checks. Audit only, no public Dark Pool Context paragraph. POST30 is attempt 29 and adds completed date 14, not an observed signal or performance sample."
     }
   ],
   "method_limits": [
