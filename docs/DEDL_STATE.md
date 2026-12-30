@@ -2262,3 +2262,8 @@ Basefaf7ad9/tree66800b92fresh248officialblobhashesverified;independentWolfchange
 ## London30open — exact live and original accepted receipt
 
 Release701d9b621ed2afff59153855905250c075e35604/tree7e8fac7365c9818f69edc863c111c0264dc86b59 acceptedexpectedheadnonforce.55tests/requiredcheckspass,94editions347reports477pages,346incumbentsexact. Actions52700326255deploy163097881716/session163098090051success. LiveHTTP200/fullSHA256/marker matched07:09:02.773109UTC. Originalkeyeurope/2026-12-30/open message247accepted07:08:42.6960061UTC,durable07:08:44.0026328UTC,tagf3539aa2edd356dc972f558a2d7e4feab16570e5independentlymatchedrelease/report/key/ID;acceptanceisnotreadership. Proofdocs/DEDL_LONDON_OPEN_2026-12-30.json. Outcome-onlymaintenance unchangedissue/article/keyselectsnone. NextSG30close18:16SGTthenevening/Asia19SGT;noholidaybackfill/Cards/Wolf/private/schedulechanges.
+
+
+## SG30close — reviewed preparation
+
+Base72027316/tree30e9ed5b;249officialblobhashesverifiedfreshsnapshot,independentWolfchangepreserved. Luna6boundedresearch,targetedcash/TAC/deliveryclockandSGXbodyquestions fedSol6.1. Cash17TAC17:16elapsed18:16DELIVERYtargetonly. No qualifiedfinalSTI/breadthturnover11sector/currentcrossasset;09:26intradayandconflictinghistoricalquotesexcluded. MOM2026body10:08:20UTC;SGXindexedoriginalclockretainedregular30inference. Parentfacts/privacyreview 2026-12-30T10:10:20Z. Proofdocs/DEDL_SINGAPORE_CLOSE_2026-12-30.json. Noissue/heatmap/holidaybackfill/Cards/Wolf/private/schedulechanges.
