@@ -2247,3 +2247,8 @@ Release238876f05d3c28c7daeb7ca8a765f1f9c51a65d4/treee70ab9a6e7fc45a32c40eab26802
 ## Issue094 — reviewed morning preparation
 
 Base9d3095edf/tree11e5bdb7;246officialblobhashesverifiedfreshsnapshot. Luna6fullmorningboundedresearch,targetedSGXbody/clock/Cyberdates/TCIstatuscorrections fedSol6.1. Cutoff00:01:32UTC30Dec;delayedcurrentcanonical094withSGX30webcompanion normaldigestcombined. Exact4REDLoutcomes:Himalayaidentitymetadataonly,othersretainedno-retry/incomplete. MilitaryWed/Cyberdatedgapsnotnonevents;11sectors5groupsForeximagegaps. Parentfacts/privacyreview 2026-12-30T00:05:47Z. Proofdocs/DEDL_MORNING_2026-12-30.json. Asia245/US244reused;noholidaybackfill/Cards/Wolf/heatmap/private/schedulechanges.
+
+
+## Issue094 — exact live and accepted daily receipt
+
+Releasef11ad17fec50f0b73f0b55dcf8268fded137d066/tree82c513339ffb016e700318e6b37854d79f7b4c73 acceptedexpectedheadnonforce.55tests/requiredcheckspass,94editions346reports476pages,345incumbentsexact. Actions52642836613deploy162908634911/session162909169172. Pages00:08:27.8123519UTC;exactliveissue+SGXreportHTTP200/fullSHA256matched00:08:55.075372–00:08:57.021216UTC. Dailykey94:2026-12-30:2026-12-30-v1 message246accepted00:08:28.9148896UTC;notreadership. NoextraSGX/Asiaalert. Proofdocs/DEDL_MORNING_2026-12-30.json. Outcome-onlymaintenance unchangedissue/article/keyselectsnone. NextLondon30preopen15SGT;noholidaybackfill/Cards/Wolf/private/schedulechanges.
