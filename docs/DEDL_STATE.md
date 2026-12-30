@@ -2281,3 +2281,8 @@ Originaljob163190950542at10:16:01.5200464UTCreportedTelegramacceptanceUNKNOWN;re
 ## Asia30close/evening — reviewed preparation
 
 Base87a36d26/tree6612e346;250officialblobhashesverifiedfreshsnapshot. Luna6sharedresearch,targetedseries/date/sourceclockcontradictionsfedSol6.1. ParentNSE2026calendarandSEC1709323body11:06:00UTC;NSEregularweekdayinferencecash18SGTtarget19SGT,metadataidentityonlynotcomparison. Conflicting/unqualifiedSTI/HK/India/APAsiaquotesandstale01:30assetmarksexcluded;11sectors5groupgaps preserved,4exactREDLoutcomes. Parentfacts/privacyreview 2026-12-30T11:08:42Z. Proofdocs/DEDL_ASIA_EVENING_2026-12-30.json. Issue094246reused;SGdeliveryUNKNOWNretained;noholidaybackfill/Cards/Wolf/private/heatmap/schedulechanges.
+
+
+## Asia30close/evening — exact live and original accepted receipts
+
+Release66c3d09f0ae23265a9b2d772d7081a7b2df03b59/tree5d9501b6d84d49866f9483c1bd1d5b9d7ee1cebc acceptedexpectedheadnonforce.55tests/requiredcheckspass,94editions350reports480pages,348incumbentsexact. Actions52737490911deploy163222150949/session163222441198success. ExactliveHTTP200/fullSHA256/markers matched11:10:27.066600–11:10:31.163910UTC. Originalkeyasia/2026-12-30/close message248accepted11:10:20.2905601UTC,durable11:10:21.6043733UTC;evening/2026-12-30/brief message249accepted11:10:23.6342137UTC,durable11:10:25.0806187UTC. Annotatedtagsindependentlymatchedoriginalrelease/report/key/ID;acceptanceisnotreadership. Proofdocs/DEDL_ASIA_EVENING_2026-12-30.json. SG30deliveryUNKNOWNpendingreservationretainednoretry. Outcome-onlymaintenance unchangedissue/article/keyselectsnone. NextUS30preopen21:30SGTwithdueheatmapcheck;noearlyscan/holidaybackfill/Cards/Wolf/private/schedulechanges.
