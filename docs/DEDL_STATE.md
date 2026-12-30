@@ -2306,3 +2306,8 @@ At30Dec16:01:44UTC exactliveHTTP200/hash/marker unchanged. Originalworkflow52756
 ## London30close — reviewed preparation
 
 Freshmain45907e42remoteallblobhashesverified; concurrentcorrectionsandWolfpreserved. Luna6boundedresearch,targeted17:30deliveryversuscashcorrection/sourceclockandquotegapsfedSol6.1. Cutoff17:06:02UTC,parentprimaryreview17:06:11,finalfacts/privacy17:08:25UTC. NewBLSNovember15UTCreleaseNSA/yoy residenceversusworkplace; conflictingFTSE/breadth/Reutersandfeed-onlyissuerclaimsexcluded. All11sector5groupgaps;Fed19UTCfuture. Exactkeyeurope/2026-12-30/close target17:30UTC31Dec01:30SGT. Proofdocs/DEDL_LONDON_CLOSE_2026-12-30.json. US250reused/SGUNKNOWNuntouched;noissue/heatmap/holidaybackfill/Cards/Wolf/private/schedulechanges.
+
+
+## London30close — exact live; original delivery before target
+
+Releaseeea6bb9bff56becc4778ef300d2d6d57c0860144/treee7e453e9ac4020abb70a6c879b1edcde5a022d6c acceptedexpectedhead45907e42nonforce.55tests/requiredcheckspass94editions352reports482pages351incumbentsexact. Actions52799195877deploy163432002483success/session163432313473inprogressbefore17:30UTCtarget. ExactliveHTTP200/fullSHA256/markermatched17:16:11.939765UTC. Keyeurope/2026-12-30/close receiptrefsempty,TelegramUNCONFIRMEDnoID/timebeforetarget. Proofdocs/DEDL_LONDON_CLOSE_2026-12-30.json. Nextwakereconcileoriginalreceipt,no blindretry/resend;maintenanceunchangedissue/article/requestselectsnone mayqueuebehindoriginaljob. NextUS30close06SGT/daily31at08SGT;SGUNKNOWNuntouched/noholidaybackfill/Cards/Wolf/private/schedulechanges.
