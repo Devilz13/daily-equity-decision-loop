@@ -46,7 +46,7 @@
   ],
   "coverage_gaps": "No synchronized current 11-sector panel, breadth/turnover, rates/FX/commodity/volatility panel, exhaustive changed issuer/filing coverage or independent five-group screen. US, Singapore, global ex-US/ex-Singapore, direct REITs and funds/ETFs remain independently incomplete. No absence-of-events claim. Current group status cannot be inferred from index futures, one stock or prior cash close.",
   "reconciliation": "Issue094 daily key accepted246, Asia30open245, London30open247, Asia30close248/evening249 reused. US30open absent from 350 incumbent reports and exact receipt refs empty. Calendar-unverified selector's London28 gaps already resolve to official substitute-holiday closure, no fictional reports. Holiday18–27 intentionally skipped, never replay. SG30close original delivery remains UNKNOWN with pending reservation only; unchanged, untouched, no retry.",
-  "next_stage": "Original session job and receipts reconciliation aftertarget; nextdueLondon30close31Dec01:30SGT thenUS30postclose06SGT; no added scheduler or owner computer dependency",
+  "next_stage": "London30close due31Dec01:30SGT; US30postclose06SGT; daily31notdueuntil08SGT. No research or heatmap check due at this reconciliation. SG30UNKNOWN remains unchanged; no retry.",
   "task_readback": {
     "checked_at": "2026-12-30T13:08:10Z",
     "sole_dedl_task": "DEDL Master Briefing",
@@ -71,7 +71,8 @@
     "deploy_status": "completed/success",
     "pages_success_at": "2026-12-30T13:11:24.4168988Z",
     "session": 163287903739,
-    "session_status": "in_progress at13:11:57UTC beforetarget"
+    "session_status": "completed/success",
+    "workflow_status": "completed/success"
   },
   "live": {
     "id": "2026-12-30-us-open",
@@ -83,14 +84,18 @@
   },
   "telegram": {
     "key": "us/2026-12-30/open",
-    "status": "UNCONFIRMED before scheduled target",
-    "message_id": null,
-    "accepted_at": null,
-    "receipt_refs": "empty by13:11:51UTC",
+    "status": "accepted",
+    "message_id": 250,
+    "accepted_at": "2026-12-30T13:30:02.2235502Z",
+    "receipt_refs": "Annotated accepted tag independently matches original release3135cf07, report2026-12-30-us-open, keyus/2026-12-30/open and message250; pending reservation retained as normal receipt history",
     "target_at": "2026-12-30T13:30:00Z",
     "deadline_cash_open": "2026-12-30T14:30:00Z",
     "original_job": 163287903739,
-    "next_action": "Reconcile original native job logs and exact accepted receipt at next scheduled checkpoint. Do not blindly retry, revise delivery or send another message."
+    "next_action": "Reuse accepted receipt; never resend. Acceptance is not readership.",
+    "durable_at": "2026-12-30T13:30:03.4644593Z",
+    "accepted_tag": "c929eec3a1bea63175aab9d1daa8b88ab322fc8b"
   },
-  "daily_delivery": "Issue094/revisionunchanged; nativejob13:11:24.6512584UTC noTelegrammessage"
+  "daily_delivery": "Issue094/revisionunchanged; nativejob13:11:24.6512584UTC noTelegrammessage",
+  "reconciled_at": "2026-12-30T16:01:44.654852Z",
+  "live_recheck": "HTTP200 exactSHA256 andmarker unchanged at16:01:44.654852UTC"
 }
