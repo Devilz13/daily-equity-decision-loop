@@ -27,7 +27,7 @@
     "useful": 0,
     "misleading": 0,
     "redundant": 0,
-    "untestable": 27
+    "untestable": 28
   },
   "records": [
     {
@@ -846,6 +846,35 @@
       "outcome": "untestable",
       "telegram_context_published": false,
       "baseline_comparison": "Untestable: no reproducible dated observations, matching baseline or verified rights. No ratios, prices, volumes, institutional identity, direction, causation, predictive result or conclusion change. Audit only; no public report paragraph."
+    },
+    {
+      "checked_at": "2026-12-30T13:06:31Z",
+      "market_session_date": "2026-12-30",
+      "period": "pre",
+      "source_url": "https://darkpoolheatmap.com/heatmap",
+      "source_health": "observable",
+      "data_status": "DATA UNAVAILABLE",
+      "access_observations": [
+        "Luna ordinary public read completed by 30 December 13:06:31 UTC after-read upper bound, not a request instant or displayed observation as-of. Visible shell: aggregated activity title, Today/Yday/3D/1W and Grid/Table controls. No dated rows, displayed observation as-of, verified coverage, measured lag or rights. No additional compiler retrieval, workaround, raw feed or reconstructed history."
+      ],
+      "displayed_observation_timestamps": [],
+      "release_lag": {
+        "provider_described_minutes": null,
+        "independently_verified": false,
+        "scope": "No provider delay verified in this check; actual observation lag unavailable. checked_at is the supplied after-read completion bound only."
+      },
+      "data_coverage_rights": null,
+      "sector_or_ticker": null,
+      "normalized_activity_ratio": null,
+      "price_volume_context": null,
+      "print_condition_review": null,
+      "alternative_explanation": null,
+      "subsequent_test_horizon": null,
+      "independent_checks_beyond_heatmap": [],
+      "independently_changed_conclusion": false,
+      "outcome": "untestable",
+      "telegram_context_published": false,
+      "baseline_comparison": "Untestable: no reproducible dated rows, comparable baseline or verified rights; zero reproducible observations and no conclusion change. PRE30 is an attempt only, not completion of the 30 December cash session. Audit only; no public report or Telegram flow paragraph."
     }
   ],
   "method_limits": [

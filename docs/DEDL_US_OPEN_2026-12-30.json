@@ -1,0 +1,66 @@
+{
+  "expected_main": "9897fa8407ab81a7d6336bc20bb03fd5ad382774",
+  "base_tree": "580ea4e829d5a45a106af5d0b5839e7a8ddb3462",
+  "snapshot": "251 official remote blob hashes verified; no mismatches in fresh working copy",
+  "routing": "gpt-6-luna bounded changed-evidence research; compiler questions returned to Luna for timestamp, calendar, attribution and heatmap crosschecks; final sourced answers passed to gpt-6.1-sol; separate parent facts/privacy review required",
+  "cutoff_at": "2026-12-30T13:06:31Z",
+  "source_audit": [
+    {
+      "url": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/",
+      "access_completed_at": "2026-12-30T13:06:31Z",
+      "access_scope": "Luna article-body review; no independent primary market-feed corroboration",
+      "publication_at": "2026-12-30T11:14:52Z",
+      "observation_asof": "Body-displayed 07:19 ET converts to12:19UTC, but summary quote linkage unverified",
+      "updated_at": null,
+      "facts_vs_assertions": "Reuters body displays 07:19 ET; search publication metadata11:14:52UTC precedes body12:19UTC. Update chronology unverified. Summary percentages cannot be tied to that body snapshot; all figures and any current-direction conclusion excluded. Gemini assertion lacks issuer-primary confirmation and is excluded from conclusion.",
+      "rights": "Brief factual attribution only; no full text, source images or raw feed copied. Provider says quotes delayed at least 15 minutes; actual lag unmeasured.",
+      "publication_metadata_scope": "Search-result timestamp only, not body-verified publication/update time"
+    },
+    {
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "access_completed_at": "2026-12-30T13:05:10Z",
+      "access_scope": "Luna full schedule body",
+      "fact": "November metropolitan-area employment/unemployment scheduled 30 December 10:00 EST / 15:00 UTC / 23:00 SGT; future at cutoff, not a result. Publication/update unknown."
+    },
+    {
+      "url": "https://www.bls.gov/news.release/metro.nr0.htm",
+      "access_completed_at": "2026-12-30T13:06:31Z",
+      "access_scope": "Luna full release body",
+      "fact": "Displayed release is 2 December 10:00 ET for October 2026; confirms November release scheduled 30 December 10:00 ET. Old October results excluded. Same BLS lineage, not independent confirmation."
+    },
+    {
+      "urls": [
+        "https://www.nyse.com/trade/hours-calendars",
+        "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/",
+        "https://www.federalreserve.gov/newsevents/2026-December.htm"
+      ],
+      "access_completed_at": "2026-12-30T13:06:18Z",
+      "access_scope": "Separate parent full-body review completed by this bound",
+      "fact": "NYSE core 09:30–16:00 Eastern; current NYSE holiday table is 2027–29, ICE 23 December 2025 release supplies 2026 exceptions. 30 December regular Wednesday is inference, not explicit session row or exhaustive unscheduled halt clearance. NYSE and ICE share calendar lineage. Fed 8–9 December meeting minutes scheduled 30 December 14:00 EST / 19:00 UTC / 31 December 03:00 SGT; future, not new rate decision."
+    },
+    {
+      "url": "https://darkpoolheatmap.com/heatmap",
+      "access_completed_at": "2026-12-30T13:06:31Z",
+      "fact": "Luna public page shell visible with controls and Grid/Table, no dated rows, displayed as-of, reproducible coverage, measured lag or verified reuse rights. DATA UNAVAILABLE; audit only, no Dark-Pool Context paragraph or extra message. No undocumented endpoint, raw feed, copied heatmap, bypass or invented prior-session observation."
+    }
+  ],
+  "coverage_gaps": "No synchronized current 11-sector panel, breadth/turnover, rates/FX/commodity/volatility panel, exhaustive changed issuer/filing coverage or independent five-group screen. US, Singapore, global ex-US/ex-Singapore, direct REITs and funds/ETFs remain independently incomplete. No absence-of-events claim. Current group status cannot be inferred from index futures, one stock or prior cash close.",
+  "reconciliation": "Issue094 daily key accepted246, Asia30open245, London30open247, Asia30close248/evening249 reused. US30open absent from 350 incumbent reports and exact receipt refs empty. Calendar-unverified selector's London28 gaps already resolve to official substitute-holiday closure, no fictional reports. Holiday18–27 intentionally skipped, never replay. SG30close original delivery remains UNKNOWN with pending reservation only; unchanged, untouched, no retry.",
+  "next_stage": "Required validation then exact-tree expected-head publication; live and guarded receipt reconciliation",
+  "task_readback": {
+    "checked_at": "2026-12-30T13:08:10Z",
+    "sole_dedl_task": "DEDL Master Briefing",
+    "enabled": true,
+    "status": "active",
+    "timezone": "Asia/Singapore",
+    "recurrence": "Existing saved recurrence unchanged",
+    "routing_in_saved_prompt": [
+      "gpt-6-luna",
+      "gpt-6.1-sol"
+    ],
+    "maintenance_and_scope": "Owner Christmas18–27, Cards retired and Wolf separate directives already saved"
+  },
+  "prepared_at": "2026-12-30T13:09:40Z",
+  "parent_review": "Passed separately30Dec13:09:40UTC: original2026calendarinference and EST conversions; BLSNovemberfuture versusoldOctoberbody, Fedfutureminutes; Reuterssearchmetadata/bodyquotechronologyunresolved sofigures/direction/cyberconclusionexcluded; priorAPcloseonechain<100derivedwords; no falsecurrentsector/groupcoverage, rights/heatmapgaps kept; no private holdings/methods/credentials/tactical/copiedassets. Parent supplementalBLSreview13:08:40confirms unchangedLunacutoff facts.",
+  "validation": "55tests/dryrun/context/audit/build94editions351reports/link481pages/editorial/history/diff pass;350incumbent articles and27prior heatmaprecords exact;13completedsessiondates unchanged"
+}
