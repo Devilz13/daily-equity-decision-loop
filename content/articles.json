@@ -127177,5 +127177,447 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-30-europe-close",
+    "title": "London close, 30 December: final-price gaps, new November US metro data and future Fed minutes",
+    "summary": "London scheduled cash close has passed; final quotes and all eleven sector panels remain unverified. New BLS November metro data are distinct residence and workplace measures. Five independent coverage groups and the market image remain incomplete.",
+    "channel": "markets",
+    "regions": [
+      "europe",
+      "us",
+      "asia",
+      "singapore",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-30T17:08:25Z",
+    "updated_at": "2026-12-30T17:08:25Z",
+    "cutoff_at": "2026-12-30T17:06:02Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "lse-calendar",
+        "title": "Official weekday rule and exceptions: regular Wednesday 30 December inferred from absence of a listed exception; 31 December half-day closing PROCESS commences from 12:30 London, not a certified final print. Publication/update unknown; published_at is a review-date proxy. Luna after-read completion bound 17:06:02 UTC; independent parent body/calendar review completed by 17:06:11 UTC, after the Luna cutoff; accessed_at records that separate parent upper bound, not an exact retrieval second.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-12-30",
+        "accessed_at": "2026-12-30T17:06:11Z"
+      },
+      {
+        "id": "lse-hours",
+        "title": "Standing 08:00–16:30 London hours; December GMT. Scheduled cash anchor is not proof of final auction execution or an uninterrupted session. Publication/update unknown; published_at is a review-date proxy. Luna after-read bound 17:06:02 UTC; independent parent review bound 17:06:11 UTC recorded separately from cutoff.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing",
+        "type": "primary",
+        "published_at": "2026-12-30",
+        "accessed_at": "2026-12-30T17:06:11Z"
+      },
+      {
+        "id": "bls-metro",
+        "title": "NEW November 2026 metropolitan employment and unemployment release, 30 December 10:00 EST / 15:00 UTC. Luna full-body after-read completion bound 17:06:02 UTC; independent parent body/calendar review bound 17:06:11 UTC, after Luna cutoff. Residence-based household unemployment and workplace-based establishment payroll measures differ; year-over-year comparisons, not monthly seasonally adjusted changes. Brief factual paraphrase only.",
+        "publisher": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/metro.nr0.htm",
+        "type": "primary",
+        "published_at": "2026-12-30T15:00:00Z",
+        "accessed_at": "2026-12-30T17:06:11Z"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "December calendar updated 24 June 2025; parent body review completed by 30 December 13:06:18 UTC upper bound. Minutes of 8–9 December meeting scheduled 30 December 14:00 EST / 19:00 UTC / 31 December 03:00 SGT. Schedule only; future at compilation, no released minutes or new policy decision.",
+        "publisher": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "type": "primary",
+        "published_at": "2025-06-24",
+        "accessed_at": "2026-12-30T13:06:18Z"
+      },
+      {
+        "id": "dedl-close-audit",
+        "title": "Supplied final evidence packet audit; report-specific public-safe audit file accompanies this release. Luna after-read cutoff 17:06:02 UTC and parent independent review bound 17:06:11 UTC are distinct. Records excluded conflicting FTSE quotes and breadth, inconsistent 15:00 snapshot, feed-only issuer claims and unreproducible Reuters intraday provenance. No current image, eleven-sector panel or complete independent five-group evidence. This is supplied audit metadata, not an independently fetched website; audit publication time unknown and published_at is a review-date proxy.",
+        "publisher": "DEDL",
+        "url": "https://github.com/Devilz13/daily-equity-decision-loop/blob/main/docs/DEDL_LONDON_CLOSE_2026-12-30.json",
+        "type": "primary",
+        "published_at": "2026-12-30",
+        "accessed_at": "2026-12-30T17:06:11Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Wednesday 30 December is the Europe desk-local date. Regular LSE trading is inferred from the official weekday rule and absence of an exception, not an explicit dated regular-session certification or exhaustive halt clearance. Standing cash hours are 08:00–16:30 GMT. The scheduled 16:30 UTC / 31 December 00:30 SGT cash anchor has passed; no final execution is thereby verified. Continental venues are not cleared by the LSE calendar.",
+        "kind": "fact",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours"
+        ]
+      },
+      {
+        "text": "Luna evidence cutoff and after-read completion bound: 30 December 17:06:02 UTC / 31 December 01:06:02 SGT. Independent parent body/calendar review completed by 17:06:11 UTC; that later verification bound is disclosed separately and is not backdated into the Luna cutoff. Delivery target is 17:30 UTC / 31 December 01:30 SGT, one hour after the scheduled cash anchor, not the end of an exchange closing process. Local preparation establishes no publication, deployment or delivery.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-close-audit",
+          "lse-hours"
+        ]
+      },
+      {
+        "text": "No final FTSE level, return, direction, breadth, turnover or closing leadership is adopted. All conflicting quotes, associated breadth and the inconsistent 15:00 snapshot are excluded. Current synchronized rates, FX, commodities, volatility and positioning remain unverified. Feed-only RNS issuer claims and unreproducible Reuters intraday material are excluded; gaps do not mean no events or zero changes.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-close-audit"
+        ]
+      },
+      {
+        "text": "The BLS November metropolitan release was published on 30 December at 10:00 EST / 15:00 UTC and is already released at this cutoff. Unemployment rates were lower than a year earlier in 296 of 387 metropolitan areas, higher in 72 and unchanged in 19. The national November unemployment rate was 3.8% not seasonally adjusted, versus 4.3% a year earlier. This is the new November body, not the prior October release.",
+        "kind": "fact",
+        "source_ids": [
+          "bls-metro"
+        ]
+      },
+      {
+        "text": "In the separate establishment payroll measure, November nonfarm payroll employment increased over the year in 14 metropolitan areas and was essentially unchanged in 373. Household unemployment measures people by residence; establishment payrolls measure jobs by workplace. These distinct measures and year-over-year comparisons must not be presented as monthly seasonally adjusted job growth or a single contradictory series.",
+        "kind": "fact",
+        "source_ids": [
+          "bls-metro"
+        ]
+      },
+      {
+        "text": "The retained Fed calendar schedules minutes of the 8–9 December meeting for 30 December 14:00 EST / 19:00 UTC / 31 December 03:00 SGT. That release is future at this cutoff. Original access bound 30 December 13:06:18 UTC is retained; no fresh fetch, minutes text, policy decision or reaction is claimed.",
+        "kind": "fact",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "text": "31 December is a calendar-listed half-day: closing PROCESS begins from 12:30 GMT / UTC, 20:30 SGT. This is not a verified final execution time or delivery clock.",
+        "kind": "fact",
+        "source_ids": [
+          "lse-calendar"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE. New BLS regional labour evidence is verified, but current US30 cash prices, breadth, turnover, all-sector comparisons, issuer cash conversion and valuations are not. AP US29 is one old reporting lineage and is not US30 current evidence.",
+        "kind": "fact",
+        "source_ids": [
+          "bls-metro",
+          "dedl-close-audit"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE. Independent final SGX breadth, turnover, sector and issuer cash/funding evidence remain unavailable in this packet; neither US metro statistics nor London calendar evidence establishes Singapore performance.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-close-audit"
+        ]
+      },
+      {
+        "text": "Global ex-US / ex-Singapore — DATA INCOMPLETE. No independently verified synchronized final European/Asian price and sector panel or comparable issuer economics is established. This group inherits no conclusion from US or Singapore evidence.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-close-audit"
+        ]
+      },
+      {
+        "text": "Direct REITs / property trusts — DATA INCOMPLETE. Trust-level occupancy, collections, debt maturities, hedges, refinancing costs and distribution coverage remain unverified. Regional unemployment is not trust-level property cash evidence.",
+        "kind": "fact",
+        "source_ids": [
+          "bls-metro",
+          "dedl-close-audit"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE. Current holdings, NAV, premiums/discounts, spreads, flows, fees, tracking and executable liquidity remain unverified independently of the other four groups.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-close-audit"
+        ]
+      },
+      {
+        "text": "Market image unavailable: no verified reusable current market image or guarded attachment is supplied. No contemporary liquidity measurement establishes holiday thinness; that remains an untested alternative hypothesis. No heatmap is included.",
+        "kind": "fact",
+        "source_ids": [
+          "dedl-close-audit"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: broad year-over-year declines in residence-based unemployment can coexist with essentially unchanged workplace payrolls across most metros.",
+        "transmission": "Different populations, geography and statistical measures prevent treating the unemployment counts as an equivalent count of expanding payroll markets. Demand, borrower receipts and European exposure require issuer-level corroboration.",
+        "confidence": "inference",
+        "alternatives": "Labour-force participation, commuting patterns, population and sampling can affect comparisons; no causal decomposition or monthly acceleration is established.",
+        "source_ids": [
+          "bls-metro"
+        ]
+      },
+      {
+        "explanation": "DEDL inference: future Fed minutes could alter funding expectations only after actual incremental content is verified.",
+        "transmission": "Verified changes in expected funding conditions could reach European issuers through dollar revenues, refinancing maturities and currency hedges.",
+        "confidence": "inference",
+        "alternatives": "Known information, later data, fixed funding and hedges may contain transmission. Neither the calendar nor the BLS release establishes a London closing-market reaction.",
+        "source_ids": [
+          "fed-calendar",
+          "bls-metro"
+        ]
+      },
+      {
+        "explanation": "No evidence-supported explanation of London closing direction is established.",
+        "transmission": "Coherent final cash observations and matched participation are required before attributing a move to labour data, issuer news or liquidity.",
+        "confidence": "uncertain",
+        "alternatives": "Positioning, issuer-specific developments and holiday liquidity remain unmeasured hypotheses; excluded quotes cannot select among them.",
+        "source_ids": [
+          "dedl-close-audit"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Labour improvement reaches issuer receipts",
+        "outcome": "Reassess demand sensitivity only where named issuers show comparable orders, receipts and margins.",
+        "trigger": "Dated issuer records corroborate improved operating demand alongside correctly distinguished November labour measures.",
+        "invalidation": "Unchanged payrolls, different geographic exposure or weak receipts fail to corroborate the demand interpretation.",
+        "horizon": "31 December existing editorial review and subsequent dated issuer disclosures; no invented release date.",
+        "source_ids": [
+          "bls-metro"
+        ]
+      },
+      {
+        "name": "Minutes change funding expectations",
+        "outcome": "Assess cross-market funding exposure after the actual minutes and matched observations.",
+        "trigger": "19:00 UTC minutes contain incremental information and independently verified subsequent yields, FX or funding terms corroborate transmission.",
+        "invalidation": "Known content, offsetting data, hedges or absent matched observations leave the proposed effect unconfirmed.",
+        "horizon": "30 December 19:00 UTC / 31 December 03:00 SGT and subsequent verified observations.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "name": "Final close remains unresolved",
+        "outcome": "Retain no directional verdict, all eleven sector gaps and five independent incomplete coverage groups.",
+        "trigger": "Final-session labels, coherent observation clocks, breadth, turnover and source-use permissions remain unresolved.",
+        "invalidation": "Coherent final records and instrument-specific evidence resolve each gap independently.",
+        "horizon": "31 December 08:00 SGT existing editorial review; retain actual later access times.",
+        "source_ids": [
+          "dedl-close-audit"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "30 December 19:00 UTC / 31 December 03:00 SGT: scheduled Fed minutes.",
+        "due_at": "2026-12-30T19:00:00Z",
+        "confirms": "Actual minutes, publication clock and material incremental information with matched subsequent observations.",
+        "contradicts": "Future schedule treated as released content, a new policy decision or current reaction.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "signal": "31 December 08:00 SGT existing editorial review: resolve closing evidence and examine the new November metro release alongside issuer exposure.",
+        "due_at": "2026-12-31T00:00:00Z",
+        "confirms": "Coherent final-session records, independent sector and five-group evidence; residence/workplace and year-over-year distinctions preserved.",
+        "contradicts": "Conflicting snapshots, old October body, monthly-SA relabelling or one reporting lineage treated as independent current confirmation.",
+        "source_ids": [
+          "bls-metro",
+          "dedl-close-audit"
+        ]
+      },
+      {
+        "signal": "31 December from 12:30 GMT / UTC, 20:30 SGT: half-day closing PROCESS begins.",
+        "due_at": "2026-12-31T12:30:00Z",
+        "confirms": "Official final-phase terms establish actual timing before a future closing-read clock is assigned.",
+        "contradicts": "12:30 described as a final print or automatic delivery clock, or normal 16:30 hours assumed for the half-day.",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-30T17:08:25Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-12-30",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "LSE Wednesday regular session inferred from official weekday rule and absence of exception; no exhaustive halt or continental-calendar clearance.",
+          "status": "verified-session",
+          "source_ids": [
+            "lse-calendar",
+            "lse-hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Closing risk appetite and direction unverified; no bullish, bearish or flat verdict.",
+        "indicators": "Final prices, breadth, turnover, eleven-sector leadership and synchronized cross-assets unavailable. New November BLS facts are labour evidence, not sentiment or proven closing causation. Holiday thinness unmeasured.",
+        "source_ids": [
+          "dedl-close-audit",
+          "bls-metro"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "No verified final sector panel or current issuer evidence for supplier orders, delivery acceptance and collections.",
+          "implication": "DEDL conditional analysis: Funded deployment and receipts would support demand; deferrals and execution costs could offset it.",
+          "watchpoint": "31 December 08:00 SGT existing editorial review: dated sector and issuer evidence; retain actual observation and access clocks.",
+          "source_ids": [
+            "dedl-close-audit"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "No verified final sector panel or current issuer evidence for advertising receipts, subscriber economics and network spending.",
+          "implication": "DEDL conditional analysis: Advertising demand and funded network commitments require operating corroboration; competition and spending cuts could offset them.",
+          "watchpoint": "31 December 08:00 SGT existing editorial review: dated sector and issuer evidence; retain actual observation and access clocks.",
+          "source_ids": [
+            "dedl-close-audit"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "No verified final sector panel or current issuer evidence for consumer receipts, volumes and margins.",
+          "implication": "DEDL conditional analysis: Residence-based unemployment may inform a demand hypothesis; workplace payrolls and actual spending may fail to corroborate it.",
+          "watchpoint": "31 December 08:00 SGT existing editorial review: dated sector and issuer evidence; retain actual observation and access clocks.",
+          "source_ids": [
+            "dedl-close-audit",
+            "bls-metro"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "No verified final sector panel or current issuer evidence for volumes, pricing and input costs.",
+          "implication": "DEDL conditional analysis: Essential consumption may cushion demand; margin pressure can outweigh volume resilience.",
+          "watchpoint": "31 December 08:00 SGT existing editorial review: dated sector and issuer evidence; retain actual observation and access clocks.",
+          "source_ids": [
+            "dedl-close-audit"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "No verified final sector panel or current issuer evidence for realized prices, production, contracts and cash receipts.",
+          "implication": "DEDL conditional analysis: Verified energy demand and realized cash matter; unverified commodity direction supplies no verdict.",
+          "watchpoint": "31 December 08:00 SGT existing editorial review: dated sector and issuer evidence; retain actual observation and access clocks.",
+          "source_ids": [
+            "dedl-close-audit"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "No verified final sector panel or current issuer evidence for loan growth, credit losses, deposits and funding terms.",
+          "implication": "DEDL conditional analysis: Borrower employment and funding sensitivity are conditional; credit quality, hedges and fixed funding can offset transmission.",
+          "watchpoint": "31 December 08:00 SGT existing editorial review: dated sector and issuer evidence; retain actual observation and access clocks.",
+          "source_ids": [
+            "dedl-close-audit",
+            "bls-metro"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "No verified final sector panel or current issuer evidence for reimbursements, volumes and procurement cash.",
+          "implication": "DEDL conditional analysis: Funded demand needs issuer evidence; reimbursement delays and costs can offset it.",
+          "watchpoint": "31 December 08:00 SGT existing editorial review: dated sector and issuer evidence; retain actual observation and access clocks.",
+          "source_ids": [
+            "dedl-close-audit"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "No verified final sector panel or current issuer evidence for funded orders, backlog conversion, deliveries and receipts.",
+          "implication": "DEDL conditional analysis: Labour statistics do not prove funded industrial demand; cancellation and execution risk remain alternatives.",
+          "watchpoint": "31 December 08:00 SGT existing editorial review: dated sector and issuer evidence; retain actual observation and access clocks.",
+          "source_ids": [
+            "dedl-close-audit"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "No verified final sector panel or current issuer evidence for realized prices, output, orders and receipts.",
+          "implication": "DEDL conditional analysis: Verified customer demand could support volumes; input costs and weaker realized pricing may offset it.",
+          "watchpoint": "31 December 08:00 SGT existing editorial review: dated sector and issuer evidence; retain actual observation and access clocks.",
+          "source_ids": [
+            "dedl-close-audit"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "No verified final sector panel or current issuer evidence for occupancy, rent collections, maturities and distribution coverage.",
+          "implication": "DEDL conditional analysis: Regional household and workplace data cannot establish property-level cash; refinancing and vacancy can dominate.",
+          "watchpoint": "31 December 08:00 SGT existing editorial review: dated sector and issuer evidence; retain actual observation and access clocks.",
+          "source_ids": [
+            "dedl-close-audit",
+            "bls-metro"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "No verified final sector panel or current issuer evidence for regulated receipts, funded capital expenditure and debt costs.",
+          "implication": "DEDL conditional analysis: Funding changes may affect investment economics; regulation, hedges and fixed debt can contain the effect.",
+          "watchpoint": "31 December 08:00 SGT existing editorial review: dated sector and issuer evidence; retain actual observation and access clocks.",
+          "source_ids": [
+            "dedl-close-audit"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Conditional US labour and future funding transmission through Asian exporters and dollar borrowers; no regional direction established.",
+          "trigger": "Issuer exposure and receipts corroborate demand, or actual minutes plus matched funding observations establish a change.",
+          "invalidation": "Different geographic exposure, hedges, weak receipts or absent matched observations break the transmission.",
+          "source_ids": [
+            "bls-metro",
+            "fed-calendar"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "US30 remains a separate cash session; November metro data and future minutes require independent current market evidence.",
+          "trigger": "Correctly distinguished labour measures, incremental released minutes and matched current US participation support a specific interpretation.",
+          "invalidation": "Old US29 AP lineage, unresolved quotes or calendar-only reasoning offered as current confirmation.",
+          "source_ids": [
+            "bls-metro",
+            "fed-calendar",
+            "dedl-close-audit"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Conditional transmission through exposed exporters, banks and trusts; no inferred SGX performance.",
+          "trigger": "Named issuer receipts, dollar funding, maturities and hedges substantiate exposure alongside verified subsequent observations.",
+          "invalidation": "Domestic drivers, fixed funding or hedges dominate; missing SGX and trust data leave transmission unconfirmed.",
+          "source_ids": [
+            "bls-metro",
+            "fed-calendar",
+            "dedl-close-audit"
+          ]
+        }
+      ]
+    }
   }
 ]

@@ -1,0 +1,28 @@
+{
+  "expected_main": "45907e42c50d09077c69e66374f0c01e3cc72e76",
+  "cutoff_at": "2026-12-30T17:06:02Z",
+  "routing": "Luna6 boundedresearch; targetedcalendarclock/sourceprovenancequestions correctedbeforeSol6.1compilation; separateparentreview",
+  "source_audit": [
+    {
+      "url": "https://www.bls.gov/news.release/metro.nr0.htm",
+      "publication_at": "2026-12-30T15:00:00Z",
+      "event_period": "November2026, year-over-year, NSA",
+      "luna_after_read": "2026-12-30T17:06:02Z",
+      "parent_after_read": "2026-12-30T17:06:11Z",
+      "fact": "NewNovemberbody: unemployment lower296/387metros, payrollup14essentiallyunchanged373, national3.8NSA vs4.3yearago; householdresidence/establishmentworkplace distinct."
+    },
+    {
+      "urls": [
+        "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "https://www.londonstockexchange.com/en/resources/faqs/personal-investing"
+      ],
+      "luna_after_read": "2026-12-30T17:06:02Z",
+      "parent_after_read": "2026-12-30T17:06:11Z",
+      "fact": "30regularweekdayinference08–16:30GMT; DEDLdelivery17:30notexchangeprocessend.31halfdayclosingprocessstarts12:30notfinaltrade."
+    }
+  ],
+  "gaps": "ConflictingFTSEclose/inconsistentintradaypageexcludedallquotes/breadth. RNSfeednotannouncementbody, issuerclaimsexcluded. Reutersintradaytimingnotreproducibleexcluded. NoqualifiedUKfinalclose/sector/breadth/crossassetpanel orindependentUSSGglobalexbothdirectREITfundscreen. Gapsnotnoevents. No copiedfeed/assets, privateholdings/methods or tacticaldata.",
+  "reconciliation": "351incumbentarticles/Issue094retained. US30open250acceptedreused; SG30UNKNOWNpendingunchangednoretry. London30closeabsent/receiptrefsempty. London28selectorfalsegapsverifiedholidayclosure. Noholiday18–27backfill. Daily31notdue08SGT.",
+  "next_stage": "Parentreview/validation/expectedheadatomicrelease/live/guardedreceipt",
+  "parent_review": "Passed17:08:25UTC: BLSnewNovemberNSA/yoy distinctsurveymeasures; LSEcalendarregularinferenceandcash/deliverydistinction; conflictingquotesexcluded, 11sectors5groupsgaps, Fedfuture; no private/tactical/copiedassets."
+}
