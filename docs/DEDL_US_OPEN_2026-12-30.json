@@ -46,7 +46,7 @@
   ],
   "coverage_gaps": "No synchronized current 11-sector panel, breadth/turnover, rates/FX/commodity/volatility panel, exhaustive changed issuer/filing coverage or independent five-group screen. US, Singapore, global ex-US/ex-Singapore, direct REITs and funds/ETFs remain independently incomplete. No absence-of-events claim. Current group status cannot be inferred from index futures, one stock or prior cash close.",
   "reconciliation": "Issue094 daily key accepted246, Asia30open245, London30open247, Asia30close248/evening249 reused. US30open absent from 350 incumbent reports and exact receipt refs empty. Calendar-unverified selector's London28 gaps already resolve to official substitute-holiday closure, no fictional reports. Holiday18–27 intentionally skipped, never replay. SG30close original delivery remains UNKNOWN with pending reservation only; unchanged, untouched, no retry.",
-  "next_stage": "Required validation then exact-tree expected-head publication; live and guarded receipt reconciliation",
+  "next_stage": "Original session job and receipts reconciliation aftertarget; nextdueLondon30close31Dec01:30SGT thenUS30postclose06SGT; no added scheduler or owner computer dependency",
   "task_readback": {
     "checked_at": "2026-12-30T13:08:10Z",
     "sole_dedl_task": "DEDL Master Briefing",
@@ -62,5 +62,35 @@
   },
   "prepared_at": "2026-12-30T13:09:40Z",
   "parent_review": "Passed separately30Dec13:09:40UTC: original2026calendarinference and EST conversions; BLSNovemberfuture versusoldOctoberbody, Fedfutureminutes; Reuterssearchmetadata/bodyquotechronologyunresolved sofigures/direction/cyberconclusionexcluded; priorAPcloseonechain<100derivedwords; no falsecurrentsector/groupcoverage, rights/heatmapgaps kept; no private holdings/methods/credentials/tactical/copiedassets. Parent supplementalBLSreview13:08:40confirms unchangedLunacutoff facts.",
-  "validation": "55tests/dryrun/context/audit/build94editions351reports/link481pages/editorial/history/diff pass;350incumbent articles and27prior heatmaprecords exact;13completedsessiondates unchanged"
+  "validation": "55tests/dryrun/context/audit/build94editions351reports/link481pages/editorial/history/diff pass;350incumbent articles and27prior heatmaprecords exact;13completedsessiondates unchanged",
+  "publication": {
+    "release": "3135cf07e8af06c4426518d4b8593ffaf06ae579",
+    "tree": "bcb418dd248e5da62b6e7c11d3c208a8ca03e45f",
+    "workflow": 52756923413,
+    "deploy": 163287615017,
+    "deploy_status": "completed/success",
+    "pages_success_at": "2026-12-30T13:11:24.4168988Z",
+    "session": 163287903739,
+    "session_status": "in_progress at13:11:57UTC beforetarget"
+  },
+  "live": {
+    "id": "2026-12-30-us-open",
+    "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-30-us-open/",
+    "status": 200,
+    "sha256": "a8f54701b3969b11972778d31656f1cdad06bc131b782fe9b0165288014300e5",
+    "marker": "5b792de9796ff58ffca060c7eadf570fe5ade699e467b89178274d7fd7902148",
+    "checked_at": "2026-12-30T13:11:51.143472+00:00"
+  },
+  "telegram": {
+    "key": "us/2026-12-30/open",
+    "status": "UNCONFIRMED before scheduled target",
+    "message_id": null,
+    "accepted_at": null,
+    "receipt_refs": "empty by13:11:51UTC",
+    "target_at": "2026-12-30T13:30:00Z",
+    "deadline_cash_open": "2026-12-30T14:30:00Z",
+    "original_job": 163287903739,
+    "next_action": "Reconcile original native job logs and exact accepted receipt at next scheduled checkpoint. Do not blindly retry, revise delivery or send another message."
+  },
+  "daily_delivery": "Issue094/revisionunchanged; nativejob13:11:24.6512584UTC noTelegrammessage"
 }
