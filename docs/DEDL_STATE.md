@@ -2252,3 +2252,8 @@ Base9d3095edf/tree11e5bdb7;246officialblobhashesverifiedfreshsnapshot. Luna6full
 ## Issue094 — exact live and accepted daily receipt
 
 Releasef11ad17fec50f0b73f0b55dcf8268fded137d066/tree82c513339ffb016e700318e6b37854d79f7b4c73 acceptedexpectedheadnonforce.55tests/requiredcheckspass,94editions346reports476pages,345incumbentsexact. Actions52642836613deploy162908634911/session162909169172. Pages00:08:27.8123519UTC;exactliveissue+SGXreportHTTP200/fullSHA256matched00:08:55.075372–00:08:57.021216UTC. Dailykey94:2026-12-30:2026-12-30-v1 message246accepted00:08:28.9148896UTC;notreadership. NoextraSGX/Asiaalert. Proofdocs/DEDL_MORNING_2026-12-30.json. Outcome-onlymaintenance unchangedissue/article/keyselectsnone. NextLondon30preopen15SGT;noholidaybackfill/Cards/Wolf/private/schedulechanges.
+
+
+## London30open — reviewed preparation
+
+Basefaf7ad9/tree66800b92fresh248officialblobhashesverified;independentWolfchange preserved. Luna6boundedresearch,targetedcalendarinference/BoEcomponents/sourceURLcorrections fedSol6.1. ParentLSEfullbody07:04:59UTC,regular30weekdayinference08GMT16SGTcashdeadline31closingprocessstarts12:30notfinalprint. Currentquotes/11sectors5groupsgaps;USAPdated/Fedfutureonly. Parentfacts/privacyreview 2026-12-30T07:07:21Z. Proofdocs/DEDL_LONDON_OPEN_2026-12-30.json. Issue094246reused;noissue/holidaybackfill/Cards/Wolf/private/heatmap/schedulechanges.

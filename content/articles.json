@@ -124817,5 +124817,426 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-30-europe-open",
+    "title": "Europe pre-open: London regular-session inference; current market evidence incomplete",
+    "summary": "Delayed pre-open report: London is scheduled to open at 08:00 GMT / 16:00 SGT under the weekday rule and absence of a listed exception. Current quotes, all 11 sectors and five independent research groups remain incomplete. Fed minutes are a future catalyst; prior US cash context is dated secondary evidence.",
+    "channel": "markets",
+    "regions": [
+      "europe",
+      "global",
+      "us",
+      "asia",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-30T07:07:21Z",
+    "updated_at": "2026-12-30T07:07:21Z",
+    "cutoff_at": "2026-12-30T07:06:54Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "lse-calendar",
+        "title": "Parent supplied full-body calendar and FAQ verification completed by 30 December 07:04:59 UTC, an after-read completion bound, not exact request time. Wednesday 30 December regular status is INFERRED from the weekday rule and absence of a listed exception, not an explicit dated session row. Standing cash opening 08:00 GMT / 16:00 SGT. On 31 December the closing process STARTS at 12:30 London; that is not the final trade time. Other European venues and interruptions not exhaustively verified. Publication/update unknown; published_at is a schema-required review-date proxy. Same LSE lineage; brief factual paraphrase only.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-12-30",
+        "accessed_at": "2026-12-30T07:04:59Z"
+      },
+      {
+        "id": "lse-hours",
+        "title": "Parent supplied full-body calendar and FAQ verification completed by 30 December 07:04:59 UTC, an after-read completion bound, not exact request time. Wednesday 30 December regular status is INFERRED from the weekday rule and absence of a listed exception, not an explicit dated session row. Standing cash opening 08:00 GMT / 16:00 SGT. On 31 December the closing process STARTS at 12:30 London; that is not the final trade time. Other European venues and interruptions not exhaustively verified. Publication/update unknown; published_at is a schema-required review-date proxy. Same LSE lineage; brief factual paraphrase only.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing",
+        "type": "primary",
+        "published_at": "2026-12-30",
+        "accessed_at": "2026-12-30T07:04:59Z"
+      },
+      {
+        "id": "ap-close",
+        "title": "Parent full-body target lines 1799–1814 verified by 22:00:43 UTC after-read completion bound, not exact request second. published_at 21:33:23 UTC is Luna-supplied SEARCH metadata, not body-verified publication time; update unknown. One AP secondary reporting lineage; primary closing feed unavailable. Brief factual paraphrase only; no copied table/image. Retained unchanged original external access clock for London reuse; no fresh external request or independent corroboration.",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-a258be904578b15928e8122c9aebd531",
+        "type": "secondary",
+        "published_at": "2026-12-29T21:33:23Z",
+        "accessed_at": "2026-12-29T22:00:43Z"
+      },
+      {
+        "id": "fed-calendar",
+        "title": "December calendar updated 24 June 2025; parent full-body recheck completed by accessed_at upper bound. Minutes scheduled 30 December 14:00 EST / 19:00 UTC / 31 December 03:00 SGT. Future calendar only; no released minutes or outcome. Retained unchanged original external access clock for London reuse; no fresh external request or independent corroboration.",
+        "publisher": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "type": "primary",
+        "published_at": "2025-06-24",
+        "accessed_at": "2026-12-29T21:59:42Z"
+      },
+      {
+        "id": "audit-gap",
+        "title": "Parent-supplied London30 audit and own research limitations only; not external market proof or independent corroboration. Parent will record supplied gaps at this path; public availability not verified. published_at is local record-date proxy; accessed_at denotes local packet compilation, not a public URL fetch. Luna final after-read crosscheck bound 07:05:28 UTC; earlier bounded macro/FX review 07:04:44 UTC.",
+        "publisher": "DEDL",
+        "url": "https://github.com/Devilz13/daily-equity-decision-loop/blob/main/docs/DEDL_LONDON_OPEN_2026-12-30.json",
+        "type": "primary",
+        "published_at": "2026-12-30",
+        "accessed_at": "2026-12-30T07:06:54Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Wednesday 30 December LSE regular-session status is an INFERENCE from general weekday operation and absence of a listed exception, not an explicit 30 December calendar row. Parent full-body calendar/FAQ read completed by 07:04:59 UTC. Scheduled cash opening is 08:00 GMT / 08:00 UTC / 16:00 SGT; the pre-open target was 07:00 UTC / 15:00 SGT. This preparation is delayed against that target and before the scheduled cash opening; no opening execution is verified. Continental calendars and exceptional interruptions remain incompletely checked.",
+        "kind": "fact",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours"
+        ]
+      },
+      {
+        "text": "31 December LSE closing process starts at 12:30 London time. This is a process-start schedule, not the final trade time and not the 30 December cash deadline.",
+        "kind": "fact",
+        "source_ids": [
+          "lse-calendar"
+        ]
+      },
+      {
+        "text": "29 December US cash context is dated AP secondary reporting, not a current quote, futures observation or primary closing feed. Original full-body after-read bound remains 29 December 22:00:43 UTC; publication 21:33:23 UTC is supplied search metadata, not body-verified publication time. No fresh access or numerical return is asserted here.",
+        "kind": "fact",
+        "source_ids": [
+          "ap-close"
+        ]
+      },
+      {
+        "text": "Federal Reserve December calendar schedules minutes for 30 December 14:00 EST / 19:00 UTC / 31 December 03:00 SGT. Original after-read bound remains 29 December 21:59:42 UTC. This is future calendar context, not released minutes, a policy decision or a demonstrated market response.",
+        "kind": "fact",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "text": "Supplied bounded Europe/Asia macro and FX review completed by 07:04:44 UTC, with final Luna crosscheck by 07:05:28 UTC. No new qualifying changed primary catalyst or qualified new issuer item was verified in that bounded work; this is not proof of no events. Current European/Asian cash quotes and matched rates, FX, commodities, futures, breadth and turnover remain unavailable. Eurostat individual release dates were not exposed; exact source URLs for additional candidate calendar facts were not returned, so no such dates or figures are asserted. The own-audit reference supports research limitations only.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: sector participation, breadth, turnover, current cross-assets and complete issuer economics remain unverified. This independent research status cannot be cleared by another group, a regional schedule or a benchmark move.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: current STI, cash participation, turnover, matched funding evidence and issuer comparisons remain unverified. This independent research status cannot be cleared by another group, a regional schedule or a benchmark move.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Global ex-US / ex-Singapore — DATA INCOMPLETE: synchronized cash observations, independently checked venue calendars, sector panels and currency-adjusted issuer comparisons remain unverified. This independent research status cannot be cleared by another group, a regional schedule or a benchmark move.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Direct listed REITs / property trusts — DATA INCOMPLETE: occupancy, rent collections, distribution coverage, maturities, refinancing and hedges remain unverified. This independent research status cannot be cleared by another group, a regional schedule or a benchmark move.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE: current holdings, NAV, spreads, fees, tracking, liquidity and verified creations/redemptions or flows remain unverified. This independent research status cannot be cleared by another group, a regional schedule or a benchmark move.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Market image gap: no synchronized rights-cleared European sector/breadth panel is available for an opening image. Text retains the missing data; no market image is supplied.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Preparation does not establish accepted publication or delivery, which are reconciled separately. Original external source clocks are retained. The DEDL audit records own research limitations, not external market evidence.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL inference: a scheduled London session permits price discovery but establishes neither sentiment nor the cause of a subsequent move.",
+        "transmission": "Dated customer demand, funding and currency exposures could transmit overnight information into European issuer cash flows after matched observations become available.",
+        "confidence": "inference",
+        "alternatives": "Local issuer developments, index concentration, hedges and holiday participation could dominate. Prior US reporting and a calendar do not establish current European direction.",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours",
+          "ap-close"
+        ]
+      },
+      {
+        "explanation": "DEDL conditional analysis: future Fed minutes may inform expectations only after their actual release and interpretation.",
+        "transmission": "Changed rate expectations could affect discount rates, currencies and refinancing costs; realized issuer effects require dated debt-reset and hedging evidence.",
+        "confidence": "uncertain",
+        "alternatives": "Minutes may repeat known information; positioning, local news or fixed funding may mute or reverse any apparent reaction. No present price effect is established.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Broad opening participation becomes observable",
+        "outcome": "A qualified European opening assessment becomes supportable.",
+        "trigger": "After 30 December 08:00 GMT, permitted time-aligned cash-sector returns, stated-universe breadth, turnover and cross-assets agree.",
+        "invalidation": "Concentrated benchmark moves, missing sectors, mismatched clocks or divergent participation leave sentiment incomplete.",
+        "horizon": "30 December 2026 cash opening and 19:00 SGT editorial review.",
+        "source_ids": [
+          "lse-hours",
+          "audit-gap"
+        ]
+      },
+      {
+        "name": "Future minutes change expectations",
+        "outcome": "Investigate conditional funding and currency transmission after the release.",
+        "trigger": "Original minutes become available after the 30 December 19:00 UTC scheduled slot and dated matched prices and issuer exposures substantiate transmission.",
+        "invalidation": "No new information, offsetting local developments, absent matched observations or hedged exposures prevent a supported conclusion.",
+        "horizon": "30 December 2026 19:00 UTC / 31 December 03:00 SGT and subsequent verified sessions.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      },
+      {
+        "name": "Research gaps persist",
+        "outcome": "Retain all 11 sector gaps and five independent DATA INCOMPLETE group statuses.",
+        "trigger": "Comparable permitted observations and instrument-level disclosures remain unavailable.",
+        "invalidation": "Each affected sector and research group obtains its own dated evidence; one index or another group cannot clear it.",
+        "horizon": "30 December 2026 19:00 SGT editorial review and next authorized evidence checkpoint.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "30 December scheduled LSE cash opening 08:00 GMT / 16:00 SGT; regular-day inference remains qualified.",
+        "due_at": "2026-12-30T08:00:00Z",
+        "confirms": "Dated actual cash participation, sector universe, turnover and matched cross-assets support a qualified assessment.",
+        "contradicts": "Calendar alone, stale US reporting, missing observations or an interruption cannot establish an opening return.",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours"
+        ]
+      },
+      {
+        "signal": "30 December 19:00 SGT editorial review; internal checkpoint, not an external release appointment.",
+        "due_at": "2026-12-30T11:00:00Z",
+        "confirms": "Reconcile actual European and Asian evidence, issuer exposures and all five groups independently.",
+        "contradicts": "Repeated secondary reports and unverified calendar dates leave gaps unresolved.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "signal": "Fed minutes scheduled 30 December 14:00 EST / 19:00 UTC / 31 December 03:00 SGT.",
+        "due_at": "2026-12-30T19:00:00Z",
+        "confirms": "Original released body and independently timestamped observations permit assessment.",
+        "contradicts": "Calendar alone, delayed publication or unchanged information does not establish a policy change or market impact.",
+        "source_ids": [
+          "fed-calendar"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-30T07:07:21Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-12-30",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "LSE anchor: regular Wednesday INFERRED from weekday rule and no listed exception, not explicit 30 December row; other European venues and exceptional interruptions not exhaustively verified",
+          "status": "verified-session",
+          "source_ids": [
+            "lse-calendar",
+            "lse-hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "DATA INCOMPLETE: current European risk-on or risk-off assessment unverified.",
+        "indicators": "Current cash quotes, sector returns, breadth, turnover and matched rates/FX/commodities are unavailable. Dated AP29 US reporting and a future Fed calendar do not establish European sentiment.",
+        "source_ids": [
+          "audit-gap",
+          "ap-close",
+          "fed-calendar"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 30 December European opening return, breadth, turnover or comparable issuer panel or funded orders, delivery acceptance, receivables.",
+          "implication": "DEDL conditional analysis: Funded technology orders may reach revenue through accepted deliveries and collections; customer concentration or inventory can weaken cash conversion.",
+          "watchpoint": "30 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Qualification is not accepted shipment or cash.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 30 December European opening return, breadth, turnover or comparable issuer panel or paid usage, subscriber receipts and committed network spending.",
+          "implication": "DEDL conditional analysis: Paid usage and subscriber collections may finance network spending; adoption without receipts does not establish cash growth.",
+          "watchpoint": "30 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Tool adoption need not change recurring receipts.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 30 December European opening return, breadth, turnover or comparable issuer panel or unit sales, bookings, cancellations and collections.",
+          "implication": "DEDL conditional analysis: Bookings and unit sales may support collections; discounting, cancellations and currency translation can offset nominal growth.",
+          "watchpoint": "30 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Nominal sales can hide discounting or weaker volumes.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 30 December European opening return, breadth, turnover or comparable issuer panel or volumes, input invoices and inventory turns.",
+          "implication": "DEDL conditional analysis: Input costs can reach margins through stock replacement and pricing; inventories and hedges may delay or absorb the change.",
+          "watchpoint": "30 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Hedges and pricing can absorb input changes.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 30 December European opening return, breadth, turnover or comparable issuer panel or physical deliveries, contract prices and insurance costs.",
+          "implication": "DEDL conditional analysis: Physical supply and realized contract prices may affect producer cash and importer costs; a benchmark or incident alone does not establish deliveries or disruption.",
+          "watchpoint": "30 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  An incident report does not prove interrupted supply.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 30 December European opening return, breadth, turnover or comparable issuer panel or deposit repricing, lending margins and credit losses.",
+          "implication": "DEDL conditional analysis: Deposit and asset repricing can change lending margins; different reset speeds and credit losses can offset apparent benefits.",
+          "watchpoint": "30 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Asset and funding rates can reset differently.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 30 December European opening return, breadth, turnover or comparable issuer panel or treatment volumes, reimbursement and collections.",
+          "implication": "DEDL conditional analysis: Treatment volumes and reimbursement may support cash receipts; approval or a signed contract alone does not establish collections.",
+          "watchpoint": "30 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Contracts or approvals need not become receipts.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 30 December European opening return, breadth, turnover or comparable issuer panel or funded machinery orders, accepted shipments and freight receipts.",
+          "implication": "DEDL conditional analysis: Funded orders can become accepted machinery deliveries and freight receipts; cancellation, working capital and execution can erode conversion.",
+          "watchpoint": "30 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Backlogs can be deferred or cancelled.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 30 December European opening return, breadth, turnover or comparable issuer panel or physical volumes, inventories and realized spreads.",
+          "implication": "DEDL conditional analysis: Physical volumes and realized spreads can affect margins; benchmark changes need not become issuer selling prices.",
+          "watchpoint": "30 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Benchmark moves need not become realized margins.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 30 December European opening return, breadth, turnover or comparable issuer panel or occupancy, collections, maturity ladders and refinancing.",
+          "implication": "DEDL conditional analysis: Rental collections and refinancing terms can affect distribution coverage; fixed debt and hedges may cushion rate moves. Direct trusts remain a separate research group.",
+          "watchpoint": "30 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Fixed funding may cushion repricing; trust screen remains separate.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 30 December European opening return, breadth, turnover or comparable issuer panel or billed load, tariff resets and funded grid connections.",
+          "implication": "DEDL conditional analysis: Billed demand and tariff recovery can support grid investment; announced load without funded connection and collection need not generate cash.",
+          "watchpoint": "30 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Announced load can precede connections and cash.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "DEDL conditional analysis: verified European customer demand or funding changes could affect Asian suppliers and exporters; no current Asian response is established.",
+          "trigger": "30 December review: independently dated Asian cash evidence plus funded European orders, accepted deliveries and identifiable counterparties.",
+          "invalidation": "Local demand, exchange rates, hedges or absent material European exposure weaken transmission.",
+          "source_ids": [
+            "audit-gap",
+            "lse-hours"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "DEDL conditional analysis: disclosed European customer, currency or property-funding exposures could affect Singapore issuers and trusts; SGX and direct-trust statuses remain independent.",
+          "trigger": "30 December 19:00 SGT review: verified SGX cash participation and disclosed currency, debt-reset, rental or contractual exposure.",
+          "invalidation": "Fixed funding, natural hedges, stable collections or immaterial exposure limit effects; an ETF price does not clear direct trusts.",
+          "source_ids": [
+            "audit-gap",
+            "lse-hours"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "DEDL conditional analysis: verified European participation could inform later US context through identifiable shared borrowers or customers; the Fed minutes remain a later scheduled catalyst.",
+          "trigger": "30 December next verified US pre-open review: check its calendar independently and obtain matched funding observations and primary issuer disclosures.",
+          "invalidation": "US-specific news, concentrated indices or timing differences can dominate; prior US declines do not predict the next session.",
+          "source_ids": [
+            "audit-gap",
+            "lse-hours",
+            "fed-calendar"
+          ]
+        }
+      ]
+    }
   }
 ]
