@@ -2267,3 +2267,8 @@ Release701d9b621ed2afff59153855905250c075e35604/tree7e8fac7365c9818f69edc863c111
 ## SG30close — reviewed preparation
 
 Base72027316/tree30e9ed5b;249officialblobhashesverifiedfreshsnapshot,independentWolfchangepreserved. Luna6boundedresearch,targetedcash/TAC/deliveryclockandSGXbodyquestions fedSol6.1. Cash17TAC17:16elapsed18:16DELIVERYtargetonly. No qualifiedfinalSTI/breadthturnover11sector/currentcrossasset;09:26intradayandconflictinghistoricalquotesexcluded. MOM2026body10:08:20UTC;SGXindexedoriginalclockretainedregular30inference. Parentfacts/privacyreview 2026-12-30T10:10:20Z. Proofdocs/DEDL_SINGAPORE_CLOSE_2026-12-30.json. Noissue/heatmap/holidaybackfill/Cards/Wolf/private/schedulechanges.
+
+
+## SG30close — exact live; native delivery awaiting target
+
+Release8cbb42e3d285445a4b80048958771800e7c2af2f/tree023500c54862fe967a7f5ecf78cbe763ef5677fa acceptedexpectedheadnonforce.55tests/requiredcheckspass,94editions348reports478pages,347incumbentsexact. Actions52728152928 deploy163190593667success/session163190950542beforetarget. ExactliveHTTP200/fullSHA256/marker matched10:12:06.023858UTC. Matchingreceiptrefs emptyby10:12:06UTC;keysingapore/2026-12-30/close TelegramUNCONFIRMEDnoID/timebefore10:16UTC18:16SGTtarget. Nextcheckpointreconcileoriginaljob/refs,reuseacceptedID,no blindretry. Proofdocs/DEDL_SINGAPORE_CLOSE_2026-12-30.json. Outcome-onlymaintenance unchangedissue/article/keyselectsnone;queuedworkflowmayfolloworiginalwaitingjob. NextAsia30close/evening19SGT. Noearlyotherresearch/heatmap/holidaybackfill/Cards/Wolf/private/schedulechanges.
