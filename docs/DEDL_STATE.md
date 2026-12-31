@@ -13,3 +13,8 @@ US31 open accepted257 at 2026-12-31T13:30:01.904UTC, key `us/2026-12-31/open`; p
 Next: parent reviews facts/privacy, sets review flags, revalidates, verifies every outgoing blob against expected remote tree, then handles publication/live checks/native delivery receipts. Do not infer deployment or acceptance from local checks. Preserve source-clock and chronology gaps.
 
 Local validation:53/55tests pass;two expected approval-gate failures. Build/editorial blocked by false review flags. Daily sender dry-run,context,immutable-base history,diff pass;existing491-page links pass but no freshUS31 build. Parent must review and rerun all final gates.
+
+
+## US31close — exact live and accepted receipt
+
+Releasee66a1b7ee07acbd278da8560d3eb9cc9618b9480/tree52b313a098d05817392c83016f88338c21394248 expected45bf72fnonforce;independentWolfpreserved.55tests/requiredcheckspass95editions361reports492pages;360incumbents30priorheatmaprecordsexact. Actions53045755621deploy164255842567/session164256004499success. ExactliveHTTP200/fullSHA256/marker matched22:06:41.046694UTC. Originalkeyus/2026-12-31/close message258accepted22:06:17.7703849UTC,durable22:06:18.7733019UTC;annotated807e9e92 independentlymatchesrelease/report/key/ID notreadership. USopen257confirmedreuse. Proofdocs/DEDL_US_CLOSE_2026-12-31.json. Outcome-onlymaintenanceunchangedissue/articles/requestselectsnone. NextJPXJan1calendar07SGT/fullJan1edition08SGT regardlessclosures. London31closewebonly;Londonopen/SG30UNKNOWNuntouched;noholidaybackfill/Cards/Wolf/private/schedulechanges.
