@@ -29,7 +29,7 @@
     "gap_audit": "Reviewed intervening windows beyond selector: JPX31holiday; SG31halfdayclose accepted254 never resend at normal close; Asia31close/evening accepted255/256; London31open pending UNKNOWN no retry; London31halfday process reached but final phase unresolved webonly; current US31open target13:30UTC cash14:30UTC. Deliberate18-27holiday skips never replay."
   },
   "scope": "No issue/delivery-request/scheduler/credentials/permissions/Cards/Wolf/private holdings/unpublished debate changes. All358 incumbents and29 prior heatmap records must remain exact.",
-  "next_stage": "Parent review; full required validation; atomic expected-head release; native Pages/live marker then original US31open receipt. London web-only; no extra Telegram.",
+  "next_stage": "Reconcile original US31open job after target; acceptance requires original log key+message ID/time and durable accepted tag. Continue nextUS31postclose at06SGT1Jan2027, with actual source checks; no new scheduler/retry. Londonwebonly; old UNKNOWN reservations untouched.",
   "parent_review_at": "2026-12-31T13:11:20Z",
   "parent_review": "Passed: reviewed both full draft claims/sources/causation/scenarios/watchpoints and eleven sectors/five independent group gaps. USregularcalendar explicitly inference; LSEprocess not final clock, early-close no telegram_clock webonly. Prior copper scoped carry with original access and parent error; EIA/DOL unresolved search/body distinctions audit-only; no heatmap paragraph/private portfolio/debate/tactical material/copied source assets. All358 incumbent articles and29 heatmap records exact;14completeddatekeys unchanged.",
   "validation": {
@@ -49,5 +49,53 @@
     "prior_heatmap_records_preserved": 29,
     "selector": "Only us/2026-12-31/open eligible; London exceptional clock null/web-only. Issue095 and delivery request unchanged.",
     "draft_fix": "Removed undated London watchpoint rather than guessing final clock; unresolved final-phase scenario remains."
-  }
+  },
+  "publication": {
+    "release": "418d08256fa0ab0259a69e3e56ebb46fe30b03fd",
+    "tree": "724689a4849da909c60b0985acb29e920835f16c",
+    "workflow": 52970949691,
+    "deploy": 164006511406,
+    "session": 164006714404,
+    "deploy_status": "completed/success",
+    "deploy_completed_at": "2026-12-31T13:13:31Z",
+    "session_status": "in_progress at13:14:13UTC; target13:30UTC not yet reached; do not infer acceptance"
+  },
+  "live": [
+    {
+      "id": "2026-12-31-us-open",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-31-us-open/",
+      "status": 200,
+      "sha256": "43f008e968d20c8b2443062543bde29b4e173bb9baec8b7fc3d296a496951d1c",
+      "marker": "8a8dbed39eed8bf62fab3e0de76bbcd2208fddcb94e0da02b455892aa1608be6",
+      "checked_at": "2026-12-31T13:14:00.787821+00:00"
+    },
+    {
+      "id": "2026-12-31-europe-close",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2026-12-31-europe-close/",
+      "status": 200,
+      "sha256": "79144ce4687f3e3a1a68a9fc694c17021c3769e3917837d0d89470981b9be2f8",
+      "marker": "2b87329a275fa58bd15ef2b58f0556ba192e85749f9edb288565fea4c1daf7df",
+      "checked_at": "2026-12-31T13:14:03.670852+00:00"
+    }
+  ],
+  "telegram": [
+    {
+      "key": "us/2026-12-31/open",
+      "status": "UNCONFIRMED; original native session job in progress before target",
+      "target_at": "2026-12-31T13:30:00Z",
+      "deadline": "2026-12-31T14:30:00Z",
+      "message_id": null,
+      "accepted_at": null,
+      "receipt_refs": "empty at13:14UTC; absence is not rejection",
+      "logs": "original session logs unavailable while job in progress (404BlobNotFound13:14:13UTC); no repeat request or alternate send",
+      "next_action": "Reconcile original workflow52970949691/session164006714404 and exact accepted tag after target at next existing wake; never create another send for uncertainty."
+    },
+    {
+      "key": "europe/2026-12-31/close",
+      "status": "WEB ONLY; suppressed by native calendar clock gate",
+      "message_id": null,
+      "accepted_at": null,
+      "reason": "Half-day process12:30GMT is not verified final execution clock; early-close report without telegram_clock has reportClock null; no regular-session substitute."
+    }
+  ]
 }
