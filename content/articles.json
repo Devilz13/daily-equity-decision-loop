@@ -128851,5 +128851,425 @@
         "source_id": "sgx-rules"
       }
     }
+  },
+  {
+    "id": "2026-12-31-europe-open",
+    "title": "Europe pre-open: London half-day; scoped US copper duties and market-data gaps",
+    "summary": "London cash is scheduled to open at 08:00 GMT / 16:00 SGT on a verified half-day. Closing process starts at 12:30 GMT, not a final trade. Newly verified prior-day US copper policy is conditional context; current prices, all 11 sectors and five independent groups remain incomplete.",
+    "channel": "markets",
+    "regions": [
+      "europe",
+      "global",
+      "us",
+      "asia",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-31T07:08:30Z",
+    "updated_at": "2026-12-31T07:08:30Z",
+    "cutoff_at": "2026-12-31T07:06:28Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "lse-calendar",
+        "title": "Official 31 December half-day calendar; closing PROCESS commences 12:30 GMT / 20:30 SGT, not final execution or a verified closing-delivery anchor. Parent independent full-body calendar/FAQ read completed by 07:05:36 UTC; Luna final full-body completion bound 07:06:28 UTC. After-read bounds, not exact fetch seconds. Publication/update unknown; published_at is review-date proxy. Same exchange lineage, no exhaustive other-venue or interruption clearance.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-12-31",
+        "accessed_at": "2026-12-31T07:05:36Z"
+      },
+      {
+        "id": "lse-hours",
+        "title": "Standing opening 08:00 GMT / 16:00 SGT applies to the verified 31 December half-day. Parent independent full-body calendar/FAQ read bound 07:05:36 UTC; Luna final full-body bound 07:06:28 UTC. Not an observed opening execution. Publication/update unknown; published_at is review-date proxy. Closing-process start is not the opening clock.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing",
+        "type": "primary",
+        "published_at": "2026-12-31",
+        "accessed_at": "2026-12-31T07:05:36Z"
+      },
+      {
+        "id": "wh-copper",
+        "title": "Published 30 December, before the previous 06:03:06 UTC baseline; newly verified material, not a new 31 December event. LUNA ONLY full-body and Annex verification completed by 07:06:28 UTC; parent body read at 07:06:57 UTC returned tool error, no retry or independent parent confirmation. Exact source publication time unknown. Brief policy paraphrase only; Annex URL not supplied, no codes reproduced.",
+        "publisher": "The White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+        "type": "primary",
+        "published_at": "2026-12-30",
+        "accessed_at": "2026-12-31T07:06:28Z"
+      },
+      {
+        "id": "audit-gap",
+        "title": "Supplied final Luna packet cutoff 07:06:28 UTC; 06:03:06 UTC is the previous baseline, not current cutoff. Own research limitations only, not independent market evidence. Parent creates this audit; compiler has not fetched or certified it live. No exhaustive issuer checks; current prices, FX, rates, commodities, 11 sectors, five groups and market image unavailable. Reuters outlook/cyber industry analysis excluded; BoE search does not establish a complete scan. published_at is record-date proxy; accessed_at is supplied-packet bound, not public audit retrieval.",
+        "publisher": "DEDL",
+        "url": "https://github.com/Devilz13/daily-equity-decision-loop/blob/main/docs/DEDL_LONDON_OPEN_2026-12-31.json",
+        "type": "primary",
+        "published_at": "2026-12-31",
+        "accessed_at": "2026-12-31T07:06:28Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "31 December LSE half-day verified: scheduled cash opening 08:00 GMT / 16:00 SGT. Closing PROCESS starts 12:30 GMT / 20:30 SGT; this is neither final trade nor a verified closing delivery time. Other European venues and exceptional interruptions are not exhaustively verified.",
+        "kind": "fact",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours"
+        ]
+      },
+      {
+        "text": "Luna-only body/Annex verification: the 30 December White House action adds duties on Annex-covered refined-copper products: 15% from 1 January 2027 00:01 EST / 05:01 UTC / 13:01 SGT, and 30% from 1 January 2028 at the same clock, in addition to applicable duty. This is not all copper or the older 50% semi-finished/copper-intensive derivatives measure. Earlier provisions are superseded only where inconsistent. A prospective country-agreement pause/modification by 1 January 2028 is possible, not a current exemption. Published before the previous baseline, newly verified here; no current market or issuer impact is established.",
+        "kind": "fact",
+        "source_ids": [
+          "wh-copper"
+        ]
+      },
+      {
+        "text": "Current European cash quotes, breadth, turnover, rates, FX and commodities remain DATA INCOMPLETE. No exhaustive issuer scan or market response is established. The previous 06:03:06 UTC baseline is not this report cutoff; final supplied evidence bound is 07:06:28 UTC.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: current cash participation, sector breadth, cross-assets and issuer economics remain unverified. This independent group cannot be cleared by another group, an index, policy announcement or sector inference.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: current STI, turnover, issuer comparisons and funding evidence remain unverified. This independent group cannot be cleared by another group, an index, policy announcement or sector inference.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Global ex-US / ex-Singapore — DATA INCOMPLETE: synchronized cash observations, separate venue calendars and currency-adjusted issuer comparisons remain unverified. This independent group cannot be cleared by another group, an index, policy announcement or sector inference.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Direct listed REITs / property trusts — DATA INCOMPLETE: occupancy, rent collections, distributions, maturities, refinancing and hedges remain unverified. This independent group cannot be cleared by another group, an index, policy announcement or sector inference.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE: holdings, NAV, spreads, fees, tracking, liquidity and creations/redemptions or flows remain unverified. This independent group cannot be cleared by another group, an index, policy announcement or sector inference.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Market image gap: no synchronized rights-cleared sector/breadth panel or usable attachment is supplied; text preserves gaps.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Research is bounded to changed evidence and the identified calendar/policy checks. It is not an exhaustive issuer or global market scan; unverified coverage remains incomplete.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL conditional analysis: covered copper duties could change landed input costs and order timing for exposed European industrial and materials issuers.",
+        "transmission": "Exposure requires verified covered products, trade routes, contracts and inventory timing; costs could pass through supplier invoices and customer pricing.",
+        "confidence": "inference",
+        "alternatives": "Hedges, substitution, inventories, local sourcing, contract pass-through or immaterial covered exposure may absorb or reverse effects. No verified price response or issuer revenue impact.",
+        "source_ids": [
+          "wh-copper",
+          "audit-gap"
+        ]
+      },
+      {
+        "explanation": "A verified half-day defines a scheduled trading window, not market direction.",
+        "transmission": "A shorter session could alter participation and execution conditions if dated turnover and spread evidence confirms it.",
+        "confidence": "uncertain",
+        "alternatives": "Normal participation or issuer-specific news could dominate; no observed liquidity impairment is established.",
+        "source_ids": [
+          "lse-calendar",
+          "lse-hours",
+          "audit-gap"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Opening evidence becomes observable",
+        "outcome": "A qualified European assessment becomes supportable.",
+        "trigger": "After 31 December 08:00 GMT, matched cash quotes, all-sector participation, turnover and cross-assets become available.",
+        "invalidation": "Missing sectors, mismatched clocks or concentrated index moves leave sentiment incomplete.",
+        "horizon": "31 December 2026 opening and 19:00 SGT editorial review.",
+        "source_ids": [
+          "lse-hours",
+          "audit-gap"
+        ]
+      },
+      {
+        "name": "Covered copper costs transmit",
+        "outcome": "Investigate conditional industrial/materials cost and order effects without assuming realized impact.",
+        "trigger": "Applicable covered imports after 1 January 2027 05:01 UTC and dated contracts or invoices demonstrate exposure.",
+        "invalidation": "Substitution, hedges, pass-through or immaterial covered exposure prevent the expected effect.",
+        "horizon": "1 January 2027 effectiveness and subsequent verified issuer disclosures; separate 2028 step.",
+        "source_ids": [
+          "wh-copper"
+        ]
+      },
+      {
+        "name": "Evidence gaps persist",
+        "outcome": "All 11 sectors and five independent groups remain DATA INCOMPLETE.",
+        "trigger": "Permitted comparable observations and instrument disclosures remain unavailable.",
+        "invalidation": "Each affected sector and group receives its own dated evidence.",
+        "horizon": "31 December 2026 19:00 SGT editorial review.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "LSE scheduled half-day cash OPEN 08:00 GMT / 16:00 SGT.",
+        "due_at": "2026-12-31T08:00:00Z",
+        "confirms": "Dated actual cash participation and matched sector/cross-asset observations permit assessment.",
+        "contradicts": "Calendar alone or missing quotes do not establish opening direction or execution.",
+        "source_ids": [
+          "lse-hours",
+          "lse-calendar"
+        ]
+      },
+      {
+        "signal": "19:00 SGT editorial review; internal checkpoint, not an external release.",
+        "due_at": "2026-12-31T11:00:00Z",
+        "confirms": "Reconcile each sector, five independent groups and actual exposed issuer evidence.",
+        "contradicts": "Repeated policy commentary cannot fill missing market observations.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "signal": "LSE closing PROCESS starts 12:30 GMT / 20:30 SGT; not final trade or delivery anchor.",
+        "due_at": "2026-12-31T12:30:00Z",
+        "confirms": "Separately verified auction/session completion evidence can establish the later closing anchor.",
+        "contradicts": "Process start alone cannot establish final execution or closing delivery time.",
+        "source_ids": [
+          "lse-calendar"
+        ]
+      },
+      {
+        "signal": "Covered refined-copper 15% additional-duty effectiveness: 00:01 EST / 05:01 UTC / 13:01 SGT.",
+        "due_at": "2027-01-01T05:01:00Z",
+        "confirms": "Original applicable policy and covered-product/contract evidence establish exposure.",
+        "contradicts": "Uncovered goods, changed policy or offsetting contractual arrangements invalidate assumed cost effects.",
+        "source_ids": [
+          "wh-copper"
+        ]
+      },
+      {
+        "signal": "Separate 30% step: 1 January 2028 at 00:01 EST / 05:01 UTC / 13:01 SGT.",
+        "due_at": "2028-01-01T05:01:00Z",
+        "confirms": "Recheck operative action and any prospective country-agreement modification.",
+        "contradicts": "A later lawful pause or modification changes the prospective application; none is asserted currently.",
+        "source_ids": [
+          "wh-copper"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-31T07:08:30Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-12-31",
+      "calendar_status": "early-close",
+      "exchanges": [
+        {
+          "name": "LSE verified 31 December half-day; other European venue calendars and interruptions not exhaustively verified",
+          "status": "early-close",
+          "source_ids": [
+            "lse-calendar",
+            "lse-hours"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "DATA INCOMPLETE: no verified current European risk-on/risk-off assessment.",
+        "indicators": "Current cash quotes, breadth, turnover, sector panel, FX, rates and commodities unavailable. Calendar and copper policy are context, not sentiment observations.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 31 December European opening return, breadth, turnover or comparable issuer panel or funded orders, delivery acceptance, receivables.",
+          "implication": "DEDL conditional analysis: Funded technology orders may reach revenue through accepted deliveries and collections; customer concentration or inventory can weaken cash conversion.",
+          "watchpoint": "31 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Qualification is not accepted shipment or cash.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 31 December European opening return, breadth, turnover or comparable issuer panel or paid usage, subscriber receipts and committed network spending.",
+          "implication": "DEDL conditional analysis: Paid usage and subscriber collections may finance network spending; adoption without receipts does not establish cash growth.",
+          "watchpoint": "31 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Tool adoption need not change recurring receipts.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 31 December European opening return, breadth, turnover or comparable issuer panel or unit sales, bookings, cancellations and collections.",
+          "implication": "DEDL conditional analysis: Bookings and unit sales may support collections; discounting, cancellations and currency translation can offset nominal growth.",
+          "watchpoint": "31 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Nominal sales can hide discounting or weaker volumes.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 31 December European opening return, breadth, turnover or comparable issuer panel or volumes, input invoices and inventory turns.",
+          "implication": "DEDL conditional analysis: Input costs can reach margins through stock replacement and pricing; inventories and hedges may delay or absorb the change.",
+          "watchpoint": "31 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Hedges and pricing can absorb input changes.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 31 December European opening return, breadth, turnover or comparable issuer panel or physical deliveries, contract prices and insurance costs.",
+          "implication": "DEDL conditional analysis: Physical supply and realized contract prices may affect producer cash and importer costs; a benchmark or incident alone does not establish deliveries or disruption.",
+          "watchpoint": "31 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  An incident report does not prove interrupted supply.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 31 December European opening return, breadth, turnover or comparable issuer panel or deposit repricing, lending margins and credit losses.",
+          "implication": "DEDL conditional analysis: Deposit and asset repricing can change lending margins; different reset speeds and credit losses can offset apparent benefits.",
+          "watchpoint": "31 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Asset and funding rates can reset differently.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 31 December European opening return, breadth, turnover or comparable issuer panel or treatment volumes, reimbursement and collections.",
+          "implication": "DEDL conditional analysis: Treatment volumes and reimbursement may support cash receipts; approval or a signed contract alone does not establish collections.",
+          "watchpoint": "31 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Contracts or approvals need not become receipts.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 31 December European opening return, breadth, turnover or comparable issuer panel or funded machinery orders, accepted shipments and freight receipts.",
+          "implication": "DEDL conditional analysis: covered copper duties could affect exposed input costs, sourcing and order timing; applicability and issuer exposure are unverified. No sector return or revenue effect is established.",
+          "watchpoint": "31 December 19:00 SGT review and 1 January 2027 05:01 UTC effectiveness: seek covered-product and contract evidence. Countercase: hedges, inventories, substitution or customer pass-through may absorb costs.",
+          "source_ids": [
+            "wh-copper",
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 31 December European opening return, breadth, turnover or comparable issuer panel or physical volumes, inventories and realized spreads.",
+          "implication": "DEDL conditional analysis: covered copper duties could affect exposed input costs, sourcing and order timing; applicability and issuer exposure are unverified. No sector return or revenue effect is established.",
+          "watchpoint": "31 December 19:00 SGT review and 1 January 2027 05:01 UTC effectiveness: seek covered-product and contract evidence. Countercase: hedges, inventories, substitution or customer pass-through may absorb costs.",
+          "source_ids": [
+            "wh-copper",
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 31 December European opening return, breadth, turnover or comparable issuer panel or occupancy, collections, maturity ladders and refinancing.",
+          "implication": "DEDL conditional analysis: Rental collections and refinancing terms can affect distribution coverage; fixed debt and hedges may cushion rate moves. Direct trusts remain a separate research group.",
+          "watchpoint": "31 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Fixed funding may cushion repricing; trust screen remains separate.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: No verified 31 December European opening return, breadth, turnover or comparable issuer panel or billed load, tariff resets and funded grid connections.",
+          "implication": "DEDL conditional analysis: Billed demand and tariff recovery can support grid investment; announced load without funded connection and collection need not generate cash.",
+          "watchpoint": "31 December 08:00 GMT / 16:00 SGT opening, then 19:00 SGT editorial review: seek permitted dated sector and issuer evidence. Countercase:  Announced load can precede connections and cash.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Conditional covered-copper sourcing or European customer order changes could reach Asian suppliers; no actual response is established.",
+          "trigger": "Dated covered-product contracts, shipments and independently verified Asian session observations.",
+          "invalidation": "Local demand, substitution, hedges or immaterial exposure dominate; regional calendars remain separate.",
+          "source_ids": [
+            "wh-copper",
+            "audit-gap"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Covered US import costs and purchasing timing could affect exposed US users; no verified price or revenue effect.",
+          "trigger": "Applicable covered imports after 1 January 2027 05:01 UTC and verified invoices, contracts and matched observations.",
+          "invalidation": "Pass-through, inventories, substitution or uncovered products limit effects; separate US calendar verification required.",
+          "source_ids": [
+            "wh-copper",
+            "audit-gap"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Disclosed European demand or covered-copper trade exposure could affect Singapore issuers; direct trusts and funds remain separate incomplete groups.",
+          "trigger": "31 December 19:00 SGT review: identifiable contracts, routes, hedges and dated issuer evidence.",
+          "invalidation": "Immaterial exposure, hedged currencies, fixed funding or stable collections limit effects; SGX31 close is reused, not resent.",
+          "source_ids": [
+            "wh-copper",
+            "audit-gap"
+          ]
+        }
+      ],
+      "telegram_clock": {
+        "cash_at": "2026-12-31T08:00:00Z",
+        "source_id": "lse-hours"
+      }
+    }
   }
 ]
