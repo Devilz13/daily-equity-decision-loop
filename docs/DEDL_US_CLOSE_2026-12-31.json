@@ -1,0 +1,71 @@
+{
+  "expected_remote_parent": "45bf72f8ef920f43422c6e724327f2c186915f3d",
+  "immutable_local_history_base": "120f017b62a4649393a2b51f1cc98e1d0f7d73bb",
+  "official_base_tree": "bedd2b62beed8a9bf6511453d482655537406edc",
+  "baseline_verification": "Parent verified every local blob against official recursive tree: zero mismatches, including independently updated Wolf file. Different local/remote commit IDs expected.",
+  "cutoff_at": "2026-12-31T22:01:42Z",
+  "source_audit": {
+    "dol": {
+      "url": "https://oui.doleta.gov/press/2026/123126.pdf",
+      "read_completed_by": "2026-12-31T22:01:10Z",
+      "scope": "Luna full primary PDF body; 31 December embargo08:30ET not observed publication minute; SA initial188000 weekended26Dec +6000 prior181000 revised182000; fourweek186250."
+    },
+    "reuters": {
+      "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
+      "read_completed_by": "2026-12-31T22:01:10Z",
+      "excluded": "All exact/rounded quotes and direction, breadth, turnover and Technology return excluded. Body reports final close but visible publication/update clock absent; search11:46:01UTC precedes21UTCcashend. Unresolved chronology; no guessed posting minute.",
+      "excluded_body_values": "Dow49520.78 -0.88%; SP7265.61 -0.90%; Nasdaq24493.17 -0.96%; decliners/advancersNYSE2.53 Nasdaq2.05;14.76bn vs17.98bn20sessionavg;Tech-1.3%."
+    },
+    "ap": {
+      "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2",
+      "read_completed_by": "2026-12-31T22:01:42Z",
+      "excluded": "All rounded direction/quotes and88%SPstocksfell excluded. Body explicitly completed31DecThursdayclose and Fridayholiday; visible publication/update clock absent; search02:10:45UTC precedesclose. No exact-level corroboration.",
+      "completed_date_scope": "Together with Reuters dated completed-close narrative and elapsed inferredNYSEschedule supports completed-date audit key only, not qualified observations."
+    },
+    "heatmap": {
+      "url": "https://darkpoolheatmap.com/heatmap",
+      "read_completed_by": "2026-12-31T21:59:37Z",
+      "status": "DATA UNAVAILABLE; controls only, no dated asof/rows, coverage, lag or rights; no Context paragraph."
+    },
+    "eia": "Unresolved release versus cancellation. Thursday10:30ETschedule and no31Dec listed exception are not release proof; no result used.",
+    "calendar": "Regular31Dec inference from supplied standingNYSEhours/exceptions; Jan1holiday distinct. Reused US31open source clocks unchanged. No new compiler retrieval."
+  },
+  "coverage": "11 explicit sector gaps; five independent group gaps; current rates/FX/commodity panel unresolved; conditional spillovers to Asia,Europe,Singapore; countercases,datedwatchpoints,imagegap. No inferred direction.",
+  "counters": {
+    "prior_records_preserved": 30,
+    "attempts": 31,
+    "prior_completed_date_keys": 14,
+    "completed_date_keys": 15,
+    "reproducible_observations": 0
+  },
+  "review": {
+    "evidence_checked": true,
+    "privacy_checked": true,
+    "public_safe": true,
+    "strategic_only": true,
+    "reviewed_at": "2026-12-31T22:04:31Z"
+  },
+  "delivery": {
+    "target_at": "2026-12-31T22:00:00Z",
+    "deadline_at": "2026-12-31T23:00:00Z",
+    "selector_legacy_target": "21:20UTC heuristic is not native/user deliveryClock",
+    "close_refs": "None at parent check; no local send or publication attempted"
+  },
+  "reconciliation": {
+    "us31open": "Accepted257 at2026-12-31T13:30:01.904UTC; keyus/2026-12-31/open; annotated5804ff… points original418d082…; parent-confirmed audit retained, never resend.",
+    "london31close": "Already web-only; unchanged.",
+    "unknown_untouched": [
+      "europe/2026-12-31/open",
+      "singapore/2026-12-30/close"
+    ]
+  },
+  "scope": "Only four authorized files changed;360 incumbents and30 prior heatmap records exact. Wolf existing change untouched; noIssue/Cards/private/holidaybackfill/send.",
+  "validation": "55 tests pass; daily dry-run/context/session audit/build95editions361reports492pages/link/editorial/immutable120fhistory/diff checks pass; separate parent factual/privacy review passed. 360 incumbent articles30 prior heatmap records preserved.",
+  "unresolved_questions": [
+    "Reuters/AP publication chronology unresolved; all market quotes excluded.",
+    "EIA actual31Dec release/cancellation unresolved.",
+    "Parent must review facts/privacy, set flags and revalidate before publication; verify all blobs and exact expected remote parent."
+  ],
+  "parent_review": "Passed full source/claims/causation/scenario/watchpoint/sector/spillover review: DOL periodSArevision and embargo-vs-publication separated; all chronology-conflicted Reuters/AP quotes excluded, EIA unresolved; no heatmap paragraph/private portfolio/debate/tactical/copied assets. Completed-date count is audit only, zero observations.",
+  "routing": "gpt-6-luna research and targeted chronology/DOL/AP verification; sourced answers fed gpt-6.1-sol compilation before parentreview."
+}

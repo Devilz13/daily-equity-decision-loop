@@ -131290,5 +131290,404 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-31-us-close",
+    "title": "US close, 31 December: initial claims confirmed; closing market data unresolved",
+    "summary": "The DOL reports 188,000 seasonally adjusted initial claims for the week ended 26 December. Closing market observations remain unresolved; all eleven sectors and five independent coverage groups retain gaps. Market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "us",
+      "europe",
+      "asia",
+      "singapore",
+      "global"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-31T22:04:31Z",
+    "updated_at": "2026-12-31T22:04:31Z",
+    "cutoff_at": "2026-12-31T22:01:42Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "dol-claims",
+        "title": "31 December primary claims PDF, full body read by Luna by 22:01:10 UTC. Embargo 08:30 ET is a scheduled release time, not an observed posting minute.",
+        "publisher": "US Department of Labor",
+        "url": "https://oui.doleta.gov/press/2026/123126.pdf",
+        "type": "primary",
+        "published_at": "2026-12-31",
+        "accessed_at": "2026-12-31T22:01:10Z"
+      },
+      {
+        "id": "audit-gap",
+        "title": "Public-safe source audit: cutoff 22:01:42 UTC. Reuters and AP closing narratives excluded from current market observations because search metadata precedes cash close and visible body publication/update clocks are absent. Calendar and completed-date audit are distinct from qualified observations.",
+        "publisher": "DEDL",
+        "url": "https://github.com/Devilz13/daily-equity-decision-loop/blob/main/docs/DEDL_US_CLOSE_2026-12-31.json",
+        "type": "primary",
+        "published_at": "2026-12-31",
+        "accessed_at": "2026-12-31T22:01:42Z"
+      },
+      {
+        "id": "nyse-hours",
+        "title": "Luna body review completed by 31 December 13:05:36 UTC shared after-read upper bound, not exact per-page timing. Standing core 09:30–16:00 Eastern. Regular Thursday 31 December inferred jointly with original 2026 exceptions; not explicit session certification or exhaustive halt clearance. Publication unknown; published_at is review-date proxy.",
+        "publisher": "NYSE",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-12-31",
+        "accessed_at": "2026-12-31T13:05:36Z"
+      },
+      {
+        "id": "ice-2026",
+        "title": "Original 23 December 2025 calendar for 2026–28; Luna review completed by shared bound 31 December 13:05:36 UTC. Absence of 31 December exception supports regular weekday inference only. NYSE/ICE share one calendar lineage.",
+        "publisher": "Intercontinental Exchange / NYSE",
+        "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx",
+        "type": "primary",
+        "published_at": "2025-12-23",
+        "accessed_at": "2026-12-31T13:05:36Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "The 31 December DOL primary PDF reports seasonally adjusted initial claims of 188,000 for the week ended 26 December, up 6,000 from the prior week revised from 181,000 to 182,000. The four-week average is 186,250. The 08:30 ET embargo is not an observed publication minute.",
+        "kind": "fact",
+        "source_ids": [
+          "dol-claims"
+        ]
+      },
+      {
+        "text": "Current US closing index levels, direction, breadth, turnover and sector returns remain DATA INCOMPLETE. Reuters and AP dated completed-close narratives have unresolved search-metadata/body chronology conflicts; their exact and rounded quotes and participation measures are excluded from conclusions and the current panel.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Thursday 31 December regular NYSE core hours are inferred from standing hours and calendar exceptions; 1 January holiday is distinct. Scheduled cash end 21:00 UTC has elapsed. This does not verify a final auction print or exhaustive halt clearance. Native delivery target is 22:00 UTC / 1 January 06:00 SGT, deadline 23:00 UTC / 07:00 SGT.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse-hours",
+          "ice-2026"
+        ]
+      },
+      {
+        "text": "EIA release status remains unresolved: a standard Thursday 10:30 ET schedule and absence of a listed 31 December exception establish neither release nor cancellation. No storage result is claimed.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Current synchronized rates, FX and commodities remain DATA INCOMPLETE; no market direction or session cause is established.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: current comparable issuer, valuation, funding and market evidence remains unverified. This independent coverage group is not cleared by another group or sector.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: current comparable issuer, valuation, funding and market evidence remains unverified. This independent coverage group is not cleared by another group or sector.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Global excluding BOTH the US and Singapore — DATA INCOMPLETE: current comparable issuer, valuation, funding and market evidence remains unverified. This independent coverage group is not cleared by another group or sector.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Direct listed REITs / property trusts, including Singapore — DATA INCOMPLETE: current comparable issuer, valuation, funding and market evidence remains unverified. This independent coverage group is not cleared by another group or sector.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Funds / ETFs, including Singapore — DATA INCOMPLETE: current comparable issuer, valuation, funding and market evidence remains unverified. This independent coverage group is not cleared by another group or sector.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Market image gap: no time-aligned rights-cleared current panel or safe attachment is available. No copied vendor imagery or inferred sector returns.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Source cutoff is 31 December 22:01:42 UTC / 1 January 06:01:42 SGT, after the delivery target. DOL body read bound remains 22:01:10 UTC; source access clocks are not advanced to the shared cutoff. Actual live publication and delivery require separate verification.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "Weekly seasonally adjusted initial claims measure new unemployment-insurance filings; one weekly observation does not establish a broader employment trend or explain the cash session.",
+        "transmission": "Conditional only: persistent labor-market changes could affect household demand and issuer receipts if subsequent labor and issuer evidence corroborates them.",
+        "confidence": "inference",
+        "alternatives": "Holiday processing, revisions, weekly volatility and different labor-market measures can change interpretation; current market transmission is unverified.",
+        "source_ids": [
+          "dol-claims",
+          "audit-gap"
+        ]
+      },
+      {
+        "explanation": "A current session driver cannot be established without qualified synchronized market observations.",
+        "transmission": "Conditional funding or demand transmission requires matched rates, FX, sector participation and issuer exposure.",
+        "confidence": "uncertain",
+        "alternatives": "Positioning, concentration, year-end liquidity, hedges and local developments could dominate.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Participation becomes testable",
+        "outcome": "Resolve sector gaps individually where comparable evidence supports it.",
+        "trigger": "Dated final sector, breadth and turnover evidence with explicit universe and permitted use.",
+        "invalidation": "Stale clocks, conflicting universes or concentrated constituent effects prevent generalization.",
+        "horizon": "1 January 2027 editorial checkpoint and subsequent verified venue sessions; verify holiday calendars before assigning cash-session observations.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "name": "Labor transmission becomes testable",
+        "outcome": "Assess exposure only with matched issuer and market evidence.",
+        "trigger": "Subsequent primary labor releases and issuer receipts corroborate persistent demand changes.",
+        "invalidation": "Revisions, seasonal processing effects or contradictory issuer evidence weaken the proposed link.",
+        "horizon": "1 January 2027 editorial checkpoint and subsequent verified venue sessions; verify holiday calendars before assigning cash-session observations.",
+        "source_ids": [
+          "dol-claims",
+          "audit-gap"
+        ]
+      },
+      {
+        "name": "Evidence gaps persist",
+        "outcome": "Retain all five independent incomplete statuses.",
+        "trigger": "Attributable current observations or use rights remain missing.",
+        "invalidation": "Each group independently obtains sufficient comparable evidence.",
+        "horizon": "1 January 2027 editorial checkpoint and subsequent verified venue sessions; verify holiday calendars before assigning cash-session observations.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "1 January 2027 00:00 UTC / 08:00 SGT editorial checkpoint; not a scheduled data release or cash-session claim.",
+        "due_at": "2027-01-01T00:00:00Z",
+        "confirms": "Resolve publication chronology, current cross-assets, each sector and each independent coverage group with dated permitted evidence.",
+        "contradicts": "Absent body clocks, inconsistent metadata or missing observations retain gaps.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "signal": "1 January 2027 editorial reassessment of DOL revisions and EIA release status; no future release time asserted.",
+        "due_at": "2027-01-01T00:00:00Z",
+        "confirms": "Primary releases with explicit periods and verified status support bounded interpretation.",
+        "contradicts": "Schedule-only evidence, revisions or unverified results prevent broader conclusions.",
+        "source_ids": [
+          "dol-claims",
+          "audit-gap"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-31T22:04:31Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-12-31",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE regular Thursday inferred from standing hours and calendar exceptions; no exhaustive halt clearance",
+          "status": "verified-session",
+          "source_ids": [
+            "nyse-hours",
+            "ice-2026"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "DATA INCOMPLETE: current closing direction and sentiment are unresolved.",
+        "indicators": "Chronology-conflicted Reuters/AP quotes, breadth, turnover and sector figures excluded; no qualified synchronized panel.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "31 December cash-close Information Technology — DATA INCOMPLETE: no qualified current final return, breadth or turnover panel with resolved chronology, universe and use rights.",
+          "implication": "Conditional only: Accepted deliveries and collections could convert funded technology demand into cash; inventory or customer concentration could offset it.",
+          "watchpoint": "1 January 2027 00:00 UTC / 08:00 SGT editorial checkpoint: seek dated sector participation and issuer evidence; verify subsequent venue calendars.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "31 December cash-close Communication Services — DATA INCOMPLETE: no qualified current final return, breadth or turnover panel with resolved chronology, universe and use rights.",
+          "implication": "Conditional only: Paid demand and retention could support receipts; service costs and investment could absorb gains.",
+          "watchpoint": "1 January 2027 00:00 UTC / 08:00 SGT editorial checkpoint: seek dated sector participation and issuer evidence; verify subsequent venue calendars.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "31 December cash-close Consumer Discretionary — DATA INCOMPLETE: no qualified current final return, breadth or turnover panel with resolved chronology, universe and use rights.",
+          "implication": "Conditional only: Stable unit demand and lower landed costs could help margins; discounts and credit stress could offset them.",
+          "watchpoint": "1 January 2027 00:00 UTC / 08:00 SGT editorial checkpoint: seek dated sector participation and issuer evidence; verify subsequent venue calendars.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "31 December cash-close Consumer Staples — DATA INCOMPLETE: no qualified current final return, breadth or turnover panel with resolved chronology, universe and use rights.",
+          "implication": "Conditional only: Procurement relief could improve margins after inventory turns; weak volume or promotions could consume it.",
+          "watchpoint": "1 January 2027 00:00 UTC / 08:00 SGT editorial checkpoint: seek dated sector participation and issuer evidence; verify subsequent venue calendars.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "31 December cash-close Energy — DATA INCOMPLETE: no qualified current final return, breadth or turnover panel with resolved chronology, universe and use rights.",
+          "implication": "Conditional only: Physical prices could affect producer receipts and user costs; supply and hedges could mute transmission.",
+          "watchpoint": "1 January 2027 00:00 UTC / 08:00 SGT editorial checkpoint: seek dated sector participation and issuer evidence; verify subsequent venue calendars.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "31 December cash-close Financials — DATA INCOMPLETE: no qualified current final return, breadth or turnover panel with resolved chronology, universe and use rights.",
+          "implication": "Conditional only: Asset repricing could lift income; deposit costs and credit losses could compress margins.",
+          "watchpoint": "1 January 2027 00:00 UTC / 08:00 SGT editorial checkpoint: seek dated sector participation and issuer evidence; verify subsequent venue calendars.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "31 December cash-close Health Care — DATA INCOMPLETE: no qualified current final return, breadth or turnover panel with resolved chronology, universe and use rights.",
+          "implication": "Conditional only: Utilization could support collections; payer delays and staffing costs could erode cash conversion.",
+          "watchpoint": "1 January 2027 00:00 UTC / 08:00 SGT editorial checkpoint: seek dated sector participation and issuer evidence; verify subsequent venue calendars.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "31 December cash-close Industrials — DATA INCOMPLETE: no qualified current final return, breadth or turnover panel with resolved chronology, universe and use rights.",
+          "implication": "Conditional only: Orders could reach cash through production, acceptance and payment; cancellations or delays could interrupt conversion.",
+          "watchpoint": "1 January 2027 00:00 UTC / 08:00 SGT editorial checkpoint: seek dated sector participation and issuer evidence; verify subsequent venue calendars.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "31 December cash-close Materials — DATA INCOMPLETE: no qualified current final return, breadth or turnover panel with resolved chronology, universe and use rights.",
+          "implication": "Conditional only: Cost relief could widen spreads; weaker selling prices, volumes or inventory accumulation could offset it.",
+          "watchpoint": "1 January 2027 00:00 UTC / 08:00 SGT editorial checkpoint: seek dated sector participation and issuer evidence; verify subsequent venue calendars.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "31 December cash-close Real Estate — DATA INCOMPLETE: no qualified current final return, breadth or turnover panel with resolved chronology, universe and use rights.",
+          "implication": "Conditional only: Refinancing could reduce distributable cash; fixed debt, hedges and rent collection could cushion it.",
+          "watchpoint": "1 January 2027 00:00 UTC / 08:00 SGT editorial checkpoint: seek dated sector participation and issuer evidence; verify subsequent venue calendars.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "31 December cash-close Utilities — DATA INCOMPLETE: no qualified current final return, breadth or turnover panel with resolved chronology, universe and use rights.",
+          "implication": "Conditional only: Contracted demand could become billable capacity; delays or inadequate cost recovery could strand capital.",
+          "watchpoint": "1 January 2027 00:00 UTC / 08:00 SGT editorial checkpoint: seek dated sector participation and issuer evidence; verify subsequent venue calendars.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Conditional inference: Verified US demand or funding changes could reach Asian suppliers through orders, accepted deliveries and collections.",
+          "trigger": "After local holiday/partial-session calendar verification, at the next verified Asian sessions, match dated customer disclosures, receipts and local funding/FX exposures.",
+          "invalidation": "Local demand, substitution, inventory or hedges dominate; missing matched evidence prevents direction claims.",
+          "source_ids": [
+            "audit-gap",
+            "dol-claims"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Conditional inference: Verified demand or dollar-funding changes could affect exporters and borrowers.",
+          "trigger": "After local holiday/partial-session calendar verification, at the next verified European sessions, match actual refinancing and sales exposures with dated rates/FX evidence.",
+          "invalidation": "Fixed contracts, local factors and hedges absorb the change; no regional direction is implied.",
+          "source_ids": [
+            "audit-gap",
+            "dol-claims"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Conditional inference: Verified funding or demand changes could reach borrowers, trusts and logistics issuers through debt resets and paid demand.",
+          "trigger": "After local holiday/partial-session calendar verification, at the next verified SGX session, compare maturity and hedge terms, tenant collections and realized transport receipts.",
+          "invalidation": "Fixed debt, local tenants, hedges or diversified routes cushion exposure; no local price or distribution direction follows.",
+          "source_ids": [
+            "audit-gap",
+            "dol-claims"
+          ]
+        }
+      ]
+    }
   }
 ]

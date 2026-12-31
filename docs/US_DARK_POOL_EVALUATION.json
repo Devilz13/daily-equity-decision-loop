@@ -17,9 +17,10 @@
     "2026-12-16",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
-  "completed_sessions_checked": 14,
+  "completed_sessions_checked": 15,
   "sessions_with_reproducible_observations": 0,
   "status": "observational-in-progress",
   "counting_rule": "Count each completed New York cash-session date once across pre/post records. Access failures remain untestable attempts, not observed signals or performance samples. Never backfill unobserved pre-open history.",
@@ -28,7 +29,7 @@
     "useful": 0,
     "misleading": 0,
     "redundant": 0,
-    "untestable": 30
+    "untestable": 31
   },
   "records": [
     {
@@ -934,6 +935,35 @@
       "outcome": "untestable",
       "telegram_context_published": false,
       "baseline_comparison": "PRE31 attempt 30 is untestable: no dated observations, universe, measured lag, rights or comparable baseline. Audit only; no public context paragraph. Completed-session date keys remain 14 unchanged; no current 31 December completion or performance sample."
+    },
+    {
+      "checked_at": "2026-12-31T21:59:37Z",
+      "market_session_date": "2026-12-31",
+      "period": "post",
+      "source_url": "https://darkpoolheatmap.com/heatmap",
+      "source_health": "observable",
+      "data_status": "DATA UNAVAILABLE",
+      "access_observations": [
+        "Luna ordinary public read completed by 21:59:37 UTC: controls only, no dated rows or displayed observation as-of. No fresh heatmap read at 22:01:10 or 22:01:42 UTC. No compiler retrieval, workaround or reconstructed history."
+      ],
+      "displayed_observation_timestamps": [],
+      "release_lag": {
+        "provider_described_minutes": null,
+        "independently_verified": false,
+        "scope": "Actual lag unknown; final checked_at is Luna after-read completion bound only."
+      },
+      "data_coverage_rights": null,
+      "sector_or_ticker": null,
+      "normalized_activity_ratio": null,
+      "price_volume_context": null,
+      "print_condition_review": null,
+      "alternative_explanation": null,
+      "subsequent_test_horizon": null,
+      "independent_checks_beyond_heatmap": [],
+      "independently_changed_conclusion": false,
+      "outcome": "untestable",
+      "telegram_context_published": false,
+      "baseline_comparison": "POST31 attempt 31 is untestable: no dated observations, universe, measured lag, rights or comparable baseline. Completed checked date 31 December is supported by elapsed inferred NYSE cash schedule and two dated completed-close body narratives; their chronology gaps disqualify their market observations. Fifteen completed-date audit keys are not observed signals or performance samples. Audit only; no public Context paragraph."
     }
   ],
   "method_limits": [
