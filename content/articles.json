@@ -130489,5 +130489,806 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-31-us-open",
+    "title": "US pre-open: regular NYSE inference; current evidence incomplete",
+    "summary": "31 December: inferred regular NYSE cash open 22:30 SGT; pre-open target 21:30 SGT. Current direction, all 11 sectors and five independent coverage groups remain DATA INCOMPLETE. Prior copper policy is qualified carry only; market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "europe",
+      "global",
+      "us",
+      "asia",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-open",
+    "published_at": "2026-12-31T13:11:20Z",
+    "updated_at": "2026-12-31T13:11:20Z",
+    "cutoff_at": "2026-12-31T13:08:22Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nyse-hours",
+        "title": "Luna body review completed by 31 December 13:05:36 UTC shared after-read upper bound, not exact per-page timing. Standing core 09:30–16:00 Eastern. Regular Thursday 31 December inferred jointly with original 2026 exceptions; not explicit session certification or exhaustive halt clearance. Publication unknown; published_at is review-date proxy.",
+        "publisher": "NYSE",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-12-31",
+        "accessed_at": "2026-12-31T13:05:36Z"
+      },
+      {
+        "id": "ice-2026",
+        "title": "Original 23 December 2025 calendar for 2026–28; Luna review completed by shared bound 31 December 13:05:36 UTC. Absence of 31 December exception supports regular weekday inference only. NYSE/ICE share one calendar lineage.",
+        "publisher": "Intercontinental Exchange / NYSE",
+        "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx",
+        "type": "primary",
+        "published_at": "2025-12-23",
+        "accessed_at": "2026-12-31T13:05:36Z"
+      },
+      {
+        "id": "lse-calendar",
+        "title": "Luna full calendar read completed by shared after-read bound 31 December 13:05:36 UTC; exact per-page completion unexposed. Calendar lists 31 December half-day; closing PROCESS starts 12:30 GMT, not final auction execution or end of Trade at Close. Operational workbook inaccessible; final closing clock unknown. Publication/update unknown; published_at is review-date proxy. No continental-calendar or interruption clearance.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-12-31",
+        "accessed_at": "2026-12-31T13:05:36Z"
+      },
+      {
+        "id": "wh-copper",
+        "title": "Published 30 December, prior-publication context, not a new event in this research window. LUNA ONLY full-body and Annex verification completed by 07:06:28 UTC; parent body read at 07:06:57 UTC returned tool error, no retry or independent parent confirmation. Exact source publication time unknown. Brief policy paraphrase only; Annex URL not supplied, no codes reproduced.",
+        "publisher": "The White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+        "type": "primary",
+        "published_at": "2026-12-30",
+        "accessed_at": "2026-12-31T07:06:28Z"
+      },
+      {
+        "id": "audit-gap",
+        "title": "Supplied Luna packet cutoff 31 December 13:08:22 UTC after targeted reads. Shared completion upper bound, not exact per-page precision or market observation. Initial NYSE/ICE/LSE reads retain 13:05:36 UTC bound; prior sources retain original clocks. Bounded research establishes no verified changed issuer-primary or macro result since 11:04:51 UTC, not no events. Public-safe research audit records source access gaps and contradictions. Publication unknown; date is record-date proxy.",
+        "publisher": "DEDL",
+        "url": "https://github.com/Devilz13/daily-equity-decision-loop/blob/main/docs/DEDL_US_OPEN_LONDON_CLOSE_2026-12-31.json",
+        "type": "primary",
+        "published_at": "2026-12-31",
+        "accessed_at": "2026-12-31T13:08:22Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Thursday 31 December regular NYSE cash is inferred from standing core hours and absence in the original 2026 exceptions, one NYSE/ICE lineage; no exhaustive unscheduled halt clearance. Scheduled 09:30–16:00 EST / 14:30–21:00 UTC; cash opening 22:30 SGT, closing 1 January 05:00 SGT. US pre-open target 13:30 UTC / 21:30 SGT is future at cutoff; cash opening is also future. No opening print is claimed.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse-hours",
+          "ice-2026"
+        ]
+      },
+      {
+        "text": "31 December LSE calendar-listed half-day: closing PROCESS starts 12:30 GMT / UTC, 20:30 SGT. This scheduled phase start has passed at cutoff but proves neither a completed auction nor final execution or end of Trade at Close. Operational workbook inaccessible; final clock unresolved. London closing report is web-only with no telegram_clock and no fictional normal 1 January 01:30 SGT send. Other European calendars remain independently unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "lse-calendar"
+        ]
+      },
+      {
+        "text": "No verified changed issuer-primary disclosure or macro result since the prior 11:04:51 UTC baseline is established by this bounded packet. This is a coverage limitation, not a claim of no events. Current cash/premarket/futures, rates, FX, commodities, volatility, breadth and turnover remain DATA INCOMPLETE.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Copper policy is retained prior-publication context, published 30 December: Luna-only full body and Annex bound 31 December 07:06:28 UTC. Parent 31 December 07:06:57 UTC read error remains; no refresh or independent parent body confirmation. Covered refined copper 15% from 1 January 2027 00:01 EST / 05:01 UTC / 13:01 SGT, 30% from 1 January 2028; covered Annex products, additional applicable duty, distinct from older 50% semifinished/derivatives regime. No observed customs entry, price effect or issuer impact established.",
+        "kind": "fact",
+        "source_ids": [
+          "wh-copper"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: no current permitted benchmark/breadth panel or matched issuer earnings, cash flow and valuation comparison; prior-session AP context does not complete this group. Independent coverage outcome; another group, calendar or single issuer cannot complete this assessment.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: no qualified final STI, closing breadth, turnover or matched issuer cash/funding screen. Independent coverage outcome; another group, calendar or single issuer cannot complete this assessment.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Global excluding both US and Singapore — DATA INCOMPLETE: no comparable synchronized regional cash, FX-adjusted issuer or cross-market attribution panel. Independent coverage outcome; another group, calendar or single issuer cannot complete this assessment.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Direct listed REITs / property trusts — DATA INCOMPLETE: no current trust-level collections, occupancy, distribution coverage, hedges or maturity reconciliation. Independent coverage outcome; another group, calendar or single issuer cannot complete this assessment.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE: no current holdings/NAV reconciliation, spreads, fees, tracking comparison or verified flows. Independent coverage outcome; another group, calendar or single issuer cannot complete this assessment.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Market image gap: no synchronized rights-cleared current sector/breadth inputs or usable guarded attachment are supplied. No copied source image or reconstructed market panel is included.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Cutoff 31 December 13:08:22 UTC / 21:08:22 SGT is a supplied shared after-read upper bound. Initial calendar reads retain 13:05:36 UTC; retained copper body/Annex access remains 31 December 07:06:28 UTC. Review and release-preparation timestamps do not prove GitHub acceptance, live deployment or Telegram acceptance.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL conditional inference: retained copper duties could affect covered import costs and working capital after effectiveness.",
+        "transmission": "Only Annex-covered products and documented issuer exposure could transmit costs to customers, margins or financing; no observed price effect is established.",
+        "confidence": "inference",
+        "alternatives": "Inventory timing, product scope, exemptions if established, substitution, contracts and hedges could contain transmission. Prior policy publication is not new news or current market causation.",
+        "source_ids": [
+          "wh-copper"
+        ]
+      },
+      {
+        "explanation": "No evidenced explanation of current US pre-open or London closing direction is established.",
+        "transmission": "Matched dated prices, breadth, turnover and issuer evidence are needed before attributing direction to policy, macro or liquidity.",
+        "confidence": "uncertain",
+        "alternatives": "Positioning, company developments and holiday liquidity are unmeasured alternatives; missing evidence cannot select among them.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Covered copper cost transmission",
+        "outcome": "Reassess only documented covered-product costs, margins and working capital.",
+        "trigger": "Effective duties and issuer-specific exposure and receipts are independently documented.",
+        "invalidation": "Products outside scope, offsetting contracts, inventory or hedges contain costs; absent issuer evidence leaves effect unconfirmed.",
+        "horizon": "1 January 2027 05:01 UTC / 13:01 SGT onward; no observed effect at cutoff.",
+        "source_ids": [
+          "wh-copper"
+        ]
+      },
+      {
+        "name": "Direction remains unresolved",
+        "outcome": "Retain no directional verdict and eleven sector plus five independent coverage gaps.",
+        "trigger": "Coherent current cash or clearly labelled premarket observations and comparable issuer records remain unavailable.",
+        "invalidation": "Permitted synchronized observations resolve each gap independently.",
+        "horizon": "31 December US scheduled 14:30 UTC open and subsequent verified observations; London final phase remains unverified.",
+        "source_ids": [
+          "audit-gap",
+          "nyse-hours",
+          "lse-calendar"
+        ]
+      },
+      {
+        "name": "London final clock remains unknown",
+        "outcome": "Keep London web-only; no normal-session delivery target.",
+        "trigger": "No accessible primary final-phase clock establishes the exceptional closing anchor.",
+        "invalidation": "Exact official final clock is verified and a reviewed exceptional closing anchor is established.",
+        "horizon": "31 December half-day final-phase verification; no guessed completion time.",
+        "source_ids": [
+          "lse-calendar"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "31 December 13:30 UTC / 21:30 SGT US pre-open target; scheduled cash open 14:30 UTC / 22:30 SGT.",
+        "due_at": "2026-12-31T13:30:00Z",
+        "confirms": "Calendar-qualified pre-open context completed before scheduled cash opening; actual evidence and delivery times retained.",
+        "contradicts": "Target mistaken for cash open, publication or acceptance; later observations backdated.",
+        "source_ids": [
+          "nyse-hours",
+          "ice-2026"
+        ]
+      },
+      {
+        "signal": "1 January 2027 05:01 UTC / 13:01 SGT covered refined-copper duty effectiveness.",
+        "due_at": "2027-01-01T05:01:00Z",
+        "confirms": "Annex scope and issuer exposure support a documented conditional cost effect.",
+        "contradicts": "All copper or older 50% regime substituted; future effectiveness or prior publication presented as observed price impact.",
+        "source_ids": [
+          "wh-copper"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-31T13:11:20Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "us",
+      "session_date": "2026-12-31",
+      "calendar_status": "regular",
+      "exchanges": [
+        {
+          "name": "NYSE: regular Thursday inferred from core hours and original 2026 exceptions; same NYSE/ICE lineage, no exhaustive halt clearance.",
+          "status": "verified-session",
+          "source_ids": [
+            "nyse-hours",
+            "ice-2026"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Current pre-open direction unverified; no bullish, bearish or flat verdict.",
+        "indicators": "No qualified current prices, breadth, turnover, sector leadership or synchronized cross-assets. Calendar facts and prior copper policy do not establish sentiment, observed thinness or market causation.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Information Technology.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Communication Services.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Consumer Discretionary.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Consumer Staples.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Energy.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Financials.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Health Care.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Industrials.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Materials.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Real Estate.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Utilities.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Conditional transmission to asia through documented trade exposure, dollar funding and covered input costs; no desk direction inferred.",
+          "trigger": "Named issuer exposure, receipts, maturities and hedges plus matched subsequent observations substantiate transmission.",
+          "invalidation": "Different geographic or product exposure, contracts, fixed funding or hedges contain effects; missing evidence leaves transmission unconfirmed.",
+          "source_ids": [
+            "wh-copper",
+            "audit-gap"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Conditional transmission to singapore through documented trade exposure, dollar funding and covered input costs; no desk direction inferred.",
+          "trigger": "Named issuer exposure, receipts, maturities and hedges plus matched subsequent observations substantiate transmission.",
+          "invalidation": "Different geographic or product exposure, contracts, fixed funding or hedges contain effects; missing evidence leaves transmission unconfirmed.",
+          "source_ids": [
+            "wh-copper",
+            "audit-gap"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Conditional transmission to europe through documented trade exposure, dollar funding and covered input costs; no desk direction inferred.",
+          "trigger": "Named issuer exposure, receipts, maturities and hedges plus matched subsequent observations substantiate transmission.",
+          "invalidation": "Different geographic or product exposure, contracts, fixed funding or hedges contain effects; missing evidence leaves transmission unconfirmed.",
+          "source_ids": [
+            "wh-copper",
+            "audit-gap"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-31-europe-close",
+    "title": "London half-day closing read: final clock unresolved; web-only coverage",
+    "summary": "31 December LSE half-day: closing process starts 12:30 GMT, not verified final execution or end of Trade at Close. Final clock unresolved; web-only with no Telegram clock. Current close, all 11 sectors and five independent groups remain DATA INCOMPLETE; image gap retained.",
+    "channel": "markets",
+    "regions": [
+      "europe",
+      "global",
+      "us",
+      "asia",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-31T13:11:20Z",
+    "updated_at": "2026-12-31T13:11:20Z",
+    "cutoff_at": "2026-12-31T13:08:22Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "nyse-hours",
+        "title": "Luna body review completed by 31 December 13:05:36 UTC shared after-read upper bound, not exact per-page timing. Standing core 09:30–16:00 Eastern. Regular Thursday 31 December inferred jointly with original 2026 exceptions; not explicit session certification or exhaustive halt clearance. Publication unknown; published_at is review-date proxy.",
+        "publisher": "NYSE",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "type": "primary",
+        "published_at": "2026-12-31",
+        "accessed_at": "2026-12-31T13:05:36Z"
+      },
+      {
+        "id": "ice-2026",
+        "title": "Original 23 December 2025 calendar for 2026–28; Luna review completed by shared bound 31 December 13:05:36 UTC. Absence of 31 December exception supports regular weekday inference only. NYSE/ICE share one calendar lineage.",
+        "publisher": "Intercontinental Exchange / NYSE",
+        "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx",
+        "type": "primary",
+        "published_at": "2025-12-23",
+        "accessed_at": "2026-12-31T13:05:36Z"
+      },
+      {
+        "id": "lse-calendar",
+        "title": "Luna full calendar read completed by shared after-read bound 31 December 13:05:36 UTC; exact per-page completion unexposed. Calendar lists 31 December half-day; closing PROCESS starts 12:30 GMT, not final auction execution or end of Trade at Close. Operational workbook inaccessible; final closing clock unknown. Publication/update unknown; published_at is review-date proxy. No continental-calendar or interruption clearance.",
+        "publisher": "London Stock Exchange",
+        "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+        "type": "primary",
+        "published_at": "2026-12-31",
+        "accessed_at": "2026-12-31T13:05:36Z"
+      },
+      {
+        "id": "wh-copper",
+        "title": "Published 30 December, prior-publication context, not a new event in this research window. LUNA ONLY full-body and Annex verification completed by 07:06:28 UTC; parent body read at 07:06:57 UTC returned tool error, no retry or independent parent confirmation. Exact source publication time unknown. Brief policy paraphrase only; Annex URL not supplied, no codes reproduced.",
+        "publisher": "The White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+        "type": "primary",
+        "published_at": "2026-12-30",
+        "accessed_at": "2026-12-31T07:06:28Z"
+      },
+      {
+        "id": "audit-gap",
+        "title": "Supplied Luna packet cutoff 31 December 13:08:22 UTC after targeted reads. Shared completion upper bound, not exact per-page precision or market observation. Initial NYSE/ICE/LSE reads retain 13:05:36 UTC bound; prior sources retain original clocks. Bounded research establishes no verified changed issuer-primary or macro result since 11:04:51 UTC, not no events. Public-safe research audit records source access gaps and contradictions. Publication unknown; date is record-date proxy.",
+        "publisher": "DEDL",
+        "url": "https://github.com/Devilz13/daily-equity-decision-loop/blob/main/docs/DEDL_US_OPEN_LONDON_CLOSE_2026-12-31.json",
+        "type": "primary",
+        "published_at": "2026-12-31",
+        "accessed_at": "2026-12-31T13:08:22Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "Thursday 31 December regular NYSE cash is inferred from standing core hours and absence in the original 2026 exceptions, one NYSE/ICE lineage; no exhaustive unscheduled halt clearance. Scheduled 09:30–16:00 EST / 14:30–21:00 UTC; cash opening 22:30 SGT, closing 1 January 05:00 SGT. US pre-open target 13:30 UTC / 21:30 SGT is future at cutoff; cash opening is also future. No opening print is claimed.",
+        "kind": "fact",
+        "source_ids": [
+          "nyse-hours",
+          "ice-2026"
+        ]
+      },
+      {
+        "text": "31 December LSE calendar-listed half-day: closing PROCESS starts 12:30 GMT / UTC, 20:30 SGT. This scheduled phase start has passed at cutoff but proves neither a completed auction nor final execution or end of Trade at Close. Operational workbook inaccessible; final clock unresolved. London closing report is web-only with no telegram_clock and no fictional normal 1 January 01:30 SGT send. Other European calendars remain independently unverified.",
+        "kind": "fact",
+        "source_ids": [
+          "lse-calendar"
+        ]
+      },
+      {
+        "text": "No verified changed issuer-primary disclosure or macro result since the prior 11:04:51 UTC baseline is established by this bounded packet. This is a coverage limitation, not a claim of no events. Current cash/premarket/futures, rates, FX, commodities, volatility, breadth and turnover remain DATA INCOMPLETE.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Copper policy is retained prior-publication context, published 30 December: Luna-only full body and Annex bound 31 December 07:06:28 UTC. Parent 31 December 07:06:57 UTC read error remains; no refresh or independent parent body confirmation. Covered refined copper 15% from 1 January 2027 00:01 EST / 05:01 UTC / 13:01 SGT, 30% from 1 January 2028; covered Annex products, additional applicable duty, distinct from older 50% semifinished/derivatives regime. No observed customs entry, price effect or issuer impact established.",
+        "kind": "fact",
+        "source_ids": [
+          "wh-copper"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: no current permitted benchmark/breadth panel or matched issuer earnings, cash flow and valuation comparison; prior-session AP context does not complete this group. Independent coverage outcome; another group, calendar or single issuer cannot complete this assessment.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: no qualified final STI, closing breadth, turnover or matched issuer cash/funding screen. Independent coverage outcome; another group, calendar or single issuer cannot complete this assessment.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Global excluding both US and Singapore — DATA INCOMPLETE: no comparable synchronized regional cash, FX-adjusted issuer or cross-market attribution panel. Independent coverage outcome; another group, calendar or single issuer cannot complete this assessment.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Direct listed REITs / property trusts — DATA INCOMPLETE: no current trust-level collections, occupancy, distribution coverage, hedges or maturity reconciliation. Independent coverage outcome; another group, calendar or single issuer cannot complete this assessment.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE: no current holdings/NAV reconciliation, spreads, fees, tracking comparison or verified flows. Independent coverage outcome; another group, calendar or single issuer cannot complete this assessment.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Market image gap: no synchronized rights-cleared current sector/breadth inputs or usable guarded attachment are supplied. No copied source image or reconstructed market panel is included.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Cutoff 31 December 13:08:22 UTC / 21:08:22 SGT is a supplied shared after-read upper bound. Initial calendar reads retain 13:05:36 UTC; retained copper body/Annex access remains 31 December 07:06:28 UTC. Review and release-preparation timestamps do not prove GitHub acceptance, live deployment or Telegram acceptance.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL conditional inference: retained copper duties could affect covered import costs and working capital after effectiveness.",
+        "transmission": "Only Annex-covered products and documented issuer exposure could transmit costs to customers, margins or financing; no observed price effect is established.",
+        "confidence": "inference",
+        "alternatives": "Inventory timing, product scope, exemptions if established, substitution, contracts and hedges could contain transmission. Prior policy publication is not new news or current market causation.",
+        "source_ids": [
+          "wh-copper"
+        ]
+      },
+      {
+        "explanation": "No evidenced explanation of current US pre-open or London closing direction is established.",
+        "transmission": "Matched dated prices, breadth, turnover and issuer evidence are needed before attributing direction to policy, macro or liquidity.",
+        "confidence": "uncertain",
+        "alternatives": "Positioning, company developments and holiday liquidity are unmeasured alternatives; missing evidence cannot select among them.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Covered copper cost transmission",
+        "outcome": "Reassess only documented covered-product costs, margins and working capital.",
+        "trigger": "Effective duties and issuer-specific exposure and receipts are independently documented.",
+        "invalidation": "Products outside scope, offsetting contracts, inventory or hedges contain costs; absent issuer evidence leaves effect unconfirmed.",
+        "horizon": "1 January 2027 05:01 UTC / 13:01 SGT onward; no observed effect at cutoff.",
+        "source_ids": [
+          "wh-copper"
+        ]
+      },
+      {
+        "name": "Direction remains unresolved",
+        "outcome": "Retain no directional verdict and eleven sector plus five independent coverage gaps.",
+        "trigger": "Coherent current cash or clearly labelled premarket observations and comparable issuer records remain unavailable.",
+        "invalidation": "Permitted synchronized observations resolve each gap independently.",
+        "horizon": "31 December US scheduled 14:30 UTC open and subsequent verified observations; London final phase remains unverified.",
+        "source_ids": [
+          "audit-gap",
+          "nyse-hours",
+          "lse-calendar"
+        ]
+      },
+      {
+        "name": "London final clock remains unknown",
+        "outcome": "Keep London web-only; no normal-session delivery target.",
+        "trigger": "No accessible primary final-phase clock establishes the exceptional closing anchor.",
+        "invalidation": "Exact official final clock is verified and a reviewed exceptional closing anchor is established.",
+        "horizon": "31 December half-day final-phase verification; no guessed completion time.",
+        "source_ids": [
+          "lse-calendar"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "31 December 13:30 UTC / 21:30 SGT US pre-open target; scheduled cash open 14:30 UTC / 22:30 SGT.",
+        "due_at": "2026-12-31T13:30:00Z",
+        "confirms": "Calendar-qualified pre-open context completed before scheduled cash opening; actual evidence and delivery times retained.",
+        "contradicts": "Target mistaken for cash open, publication or acceptance; later observations backdated.",
+        "source_ids": [
+          "nyse-hours",
+          "ice-2026"
+        ]
+      },
+      {
+        "signal": "1 January 2027 05:01 UTC / 13:01 SGT covered refined-copper duty effectiveness.",
+        "due_at": "2027-01-01T05:01:00Z",
+        "confirms": "Annex scope and issuer exposure support a documented conditional cost effect.",
+        "contradicts": "All copper or older 50% regime substituted; future effectiveness or prior publication presented as observed price impact.",
+        "source_ids": [
+          "wh-copper"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-31T13:11:20Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "europe",
+      "session_date": "2026-12-31",
+      "calendar_status": "early-close",
+      "exchanges": [
+        {
+          "name": "LSE calendar-listed half-day; 12:30 GMT closing process start only, final execution / Trade at Close clock unresolved; other European venues not cleared.",
+          "status": "early-close",
+          "source_ids": [
+            "lse-calendar"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Final London closing direction unverified; no bullish, bearish or flat verdict.",
+        "indicators": "No qualified current prices, breadth, turnover, sector leadership or synchronized cross-assets. Calendar facts and prior copper policy do not establish sentiment, observed thinness or market causation.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Information Technology.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Communication Services.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Consumer Discretionary.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Consumer Staples.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Energy.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Financials.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Health Care.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Industrials.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Materials.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Real Estate.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "DATA INCOMPLETE: no qualified current sector prices, participation and matched issuer operating/funding evidence for Utilities.",
+          "implication": "Conditional demand or funding transmission requires issuer corroboration; costs, hedges and execution risks can offset it. No sector return or leadership is inferred.",
+          "watchpoint": "31 December scheduled US cash open 14:30 UTC and subsequent dated issuer observations; resolve sector evidence independently. London final-phase clock remains unresolved.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "asia",
+          "scenario": "Conditional transmission to asia through documented trade exposure, dollar funding and covered input costs; no desk direction inferred.",
+          "trigger": "Named issuer exposure, receipts, maturities and hedges plus matched subsequent observations substantiate transmission.",
+          "invalidation": "Different geographic or product exposure, contracts, fixed funding or hedges contain effects; missing evidence leaves transmission unconfirmed.",
+          "source_ids": [
+            "wh-copper",
+            "audit-gap"
+          ]
+        },
+        {
+          "market": "singapore",
+          "scenario": "Conditional transmission to singapore through documented trade exposure, dollar funding and covered input costs; no desk direction inferred.",
+          "trigger": "Named issuer exposure, receipts, maturities and hedges plus matched subsequent observations substantiate transmission.",
+          "invalidation": "Different geographic or product exposure, contracts, fixed funding or hedges contain effects; missing evidence leaves transmission unconfirmed.",
+          "source_ids": [
+            "wh-copper",
+            "audit-gap"
+          ]
+        },
+        {
+          "market": "us",
+          "scenario": "Conditional transmission to us through documented trade exposure, dollar funding and covered input costs; no desk direction inferred.",
+          "trigger": "Named issuer exposure, receipts, maturities and hedges plus matched subsequent observations substantiate transmission.",
+          "invalidation": "Different geographic or product exposure, contracts, fixed funding or hedges contain effects; missing evidence leaves transmission unconfirmed.",
+          "source_ids": [
+            "wh-copper",
+            "audit-gap"
+          ]
+        }
+      ]
+    }
   }
 ]

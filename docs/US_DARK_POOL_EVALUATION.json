@@ -28,7 +28,7 @@
     "useful": 0,
     "misleading": 0,
     "redundant": 0,
-    "untestable": 29
+    "untestable": 30
   },
   "records": [
     {
@@ -905,6 +905,35 @@
       "outcome": "untestable",
       "telegram_context_published": false,
       "baseline_comparison": "Untestable: no dated values, as-of, universe, measured lag, rights or comparable baseline; no two independent corroborating checks. Audit only, no public Dark Pool Context paragraph. POST30 is attempt 29 and adds completed date 14, not an observed signal or performance sample."
+    },
+    {
+      "checked_at": "2026-12-31T13:08:22Z",
+      "market_session_date": "2026-12-31",
+      "period": "pre",
+      "source_url": "https://darkpoolheatmap.com/heatmap",
+      "source_health": "observable",
+      "data_status": "DATA UNAVAILABLE",
+      "access_observations": [
+        "Fresh Luna public page read exposes shell controls only, no dated rows, displayed as-of or reproducible coverage. 13:08:22 UTC is the shared AFTER-read completion upper bound for heatmap and targeted EIA/DOL checks; exact per-page completion is unexposed. Initial calendar bounds remain 13:05:36 UTC. No compiler retrieval or reconstructed observation."
+      ],
+      "displayed_observation_timestamps": [],
+      "release_lag": {
+        "provider_described_minutes": null,
+        "independently_verified": false,
+        "scope": "Actual lag unknown; final checked_at is Luna after-read completion bound only."
+      },
+      "data_coverage_rights": null,
+      "sector_or_ticker": null,
+      "normalized_activity_ratio": null,
+      "price_volume_context": null,
+      "print_condition_review": null,
+      "alternative_explanation": null,
+      "subsequent_test_horizon": null,
+      "independent_checks_beyond_heatmap": [],
+      "independently_changed_conclusion": false,
+      "outcome": "untestable",
+      "telegram_context_published": false,
+      "baseline_comparison": "PRE31 attempt 30 is untestable: no dated observations, universe, measured lag, rights or comparable baseline. Audit only; no public context paragraph. Completed-session date keys remain 14 unchanged; no current 31 December completion or performance sample."
     }
   ],
   "method_limits": [

@@ -1,0 +1,53 @@
+{
+  "expected_main": "139fd9618cda9218cc88e27303874a711baa80fb",
+  "expected_tree": "53ed9ed0f7c1521e46266863004c5d57341dccb1",
+  "cutoff_at": "2026-12-31T13:08:22Z",
+  "routing": "gpt-6-luna bounded changed research; gpt-6.1-sol compilation; targeted EIA/DOL/source-clock questions returned to Luna and sourced answers fed Sol before finalization. Parent factual/privacy review separate.",
+  "source_audit": {
+    "initial_access_bound": "2026-12-31T13:05:36Z; NYSE/ICE and LSE calendar reads completed by initial bound; individual tool page completion clocks unavailable.",
+    "nyse": "https://www.nyse.com/trade/hours-calendars and https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx core09:30-16ET;31Dec regular weekday inferred from exceptions, not explicit session row or exhaustive halt check; shared NYSE/ICE lineage.",
+    "lse": "https://www.londonstockexchange.com/en/resources/markets-products/business-days full body verifies31Dec halfday closing PROCESS starts12:30GMT20:30SGT, not final execution. Linked operational workbook inaccessible via source tool. Final clock unresolved: early-close WEB ONLY without telegram_clock; no fictional normal01:30SGT close.",
+    "targeted_access_bound": "2026-12-31T13:08:22Z actual AFTER-read UTC clock upper bound for targeted EIA/DOL/heatmap reads; individual tool page-completion clocks unavailable.",
+    "eia": "https://www.eia.gov/naturalgas/storage/ zero readable body; snippet NextRelease31Dec2026. https://www.eia.gov/naturalgas/weekly/supplement/ body shell only; snippet no31Dec release next7Jan2027. https://ir.eia.gov/ngs/schedule.html fullbody standardThursday10:30ET,2026exceptionsNov13Nov25Dec23. Status UNRESOLVED; no confirmed body contradiction/cancellation or current result.",
+    "dol": "https://oui.doleta.gov/unemploy/claims_arch.asp/laws.asp official SEARCH excerpt Thursday08:30EST exceptionsNov25Dec23; body accessERROR.31Dec13:30UTC regularschedule inference only, future at cutoff; no verified result.",
+    "copper": "Retained Luna ONLY WH body+Annex31Dec07:06:28UTC from prior London opening research, parent read error.30Dec publication not new31Dec; covered refined copper15%1Jan2027/30%2028 at00:01EST notallcopper or older50%derivative regime; no new observed price/issuer effect.",
+    "coverage": "No verified changed issuer-primary or macro result since11:04:51UTC; not an exhaustive no-event claim. No synchronized current quotes/breadth/turnover/11sector/fivegroup screen; DATA INCOMPLETE. No reconstructed US30close.",
+    "heatmap": "https://darkpoolheatmap.com/heatmap public shell/controls only, no dated rows/displayed asof/coverage or reproducible licensed inputs. DATA UNAVAILABLE, PRE31 attempt30; completed dates14 unchanged,observations0. No raw feeds/undocumented endpoints/bypass/copied imagery. No Context paragraph."
+  },
+  "reconciliation": {
+    "canonical": "Issue095 2026-12-31 accepted253 reused; no issue or digest change.",
+    "accepted_reused": [
+      "singapore/2026-12-31/close:254",
+      "asia/2026-12-31/close:255",
+      "evening/2026-12-31/brief:256"
+    ],
+    "unknown_untouched": [
+      "europe/2026-12-31/open",
+      "singapore/2026-12-30/close"
+    ],
+    "due_refs_at_start": "us/2026-12-31/open and europe/2026-12-31/close namespaces empty, exact structured reports absent in checked main.",
+    "gap_audit": "Reviewed intervening windows beyond selector: JPX31holiday; SG31halfdayclose accepted254 never resend at normal close; Asia31close/evening accepted255/256; London31open pending UNKNOWN no retry; London31halfday process reached but final phase unresolved webonly; current US31open target13:30UTC cash14:30UTC. Deliberate18-27holiday skips never replay."
+  },
+  "scope": "No issue/delivery-request/scheduler/credentials/permissions/Cards/Wolf/private holdings/unpublished debate changes. All358 incumbents and29 prior heatmap records must remain exact.",
+  "next_stage": "Parent review; full required validation; atomic expected-head release; native Pages/live marker then original US31open receipt. London web-only; no extra Telegram.",
+  "parent_review_at": "2026-12-31T13:11:20Z",
+  "parent_review": "Passed: reviewed both full draft claims/sources/causation/scenarios/watchpoints and eleven sectors/five independent group gaps. USregularcalendar explicitly inference; LSEprocess not final clock, early-close no telegram_clock webonly. Prior copper scoped carry with original access and parent error; EIA/DOL unresolved search/body distinctions audit-only; no heatmap paragraph/private portfolio/debate/tactical material/copied source assets. All358 incumbent articles and29 heatmap records exact;14completeddatekeys unchanged.",
+  "validation": {
+    "tests": "55 passed;0 failed",
+    "checks": [
+      "daily sender dry-run",
+      "run-context",
+      "market-sessions audit beyond selector",
+      "build95editions360reports491pages",
+      "internal links",
+      "editorial",
+      "immutable-base history897b51d736d047d102fefdeaf974bf167a6afbfa",
+      "git diff --check",
+      "separate factual/privacy review"
+    ],
+    "incumbent_articles_preserved": 358,
+    "prior_heatmap_records_preserved": 29,
+    "selector": "Only us/2026-12-31/open eligible; London exceptional clock null/web-only. Issue095 and delivery request unchanged.",
+    "draft_fix": "Removed undated London watchpoint rather than guessing final clock; unresolved final-phase scenario remains."
+  }
+}
