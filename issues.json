@@ -2,8 +2,48 @@
   "schema_version": "1.0",
   "timezone": "Asia/Singapore",
   "publication_time": "08:00",
-  "latest": "2026-12-30",
+  "latest": "2026-12-31",
   "issues": [
+    {
+      "date": "2026-12-31",
+      "number": 95,
+      "title": "Thursday briefing: Singapore half-day inference, released Fed minutes and verification gaps",
+      "status": "DATA INCOMPLETE · delayed current-morning Thursday edition",
+      "path": "issues/2026/12/31/",
+      "markets": [
+        "Global",
+        "US",
+        "Singapore",
+        "Direct REIT",
+        "Funds / ETFs"
+      ],
+      "telegram": {
+        "delivery_revision": "2026-12-31-v1",
+        "delivery_notice": "Apologies for the delayed 08:00 SGT edition. Source cutoff 07:58:39 SGT; actual evidence clocks and verification limits retained. This is a delayed current-morning edition, not a reconstructed 08:00 snapshot.",
+        "summary": "SGX31 half-day date is inferred from indexed records; standing phases are confirmed. Luna verifies the Fed minutes release disclosure, not a new rate action. Thursday Parliament and daily Cyber review retain gaps. Five groups, 11 sectors and current FX remain DATA INCOMPLETE.",
+        "headlines": [
+          {
+            "title": "SGX half-day inferred; standing phases confirmed",
+            "date": "31 Dec · Singapore",
+            "context": "Indexed date only; cash 09–12 SGT, closing routine to 12:06 and TAC to 12:16 from parent rulebook body. No observed print.",
+            "source": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles"
+          },
+          {
+            "title": "Fed minutes release disclosed; historical meeting",
+            "date": "30 Dec · 14:00 EST",
+            "context": "Luna-only release body states 19:00 UTC. Parent open failed. No fresh PDF read or new rate action; current market response unverified.",
+            "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+          },
+          {
+            "title": "Thursday Parliament review: official-source gap",
+            "date": "31 Dec · review due",
+            "context": "Official source blocked by JS/robot barrier. Sitting and proceedings unverified; gap does not establish no sitting or legislative change.",
+            "source": "https://www.parliament.gov.sg/"
+          }
+        ],
+        "market_note": "SGX31 half-day date inferred; cash09–12SGT,TACto12:16. Opening companion in daily digest,no extra alert. JPXholiday:noAsia31report. CurrentFX,sectorsandimageunavailable. Verifyfinalclosingphases beforelaterclose review."
+      }
+    },
     {
       "date": "2026-12-30",
       "number": 94,
