@@ -128462,5 +128462,394 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-12-31-singapore-close",
+    "title": "Singapore half-day close, 31 December: scheduled phases elapsed; closing evidence incomplete",
+    "summary": "Singapore half-day schedule has elapsed under the qualified date inference. Final STI, breadth, turnover, all 11 sectors and five independent groups remain DATA INCOMPLETE. Scheduled TAC anchor12:16SGT is not an observed print. Delayed closing review; market image unavailable.",
+    "channel": "markets",
+    "regions": [
+      "singapore",
+      "asia",
+      "global",
+      "us",
+      "europe"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "markets"
+    ],
+    "format": "market-close",
+    "published_at": "2026-12-31T06:05:13Z",
+    "updated_at": "2026-12-31T06:05:13Z",
+    "cutoff_at": "2026-12-31T06:03:06Z",
+    "status": "published",
+    "sources": [
+      {
+        "id": "sgx",
+        "title": "Luna final after-read bound 31 December 06:03:06 UTC: official indexed calendar identifies 31 December half-day. DATE INDEX ONLY; direct full body unsupported, as in morning. Qualified date inference, not fresh full-body date confirmation. Same exchange lineage as rules, not independent corroboration. Publication unknown; published_at is review-date proxy; accessed_at is after-read bound, not exact fetch second.",
+        "publisher": "Singapore Exchange",
+        "url": "https://www.sgx.com/securities/trading",
+        "type": "primary",
+        "published_at": "2026-12-31",
+        "accessed_at": "2026-12-31T06:03:06Z"
+      },
+      {
+        "id": "sgx-rules",
+        "title": "Luna fresh full-body standing half-day phases confirmed by final after-read bound 06:03:06 UTC: cash 09:00–12:00 SGT, closing routine through 12:06, TAC through 12:16. Does not independently verify the 31 December date or actual uninterrupted trading, execution or final print. Parent separately confirmed full body at 06:03:42 UTC AFTER this report evidence cutoff; that later read is not promoted into this source clock or cutoff. Publication unknown; published_at is review-date proxy.",
+        "publisher": "Singapore Exchange",
+        "url": "https://rulebook.sgx.com/rulebook/regulatory-notice-821-trading-hours-market-phases-application-market-phases-and-principles",
+        "type": "primary",
+        "published_at": "2026-12-31",
+        "accessed_at": "2026-12-31T06:03:06Z"
+      },
+      {
+        "id": "audit-gap",
+        "title": "Supplied Luna FINAL evidence-limitations packet, actual after-read cutoff 06:03:06 UTC. Own audit is parent-created at the linked path; compiler has not fetched it or certified it live. No qualified final STI, breadth, turnover, 11-sector or cross-asset panel; all five independent groups incomplete. Homepage 09:31 AM stale intraday and all prior-session quotes excluded; 21/23/29 December SGX research excluded as old. Local packet record, not independent market proof; date is record-date proxy.",
+        "publisher": "DEDL",
+        "url": "https://github.com/Devilz13/daily-equity-decision-loop/blob/main/docs/DEDL_SINGAPORE_CLOSE_2026-12-31.json",
+        "type": "primary",
+        "published_at": "2026-12-31",
+        "accessed_at": "2026-12-31T06:03:06Z"
+      }
+    ],
+    "claims": [
+      {
+        "text": "31 December half-day date is a qualified inference from the official indexed SGX calendar and verified standing half-day rules. Direct trading-page body remains unsupported. This is not fresh full-body date confirmation or exhaustive interruption clearance.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "sgx-rules"
+        ]
+      },
+      {
+        "text": "Under that qualified date inference, scheduled cash trading was 09:00–12:00 SGT, closing routine through 12:06 and TAC through 12:16. These scheduled anchors have passed; no actual TAC execution, final cash print, uninterrupted trading or actual completion is verified. The exceptional telegram_clock uses the 12:16 SGT scheduled TAC anchor, not an observed trade timestamp.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx",
+          "sgx-rules"
+        ]
+      },
+      {
+        "text": "This is a delayed half-day closing review. Target13:16SGT, delivery window ends14:16SGT. The verified standing-rule anchor is12:16SGT under the qualified date inference. After the window expires this report remains web-only; it never uses the normal18:16target.",
+        "kind": "fact",
+        "source_ids": [
+          "sgx-rules",
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Final Luna packet actual after-read cutoff is 31 December 06:03:06 UTC / 14:03:06 SGT. No qualified final STI, breadth, turnover, synchronized cross-assets, all-sector closing panel or comparable issuer evidence is available in the supplied packet. Missing verification does not establish no activity or no events.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "The SGX homepage 09:31 AM snapshot is stale intraday and excluded entirely. All prior-session quotes and SGX research dated 21, 23 and 29 December are excluded as current closing evidence. No current level, return, direction, volume, flow or causal price reaction is asserted.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Market image gap: no permitted verified current closing panel is supplied. No image or heatmap is included.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "US — DATA INCOMPLETE: No qualified current US cash benchmark, sector, breadth, issuer earnings/cash-flow and valuation comparison. Another coverage group, the Real Estate sector or a calendar cannot complete this independent outcome.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Singapore — DATA INCOMPLETE: No qualified final STI, closing print, breadth, turnover or current matched issuer funding evidence. Another coverage group, the Real Estate sector or a calendar cannot complete this independent outcome.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Global ex-US / ex-Singapore — DATA INCOMPLETE: Both US and Singapore are excluded from this independent group; synchronized other-region cash, currency-adjusted and issuer evidence is unavailable. Another coverage group, the Real Estate sector or a calendar cannot complete this independent outcome.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Direct listed REITs / property trusts — DATA INCOMPLETE: No current trust-level occupancy, collections, distribution coverage, refinancing, maturity and hedge reconciliation. Another coverage group, the Real Estate sector or a calendar cannot complete this independent outcome.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "text": "Funds / ETFs — DATA INCOMPLETE: No current holdings/NAV reconciliation, spreads, fees, tracking, liquidity or verified flows. Another coverage group, the Real Estate sector or a calendar cannot complete this independent outcome.",
+        "kind": "fact",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "No verified current Singapore closing direction or evidenced market cause is established.",
+        "transmission": "Conditional analysis only: changes in funding, unhedged invoices, accepted orders and collections could affect exposed issuers if supported by synchronized current observations.",
+        "confidence": "uncertain",
+        "alternatives": "Fixed funding, hedges, domestic demand, inventories and issuer-specific developments can offset transmission. No price reaction or new Federal Reserve policy action is inferred.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      {
+        "explanation": "A shorter scheduled session does not prove thin liquidity, concentrated flows or market direction.",
+        "transmission": "Conditional inference only: compressed execution time could concentrate order processing and price adjustment.",
+        "confidence": "inference",
+        "alternatives": "Normal depth, few new orders or limited new information could dominate; no measured closing spread, turnover or order panel is available.",
+        "source_ids": [
+          "sgx",
+          "sgx-rules",
+          "audit-gap"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Closing evidence becomes verifiable",
+        "outcome": "Resolve only individual supported closing observations and coverage groups; retain remaining gaps.",
+        "trigger": "Permitted date-matched final prints, breadth, turnover, sector universe and issuer disclosures with explicit phase timestamps.",
+        "invalidation": "Stale intraday, prior-session or conflicting rows do not resolve the close; a contrary official notice invalidates the half-day date inference.",
+        "horizon": "31 December 2026; next editorial review 19:00 SGT.",
+        "source_ids": [
+          "sgx",
+          "sgx-rules",
+          "audit-gap"
+        ]
+      },
+      {
+        "name": "Conditional funding or demand transmission",
+        "outcome": "Assess exposed issuer cash receipts, costs and distributions only where matched evidence supports them.",
+        "trigger": "Verified current funding/FX or accepted-order changes linked to disclosed issuer exposure.",
+        "invalidation": "Hedges, fixed-rate debt, cancellations, inventory or local demand offset the proposed effect; missing evidence preserves uncertainty.",
+        "horizon": "31 December 2026 and subsequent dated issuer disclosures.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "Closing-review freshness boundary14:16SGT, following the13:16target.",
+        "due_at": "2026-12-31T06:16:00Z",
+        "confirms": "Dated closing evidence and a current delivery inside the applicable window.",
+        "contradicts": "Expired timing or a contrary official notice prevents a current alert; retain an honestly dated web report.",
+        "source_ids": [
+          "sgx",
+          "sgx-rules",
+          "audit-gap"
+        ]
+      },
+      {
+        "signal": "Resolve actual final auction/TAC participation and closing evidence; scheduled 12:16 SGT anchor is not an observed print.",
+        "due_at": "2026-12-31T11:00:00Z",
+        "confirms": "Dated permitted final prints with phase labels and matched breadth, turnover and sector observations.",
+        "contradicts": "Only standing hours, stale intraday data or prior-session quotes remain; closing observations stay incomplete.",
+        "source_ids": [
+          "sgx-rules",
+          "audit-gap"
+        ]
+      },
+      {
+        "signal": "31 December 19:00 SGT editorial review of independent groups and cross-assets.",
+        "due_at": "2026-12-31T11:00:00Z",
+        "confirms": "Current primary disclosures and synchronized permitted observations resolve individual gaps.",
+        "contradicts": "Missing, blocked, stale or contradictory evidence retains each independent gap.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2026-12-31T06:05:13Z"
+    },
+    "material_reason": null,
+    "market_read": {
+      "market": "singapore",
+      "session_date": "2026-12-31",
+      "calendar_status": "early-close",
+      "exchanges": [
+        {
+          "name": "SGX31 half-day date: qualified official indexed-calendar inference; fresh full-body standing phases verified, actual execution/completion unobserved",
+          "status": "early-close",
+          "source_ids": [
+            "sgx",
+            "sgx-rules"
+          ]
+        }
+      ],
+      "sentiment": {
+        "assessment": "Singapore closing sentiment DATA INCOMPLETE; no direction established.",
+        "indicators": "No qualified final STI, breadth, turnover, spreads, volatility or synchronized cross-assets. Scheduled half-day hours are not sentiment or observed participation.",
+        "source_ids": [
+          "audit-gap"
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Information Technology",
+          "status": "data-incomplete",
+          "finding": "31 December Singapore Information Technology: DATA INCOMPLETE; no qualified current comparable closing return, breadth, turnover, universe or phase clock.",
+          "implication": "Conditional only: Accepted deliveries and collections could convert funded technology demand into cash; inventory or customer concentration could offset it.",
+          "watchpoint": "31 December 19:00 SGT editorial review: seek permitted date-matched closing sector and issuer cash evidence; retain gaps if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Communication Services",
+          "status": "data-incomplete",
+          "finding": "31 December Singapore Communication Services: DATA INCOMPLETE; no qualified current comparable closing return, breadth, turnover, universe or phase clock.",
+          "implication": "Conditional only: Paid demand and retention could support receipts; service costs and investment could absorb gains.",
+          "watchpoint": "31 December 19:00 SGT editorial review: seek permitted date-matched closing sector and issuer cash evidence; retain gaps if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "status": "data-incomplete",
+          "finding": "31 December Singapore Consumer Discretionary: DATA INCOMPLETE; no qualified current comparable closing return, breadth, turnover, universe or phase clock.",
+          "implication": "Conditional only: Stable unit demand and lower landed costs could help margins; discounts and credit stress could offset them.",
+          "watchpoint": "31 December 19:00 SGT editorial review: seek permitted date-matched closing sector and issuer cash evidence; retain gaps if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Consumer Staples",
+          "status": "data-incomplete",
+          "finding": "31 December Singapore Consumer Staples: DATA INCOMPLETE; no qualified current comparable closing return, breadth, turnover, universe or phase clock.",
+          "implication": "Conditional only: Procurement relief could improve margins after inventory turns; weak volume or promotions could consume it.",
+          "watchpoint": "31 December 19:00 SGT editorial review: seek permitted date-matched closing sector and issuer cash evidence; retain gaps if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Energy",
+          "status": "data-incomplete",
+          "finding": "31 December Singapore Energy: DATA INCOMPLETE; no qualified current comparable closing return, breadth, turnover, universe or phase clock.",
+          "implication": "Conditional only: Physical prices could affect producer receipts and user costs; supply and hedges could mute transmission.",
+          "watchpoint": "31 December 19:00 SGT editorial review: seek permitted date-matched closing sector and issuer cash evidence; retain gaps if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Financials",
+          "status": "data-incomplete",
+          "finding": "31 December Singapore Financials: DATA INCOMPLETE; no qualified current comparable closing return, breadth, turnover, universe or phase clock.",
+          "implication": "Conditional only: Asset repricing could lift income; deposit costs and credit losses could compress margins.",
+          "watchpoint": "31 December 19:00 SGT editorial review: seek permitted date-matched closing sector and issuer cash evidence; retain gaps if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Health Care",
+          "status": "data-incomplete",
+          "finding": "31 December Singapore Health Care: DATA INCOMPLETE; no qualified current comparable closing return, breadth, turnover, universe or phase clock.",
+          "implication": "Conditional only: Utilization could support collections; payer delays and staffing costs could erode cash conversion.",
+          "watchpoint": "31 December 19:00 SGT editorial review: seek permitted date-matched closing sector and issuer cash evidence; retain gaps if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Industrials",
+          "status": "data-incomplete",
+          "finding": "31 December Singapore Industrials: DATA INCOMPLETE; no qualified current comparable closing return, breadth, turnover, universe or phase clock.",
+          "implication": "Conditional only: Orders could reach cash through production, acceptance and payment; cancellations or delays could interrupt conversion.",
+          "watchpoint": "31 December 19:00 SGT editorial review: seek permitted date-matched closing sector and issuer cash evidence; retain gaps if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Materials",
+          "status": "data-incomplete",
+          "finding": "31 December Singapore Materials: DATA INCOMPLETE; no qualified current comparable closing return, breadth, turnover, universe or phase clock.",
+          "implication": "Conditional only: Cost relief could widen spreads; weaker selling prices, volumes or inventory accumulation could offset it.",
+          "watchpoint": "31 December 19:00 SGT editorial review: seek permitted date-matched closing sector and issuer cash evidence; retain gaps if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Real Estate",
+          "status": "data-incomplete",
+          "finding": "31 December Singapore Real Estate: DATA INCOMPLETE; no qualified current comparable closing return, breadth, turnover, universe or phase clock.",
+          "implication": "Conditional only: Refinancing could reduce distributable cash; fixed debt, hedges and rent collection could cushion it.",
+          "watchpoint": "31 December 19:00 SGT editorial review: seek permitted date-matched closing sector and issuer cash evidence; retain gaps if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "sector": "Utilities",
+          "status": "data-incomplete",
+          "finding": "31 December Singapore Utilities: DATA INCOMPLETE; no qualified current comparable closing return, breadth, turnover, universe or phase clock.",
+          "implication": "Conditional only: Contracted demand could become billable capacity; delays or inadequate cost recovery could strand capital.",
+          "watchpoint": "31 December 19:00 SGT editorial review: seek permitted date-matched closing sector and issuer cash evidence; retain gaps if unavailable.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        }
+      ],
+      "spillovers": [
+        {
+          "market": "us",
+          "scenario": "Conditional inference: verified Asian demand or production changes could reach US suppliers and multinational receipts.",
+          "trigger": "At separately calendar-verified us sessions, match dated issuer orders, accepted deliveries, collections, funding and FX exposures with actual Singapore evidence; the scheduled half-day alone establishes no spillover.",
+          "invalidation": "Domestic demand, alternative customers, inventories, fixed funding or hedges dominate; missing current evidence leaves direction unproven.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "market": "europe",
+          "scenario": "Conditional inference: verified Asian demand or supply changes could reach European exporters and industrial input costs.",
+          "trigger": "At separately calendar-verified europe sessions, match dated issuer orders, accepted deliveries, collections, funding and FX exposures with actual Singapore evidence; the scheduled half-day alone establishes no spillover.",
+          "invalidation": "Domestic demand, alternative customers, inventories, fixed funding or hedges dominate; missing current evidence leaves direction unproven.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        },
+        {
+          "market": "asia",
+          "scenario": "Conditional inference: verified Singapore demand or funding changes could affect Asian suppliers, borrowers and logistics receipts.",
+          "trigger": "At separately calendar-verified asia sessions, match dated issuer orders, accepted deliveries, collections, funding and FX exposures with actual Singapore evidence; the scheduled half-day alone establishes no spillover.",
+          "invalidation": "Domestic demand, alternative customers, inventories, fixed funding or hedges dominate; missing current evidence leaves direction unproven.",
+          "source_ids": [
+            "audit-gap"
+          ]
+        }
+      ],
+      "telegram_clock": {
+        "cash_at": "2026-12-31T12:16:00+08:00",
+        "source_id": "sgx-rules"
+      }
+    }
   }
 ]
