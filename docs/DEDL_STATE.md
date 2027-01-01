@@ -1,6 +1,6 @@
 # DEDL current handoff — 1 January 2027 morning
 
-Canonical Issue 096 is prepared at `issues/2027/01/01/index.html`, indexed first with revision `2027-01-01-v1`. Actual supplied evidence cutoff: 1 January 00:07:50 UTC / 08:07:50 SGT, a shared after-read bound. It is the delayed current daily edition. Parent factual/privacy review passed; reviewed flags are true in `docs/DEDL_MORNING_2027-01-01.json`. All55tests and required release checks passed. Atomic publication/live/receipt verification is next.
+Canonical Issue 096 is prepared at `issues/2027/01/01/index.html`, indexed first with revision `2027-01-01-v1`. Actual supplied evidence cutoff: 1 January 00:07:50 UTC / 08:07:50 SGT, a shared after-read bound. It is the delayed current daily edition. Parent factual/privacy review passed; reviewed flags are true in `docs/DEDL_MORNING_2027-01-01.json`. All55tests and required release checks passed. Publication/live/receipt verification completed; see accepted outcome below.
 
 Expected official main `2b2a5fbc8f0b308eb4c1c168e8a7d74b03a03271`, tree `d8466362a53c842bb219aae0947ad77c450e949d`; parent verified every official blob, zero mismatches. Immutable local history base `13621768c982e6282108a6ddc4f3519a7100e0be`; different commit IDs are expected. All95 incumbent issue entries/revisions and all361 structured articles are preserved. No new qualifying structured report or SGX opening companion.
 
@@ -20,4 +20,9 @@ Issue095 accepted253 (`docs/DEDL_MORNING_2026-12-31.json`); SG31close254 retaine
 
 Parent reviews Issue096 facts/privacy, records approval in its audit, runs required final gates against immutable base, verifies outgoing blobs and expected official parent, then handles atomic publication, exact live checks and guarded normal daily Telegram key `96:2027-01-01:2027-01-01-v1`. No source questions remain for this bounded edition; gaps stay explicit. Next editorial review1Jan19SGT; UBER/USAspending Saturday work not due Friday. No schedule, permissions, Wolf, Cards, private content or holiday-backfill changes.
 
-Parent factual/privacy review passed; all55tests and required release checks pass96editions361reports493pages. Expectedmain2b2a5fbc; pending atomic release/live/receipt verification.
+Parent factual/privacy review passed; all55tests and required release checks pass96editions361reports493pages. Expectedmain2b2a5fbc; atomic release/live/receipt verification completed below.
+
+
+## Issue096 — exact live and accepted daily receipt
+
+Release23c9c866f36a78e4492503d7032d2d17c7c820dd/treebff2ca430b29156be9d7ac71635f72dd4c8e6180 acceptedexpectedhead2b2a5fbc nonforce.55tests/requiredcheckspass96editions361reports493pages;95oldissueentries and361articles exact. Actions53061016592deploy164305764898success/session164305963627 noeligiblenewsession. ExactliveHTTP200/fullSHA256/keymarker matched00:18:26.511573UTC. Originaldailykey96:2027-01-01:2027-01-01-v1 message259accepted00:18:01.8486137UTC notreadership. Proofdocs/DEDL_MORNING_2027-01-01.json. NoSGX/Asiaopeningcompanionoralert;JPXholiday/SGXqualifiedclosure. Outcome-onlymaintenanceunchangedissue/revision/articles/requestselectsnone. NextNSEcalendarindependentAsiaJan1close andevening19SGT due regardlesscloseddesks;LSE/NYSEJan1closed. US258/257reuse;London31open/SG30UNKNOWNuntouched. Noholidaybackfill/Cards/Wolf/private/schedulechanges.
