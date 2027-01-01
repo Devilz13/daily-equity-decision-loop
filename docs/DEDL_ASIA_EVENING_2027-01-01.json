@@ -4,7 +4,14 @@
   "baseline_verification": "Parent verified ALL official remote tree blobs, zero mismatches; local commit IDs differ as expected. Independent Wolf bytes preserved.",
   "cutoff_at": "2027-01-01T11:03:36Z",
   "prepared_at": "2027-01-01T11:05:56Z",
-  "publication": "Not published or sent by this compilation; article published_at values are actual local preparation bounds pending parent publication handling.",
+  "publication": {
+    "release": "e914d4f66a9a6109d9e8a7158284f8e142aca8f7",
+    "tree": "dd48fcb62e45812618a6f55c303895842dc6c1f1",
+    "workflow": 53129815084,
+    "deploy": 164523542457,
+    "session": 164523687172,
+    "status": "deploy/session success"
+  },
   "review": {
     "evidence_checked": true,
     "privacy_checked": true,
@@ -207,5 +214,48 @@
   "checks": "No tests, build, research, publication, send, request or heatmap changes performed; parent review pending.",
   "routing": "gpt-6-luna bounded shared research; targeted Reuters chronology/NSEbody/clock/SGXindex/Himalaya/catalyst/copperdate questions answered and supplied to gpt-6.1-sol before finalization; parent integration/factual/privacy review.",
   "parent_review": "Passed full claims/source/causal/scenario/watchpoint/11sector/fivegroup/fourREDL review. NSEregularweekday explicitly inference, scheduledcash18SGT vs19target partialAsia anchor; Reutersallquotes/drivers excluded;SGXqualifiedclosure;pastscheduledcopper notimplementation/impact;ISM/BLSfuture;metadata notholdings. No private portfolio/debate/tactical/copiedassets.",
-  "validation": "55tests pass; daily dry-run/context/sessionaudit/build96editions363reports495pages/links/editorial/immutable9253783history/diff pass;361 incumbent articles exact; issue096/revision/request/heatmap unchanged; separate parent factual/privacy review passed."
+  "validation": "55tests pass; daily dry-run/context/sessionaudit/build96editions363reports495pages/links/editorial/immutable9253783history/diff pass;361 incumbent articles exact; issue096/revision/request/heatmap unchanged; separate parent factual/privacy review passed.",
+  "live": [
+    {
+      "id": "2027-01-01-asia-close",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2027-01-01-asia-close/",
+      "status": 200,
+      "sha256": "658a5391bfcfdf4aef2bb754303e466f85fd9f355fdac6211fcddca1019ce66f",
+      "marker": "414a5984acff4d0f3bc3ebd6b4b3cbd218d2fdef99097df724a60555617c1e06",
+      "checked_at": "2027-01-01T11:08:38.885436+00:00"
+    },
+    {
+      "id": "2027-01-01-evening-global-watch",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2027-01-01-evening-global-watch/",
+      "status": 200,
+      "sha256": "e371094a6786f22b0c7d3dfa2a3db0b2b30d73535dd4ec10abdc760a511e2799",
+      "marker": "392219490355eac00b606e717dad464e9876aea159d32a80990ac2510b20c2c0",
+      "checked_at": "2027-01-01T11:08:41.819837+00:00"
+    }
+  ],
+  "telegram": [
+    {
+      "key": "asia/2027-01-01/close",
+      "report": "2027-01-01-asia-close",
+      "message_id": 260,
+      "tag": "741841d7b35ca84139f63cb0ca3f4a23b27b02d8",
+      "tag_time": "2027-01-01T11:08:24Z",
+      "release": "e914d4f66a9a6109d9e8a7158284f8e142aca8f7"
+    },
+    {
+      "key": "evening/2027-01-01/brief",
+      "report": "2027-01-01-evening-global-watch",
+      "message_id": 261,
+      "tag": "d4f9524dc5ac02cd9258266811f172704531b7ee",
+      "tag_time": "2027-01-01T11:08:27Z",
+      "release": "e914d4f66a9a6109d9e8a7158284f8e142aca8f7"
+    }
+  ],
+  "acceptance_times": {
+    "asia": "2027-01-01T11:08:24.3088053Z",
+    "asia_durable": "2027-01-01T11:08:25.4942747Z",
+    "evening": "2027-01-01T11:08:27.2251870Z",
+    "evening_durable": "2027-01-01T11:08:28.2827822Z"
+  },
+  "next_action": "Reuse260/261 and daily259. NYSEJan1holiday no USpreopen/postclose alert or heatmap query; LondonJan1holiday no close alert. Continue existing calendar/receipt checks; Saturday daily08SGT remainsdue; oldUNKNOWNreservations untouched."
 }
