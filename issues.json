@@ -2,8 +2,48 @@
   "schema_version": "1.0",
   "timezone": "Asia/Singapore",
   "publication_time": "08:00",
-  "latest": "2026-12-31",
+  "latest": "2027-01-01",
   "issues": [
+    {
+      "date": "2027-01-01",
+      "number": 96,
+      "title": "Friday briefing: New Year venue closures, copper policy watchpoint and explicit coverage gaps",
+      "status": "DATA INCOMPLETE · delayed current daily Friday edition",
+      "path": "issues/2027/01/01/",
+      "markets": [
+        "Global",
+        "US",
+        "Singapore",
+        "Direct REIT",
+        "Funds / ETFs"
+      ],
+      "telegram": {
+        "delivery_revision": "2027-01-01-v1",
+        "delivery_notice": "Apologies for the delayed 08:00 SGT edition. Evidence cutoff 1 Jan 08:07:50 SGT. This is the delayed current daily edition; earlier source clocks are retained.",
+        "summary": "New Year closures are confirmed for JPX, LSE and NYSE; SGX securities closure is a qualified inference. Copper’s covered-policy watchpoint is 13:01 SGT. Friday Military and daily Cyber reviews retain bounded gaps; five groups, 11 sectors and current FX remain incomplete.",
+        "headlines": [
+          {
+            "title": "New Year closures remain venue-specific",
+            "date": "1 Jan · holiday calendars",
+            "context": "JPX, LSE and NYSE closed. SGX securities: indexed holiday rule plus MOM body date supports qualified inference; no derivatives-wide claim or opening companion.",
+            "source": "https://www.mom.gov.sg/newsroom/press-releases/2026/0618-public-holidays-for-2027"
+          },
+          {
+            "title": "Covered refined-copper policy watchpoint",
+            "date": "1 Jan · 13:01 SGT",
+            "context": "Retained 30 Dec notice: covered refined copper 15% from 00:01 EST today. Effective time remains future at cutoff; no observed price impact or new source read.",
+            "source": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+          },
+          {
+            "title": "US claims are dated, already-released context",
+            "date": "Week ended 26 Dec",
+            "context": "Retained DOL body: initial claims 188,000, up 6,000 from revised 182,000. The 31 Dec 13:30 UTC embargo was already past; no fresh PDF read or price response.",
+            "source": "https://oui.doleta.gov/press/2026/123126.pdf"
+          }
+        ],
+        "market_note": "NYSE/LSE/JPX Jan1 closures; SGX securities closure qualified. No SGX opening companion or extra alert. Other venues separate. Current FX, 11-sector observations and image unavailable; retained heatmap 31 attempts/15 dates/0 observations. Next review 1 Jan 19:00 SGT."
+      }
+    },
     {
       "date": "2026-12-31",
       "number": 95,

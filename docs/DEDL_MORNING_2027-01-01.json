@@ -1,0 +1,178 @@
+{
+  "expected_main": "2b2a5fbc8f0b308eb4c1c168e8a7d74b03a03271",
+  "official_base_tree": "d8466362a53c842bb219aae0947ad77c450e949d",
+  "immutable_local_history_base": "13621768c982e6282108a6ddc4f3519a7100e0be",
+  "baseline_verification": "Parent verified all official base-tree blob hashes: zero mismatches. Local/remote commit IDs differ as expected.",
+  "issue": {
+    "number": 96,
+    "date": "2027-01-01",
+    "path": "issues/2027/01/01/",
+    "delivery_revision": "2027-01-01-v1",
+    "reviewed": true
+  },
+  "cutoff_at": "2027-01-01T00:07:50Z",
+  "cutoff_sgt": "2027-01-01T08:07:50+08:00",
+  "clock_scope": "Actual shared after-read completion bound supplied by parent; not individual exact access seconds. Preliminary 00:05:49 is superseded. Delayed current daily edition, not reconstructed 08:00 snapshot.",
+  "source_audit": [
+    {
+      "source": "JPX calendar",
+      "url_or_reference": "Official calendar",
+      "boundary": "Retained body check 31 Dec 23:04 UTC confirms Jan 1 holiday; not refreshed or extended to other venues."
+    },
+    {
+      "source": "SGX securities",
+      "url_or_reference": "Trading page",
+      "boundary": "Fresh direct response unsupported-browser; holiday-calendar rule SEARCHINDEX ONLY. No dated SGX body closure row; no derivative-products generalization."
+    },
+    {
+      "source": "Singapore public holiday",
+      "url_or_reference": "MOM 2027 notice",
+      "boundary": "Fresh body lists 1 Jan public holiday. Joined with indexed SGX rule gives qualified securities-closure inference, not direct SGX date confirmation."
+    },
+    {
+      "source": "LSE / NYSE",
+      "url_or_reference": "LSE business days / NYSE calendar",
+      "boundary": "Fresh bodies explicitly confirm Jan 1 non-trading/holiday closure; shared completion bound 1 Jan 00:07:50 UTC."
+    },
+    {
+      "source": "DOL weekly claims",
+      "url_or_reference": "31 Dec PDF",
+      "boundary": "Retained full-body read bound 31 Dec 22:01:10 UTC; no fresh successful read. Week ended 26 Dec; 31 Dec 13:30 UTC embargo already past, not exact posting time."
+    },
+    {
+      "source": "Refined-copper policy",
+      "url_or_reference": "White House notice",
+      "boundary": "Published 30 Dec, exact posting clock unknown. Retained body/Annex read 31 Dec 07:06:28 UTC; separate attempted body read 07:06:57 UTC failed. No independent second confirmation or fresh read."
+    },
+    {
+      "source": "EIA",
+      "url_or_reference": "Official storage schedule",
+      "boundary": "Fresh standard Thursday schedule only; actual 31 Dec release/cancellation unresolved, no result inferred."
+    },
+    {
+      "source": "Cyber discovery",
+      "url_or_reference": "Intrusion Daily / ST cybersecurity tag",
+      "boundary": "Fresh CV navigation/no usable dated item; ST and linked message/healthcare updates predate 31 Dec 22:01:42 UTC. No qualifying post-cutoff primary confirmation."
+    },
+    {
+      "source": "Military",
+      "url_or_reference": "MINDEF releases",
+      "boundary": "Fresh bounded Singapore official list, newest listed 22 Dec. No qualifying Friday item; incomplete regional/global coverage."
+    },
+    {
+      "source": "NVIDIA",
+      "url_or_reference": "Official news list",
+      "boundary": "Fresh bounded list, newest listed 14 Dec. No qualifying post-cutoff company item; supplier and later global coverage incomplete."
+    },
+    {
+      "source": "Himalaya",
+      "url_or_reference": "SEC submissions JSON",
+      "boundary": "Fresh full JSON unchanged 13F-HR metadata: exact CIK/accession/16 Nov filing/30 Sep period; no holdings comparison."
+    },
+    {
+      "source": "Other three REDL filers",
+      "url_or_reference": "Retained exact-filer records",
+      "boundary": "Altimeter/Valley Forge prior denied; TCI prior incomplete. No retries or refreshed access clocks."
+    },
+    {
+      "source": "Parliament",
+      "url_or_reference": "Official site",
+      "boundary": "Retained Thursday JS/robot barrier; Friday not due, no fresh check or no-sitting finding."
+    },
+    {
+      "source": "Forex / cross-assets",
+      "url_or_reference": "Supplied bounded coverage outcome",
+      "boundary": "DailyFX inaccessible, exact URL not supplied; no fabricated link, verified quote/as-of clock or synchronized yield panel."
+    },
+    {
+      "source": "US closing chronology",
+      "url_or_reference": "Retained closing report",
+      "boundary": "Original cutoff 31 Dec 22:01:42 UTC; Reuters/AP body-versus-pre-close metadata unresolved. All market observations excluded."
+    },
+    {
+      "source": "Market image / heatmap",
+      "url_or_reference": "Retained POST31 audit",
+      "boundary": "31 attempts / 15 completed-date keys / 0 observations. Last read bound 31 Dec 21:59:37 UTC; not refreshed. No new image or flow paragraph."
+    }
+  ],
+  "source_urls": {
+    "jpx": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
+    "sgx": "https://www.sgx.com/securities/trading",
+    "mom": "https://www.mom.gov.sg/newsroom/press-releases/2026/0618-public-holidays-for-2027",
+    "lse": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+    "nyse": "https://www.nyse.com/trade/hours-calendars",
+    "dol": "https://oui.doleta.gov/press/2026/123126.pdf",
+    "eia": "https://ir.eia.gov/ngs/schedule.html",
+    "copper": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+    "cv": "https://cybersecurityventures.com/intrusion-daily-cyber-threat-alert/",
+    "st": "https://www.straitstimes.com/tags/cyber-security",
+    "mindef": "https://www.mindef.gov.sg/news-and-events/latest-releases/",
+    "nvda": "https://investor.nvidia.com/news/",
+    "himalaya": "https://data.sec.gov/submissions/CIK0001709323.json",
+    "parliament": "https://www.parliament.gov.sg/"
+  },
+  "dol_correction": "Initial note falsely said embargo had not occurred. 31 Dec 08:30 EST = 13:30 UTC was past at both retained 22:01:10 UTC read and Jan1 cutoff. No new successful read or exact publication second inferred.",
+  "coverage": {
+    "groups_incomplete": 5,
+    "sector_observation_panels_incomplete": 11,
+    "redl_outcomes": 4,
+    "fresh_redl_metadata_only": 1,
+    "retained_redl_access_gaps": 3,
+    "conflict_week_sgt": "2026-12-28/2027-01-03",
+    "conflict_structured_reports": 0,
+    "conflict_weekly_max": 5,
+    "incumbent_articles_preserved": 361,
+    "new_structured_reports": 0,
+    "heatmap_attempts": 31,
+    "heatmap_completed_date_keys": 15,
+    "heatmap_reproducible_observations": 0,
+    "heatmap_edited": false
+  },
+  "desk_outcomes": {
+    "world_watch": "Scoped holiday calendars and retained copper/DOL context; no qualifying new post-cutoff primary-confirmed catalyst.",
+    "markets": "Daily edition due despite closures; no SGX companion or session alert; five groups/11 sectors/FX/image gaps.",
+    "military": "Friday due: bounded MINDEF Singapore list, newest22Dec, no qualifying new item; global coverage incomplete.",
+    "parliament": "Friday not due; previous Thursday official-source barrier retained.",
+    "cybersecurity": "Daily due: CV navigation only; ST and linked message/healthcare pre-cutoff; no new primary-confirmed delta, wider global gaps.",
+    "conflict": "No qualifying material; unchanged0/5 thisweek; no quota.",
+    "redl": "Himalaya full JSON unchanged metadata; other3 retained no-retry gaps.",
+    "nvidia": "Bounded official list newest14Dec; no qualifying post-cutoff company change; supplier/global gaps.",
+    "uber_usaspending": "Not due Friday; Saturday cadence, USFridayholiday no invented completed session."
+  },
+  "review": {
+    "reviewed": true,
+    "evidence_checked": true,
+    "privacy_checked": true,
+    "public_safe": true,
+    "reviewed_at": "2027-01-01T00:16:48Z",
+    "status": "Passed separate full edition factual/privacy review: calendars scoped tovenues;SGXruleindex/MOMbody inference;pastDOLvsfuturecopper distinct;sourceclocklineage/accessgaps;all11sectors5groups4exactfilers;boundedFridaydesks not globalallclear; no private holdings/debate/tactical/copiedassets."
+  },
+  "reconciliation": {
+    "issue095": "Accepted253; existing issue/revision and all95 incumbent entries unchanged. Proof docs/DEDL_MORNING_2026-12-31.json.",
+    "us31close": "Accepted258 at2026-12-31T22:06:17.7703849Z; keyus/2026-12-31/close. Durable22:06:18.7733019Z; original proof docs/DEDL_US_CLOSE_2026-12-31.json. Never resend.",
+    "us31open": "Accepted257 at2026-12-31T13:30:01.904Z; existing proof docs/DEDL_US_CLOSE_2026-12-31.json; reuse.",
+    "asia31close_evening": "Accepted255/256; proof docs/DEDL_ASIA_EVENING_2026-12-31.json.",
+    "sg31close": "Accepted254 retained.",
+    "london31close": "Already web-only; unchanged.",
+    "unknown_untouched": [
+      "europe/2026-12-31/open",
+      "singapore/2026-12-30/close"
+    ]
+  },
+  "unresolved_evidence": [
+    "EIA31Dec actual release/cancellation unresolved, no result used.",
+    "SGX dated securities body row unavailable; closure qualified indexed-rule/MOM-body inference.",
+    "CurrentFX/11sector/fivegroup/image observations unavailable.",
+    "Wider globalMilitary/Cyber and NVIDIA supplier coverage incomplete.",
+    "Reuters/AP closing chronology unresolved; all market observations excluded."
+  ],
+  "questions_for_luna": "None outstanding for this bounded edition after final parent-supplied packet. Unresolved evidence retained as gaps; no optional research required.",
+  "publication": {
+    "status": "Not published by compiler; parent handles review, validation, commit, deployment, exact live checks and guarded delivery.",
+    "telegram_key": "96:2027-01-01:2027-01-01-v1",
+    "sent": false
+  },
+  "validation": "55tests passed;daily sender dry-run/context/sessionaudit/build96editions361reports493pages/internal links/editorial/immutable13621768history/gitdiffchecks passed; independent factual/privacy review passed;95oldissueentries and361articles exact.",
+  "scope": "Exactly four authorized files; content/articles.json and all361 incumbents unchanged. No heatmap/Wolf/Cards/schedule/permissions/private/holiday-backfill edits.",
+  "routing": "gpt-6-luna bounded morning research and targeted DOL chronology/SGX/body-vs-index/remainingdesk/sourceclock questions; sourced answers supplied to gpt-6.1-sol before finalization; parent integration and independent factual/privacy review."
+}
