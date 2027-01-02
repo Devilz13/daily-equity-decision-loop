@@ -1,3 +1,11 @@
+# DEDL CURRENT — 2 January 2027 evening reviewed preparation
+
+Local evening `2027-01-02-evening-global-watch` and one linked strategic Military report `2027-01-02-middle-east-singapore-advisory` saved. Latest overall cutoff11:10:55UTC/19:10:55SGT applies only to fresh successful Himalaya SEC submissions JSON metadata: unchanged latest13F-HR0002043585-26-000030, filed16Nov2026, period30Sep2026; no holdings comparison and origin freshness unverified. Other external bodies retain11:04:25UTC/19:04:25SGT; Military cutoff unchanged. Altimeter/Valley prior denial and TCI incomplete outcomes retained without retry.
+
+MFA date-only advice is newly reviewed, not proof of post-cutoff publication or independent operation/disruption confirmation. Its full factual claim appears only in Military; evening links the desk report. NSE Saturday mock supplies no economic cash observation; separate exceptional live-session clearance remains incomplete. All5 independent groups/11sector panels incomplete. Cyber originals restored as separate records; addition clocks unknown and no new post-cutoff incident/update established. Conflict0/5 unchanged; strategic item assigned only to Military. No weekend heatmap.
+
+Audit `docs/DEDL_EVENING_2027-01-02.json` incorporates targeted research follow-up, after independent factual/privacy review passed. Native article schema/preservation reviewed; no test suite, publication, send, revision or request change. Native evening key `evening/2027-01-02/brief` expires20:00SGT; existing deployment/live-marker/freshness gates remain required. All364 incumbent article objects/raw prefix and independent runtime bytes preserved. Issue097 revision2027-01-02-v1 accepted262 unchanged; no resend. Completed weekly Jan1 keys unchanged.
+
 # DEDL CURRENT — 2 January 2027 morning accepted
 
 Issue097 `issues/2027/01/02/`, revision `2027-01-02-v1`, delayed current daily edition. Cutoff00:22:40UTC/08:22:40SGT (Himalaya metadata only); Cyber source bound00:12:10UTC retained. One dated baseline Cybersecurity report `2027-01-02-integration-cyber-baseline`; all96 prior issue entries and363 incumbent articles unchanged. Full proof `docs/DEDL_MORNING_2027-01-02.json`.
@@ -11,3 +19,5 @@ Five independent groups/11sector panels/FX/image incomplete. Four exact REDL out
 US-AWARDS-WEEK-END-2027-01-01 checked-incomplete, unusable date bounds/malformed transaction request, no substantiated lead; historical weekly records preserved. UBER-US-WEEK-END-2027-01-01 full sourced owner-only debate and Manager Decision Packet completed/saved privately with data gaps; no verified immediately prior-week comparison, no repeated review this week. Current private watchlist/holdings/risk inputs unverified; no portfolio action.
 
 Reuse accepted262/261/260/259 and earlier258/257 receipts. London31open and SG30close UNKNOWN reservations untouched; no retries. No Cards, private debate, Wolf edits, holiday backfill, permissions or recurrence changes. Next normal daily19SGT evening watch; Sunday3Jan08SGT calendar/outlook. Outcome-only maintenance leaves issues/articles/revisions/request unchanged and sends nothing.
+
+Independent factual/privacy review passed; final release checks and exact live/receipt reconciliation next. No private internal handoff records included.

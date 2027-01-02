@@ -1,0 +1,240 @@
+{
+  "schema": "dedl-evening-audit/v1",
+  "date": "2027-01-02",
+  "cutoff_at": "2027-01-02T11:10:55Z",
+  "compiled_at": "2027-01-02T11:11:53Z",
+  "official_baseline": {
+    "main": "7c7035939de9227bc056b8910019ddcd4dfac871",
+    "tree": "558100174768a6abe0bb288484130978c70bd826",
+    "local_base": "6a72356862f5f975c2154c47cd8e0fa430e10340"
+  },
+  "article_ids": [
+    "2027-01-02-evening-global-watch",
+    "2027-01-02-middle-east-singapore-advisory"
+  ],
+  "incumbents_preserved": 364,
+  "review": {
+    "evidence_checked": true,
+    "privacy_checked": true,
+    "public_safe": true,
+    "reviewed_at": "2027-01-02T11:13:22Z",
+    "scope": "Independent factual/privacy review of both reports and sourced follow-up completed; gaps retained, no tactical detail, private holdings or operational certainty inferred."
+  },
+  "source_clock_policy": "Latest overall cutoff 11:10:55 UTC applies only to fresh Himalaya submissions JSON metadata. Other supplied successful external body reads retain 11:04:25 UTC; no access clock advanced without a successful read. Both are actual after-read bounds, not per-request timestamps or source posting clocks. Unknown publication hours use date only; unknown publication dates remain explicitly labelled review-date proxies.",
+  "evidence_lineage": "Supplied bounded evidence inventory; full official/operator bodies versus snippets distinguished. MFA diplomatic advice is not independent confirmation of IDF party assertions. No independent operational confirmation claimed.",
+  "source_rights": "Concise original factual paraphrase/links only, no database/table reproduction, private or tactical material. Aggregate derived prose per external source across both reports remains below 200 words; original conditional analysis separately identified.",
+  "calendar": {
+    "nse": "2 January official mock/testing session only; no economic cash session inferred",
+    "other_venues": "Retained Saturday baseline only; exhaustive live exceptional-session clearance incomplete",
+    "asia_report_added": false,
+    "weekend_heatmap": false
+  },
+  "coverage": {
+    "independent_groups_incomplete": 5,
+    "sector_panels_incomplete": 11,
+    "redl_ciks": [
+      "1541617",
+      "1709323",
+      "1647251",
+      "1697868"
+    ],
+    "cyber": "Addition clocks unknown; selective earlier disclosures, no verified new post-cutoff incident",
+    "military": "2027-01-02-middle-east-singapore-advisory",
+    "conflict": {
+      "week": "2026-12-28/2027-01-03",
+      "structured_count": 0,
+      "duplicate_event": false
+    }
+  },
+  "release": {
+    "tests_run": true,
+    "published": false,
+    "sent": false,
+    "issues_changed": false,
+    "delivery_revision_changed": false,
+    "request_changed": false,
+    "native_key": "evening/2027-01-02/brief",
+    "deadline": "2027-01-02T12:00:00Z",
+    "stage": "reviewed batch awaiting final checks and atomic release",
+    "tests_passed": 55
+  },
+  "unresolved_factual_questions": [
+    "MFA exact posting hour unknown; publication after the morning cutoff unproved.",
+    "NSE mock verified; a separate exceptional live-session notice was not exhaustively excluded.",
+    "No independent verification of joint-operation assertions, actual shipping/flight disruption or specific Singapore issuer effects.",
+    "Cyber index-addition clocks and reuse licence unknown; no additional post-cutoff incident/update established.",
+    "Himalaya origin response/crawl freshness unverified; metadata-only comparison does not establish current holdings or trades."
+  ],
+  "source_inventory": [
+    {
+      "id": "nse-mock",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR78325.pdf",
+      "publisher": "National Stock Exchange of India",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-02T11:04:25Z",
+      "type": "primary"
+    },
+    {
+      "id": "kon-discovery",
+      "url": "https://www.konbriefing.com/en-topics/cyber-attacks.html",
+      "publisher": "KonBriefing",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02T11:04:25Z",
+      "type": "primary"
+    },
+    {
+      "id": "lgirs",
+      "url": "https://www.wa.gov.au/government/announcements/fuelwatch-website-temporarily-closed-other-lgirs-functions-disabled",
+      "publisher": "Western Australia Government",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-02T11:04:25Z",
+      "type": "primary"
+    },
+    {
+      "id": "michelin",
+      "url": "https://www.globenewswire.com/fr/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html",
+      "publisher": "Michelin via GlobeNewswire",
+      "published_at": "2027-01-01T14:15:00Z",
+      "accessed_at": "2027-01-02T11:04:25Z",
+      "type": "primary"
+    },
+    {
+      "id": "ism-calendar",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "publisher": "Institute for Supply Management",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02T11:04:25Z",
+      "type": "primary"
+    },
+    {
+      "id": "bls-calendar",
+      "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+      "publisher": "US Bureau of Labor Statistics",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02T11:04:25Z",
+      "type": "primary"
+    },
+    {
+      "id": "sec-1709323",
+      "url": "https://data.sec.gov/submissions/CIK0001709323.json",
+      "publisher": "US Securities and Exchange Commission",
+      "published_at": "2026-11-16",
+      "accessed_at": "2027-01-02T11:10:55Z",
+      "type": "primary"
+    },
+    {
+      "id": "sec-1541617",
+      "url": "https://www.sec.gov/Archives/edgar/data/1541617/000154161726000010/0001541617-26-000010-index.html",
+      "publisher": "US Securities and Exchange Commission",
+      "published_at": "2026-11-16",
+      "accessed_at": "2026-12-15T00:09:50Z",
+      "type": "primary"
+    },
+    {
+      "id": "sec-1647251",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2026/12/28/",
+      "publisher": "DEDL / retained SEC identity",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28T11:07:23Z",
+      "type": "secondary"
+    },
+    {
+      "id": "sec-1697868",
+      "url": "https://www.sec.gov/Archives/edgar/data/1697868/000169786826000007/0001697868-26-000007-index.html",
+      "publisher": "US Securities and Exchange Commission",
+      "published_at": "2026-11-16",
+      "accessed_at": "2026-12-15T00:09:50Z",
+      "type": "primary"
+    },
+    {
+      "id": "audit-gap",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2027/01/02/",
+      "publisher": "DEDL",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02T11:05:26Z",
+      "type": "primary"
+    },
+    {
+      "id": "strategic-report",
+      "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2027-01-02-middle-east-singapore-advisory/",
+      "publisher": "DEDL",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02T11:09:54Z",
+      "type": "secondary"
+    },
+    {
+      "id": "mfa-advice",
+      "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/mfa-spokesperson-s-comments-on-the-resumption-of-hostilities-in-the-middle-east--2-january-2027/",
+      "publisher": "Singapore Ministry of Foreign Affairs",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02T11:04:25Z",
+      "type": "primary"
+    },
+    {
+      "id": "idf-statement",
+      "url": "https://www.idf.il/en/mini-sites/iran-israel-war-2027/idf-us-military-launch-joint-operation-against-the-iranian-terror-regime/",
+      "publisher": "Israel Defense Forces",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-02T11:04:25Z",
+      "type": "primary"
+    }
+  ],
+  "preservation_review": {
+    "incumbent_objects_identical": true,
+    "incumbent_count": 364,
+    "issue097_bytes_unchanged": true,
+    "issues_json_bytes_unchanged": true,
+    "session_request_bytes_unchanged": true,
+    "preexisting_runtime_diff_bytes_unchanged": true,
+    "tests_run": false
+  },
+  "local_validation": {
+    "native_article_schema": "valid; pure schema validation only, no test suite/build/publication",
+    "native_evening_key": "evening/2027-01-02/brief",
+    "all_11_sector_rows": true,
+    "all_4_exact_ciks": true,
+    "source_references_resolve": true,
+    "manufactured_midnight_publication_clocks": false,
+    "external_source_aggregate_prose_review": "MFA full title/summary/source/claim upper bound 91 words across both articles; full factual claim appears only in Military, evening links it. Other external sources remain under 200; original conditional analysis separately labelled."
+  },
+  "mfa_aggregate_word_budget": {
+    "limit": 200,
+    "article_prose_upper_bound_words": 91,
+    "method": "Entire Military title, summary, MFA source title/publisher and MFA claim counted, including non-derived boundary prose. Evening carries only a desk-report link, with no repeated MFA factual claim/source metadata. Analysis is original and conditional.",
+    "within_limit": true
+  },
+  "research_followup": {
+    "latest_after_read_bound": "2027-01-02T11:10:55Z",
+    "fresh_source": "SEC official submissions JSON, exact CIK0001709323",
+    "access": "successful full JSON response body, not snippet",
+    "himalaya_metadata": {
+      "form": "13F-HR",
+      "accession": "0002043585-26-000030",
+      "filing_date": "2026-11-16",
+      "report_period": "2026-09-30",
+      "comparison": "unchanged against Issue097 latest metadata; no newer 13F ahead in returned recent arrays",
+      "holdings_comparison": false,
+      "origin_response_freshness": "not independently established"
+    },
+    "other_filers": "Prior denied/incomplete outcomes retained; no access attempts or retries.",
+    "selective_cyber_originals": [
+      {
+        "entity": "Michelin",
+        "url": "https://www.globenewswire.com/fr/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html",
+        "lineage": "Michelin company release distributed via GlobeNewswire",
+        "read_bound": "2027-01-02T11:04:25Z",
+        "outcome": "No operator update dated after Issue 097 baseline established."
+      },
+      {
+        "entity": "LGIRS / FuelWatch",
+        "url": "https://www.wa.gov.au/government/announcements/fuelwatch-website-temporarily-closed-other-lgirs-functions-disabled",
+        "lineage": "Western Australia government primary notice",
+        "read_bound": "2027-01-02T11:04:25Z",
+        "outcome": "No operator update dated after Issue 097 baseline established."
+      }
+    ],
+    "strategic_boundary": "MFA establishes its own advice only; IDF remains a dated party assertion, not independently corroborated by MFA. No verified actual shipping/flight or issuer effect.",
+    "nse_boundary": "Mock/test circular alone does not exclude every separate exceptional live session.",
+    "kon_boundary": "Observed index-content change has unknown addition clocks; no new post-cutoff incident inferred; no copied table/database."
+  }
+}
