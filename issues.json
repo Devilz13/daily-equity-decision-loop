@@ -2,8 +2,48 @@
   "schema_version": "1.0",
   "timezone": "Asia/Singapore",
   "publication_time": "08:00",
-  "latest": "2027-01-01",
+  "latest": "2027-01-02",
   "issues": [
+    {
+      "date": "2027-01-02",
+      "number": 97,
+      "title": "Earlier cyber disclosures, weekend calendars and coverage gaps",
+      "status": "DATA INCOMPLETE · delayed current daily Saturday edition",
+      "path": "issues/2027/01/02/",
+      "markets": [
+        "Global",
+        "US",
+        "Singapore",
+        "Direct REIT",
+        "Funds / ETFs"
+      ],
+      "telegram": {
+        "delivery_revision": "2027-01-02-v1",
+        "delivery_notice": "Apologies for the delayed 08:00 SGT edition. Cutoff 2 Jan 08:22:40 SGT includes REDL metadata; Cyber reads retain 08:12:10 SGT. Delayed current edition.",
+        "summary": "Newly reviewed cyber disclosures predate the prior cutoff; Pick remains press-relayed and Zapier has a primary bulletin. Weekend calendars create no US Friday close. Five market groups, 11 sectors, FX and imagery remain incomplete; weekly US awards has no substantiated lead.",
+        "headlines": [
+          {
+            "title": "Singapore cyber baseline: earlier disclosure, newly reviewed",
+            "date": "31 Dec / 1 Jan reports",
+            "context": "Pick company claims remain media-relayed. Both reports predate the prior cutoff; no original statement, CSA case or January Kon listing established.",
+            "source": "https://www.asiaone.com/singapore/pick-network-data-breach"
+          },
+          {
+            "title": "Zapier primary bulletin: historical access, earlier disclosure",
+            "date": "31 Dec · disclosure",
+            "context": "March–July access period; scope investigation ongoing. Newly reviewed baseline, not a new post-cutoff event; no Singapore customer link established.",
+            "source": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"
+          },
+          {
+            "title": "Weekend context leaves market evidence incomplete",
+            "date": "2 Jan · Saturday",
+            "context": "No SGX opening companion; NYSE Jan1 holiday creates no Friday close. Weekly US awards is checked-incomplete with no substantiated lead.",
+            "source": "https://www.nyse.com/trade/hours-calendars"
+          }
+        ],
+        "market_note": "Five groups and 11 sector panels incomplete. Current FX/image unavailable; retained heatmap 31 attempts/15 dates/0 observations. US31 quotes excluded for chronology. ISM5/7Jan23SGT and BLS8Jan21:30SGT are schedules only. Next review 2Jan19SGT."
+      }
+    },
     {
       "date": "2027-01-01",
       "number": 96,

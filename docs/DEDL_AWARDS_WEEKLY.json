@@ -1,224 +1,46 @@
 {
   "schema_version": "1.0",
-  "completed_week_key": "US-AWARDS-WEEK-END-2026-12-04",
+  "completed_week_key": "US-AWARDS-WEEK-END-2027-01-01",
   "status": "checked-incomplete",
-  "checked_at": "2026-12-05T00:12:17Z",
-  "action_date_start": "2026-11-30",
-  "action_date_end": "2026-12-04",
-  "source_url": "https://api.usaspending.gov/api/v2/search/spending_by_transaction/",
-  "request": {
-    "filters": {
-      "award_type_codes": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "time_period": [
-        {
-          "start_date": "2026-11-30",
-          "end_date": "2026-12-04"
-        }
-      ]
-    },
-    "fields": [
-      "Award ID",
-      "Mod",
-      "Recipient Name",
-      "Action Date",
-      "Transaction Amount",
-      "Awarding Agency",
-      "Awarding Sub Agency",
-      "Award Type"
-    ],
-    "page": 1,
-    "limit": 100,
-    "sort": "Transaction Amount",
-    "order": "desc"
-  },
-  "fetched_actions": 100,
-  "last_returned_transaction_amount": 3687903.24,
-  "above_floor_actions": [
-    {
-      "Award ID": "70CDCR26C00000016",
-      "Mod": "P00003",
-      "Recipient Name": "AMENTUM SERVICES, INC.",
-      "Action Date": "2026-11-30",
-      "Transaction Amount": 910184768.0,
-      "Awarding Agency": "Department of Homeland Security",
-      "Awarding Sub Agency": "U.S. Immigration and Customs Enforcement",
-      "Award Type": "DEFINITIVE CONTRACT",
-      "generated_internal_id": "CONT_AWD_70CDCR26C00000016_7012_-NONE-_-NONE-",
-      "internal_id": 355995518
-    },
-    {
-      "Award ID": "70B01C27F00000003",
-      "Mod": "0",
-      "Recipient Name": "HENSEL PHELPS CONSTRUCTION CO",
-      "Action Date": "2026-11-30",
-      "Transaction Amount": 185861990.0,
-      "Awarding Agency": "Department of Homeland Security",
-      "Awarding Sub Agency": "U.S. Customs and Border Protection",
-      "Award Type": "DELIVERY ORDER",
-      "generated_internal_id": "CONT_AWD_70B01C27F00000003_7014_70B01C26D00000024_7014",
-      "internal_id": 367984446
-    },
-    {
-      "Award ID": "80MSFC20C0052",
-      "Mod": "P00183",
-      "Recipient Name": "THE BOEING COMPANY",
-      "Action Date": "2026-12-01",
-      "Transaction Amount": 168066000.0,
-      "Awarding Agency": "National Aeronautics and Space Administration",
-      "Awarding Sub Agency": "National Aeronautics and Space Administration",
-      "Award Type": "DEFINITIVE CONTRACT",
-      "generated_internal_id": "CONT_AWD_80MSFC20C0052_8000_-NONE-_-NONE-",
-      "internal_id": 291816095
-    },
-    {
-      "Award ID": "70B01C27F00000033",
-      "Mod": "0",
-      "Recipient Name": "WALSH FEDERAL LLC",
-      "Action Date": "2026-11-30",
-      "Transaction Amount": 158773670.0,
-      "Awarding Agency": "Department of Homeland Security",
-      "Awarding Sub Agency": "U.S. Customs and Border Protection",
-      "Award Type": "DELIVERY ORDER",
-      "generated_internal_id": "CONT_AWD_70B01C27F00000033_7014_70B01C26D00000027_7014",
-      "internal_id": 367984448
-    },
-    {
-      "Award ID": "DEAC0500OR22725",
-      "Mod": "1414",
-      "Recipient Name": "UT-BATTELLE LLC",
-      "Action Date": "2026-11-30",
-      "Transaction Amount": 142626441.22,
-      "Awarding Agency": "Department of Energy",
-      "Awarding Sub Agency": "Department of Energy",
-      "Award Type": "DEFINITIVE CONTRACT",
-      "generated_internal_id": "CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-",
-      "internal_id": 295476106
-    },
-    {
-      "Award ID": "693KA826F00088",
-      "Mod": "P00014",
-      "Recipient Name": "ROHDE & SCHWARZ USA, INC.",
-      "Action Date": "2026-12-02",
-      "Transaction Amount": 136011847.45,
-      "Awarding Agency": "Department of Transportation",
-      "Awarding Sub Agency": "Federal Aviation Administration",
-      "Award Type": "DELIVERY ORDER",
-      "generated_internal_id": "CONT_AWD_693KA826F00088_6920_693KA826D00002_6920",
-      "internal_id": 356679759
-    },
-    {
-      "Award ID": "70B01C27F00000004",
-      "Mod": "0",
-      "Recipient Name": "BL HARBERT INTERNATIONAL LLC",
-      "Action Date": "2026-11-30",
-      "Transaction Amount": 112667733.0,
-      "Awarding Agency": "Department of Homeland Security",
-      "Awarding Sub Agency": "U.S. Customs and Border Protection",
-      "Award Type": "DELIVERY ORDER",
-      "generated_internal_id": "CONT_AWD_70B01C27F00000004_7014_70B01C26D00000019_7014",
-      "internal_id": 367984447
-    },
-    {
-      "Award ID": "75FCMC26C0019",
-      "Mod": "P00001",
-      "Recipient Name": "NOVITAS SOLUTIONS, INC.",
-      "Action Date": "2026-11-30",
-      "Transaction Amount": 73036938.0,
-      "Awarding Agency": "Department of Health and Human Services",
-      "Awarding Sub Agency": "Centers for Medicare and Medicaid Services",
-      "Award Type": "DEFINITIVE CONTRACT",
-      "generated_internal_id": "CONT_AWD_75FCMC26C0019_7530_-NONE-_-NONE-",
-      "internal_id": 359713697
-    },
-    {
-      "Award ID": "DEAC0500OR22725",
-      "Mod": "1415",
-      "Recipient Name": "UT-BATTELLE LLC",
-      "Action Date": "2026-11-30",
-      "Transaction Amount": 59660678.46,
-      "Awarding Agency": "Department of Energy",
-      "Awarding Sub Agency": "Department of Energy",
-      "Award Type": "DEFINITIVE CONTRACT",
-      "generated_internal_id": "CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-",
-      "internal_id": 295476106
-    },
-    {
-      "Award ID": "HUDCPHI01077PHIT0001",
-      "Mod": "46",
-      "Recipient Name": "HONEYWELL INC",
-      "Action Date": "2026-12-01",
-      "Transaction Amount": 54710045.61,
-      "Awarding Agency": "Department of Housing and Urban Development",
-      "Awarding Sub Agency": "Department of Housing and Urban Development",
-      "Award Type": "DELIVERY ORDER",
-      "generated_internal_id": "CONT_AWD_HUDCPHI01077PHIT0001_8600_DEAM3699EE73683_8900",
-      "internal_id": 307944043
-    },
-    {
-      "Award ID": "36E77620F0003",
-      "Mod": "P00032",
-      "Recipient Name": "AMERESCO INC",
-      "Action Date": "2026-11-30",
-      "Transaction Amount": 44044318.31,
-      "Awarding Agency": "Department of Veterans Affairs",
-      "Awarding Sub Agency": "Department of Veterans Affairs",
-      "Award Type": "DELIVERY ORDER",
-      "generated_internal_id": "CONT_AWD_36E77620F0003_3600_DEAM3609GO29029_8900",
-      "internal_id": 280471247
-    },
-    {
-      "Award ID": "36E77620F0003",
-      "Mod": "P00031",
-      "Recipient Name": "AMERESCO INC",
-      "Action Date": "2026-11-30",
-      "Transaction Amount": 40670137.79,
-      "Awarding Agency": "Department of Veterans Affairs",
-      "Awarding Sub Agency": "Department of Veterans Affairs",
-      "Award Type": "DELIVERY ORDER",
-      "generated_internal_id": "CONT_AWD_36E77620F0003_3600_DEAM3609GO29029_8900",
-      "internal_id": 280471247
-    },
-    {
-      "Award ID": "89233218CNA000001",
-      "Mod": "P00264",
-      "Recipient Name": "TRIAD NATIONAL SECURITY, LLC",
-      "Action Date": "2026-11-30",
-      "Transaction Amount": 40318185.84,
-      "Awarding Agency": "Department of Energy",
-      "Awarding Sub Agency": "Department of Energy",
-      "Award Type": "DEFINITIVE CONTRACT",
-      "generated_internal_id": "CONT_AWD_89233218CNA000001_8900_-NONE-_-NONE-",
-      "internal_id": 292027610
-    }
-  ],
+  "checked_at": "2027-01-02T00:11:27Z",
+  "action_date_start": "2026-10-04",
+  "action_date_end": "2027-01-01",
+  "source_url": "https://www.usaspending.gov/search",
   "qualified_leads": [],
   "screen_complete": false,
   "limits": [
-    "New/changed completed-week actions inside90day discovery window; no replay of unchanged prior-week awards or full90day certification.",
-    "Returned transaction amounts do not certify complete award/modification funding or ceiling/options, recognized revenue, cash or backlog. Reporting lag and later revisions remain possible.",
-    "Sorted100 rows reach belowUS$40M;13above-floor action keys unique. Repeated Ameresco and UT-Battelle awards have distinct modifications; no lifetime/ceiling total or duplicated award count inferred.",
-    "No substantiated US$100M–800M listed issuer medical/financial/defence lead: remaining parent,sector,dated cap,new funding,revenue/backlog,relative size,recurrence,pricing/countercase/falsifier inputs incomplete. Zero qualified leads is not no material awards.",
-    "Novitas mapped by original GuideWellSource page to its wholly owned subsidiary; widerGuideWell parent described not-for-profit mutual, no invented listed medicalparent. Ameresco official issuer describes energyinfrastructure; VAcustomer does not establish medicalissuer eligibility.",
-    "Research exception separate from normal core size screen; no high-conviction score/ranking or investment action.",
-    "Do not replay sameweeklydiscovery nextwake; revisit changed evidence or specifically missing qualification inputs only."
+    "Bounded review only; award response rejected as usable date-bounded evidence; transaction query malformed.",
+    "No substantiated lead is not evidence of no qualifying award. No retry or holiday replay."
   ],
-  "mapping_checks": [
-    {
-      "recipient": "NOVITAS SOLUTIONS, INC.",
-      "source_url": "https://www.guidewellsource.com/about.html",
-      "outcome": "Original parent text:GuideWellSource wholly ownsNovitas; GuideWell not-for-profitmutual. No listedparent qualification."
-    },
-    {
-      "recipient": "AMERESCO INC",
-      "source_url": "https://www.ameresco.com/ameresco-reports-third-quarter-2026-financial-results/",
-      "outcome": "Originalissuer identifiesAMRC energyinfrastructure; no current qualifyingsector/cap/newfunding/revenue/pricingbridge certified."
-    }
-  ],
+  "official_source_access": {
+    "api_documentation_url": "https://api.usaspending.gov/docs/endpoints/api/search/spending_by_award/",
+    "api_documentation_read_at_utc": "not_captured (read before check_as_of_utc)",
+    "api_documentation_access": "Read; documents public API and endpoint /api/v2/search/spending_by_award/.",
+    "attempts": [
+      {
+        "url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+        "method": "POST",
+        "read_at_utc": "not_captured (attempt occurred before check_as_of_utc)",
+        "request_scope": "Award types A/B/C/D; time_period start_date 2026-10-04 and end_date 2027-01-01; requested Award ID, Recipient Name, Award Amount, Description, Start Date, Action Date; page 1, limit 5.",
+        "http_status": 200,
+        "access_status": "Endpoint responded, but response included old awards with start dates in 1999-2018 and null Action Date despite requested window. This response does not establish a usable date-bounded new/changed award result and was rejected as screening evidence.",
+        "response_message": "Search response stated time period bounds are limited to earliest date 2007-10-01; no indication that requested action-date filter was effectively applied.",
+        "result_count_returned": 5,
+        "usable_for_screen": false
+      },
+      {
+        "url": "https://api.usaspending.gov/api/v2/search/spending_by_transaction/",
+        "method": "POST",
+        "read_at_utc": "not_captured (attempt occurred before check_as_of_utc)",
+        "request_scope": "Same 90-day window and award types, with transaction fields including Action Date.",
+        "http_status": 400,
+        "access_status": "Request rejected as malformed. No retry or alternate access path attempted.",
+        "usable_for_screen": false
+      }
+    ],
+    "official_advanced_search_url": "https://www.usaspending.gov/search",
+    "advanced_search_access_status": "Search page identified from official source; no successful date-bounded results page read/verified in this check."
+  },
   "previous_completed_weeks": [
     {
       "schema_version": "1.0",
@@ -376,6 +198,228 @@
         "New action obligations, not ceiling/options/revenue; no aggregation with lifetime obligations.",
         "Reporting completeness,listed-parent/market-cap/revenue/backlog/pricing checks remain incomplete; no full90daywindow certification.",
         "Small-cap research exception remains separate from normal core screen."
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "completed_week_key": "US-AWARDS-WEEK-END-2026-12-04",
+      "status": "checked-incomplete",
+      "checked_at": "2026-12-05T00:12:17Z",
+      "action_date_start": "2026-11-30",
+      "action_date_end": "2026-12-04",
+      "source_url": "https://api.usaspending.gov/api/v2/search/spending_by_transaction/",
+      "request": {
+        "filters": {
+          "award_type_codes": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "time_period": [
+            {
+              "start_date": "2026-11-30",
+              "end_date": "2026-12-04"
+            }
+          ]
+        },
+        "fields": [
+          "Award ID",
+          "Mod",
+          "Recipient Name",
+          "Action Date",
+          "Transaction Amount",
+          "Awarding Agency",
+          "Awarding Sub Agency",
+          "Award Type"
+        ],
+        "page": 1,
+        "limit": 100,
+        "sort": "Transaction Amount",
+        "order": "desc"
+      },
+      "fetched_actions": 100,
+      "last_returned_transaction_amount": 3687903.24,
+      "above_floor_actions": [
+        {
+          "Award ID": "70CDCR26C00000016",
+          "Mod": "P00003",
+          "Recipient Name": "AMENTUM SERVICES, INC.",
+          "Action Date": "2026-11-30",
+          "Transaction Amount": 910184768.0,
+          "Awarding Agency": "Department of Homeland Security",
+          "Awarding Sub Agency": "U.S. Immigration and Customs Enforcement",
+          "Award Type": "DEFINITIVE CONTRACT",
+          "generated_internal_id": "CONT_AWD_70CDCR26C00000016_7012_-NONE-_-NONE-",
+          "internal_id": 355995518
+        },
+        {
+          "Award ID": "70B01C27F00000003",
+          "Mod": "0",
+          "Recipient Name": "HENSEL PHELPS CONSTRUCTION CO",
+          "Action Date": "2026-11-30",
+          "Transaction Amount": 185861990.0,
+          "Awarding Agency": "Department of Homeland Security",
+          "Awarding Sub Agency": "U.S. Customs and Border Protection",
+          "Award Type": "DELIVERY ORDER",
+          "generated_internal_id": "CONT_AWD_70B01C27F00000003_7014_70B01C26D00000024_7014",
+          "internal_id": 367984446
+        },
+        {
+          "Award ID": "80MSFC20C0052",
+          "Mod": "P00183",
+          "Recipient Name": "THE BOEING COMPANY",
+          "Action Date": "2026-12-01",
+          "Transaction Amount": 168066000.0,
+          "Awarding Agency": "National Aeronautics and Space Administration",
+          "Awarding Sub Agency": "National Aeronautics and Space Administration",
+          "Award Type": "DEFINITIVE CONTRACT",
+          "generated_internal_id": "CONT_AWD_80MSFC20C0052_8000_-NONE-_-NONE-",
+          "internal_id": 291816095
+        },
+        {
+          "Award ID": "70B01C27F00000033",
+          "Mod": "0",
+          "Recipient Name": "WALSH FEDERAL LLC",
+          "Action Date": "2026-11-30",
+          "Transaction Amount": 158773670.0,
+          "Awarding Agency": "Department of Homeland Security",
+          "Awarding Sub Agency": "U.S. Customs and Border Protection",
+          "Award Type": "DELIVERY ORDER",
+          "generated_internal_id": "CONT_AWD_70B01C27F00000033_7014_70B01C26D00000027_7014",
+          "internal_id": 367984448
+        },
+        {
+          "Award ID": "DEAC0500OR22725",
+          "Mod": "1414",
+          "Recipient Name": "UT-BATTELLE LLC",
+          "Action Date": "2026-11-30",
+          "Transaction Amount": 142626441.22,
+          "Awarding Agency": "Department of Energy",
+          "Awarding Sub Agency": "Department of Energy",
+          "Award Type": "DEFINITIVE CONTRACT",
+          "generated_internal_id": "CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-",
+          "internal_id": 295476106
+        },
+        {
+          "Award ID": "693KA826F00088",
+          "Mod": "P00014",
+          "Recipient Name": "ROHDE & SCHWARZ USA, INC.",
+          "Action Date": "2026-12-02",
+          "Transaction Amount": 136011847.45,
+          "Awarding Agency": "Department of Transportation",
+          "Awarding Sub Agency": "Federal Aviation Administration",
+          "Award Type": "DELIVERY ORDER",
+          "generated_internal_id": "CONT_AWD_693KA826F00088_6920_693KA826D00002_6920",
+          "internal_id": 356679759
+        },
+        {
+          "Award ID": "70B01C27F00000004",
+          "Mod": "0",
+          "Recipient Name": "BL HARBERT INTERNATIONAL LLC",
+          "Action Date": "2026-11-30",
+          "Transaction Amount": 112667733.0,
+          "Awarding Agency": "Department of Homeland Security",
+          "Awarding Sub Agency": "U.S. Customs and Border Protection",
+          "Award Type": "DELIVERY ORDER",
+          "generated_internal_id": "CONT_AWD_70B01C27F00000004_7014_70B01C26D00000019_7014",
+          "internal_id": 367984447
+        },
+        {
+          "Award ID": "75FCMC26C0019",
+          "Mod": "P00001",
+          "Recipient Name": "NOVITAS SOLUTIONS, INC.",
+          "Action Date": "2026-11-30",
+          "Transaction Amount": 73036938.0,
+          "Awarding Agency": "Department of Health and Human Services",
+          "Awarding Sub Agency": "Centers for Medicare and Medicaid Services",
+          "Award Type": "DEFINITIVE CONTRACT",
+          "generated_internal_id": "CONT_AWD_75FCMC26C0019_7530_-NONE-_-NONE-",
+          "internal_id": 359713697
+        },
+        {
+          "Award ID": "DEAC0500OR22725",
+          "Mod": "1415",
+          "Recipient Name": "UT-BATTELLE LLC",
+          "Action Date": "2026-11-30",
+          "Transaction Amount": 59660678.46,
+          "Awarding Agency": "Department of Energy",
+          "Awarding Sub Agency": "Department of Energy",
+          "Award Type": "DEFINITIVE CONTRACT",
+          "generated_internal_id": "CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-",
+          "internal_id": 295476106
+        },
+        {
+          "Award ID": "HUDCPHI01077PHIT0001",
+          "Mod": "46",
+          "Recipient Name": "HONEYWELL INC",
+          "Action Date": "2026-12-01",
+          "Transaction Amount": 54710045.61,
+          "Awarding Agency": "Department of Housing and Urban Development",
+          "Awarding Sub Agency": "Department of Housing and Urban Development",
+          "Award Type": "DELIVERY ORDER",
+          "generated_internal_id": "CONT_AWD_HUDCPHI01077PHIT0001_8600_DEAM3699EE73683_8900",
+          "internal_id": 307944043
+        },
+        {
+          "Award ID": "36E77620F0003",
+          "Mod": "P00032",
+          "Recipient Name": "AMERESCO INC",
+          "Action Date": "2026-11-30",
+          "Transaction Amount": 44044318.31,
+          "Awarding Agency": "Department of Veterans Affairs",
+          "Awarding Sub Agency": "Department of Veterans Affairs",
+          "Award Type": "DELIVERY ORDER",
+          "generated_internal_id": "CONT_AWD_36E77620F0003_3600_DEAM3609GO29029_8900",
+          "internal_id": 280471247
+        },
+        {
+          "Award ID": "36E77620F0003",
+          "Mod": "P00031",
+          "Recipient Name": "AMERESCO INC",
+          "Action Date": "2026-11-30",
+          "Transaction Amount": 40670137.79,
+          "Awarding Agency": "Department of Veterans Affairs",
+          "Awarding Sub Agency": "Department of Veterans Affairs",
+          "Award Type": "DELIVERY ORDER",
+          "generated_internal_id": "CONT_AWD_36E77620F0003_3600_DEAM3609GO29029_8900",
+          "internal_id": 280471247
+        },
+        {
+          "Award ID": "89233218CNA000001",
+          "Mod": "P00264",
+          "Recipient Name": "TRIAD NATIONAL SECURITY, LLC",
+          "Action Date": "2026-11-30",
+          "Transaction Amount": 40318185.84,
+          "Awarding Agency": "Department of Energy",
+          "Awarding Sub Agency": "Department of Energy",
+          "Award Type": "DEFINITIVE CONTRACT",
+          "generated_internal_id": "CONT_AWD_89233218CNA000001_8900_-NONE-_-NONE-",
+          "internal_id": 292027610
+        }
+      ],
+      "qualified_leads": [],
+      "screen_complete": false,
+      "limits": [
+        "New/changed completed-week actions inside90day discovery window; no replay of unchanged prior-week awards or full90day certification.",
+        "Returned transaction amounts do not certify complete award/modification funding or ceiling/options, recognized revenue, cash or backlog. Reporting lag and later revisions remain possible.",
+        "Sorted100 rows reach belowUS$40M;13above-floor action keys unique. Repeated Ameresco and UT-Battelle awards have distinct modifications; no lifetime/ceiling total or duplicated award count inferred.",
+        "No substantiated US$100M–800M listed issuer medical/financial/defence lead: remaining parent,sector,dated cap,new funding,revenue/backlog,relative size,recurrence,pricing/countercase/falsifier inputs incomplete. Zero qualified leads is not no material awards.",
+        "Novitas mapped by original GuideWellSource page to its wholly owned subsidiary; widerGuideWell parent described not-for-profit mutual, no invented listed medicalparent. Ameresco official issuer describes energyinfrastructure; VAcustomer does not establish medicalissuer eligibility.",
+        "Research exception separate from normal core size screen; no high-conviction score/ranking or investment action.",
+        "Do not replay sameweeklydiscovery nextwake; revisit changed evidence or specifically missing qualification inputs only."
+      ],
+      "mapping_checks": [
+        {
+          "recipient": "NOVITAS SOLUTIONS, INC.",
+          "source_url": "https://www.guidewellsource.com/about.html",
+          "outcome": "Original parent text:GuideWellSource wholly ownsNovitas; GuideWell not-for-profitmutual. No listedparent qualification."
+        },
+        {
+          "recipient": "AMERESCO INC",
+          "source_url": "https://www.ameresco.com/ameresco-reports-third-quarter-2026-financial-results/",
+          "outcome": "Originalissuer identifiesAMRC energyinfrastructure; no current qualifyingsector/cap/newfunding/revenue/pricingbridge certified."
+        }
       ]
     }
   ]

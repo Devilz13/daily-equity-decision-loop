@@ -132874,5 +132874,117 @@
         }
       ]
     }
+  },
+  {
+    "id": "2027-01-02-integration-cyber-baseline",
+    "title": "Earlier integration-data disclosures: Zapier primary account and Singapore Pick context",
+    "summary": "Newly reviewed baseline evidence, not new post-cutoff incidents. Zapier’s operator bulletin establishes a material integration-data exposure account; Pick remains company claims relayed by AsiaOne. Singapore customer exposure to Zapier is unestablished.",
+    "channel": "cybersecurity",
+    "regions": [
+      "global",
+      "us",
+      "singapore"
+    ],
+    "lenses": [
+      "dedl"
+    ],
+    "topics": [
+      "cybersecurity"
+    ],
+    "format": "short",
+    "published_at": "2027-01-02T00:25:36Z",
+    "updated_at": "2027-01-02T00:25:36Z",
+    "cutoff_at": "2027-01-02T00:12:10Z",
+    "status": "published",
+    "material_reason": "Primary disclosure of queried customer/integration records is material to cloud integration and third-party data governance. Singapore parcel-network context adds a distinct attributed local case; actual financial loss and a Singapore Zapier customer link remain unverified. This is dated baseline analysis, not a session alert or new incident announcement.",
+    "sources": [
+      {
+        "id": "zapier",
+        "title": "Operator bulletin dated 31 December; first-publication minute unknown. Observed update table 22:15 UTC, page update 22:21 UTC. Body read by shared completion bound 2 January 00:12:10 UTC. Company account, not independent forensic confirmation.",
+        "publisher": "Zapier",
+        "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool",
+        "published_at": "2026-12-31",
+        "accessed_at": "2027-01-02T00:12:10Z",
+        "type": "primary"
+      },
+      {
+        "id": "asiaone",
+        "title": "Company statement relayed in full article text exposed in search; not separately opened as article body in this review. Published Jan1 10:13 SGT / 02:13 UTC; shared review completion bound, not exact request. No original operator statement located.",
+        "publisher": "AsiaOne",
+        "url": "https://www.asiaone.com/singapore/pick-network-data-breach",
+        "published_at": "2027-01-01T02:13:00Z",
+        "accessed_at": "2027-01-02T00:12:10Z",
+        "type": "secondary"
+      }
+    ],
+    "claims": [
+      {
+        "text": "United States / Zapier: the company reports analytics access during 30 March–27 July 2026 and queried customer and Zap configuration records. Scope investigation continues; no Singapore customer link, measured financial loss or outage is established. This December disclosure predates the prior Jan1 11:03:36 UTC cutoff.",
+        "kind": "fact",
+        "source_ids": [
+          "zapier"
+        ]
+      },
+      {
+        "text": "Singapore / Pick Network: AsiaOne relays company claims of 224 parcel and 50 driver records affected, vendor detection on 28 December, portal disabled and partner notification ongoing. Occurrence time and completed recovery are unknown. No original statement or incident-specific CSA confirmation was located; this report also predates the prior cutoff.",
+        "kind": "allegation",
+        "source_ids": [
+          "asiaone"
+        ]
+      },
+      {
+        "text": "These are two distinct operator accounts, not a verified common campaign or affected-customer tally. Newly reviewed earlier disclosures do not establish new incidents, new KonBriefing additions or an increase in attack rates.",
+        "kind": "fact",
+        "source_ids": [
+          "zapier",
+          "asiaone"
+        ]
+      }
+    ],
+    "causation": [
+      {
+        "explanation": "DEDL conditional analysis: access to integration-related records can warrant exposure checks across connected business processes. The disclosed record access does not prove compromise of every connection or cause a market move.",
+        "transmission": "For actually exposed Singapore firms, assessment and remediation could consume staff time or delay integration changes; parcel partners could face notification and workflow checks. Financial and service effects are not quantified.",
+        "confidence": "inference",
+        "alternatives": "Limited scope, segregation of operational systems, containment and continued service could restrict consequences to manageable remediation.",
+        "source_ids": [
+          "zapier",
+          "asiaone"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Contained exposure versus wider verified impact",
+        "outcome": "Costs could remain bounded or rise if independently documented affected services or customers emerge.",
+        "trigger": "Dated operator updates establish scope, notification completion and actual disruption.",
+        "invalidation": "Completed recovery with no documented material interruption weakens a broader loss interpretation; source silence alone is insufficient.",
+        "horizon": "2 January 19:00 SGT review and subsequent dated operator disclosures",
+        "source_ids": [
+          "zapier",
+          "asiaone"
+        ]
+      }
+    ],
+    "watchpoints": [
+      {
+        "signal": "2 January 19:00 SGT: exposure, notification and recovery evidence",
+        "due_at": "2027-01-02T11:00:00Z",
+        "confirms": "Original operator/regulator updates establish affected records, service effects, remediation completion or a distinct affected Singapore customer.",
+        "contradicts": "Narrowed scope or verified restoration limits wider-impact analysis. Unchanged or inaccessible sources remain no-change/source-gap outcomes, not a clean bill of health.",
+        "source_ids": [
+          "zapier",
+          "asiaone"
+        ]
+      }
+    ],
+    "corrections": [],
+    "review": {
+      "evidence_checked": true,
+      "privacy_checked": true,
+      "public_safe": true,
+      "strategic_only": true,
+      "reviewed_at": "2027-01-02T00:25:36Z"
+    }
   }
 ]
