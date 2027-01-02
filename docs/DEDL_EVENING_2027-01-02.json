@@ -48,15 +48,62 @@
   },
   "release": {
     "tests_run": true,
-    "published": false,
-    "sent": false,
+    "published": true,
+    "sent": true,
     "issues_changed": false,
     "delivery_revision_changed": false,
     "request_changed": false,
     "native_key": "evening/2027-01-02/brief",
     "deadline": "2027-01-02T12:00:00Z",
-    "stage": "reviewed batch awaiting final checks and atomic release",
-    "tests_passed": 55
+    "stage": "Accepted commit, Pages, exact live reports and durable Telegram receipt verified",
+    "tests_passed": 55,
+    "commit": "a08f895764306c1f318b03c834e38ef0231c7001",
+    "tree": "021b79dc21f2c1aec9845c60237439220a8152b0",
+    "expected_main": "7c7035939de9227bc056b8910019ddcd4dfac871",
+    "workflow_run": 53289448748,
+    "deployment_job": 165030316087,
+    "session_job": 165030580469,
+    "message_id": 263,
+    "accepted_at": "2027-01-02T11:15:00.6820976Z",
+    "durable_at": "2027-01-02T11:15:01.8504797Z",
+    "accepted_tag": "9ac5e06e10d7af0ec5da459a89e86688b71e5aa2",
+    "live_proof": [
+      {
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2027-01-02-evening-global-watch/",
+        "http": 200,
+        "sha256": "bf0cbca15abd6e105a5261b401ad938601c56b399d4c728d3d98c4752f32df89",
+        "exact_build_match": true,
+        "markers": [
+          [
+            "dedl-session-report",
+            "9c0a6874b9332a241697b1270f4c46184636bdc402c2373e95a5edbe9f187455"
+          ]
+        ],
+        "checked_at": "2027-01-02T11:15:16.033361+00:00"
+      },
+      {
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2027-01-02-middle-east-singapore-advisory/",
+        "http": 200,
+        "sha256": "04bdc88bbb69603458b6fb4bfe8ae0e09be235d249c295fd6e633cd79e55c961",
+        "exact_build_match": true,
+        "markers": [],
+        "checked_at": "2027-01-02T11:15:20.615387+00:00"
+      },
+      {
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2027/01/02/",
+        "http": 200,
+        "sha256": "d507fc4a87d3914caef52f3767f1afa855e09aa9fc0469c3771677bf3172b627",
+        "exact_build_match": true,
+        "markers": [
+          [
+            "dedl-delivery-key",
+            "97:2027-01-02:2027-01-02-v1"
+          ]
+        ],
+        "checked_at": "2027-01-02T11:15:25.805268+00:00"
+      }
+    ],
+    "acceptance_limit": "Telegram acceptance is not subscriber readership. Morning issue/revision unchanged; no daily resend."
   },
   "unresolved_factual_questions": [
     "MFA exact posting hour unknown; publication after the morning cutoff unproved.",
@@ -236,5 +283,14 @@
     "strategic_boundary": "MFA establishes its own advice only; IDF remains a dated party assertion, not independently corroborated by MFA. No verified actual shipping/flight or issuer effect.",
     "nse_boundary": "Mock/test circular alone does not exclude every separate exceptional live session.",
     "kon_boundary": "Observed index-content change has unknown addition clocks; no new post-cutoff incident inferred; no copied table/database."
+  },
+  "validation": {
+    "tests_passed": 55,
+    "editions": 97,
+    "reports": 366,
+    "site_pages": 499,
+    "required_checks": "tests, dry run, context, audit, build, links, editorial, immutable history, diff; passed",
+    "incumbent_articles_exact": 364,
+    "wolf_bytes": "official baseline preserved; no outgoing runtime edit"
   }
 }
