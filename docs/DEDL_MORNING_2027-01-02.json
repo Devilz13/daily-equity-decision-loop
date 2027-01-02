@@ -84,11 +84,59 @@
     ]
   },
   "publication": {
-    "status": "Reviewed release awaiting required validation and atomic expected-head publication",
-    "sent": false
+    "status": "accepted commit, Pages and exact live pages verified; original daily Telegram acceptance confirmed",
+    "release_commit": "2a83c69e6166e921694a6201354d4c4ba90845a6",
+    "checked_tree": "2f7944ceb8be2aee6c73b91db6b85fa72b11a218",
+    "expected_main": "70107d4973c26dbf25ffb4558b0b407e586bf168",
+    "force": false,
+    "workflow_run": 53222925730,
+    "deployment_job": 164817669553,
+    "deployment_status": "success",
+    "session_job": 164817902980,
+    "session_status": "success",
+    "session_outcome_at": "2027-01-02T00:28:43.4218765Z",
+    "session_outcome": "No eligible new market session reports; no Telegram message sent.",
+    "live_pages": [
+      {
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/issues/2027/01/02/",
+        "http": 200,
+        "sha256": "d507fc4a87d3914caef52f3767f1afa855e09aa9fc0469c3771677bf3172b627",
+        "exact_local_build_match": true,
+        "marker_name": "dedl-delivery-key",
+        "marker": "97:2027-01-02:2027-01-02-v1",
+        "checked_at": "2027-01-02T00:29:15.108023+00:00"
+      },
+      {
+        "url": "https://devilz13.github.io/daily-equity-decision-loop/reports/2027-01-02-integration-cyber-baseline/",
+        "http": 200,
+        "sha256": "19d53021309262b06bf70229a93a9e6cc48b3340102471004e6572c43e1e7793",
+        "exact_local_build_match": true,
+        "marker_name": "dedl-session-report",
+        "marker": null,
+        "checked_at": "2027-01-02T00:29:17.614368+00:00",
+        "marker_requirement": "Not applicable: Cybersecurity report is not an independently delivered market-session product; full checked-build bytes match."
+      }
+    ],
+    "delivery_key": "97:2027-01-02:2027-01-02-v1",
+    "telegram_message_id": 262,
+    "telegram_status": "accepted",
+    "telegram_accepted_at": "2027-01-02T00:28:31.7455011Z",
+    "receipt_evidence": "Original deployment job JSON issue97/revision/key/message_id/status; acceptance is not readership.",
+    "sent": true
   },
   "questions_for_luna": [],
-  "private_uber": "Owner-only full weekly review completed with data gaps after sourced follow-ups at 00:18:46 UTC and saved privately. No private debate, positions or certified prior-week comparison in this repository.",
+  "private_uber": {
+    "week_key": "UBER-US-WEEK-END-2027-01-01",
+    "status": "completed-owner-review-with-data-gaps",
+    "last_completed_cash_date": "2026-12-31",
+    "source_read_bounds": [
+      "2027-01-02T00:10:49Z",
+      "2027-01-02T00:18:46Z"
+    ],
+    "owner_output": "Full sourced Bull/Bear debate and Manager Decision Packet saved owner-only outside public repository; no winner or portfolio instruction.",
+    "prior_week_comparison": "Unavailable; 4 December is not the immediately prior week.",
+    "deduplication": "Do not repeat unchanged completed weekly review during subsequent checkpoints."
+  },
   "validation": {
     "tests_passed": 55,
     "tests_failed": 0,
@@ -175,7 +223,7 @@
   "calendar_audit_beyond_selector": [
     {
       "key": "asia/2026-12-31/open",
-      "status": "Expired opening window; no alert or invented historical observation. Retained Year-End holiday context needs exact historical-calendar reconciliation before any web-only catch-up."
+      "status": "Verified official JPX 2026 calendar body explicitly lists Dec31 (Thu) Market Holiday; checked Jan2 00:28:00 UTC after release. No missed Japan-anchored opening alert and no catch-up required; derivatives/overnight separate."
     },
     {
       "key": "asia/2027-01-01/open",
@@ -205,5 +253,44 @@
       "key": "us/2027-01-01/close",
       "status": "NYSE official holiday; no close alert or heatmap query."
     }
-  ]
+  ],
+  "jpx_dec31_reconciliation": {
+    "scope": "Official JPX calendar verification for 2026-12-31 opening-window audit",
+    "source_url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
+    "source_title": "Market Holidays | Japan Exchange Group",
+    "read_status": "SUCCESS: full HTML text body returned, 146 lines; not search snippet or index-only evidence",
+    "after_read_completion_bound_utc": "2027-01-02T00:28:00Z",
+    "access_clock_note": "Actual clock read after source body was returned and reviewed; completion bound, not exact HTTP request time. Tool labels source crawled today.",
+    "body_publication_or_last_updated_date": null,
+    "body_date_context": "Explicit 2026 calendar section at line 74; 2026 and 2027 navigation visible at lines 63-64.",
+    "target_date": "2026-12-31",
+    "explicit_row": {
+      "text": "Dec. 31 (Thu.) | Market Holiday",
+      "line": 95,
+      "year_from_section": "2026"
+    },
+    "supporting_rule": "Body line 66 says JPX markets are closed on Saturdays, Sundays, national holidays, and on the dates indicated below.",
+    "conclusion": "VERIFIED explicit dated official calendar row: 31 December 2026 is a JPX Market Holiday. This is not a weekend/year-end rule inference and not an observed trading-session or price record.",
+    "scope_caveats": [
+      "Page separately notes derivatives holiday trading and overnight sessions; this check does not generalize to every derivatives contract or overnight segment.",
+      "No historical price reconstruction, other-desk research, expired alerts, public writes or sends."
+    ],
+    "access_gap": null
+  },
+  "konbriefing_source_health": {
+    "source_url": "https://konbriefing.com/en-topics/cyber-attacks.html",
+    "checked_at": "2027-01-02T00:12:10Z",
+    "access": "body-readable; current-year section visible",
+    "scope": "First bounded baseline review, not entire-database ingestion; January 2027 leads not fully verified, earlier Zapier archive lead followed to operator bulletin.",
+    "addition_timestamps": null,
+    "rights": "No verified database/API licence; brief original paraphrases and links only; no raw/table/image reproduction.",
+    "outcome": "Earlier disclosures reviewed with explicit dates and source lineage; no claim of new post-cutoff incidents or clean cyber health.",
+    "next_action": "Only bounded new or changed evidence since this successful check at already-due reviews."
+  },
+  "outcome_maintenance": {
+    "scope": "Receipt/calendar/source-health/weekly-deduplication handoff only; issues/articles/request/revision unchanged.",
+    "expected_release_head": "2a83c69e6166e921694a6201354d4c4ba90845a6",
+    "immutable_local_base": "4342722d6caf996d9b75a6cea37c793437815129",
+    "send_expected": false
+  }
 }
